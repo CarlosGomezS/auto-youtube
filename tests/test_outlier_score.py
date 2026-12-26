@@ -22,7 +22,7 @@ def test_median_ratio():
 def test_score_is_geometric_mean_with_cap():
     assert outlier_score(25, 4) == 10
     assert outlier_score(25, None) == 5
-    assert outlier_score(1_000_000, 1) == 10
+    assert outlier_score(1_000_000, 1) == outlier_score(1_000, 1) == 31.62
     assert outlier_score(20, 20) > outlier_score(100, 2)  # premia destacar en ambos
 
 

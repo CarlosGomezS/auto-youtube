@@ -14,6 +14,7 @@ from typing import Any
 from .config import ROOT, ConfigError, load_config, require_env
 from .llm import LLMUnavailable
 from .logging_utils import redact, setup_logging
+from .notifier import send_to_telegram
 from .outlier_finder import Outlier, OutlierFinder, build_youtube_reader, fetch_transcript
 from .quota import QuotaExceeded, QuotaTracker
 from .script_generator import ScriptError, ScriptGenerator, UnsuitableTopic
@@ -110,6 +111,8 @@ def run(cfg: dict[str, Any], output: Path) -> int:
         if form == "long":
             upload_thumbnail(youtube_upload, video_id, built.thumbnail, quota)
         lines.append(f"- Subido ({opts['privacy_status']}): https://youtu.be/{video_id}")
+    send_to_telegram(built.video, script, "Vídeo de prueba: no se ha subido a YouTube" if dry_run
+                     else f"Subido a YouTube ({opts['privacy_status']}): https://youtu.be/{video_id}")
     lines.append(f"- Cuota usada hoy: {quota.summary()}")
     summarize(lines)
     return 0

@@ -9,6 +9,7 @@ from pathlib import Path
 SECRET_NAMES = (
     "GEMINI_API_KEY", "ANTHROPIC_API_KEY", "YOUTUBE_API_KEY", "YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET",
     "YOUTUBE_REFRESH_TOKEN", "PEXELS_API_KEY", "PIXABAY_API_KEY", "OPENAI_API_KEY", "ELEVENLABS_API_KEY",
+    "TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID",
 )
 # Los errores de googleapiclient y requests incluyen la URL completa, con ?key=...
 PATTERNS = (
@@ -44,5 +45,5 @@ def setup_logging(log_file: Path | None = None) -> None:
     for handler in handlers:
         handler.setFormatter(formatter)
         root.addHandler(handler)
-    for noisy in ("httpx", "httpcore", "urllib3", "googleapiclient.discovery_cache"):
+    for noisy in ("httpx", "httpx2", "httpcore", "google_genai", "urllib3", "googleapiclient.discovery_cache"):
         logging.getLogger(noisy).setLevel(logging.WARNING)

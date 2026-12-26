@@ -19,6 +19,7 @@ Cada día, GitHub Actions busca un vídeo de un canal pequeño que esté rindien
 │   ├── video_builder.py                 montaje, render y validación
 │   ├── tts.py / visuals.py              adaptadores de voz y B-roll
 │   ├── subtitles.py / thumbnail.py      ASS, SRT y miniatura
+│   ├── notifier.py                      envío a Telegram
 │   ├── uploader.py                      subida resumible
 │   ├── quota.py / state_store.py        cuota e historial
 │   └── config.py / logging_utils.py / media.py
@@ -85,6 +86,13 @@ python scripts/setup_oauth.py client_secret.json
 ```
 3. Copia los tres valores que muestra en los secretos y borra el JSON.
 
+### Recibir cada vídeo en el móvil (opcional, gratis)
+1. En Telegram, abre **@BotFather**, envía `/newbot` y sigue los pasos. Guarda el token como secreto `TELEGRAM_BOT_TOKEN`.
+2. Abre tu bot nuevo y envíale «hola».
+3. En el navegador, abre `https://api.telegram.org/bot<TOKEN>/getUpdates` con tu token. Guarda el número que sale en `"chat":{"id":` como `TELEGRAM_CHAT_ID`.
+
+Te llegará cada vídeo con su título, descripción y etiquetas, se suba a YouTube o no.
+
 ### 6. Activar el automático
 En Settings > Secrets and variables > Actions > **Variables**:
 
@@ -114,7 +122,7 @@ Entre julio de 2020 y noviembre de 2026, los vídeos subidos desde un proyecto s
 ```
 ratio_subs    = vistas / max(suscriptores, 100)          mínimo 5
 ratio_mediana = vistas / mediana de sus últimos vídeos   mínimo 3
-score         = raíz(min(ratio_subs, 100) × min(ratio_mediana, 100))
+score         = raíz(min(ratio_subs, 1000) × min(ratio_mediana, 1000))
 ```
 La media geométrica premia a los vídeos que destacan en los dos ratios a la vez. La mediana excluye al propio candidato y compara Shorts con Shorts si hay muestra suficiente.
 

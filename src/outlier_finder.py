@@ -65,7 +65,7 @@ def median_ratio(views: int, channel_views: Iterable[int]) -> tuple[float | None
     return median, views / max(median, 1)
 
 
-def outlier_score(ratio_subs: float, ratio_median: float | None, cap: float = 100.0) -> float:
+def outlier_score(ratio_subs: float, ratio_median: float | None, cap: float = 1000.0) -> float:
     """Media geométrica de ambos ratios, con tope por ratio.
 
     Exige que destaquen los dos a la vez: 25x suscriptores y 4x mediana -> 10.
