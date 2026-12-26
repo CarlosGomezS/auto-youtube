@@ -60,7 +60,7 @@ voice:
   elevenlabs_model: eleven_multilingual_v2
 
 visuals:
-  provider: pexels         # pexels | pixabay | offline (degradados)
+  provider: pixabay        # pixabay | pexels (no da claves nuevas desde dic. 2026) | offline (degradados)
   fallback_query: abstract dark background
   max_shot_seconds:
     short: 3.5

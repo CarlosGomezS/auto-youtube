@@ -1,4 +1,4 @@
-"""Adaptadores de B-roll: Pexels, Pixabay y un modo sin red."""
+"""Adaptadores de B-roll: Pixabay, Pexels y un modo sin red."""
 from __future__ import annotations
 
 import colorsys
@@ -15,6 +15,8 @@ from .media import MediaError, download, ffmpeg, request
 
 log = logging.getLogger("visuales")
 
+MAX_CLIP_BYTES = 80_000_000  # los 4K largos pesan demasiado para usar 3 segundos
+
 
 @dataclass(frozen=True)
 class Asset:
@@ -29,12 +31,13 @@ class VisualProvider(Protocol):
     def search(self, query: str, portrait: bool) -> list[Asset]: ...
 
 
-def pick_file(files: list[dict[str, Any]], min_side: int = 1080) -> dict[str, Any] | None:
-    """El archivo más pequeño que alcance la resolución; si ninguno llega, el mayor."""
-    files = [f for f in files if f.get("width") and f.get("height")]
+def pick_file(files: list[dict[str, Any]], portrait: bool) -> dict[str, Any] | None:
+    """El archivo más pequeño que llene la pantalla sin ampliarse; si ninguno llega, el mayor."""
+    width, height = (1080, 1920) if portrait else (1920, 1080)
+    files = [f for f in files if f.get("width") and f.get("height") and (f.get("size") or 0) <= MAX_CLIP_BYTES]
     if not files:
         return None
-    enough = [f for f in files if min(f["width"], f["height"]) >= min_side]
+    enough = [f for f in files if f["width"] >= width and f["height"] >= height]
     return min(enough, key=lambda f: f["width"] * f["height"]) if enough else max(files, key=lambda f: f["width"] * f["height"])
 
 
@@ -49,7 +52,7 @@ class Pexels:
     def search(self, query: str, portrait: bool) -> list[Asset]:
         assets = []
         for video in self._get("https://api.pexels.com/videos/search", query, portrait).get("videos", []):
-            best = pick_file([f for f in video["video_files"] if f.get("file_type") == "video/mp4"])
+            best = pick_file([f for f in video["video_files"] if f.get("file_type") == "video/mp4"], portrait)
             if best and video["duration"] >= 3:
                 assets.append(Asset(f"pexels-v{video['id']}", best["link"], "video", video["user"]["name"], video["url"]))
         if len(assets) < 3:
@@ -68,11 +71,14 @@ class Pixabay:
         return request("GET", url, params=params).json().get("hits", [])
 
     def search(self, query: str, portrait: bool) -> list[Asset]:
-        assets = []
+        assets, vertical = [], {}
         for hit in self._get("https://pixabay.com/api/videos/", query):
-            best = pick_file([f for f in hit["videos"].values() if f.get("url")])
+            best = pick_file([f for f in hit["videos"].values() if f.get("url")], portrait)  # 'large' puede venir vacío
             if best and hit["duration"] >= 3:
                 assets.append(Asset(f"pixabay-v{hit['id']}", best["url"], "video", hit["user"], hit["pageURL"]))
+                vertical[assets[-1].uid] = best["height"] > best["width"]
+        if portrait:  # Pixabay no filtra vídeos por orientación: primero los que ya son verticales
+            assets.sort(key=lambda a: not vertical[a.uid])
         if len(assets) < 3:
             for hit in self._get("https://pixabay.com/api/", query, image_type="photo",
                                  orientation="vertical" if portrait else "horizontal"):

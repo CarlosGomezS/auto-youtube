@@ -36,7 +36,7 @@ Cada día, GitHub Actions busca un vídeo de un canal pequeño que esté rindien
 | Ejecución diaria | GitHub Actions, plan Free (unos 2.000 minutos al mes en repositorios privados) | se detiene |
 | Guion | Gemini, plan gratuito | prueba otro modelo gratuito o espera al día siguiente |
 | Voz | edge-tts | sin cupo publicado |
-| Clips | Pexels | espera a que se renueve |
+| Clips | Pixabay | espera a que se renueve |
 | Búsqueda y subida | YouTube Data API | se detiene antes de pasarse |
 
 Para que nadie pueda cobrarte: no pongas tarjeta en GitHub ni **actives la facturación** en los proyectos de Google. Sin método de pago, al agotarse un cupo el servicio se para.
@@ -54,7 +54,7 @@ Crea un repositorio **privado** en GitHub y sube estos archivos, incluida la car
 | Dónde | Secreto |
 |---|---|
 | aistudio.google.com/apikey > Crear clave | `GEMINI_API_KEY` |
-| pexels.com/api | `PEXELS_API_KEY` |
+| pixabay.com/api/docs, con la sesión iniciada | `PIXABAY_API_KEY` |
 
 ### 3. Clave de YouTube (console.cloud.google.com)
 1. Crea un proyecto y activa **YouTube Data API v3**.
