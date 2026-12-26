@@ -2,7 +2,10 @@ name: Vídeo diario
 
 on:
   schedule:
-    - cron: "17 15 * * *"   # 15:17 UTC: 16:17 en España en invierno, 17:17 en verano
+    # Tres oportunidades al día (UTC). Si la primera publica, las otras dos terminan sin hacer nada.
+    - cron: "17 10 * * *"   # 11:17 en España en invierno, 12:17 en verano
+    - cron: "17 13 * * *"
+    - cron: "17 16 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -22,8 +25,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
-      # Manual: lo que marques. Cron: variable DRY_RUN del repositorio. Si no existe: no sube.
-      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.dry_run) || vars.DRY_RUN || 'true' }}
+      # Manual: lo que marques. Cron: publica en cuanto existe el permiso del canal.
+      # Para pararlo, crea la variable de repositorio DRY_RUN con valor true.
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.dry_run) || vars.DRY_RUN || (secrets.YOUTUBE_REFRESH_TOKEN == '' && 'true' || 'false') }}
     steps:
       - uses: actions/checkout@v7
         with:

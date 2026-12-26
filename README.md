@@ -93,15 +93,17 @@ python scripts/setup_oauth.py client_secret.json
 
 Te llegará cada vídeo con su título, descripción y etiquetas, se suba a YouTube o no.
 
-### 6. Activar el automático
-En Settings > Secrets and variables > Actions > **Variables**:
+### 6. Automático
+No hay que activar nada: en cuanto existe el secreto `YOUTUBE_REFRESH_TOKEN`, el cron publica un vídeo **público** al día. Tiene tres intentos diarios (11:17, 14:17 y 17:17 en España en invierno, una hora más en verano); si uno falla, lo repite el siguiente.
 
-| Variable | Valor | Efecto |
-|---|---|---|
-| `DRY_RUN` | `false` | el cron sube un vídeo al día |
-| `PRIVACY_STATUS` | `public` | se publica sin que tengas que tocar nada |
+| Variable (Settings > Secrets and variables > Actions > Variables) | Efecto |
+|---|---|
+| `DRY_RUN` = `true` | deja de subir; sigue generando un vídeo de prueba al día |
+| `PRIVACY_STATUS` = `private` o `unlisted` | sube sin publicar |
 
-Sin `PRIVACY_STATUS`, los vídeos se quedan en privado y **no los verá nadie** hasta que los publiques tú. Para pararlo todo, borra `DRY_RUN`.
+Para pararlo del todo: Actions > Vídeo diario > ··· > Disable workflow.
+
+**Por qué uno al día.** La [política de spam](https://support.google.com/youtube/answer/2801973) de YouTube prohíbe usar IA para producir en masa vídeos parecidos y puede costar el canal. `max_per_day` está en `config.yaml`, pero subirlo aumenta ese riesgo.
 
 ### Cuándo te necesitará
 GitHub te avisa por correo si una ejecución falla. Lo más probable: que Google retire el permiso del canal (repite el paso 5) o que Google cambie los modelos gratuitos (actualiza `gemini_models` en `config.yaml`).

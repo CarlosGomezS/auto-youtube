@@ -63,10 +63,13 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     needed = ["videos.insert"] + (["thumbnails.set"] if form == "long" else [])
 
     youtube_upload = None
+    # El cron tiene varios intentos al día: solo trabaja si aún falta el vídeo de hoy.
+    scheduled = os.environ.get("GITHUB_EVENT_NAME") == "schedule"
+    counted = ("uploaded", "dry_run") if dry_run else ("uploaded",)
+    if (scheduled or not dry_run) and state.made_today(*counted) >= opts["max_per_day"]:
+        summarize([f"### Nada que hacer: el vídeo de hoy ya está hecho (máximo diario: {opts['max_per_day']})"])
+        return 0
     if not dry_run:
-        if state.uploads_today() >= opts["max_per_day"]:
-            summarize([f"### Sin subida: ya se alcanzó el máximo diario ({opts['max_per_day']})"])
-            return 0
         if not quota.can_afford(*needed):
             raise QuotaExceeded("No queda cuota para subir; se aborta antes de gastar en guion y vídeo")
         # Se comprueba el acceso al principio: si el token ha caducado, mejor saberlo ya.

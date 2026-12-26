@@ -58,7 +58,8 @@ def test_upload_does_not_retry_permanent_errors():
         resumable_upload(FakeRequest(http_error(403, "quotaExceeded")), sleep=lambda s: pytest.fail("no debe esperar"))
 
 
-def test_body_always_sets_privacy():
+def test_body_always_sets_privacy(monkeypatch):
+    monkeypatch.setenv("PRIVACY_STATUS", "private")
     from src.config import load_config
     script = {"title": "Hola", "description": "Texto", "tags": ["a"]}
     body = build_body(script, load_config()["upload"], ["Ana (https://pexels.com/1)"])
@@ -70,3 +71,25 @@ def test_logs_never_contain_keys(monkeypatch):
     text = "fallo en https://x.com/v3?key=AIzaABC&q=1 con clave-super-secreta y Bearer abc.def"
     out = RedactingFormatter("%(message)s").format(logging.LogRecord("x", 20, "", 0, text, (), None))
     assert not any(s in out for s in ("AIzaABC", "clave-super-secreta", "abc.def")) and "q=1" in out
+
+
+@pytest.mark.parametrize("event,dry_run,status,skips", [
+    ("schedule", False, "uploaded", True), ("schedule", True, "dry_run", True),
+    ("schedule", False, "dry_run", False), ("workflow_dispatch", True, "dry_run", False),
+])
+def test_only_one_video_per_day(monkeypatch, tmp_path, event, dry_run, status, skips):
+    from src import main
+    from src.config import load_config
+    cfg = load_config()
+    cfg["dry_run"] = dry_run
+    cfg["state"].update(processed_file=str(tmp_path / "p.json"), quota_file=str(tmp_path / "q.json"))
+    main.StateStore(tmp_path / "p.json").add(video_id="a", source_title="b", topic="c", status=status)
+    monkeypatch.setenv("GITHUB_EVENT_NAME", event)
+    monkeypatch.delenv("GITHUB_STEP_SUMMARY", raising=False)
+    monkeypatch.delenv("YOUTUBE_API_KEY", raising=False)
+    monkeypatch.setattr("src.uploader.build_uploader_client", lambda: None)
+    if skips:
+        assert main.run(cfg, tmp_path) == 0
+    else:  # sigue adelante y se detiene al pedir la primera clave
+        with pytest.raises(ValueError, match="YOUTUBE_API_KEY"):
+            main.run(cfg, tmp_path)

@@ -68,9 +68,9 @@ class StateStore:
                 return True
         return False
 
-    def uploads_today(self) -> int:
+    def made_today(self, *statuses: str) -> int:
         today = datetime.now(timezone.utc).date().isoformat()
-        return sum(e["status"] == "uploaded" and e["date"][:10] == today for e in self.entries)
+        return sum(e["status"] in statuses and e["date"][:10] == today for e in self.entries)
 
     def add(self, *, video_id: str, source_title: str, topic: str, status: str, youtube_id: str | None = None) -> None:
         normalized = normalize_topic(topic)

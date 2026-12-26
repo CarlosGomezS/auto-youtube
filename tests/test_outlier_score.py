@@ -52,7 +52,7 @@ def test_topics_are_not_repeated(tmp_path):
     assert state.topic_seen("Explosión de TUNGUSKA, 1908")
     assert state.topic_seen("¿Que paso en tunguska? #shorts")
     assert not state.topic_seen("Por qué el mar es salado")
-    assert state.uploads_today() == 1
+    assert state.made_today("uploaded") == 1 and state.made_today("dry_run") == 0
     assert "abc" not in path.read_text() and "Qué pasó" not in path.read_text()
 
 
