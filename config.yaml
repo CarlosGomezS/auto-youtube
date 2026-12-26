@@ -1,0 +1,109 @@
+# Todo lo editable está aquí. Las claves NO: van en GitHub Secrets.
+
+# Modo seguro: genera el MP4 sin subirlo. En GitHub manda la variable DRY_RUN del repositorio.
+dry_run: true
+
+content:
+  language: "español de España"
+  keywords:            # cada palabra clave gasta 1 búsqueda por cada orden de search_orders
+    - misterios históricos
+    - ciencia curiosa
+    - finanzas curiosidades
+  format: short        # short (1080x1920) | long (1920x1080)
+  target_seconds:
+    short: 48          # siempre por debajo de 60
+    long: 480
+
+outliers:
+  min_age_days: 1      # un vídeo de pocas horas aún no tiene datos fiables
+  max_age_days: 14
+  min_subscribers: 100
+  max_subscribers: 50000
+  min_views: 10000
+  min_subs_ratio: 5        # vistas / suscriptores
+  min_median_ratio: 3      # vistas / mediana del propio canal
+  channel_history: 15      # vídeos usados para la mediana
+  max_channels_analyzed: 40
+  max_uploads_per_day: 4   # por encima se considera granja de contenido
+  max_hashtags_in_title: 4
+  min_duration_seconds: 15
+  source_duration: any     # any | short (<4 min) | medium (4-20) | long (>20)
+  search_orders: [viewCount, relevance]
+  search_language: es      # "" para cualquier idioma
+  region: ES               # "" para no filtrar
+  transcript_languages: [es, en]
+  seed_channels: []        # opcional: IDs "UC..." vigilados por RSS, sin gastar cuota
+
+script:
+  provider: gemini         # gemini (gratis) | claude (de pago)
+  gemini_models:           # por orden; cada uno tiene su cupo gratuito diario
+    - gemini-3.8-flash
+    - gemini-3.6-flash
+    - gemini-3.5-flash-lite
+  claude_model: claude-sonnet-5-6
+  max_tokens: 16000
+  words_per_minute: 155
+  max_attempts: 3
+  max_candidates: 3        # outliers que se prueban si el primero no es apto
+  review_pass: true        # segunda pasada como editor: elimina datos dudosos
+  max_transcript_chars: 8000
+
+voice:
+  provider: edge           # edge (gratis) | openai y elevenlabs (de pago) | offline (tono de prueba)
+  scene_gap_seconds: 0.12
+  edge_voice: es-ES-AlvaroNeural   # p. ej. es-ES-ElviraNeural, es-MX-JorgeNeural
+  edge_rate: "+8%"
+  edge_pitch: "+0Hz"
+  openai_model: gpt-4o-mini-tts
+  openai_voice: onyx
+  elevenlabs_voice_id: ""  # obligatorio si usas elevenlabs
+  elevenlabs_model: eleven_multilingual_v2
+
+visuals:
+  provider: pexels         # pexels | pixabay | offline (degradados)
+  fallback_query: abstract dark background
+  max_shot_seconds:
+    short: 3.5
+    long: 6
+
+subtitles:
+  enabled: true
+  font: Anton              # incluida en assets/fonts
+  uppercase: true
+  color: "#FFFFFF"
+  highlight_color: "#FFE100"
+  short: {size: 140, outline: 9, margin_bottom: 600, max_words: 3, max_chars: 18}
+  long: {size: 64, outline: 4, margin_bottom: 70, max_words: 7, max_chars: 42}
+
+music:
+  enabled: true            # solo suena si hay pistas en la carpeta
+  folder: assets/music
+  volume_db: -18
+
+render:
+  fps: 30
+  crf: 20
+  preset: medium
+  loudness_lufs: -14
+
+upload:
+  privacy_status: private  # private | unlisted | public
+  max_per_day: 1
+  category_id: 27          # 27 educación, 28 ciencia y tecnología, 24 entretenimiento
+  language_code: es
+  made_for_kids: false
+  contains_synthetic_media: true   # declara a YouTube que hay contenido generado con IA
+  notify_subscribers: true
+  include_stock_credits: true
+  description_footer: "Guion y voz creados con ayuda de inteligencia artificial."
+
+quota:                     # límites diarios gratuitos por contador, con algo de margen
+  search: 90
+  upload: 90
+  general: 9000
+
+state:
+  processed_file: state/processed.json
+  quota_file: state/quota.json
+  topic_similarity: 0.6    # parecido (0-1) a partir del cual un tema cuenta como repetido
+  remember_dry_runs: true  # los temas de prueba tampoco se repiten

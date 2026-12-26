@@ -1,0 +1,151 @@
+# Auto YouTube
+
+Cada día, GitHub Actions busca un vídeo de un canal pequeño que esté rindiendo muy por encima de lo normal, escribe un guion original sobre ese tema, monta el vídeo y lo sube a tu canal.
+
+```
+.
+├── .github/workflows/auto_youtube.yml   cron diario y lanzamiento manual
+├── assets/
+│   ├── fonts/                           Anton (licencia OFL)
+│   └── music/                           pon aquí tus pistas libres de derechos (opcional)
+├── scripts/
+│   ├── setup_oauth.py                   se ejecuta una sola vez en tu ordenador
+│   └── demo_offline.py                  vídeo de prueba sin claves ni internet
+├── src/
+│   ├── main.py                          orquestador
+│   ├── outlier_finder.py                detector y Outlier Score
+│   ├── script_generator.py              análisis y guion original
+│   ├── llm.py                           Gemini (gratis) o Claude
+│   ├── video_builder.py                 montaje, render y validación
+│   ├── tts.py / visuals.py              adaptadores de voz y B-roll
+│   ├── subtitles.py / thumbnail.py      ASS, SRT y miniatura
+│   ├── uploader.py                      subida resumible
+│   ├── quota.py / state_store.py        cuota e historial
+│   └── config.py / logging_utils.py / media.py
+├── state/                               processed.json y quota.json (los actualiza el bot)
+├── tests/
+├── config.yaml                          todo lo editable
+├── requirements.txt
+└── .env.example
+```
+
+## Coste: 0 €
+
+| Pieza | Servicio | Si te pasas del cupo |
+|---|---|---|
+| Ejecución diaria | GitHub Actions, plan Free (unos 2.000 minutos al mes en repositorios privados) | se detiene |
+| Guion | Gemini, plan gratuito | prueba otro modelo gratuito o espera al día siguiente |
+| Voz | edge-tts | sin cupo publicado |
+| Clips | Pexels | espera a que se renueve |
+| Búsqueda y subida | YouTube Data API | se detiene antes de pasarse |
+
+Para que nadie pueda cobrarte: no pongas tarjeta en GitHub ni **actives la facturación** en los proyectos de Google. Sin método de pago, al agotarse un cupo el servicio se para.
+
+En el plan gratuito, el texto que recibe Gemini (datos públicos del vídeo encontrado y tu guion) puede quedar sujeto a las condiciones de uso de datos de Google.
+
+## Puesta en marcha (una sola vez)
+
+Se puede hacer entera desde el navegador, sin instalar nada. Cada dato que copies va a un **secreto** de GitHub: Settings > Secrets and variables > Actions > New repository secret.
+
+### 1. Repositorio
+Crea un repositorio **privado** en GitHub y sube estos archivos, incluida la carpeta oculta `.github`. En uno público, cualquiera podría descargar los vídeos de prueba. Después, edita `keywords` en `config.yaml`.
+
+### 2. Dos claves gratuitas
+| Dónde | Secreto |
+|---|---|
+| aistudio.google.com/apikey > Crear clave | `GEMINI_API_KEY` |
+| pexels.com/api | `PEXELS_API_KEY` |
+
+### 3. Clave de YouTube (console.cloud.google.com)
+1. Crea un proyecto y activa **YouTube Data API v3**.
+2. Credenciales > Crear > **Clave de API**, restringida a YouTube Data API v3. Guárdala como `YOUTUBE_API_KEY`.
+
+### 4. Primera prueba
+Actions > **Vídeo diario** > Run workflow, con *Generar sin subir* marcado. Al terminar, descarga el MP4 en *Artifacts*. Hasta aquí no hace falta el permiso de tu canal.
+
+### 5. Permiso para subir a tu canal
+En el mismo proyecto de Google Cloud:
+1. Google Auth Platform: tipo **Externo**, con tu correo.
+2. Público > **Publicar aplicación**, hasta que ponga *En producción*. Hazlo antes de seguir: en *Prueba*, el permiso caduca a los 7 días. Si el botón está desactivado, completa antes los datos de la sección Marca.
+
+Ahora elige una vía:
+
+**A. Desde el navegador (sirve el móvil)**
+1. Credenciales > Crear > ID de cliente OAuth > **Aplicación web**. En *URI de redirección autorizados* pon `https://developers.google.com/oauthplayground`. Guarda los dos valores como `YOUTUBE_CLIENT_ID` y `YOUTUBE_CLIENT_SECRET`.
+2. Abre esa misma dirección. En la rueda dentada, marca **Use your own OAuth credentials**, pega ambos valores y comprueba que *Access type* sea **Offline**.
+3. En *Step 1*, escribe `https://www.googleapis.com/auth/youtube.upload` en el recuadro de scopes propios y pulsa **Authorize APIs**. Elige tu canal. Si avisa de app no verificada: Configuración avanzada > Ir a la app (es la tuya).
+4. En *Step 2*, pulsa **Exchange authorization code for tokens** y guarda el *Refresh token* como `YOUTUBE_REFRESH_TOKEN`.
+
+**B. Con Python en un ordenador**
+1. Crea el cliente OAuth como **App de escritorio** y descarga el JSON.
+2. Ejecuta:
+```bash
+pip install google-auth-oauthlib
+python scripts/setup_oauth.py client_secret.json
+```
+3. Copia los tres valores que muestra en los secretos y borra el JSON.
+
+### 6. Activar el automático
+En Settings > Secrets and variables > Actions > **Variables**:
+
+| Variable | Valor | Efecto |
+|---|---|---|
+| `DRY_RUN` | `false` | el cron sube un vídeo al día |
+| `PRIVACY_STATUS` | `public` | se publica sin que tengas que tocar nada |
+
+Sin `PRIVACY_STATUS`, los vídeos se quedan en privado y **no los verá nadie** hasta que los publiques tú. Para pararlo todo, borra `DRY_RUN`.
+
+### Cuándo te necesitará
+GitHub te avisa por correo si una ejecución falla. Lo más probable: que Google retire el permiso del canal (repite el paso 5) o que Google cambie los modelos gratuitos (actualiza `gemini_models` en `config.yaml`).
+
+### Cuando el canal dé dinero
+Se cambia con una variable y su secreto, sin tocar el código:
+
+| Mejora | Variable | Secreto |
+|---|---|---|
+| Voz más natural | `TTS_PROVIDER` = `elevenlabs` (y `elevenlabs_voice_id` en `config.yaml`) u `openai` | `ELEVENLABS_API_KEY` u `OPENAI_API_KEY` |
+| Guion con Claude | `SCRIPT_PROVIDER` = `claude` (y añade `anthropic>=2.25,<3` a `requirements.txt`) | `ANTHROPIC_API_KEY` |
+
+### Sobre la auditoría de YouTube
+Entre julio de 2020 y noviembre de 2026, los vídeos subidos desde un proyecto sin auditar quedaban bloqueados en privado. El [historial de cambios de la API](https://developers.google.com/youtube/v3/revision_history) indica que esa restricción se retiró el 2 de noviembre de 2026, aunque algunas páginas de la documentación aún mostraban el aviso antiguo. Si pides `public` y el registro dice que YouTube lo ha dejado en `private`, solicita la [auditoría](https://support.google.com/youtube/contact/yt_api_form). También hace falta para ampliar la cuota.
+
+## Cómo se puntúa
+
+```
+ratio_subs    = vistas / max(suscriptores, 100)          mínimo 5
+ratio_mediana = vistas / mediana de sus últimos vídeos   mínimo 3
+score         = raíz(min(ratio_subs, 100) × min(ratio_mediana, 100))
+```
+La media geométrica premia a los vídeos que destacan en los dos ratios a la vez. La mediana excluye al propio candidato y compara Shorts con Shorts si hay muestra suficiente.
+
+## Cuota
+Desde junio de 2026 las búsquedas (100 al día) y las subidas (100 al día) tienen contador propio; el resto comparte 10.000 unidades. Con 3 palabras clave se usan 6 búsquedas y, como mucho, unas 100 unidades. `state/quota.json` lleva la cuenta y el proceso se detiene antes de pasarse.
+
+No se usa `yt-dlp`: YouTube suele bloquear las IP de centros de datos como las de GitHub y la API ya cubre todo con poca cuota. El RSS sirve para vigilar canales concretos (`seed_channels`) sin gastar.
+
+## Límites que conviene conocer
+- **Monetización.** YouTube no monetiza el contenido repetitivo, hecho con plantilla o que parezca producido en masa, ni las personas creadas con IA que tratan temas sensibles, como finanzas o salud. Un canal totalmente automático encaja de lleno en ese riesgo. Revisar cada vídeo en `private` y aportar tu criterio lo reduce.
+- **Datos falsos.** El guion pasa una segunda revisión, pero el modelo no consulta fuentes. Comprueba fechas y cifras antes de publicar.
+- **Plagio.** Se rechaza cualquier secuencia de 8 palabras idéntica al original y los títulos casi iguales. Sin transcripción, solo se puede comparar con la descripción.
+- **Transcripciones.** Suelen fallar desde GitHub Actions; en ese caso se trabaja con título, descripción y etiquetas.
+- **edge-tts** usa un servicio no oficial de Microsoft: puede dejar de funcionar y no concede una licencia comercial explícita. Para un canal monetizado, valora OpenAI o ElevenLabs.
+- **Música.** Solo suena si añades pistas a `assets/music`. Usa la Biblioteca de audio de YouTube y revisa si exigen atribución.
+- **Miniaturas.** En formato largo necesitas el teléfono verificado (youtube.com/verify).
+
+## Problemas frecuentes
+| Mensaje | Solución |
+|---|---|
+| `Google rechaza el refresh_token` | App en *Prueba* o permiso retirado: publícala y repite el paso 5 |
+| `Hoy no hay ningún outlier` | Baja `min_views` o `min_subs_ratio`, o añade palabras clave |
+| `Ningún modelo gratuito de Gemini responde` | Se ha agotado el cupo del día: mañana vuelve a funcionar |
+| `edge-tts no responde` | Relanza el trabajo o cambia `voice.provider` |
+| El historial no se guarda (403 en `git push`) | Settings > Actions > General > Workflow permissions > Read and write |
+
+## Uso en local
+```bash
+pip install -r requirements.txt        # y FFmpeg instalado en el sistema
+python -m pytest -q
+python scripts/demo_offline.py         # sin claves
+cp .env.example .env                   # rellénalo
+set -a; source .env; set +a; python -m src.main
+```

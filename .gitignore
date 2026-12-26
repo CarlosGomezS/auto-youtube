@@ -1,0 +1,30 @@
+# Claves
+.env
+.env.*
+!.env.example
+*secret*.json
+client_*.json
+token*.json
+credentials*.json
+*.pem
+*.key
+
+# Resultados
+output/
+*.mp4
+*.wav
+*.log
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

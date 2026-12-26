@@ -1,0 +1,14 @@
+edge-tts>=7.4,<8
+google-api-python-client>=2.204,<3
+google-auth>=2.63,<3
+google-auth-httplib2>=0.4,<1
+google-auth-oauthlib>=1.6,<2
+google-genai>=3.12,<4
+httpx2
+jsonschema>=4.26,<5
+Pillow>=12,<14
+pytest>=9,<10
+PyYAML>=6.0.3,<7
+requests>=2.34,<3
+tzdata
+youtube-transcript-api>=1.2.6,<2
