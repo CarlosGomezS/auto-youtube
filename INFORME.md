@@ -8,14 +8,14 @@
 
 | Vídeo | Tipo | Días | Vistas | Desde ayer | Me gusta |
 |---|---|---|---|---|---|
-| [Por qué mi hermano nunca aró esa linde](https://youtu.be/AUsOnP5aQng) | emotivo | 0.5 | 1237 | +1237 | 29 |
-| [Por qué el autobús de medianoche cambiaba su ruta](https://youtu.be/YlHgsBNRkts) | emotivo | 0.5 | 608 | +608 | 9 |
-| [El secreto tras las fotos borrosas del abuelo](https://youtu.be/8W0HCTJ27X0) | emotivo | 0.5 | 398 | +398 | 11 |
-| [Por qué mi padre guardaba billetes de tren caducados](https://youtu.be/I9HQuVit4zU) | emotivo | 0.5 | 250 | +250 | 10 |
-| [La carta de amor que tardó treinta años en llegar](https://youtu.be/EAH4DHJD0tY) | emotivo | 0.5 | 104 | +104 | 3 |
-| [por qué mi madre guardaba folletos de farmacia](https://youtu.be/FaxDopQprBo) | emotivo | 0.5 | 59 | +59 | 2 |
-| [Por qué el viejo relojero atrasaba las horas](https://youtu.be/RO8H-y46srs) | emotivo | 0.5 | 42 | +42 | 0 |
-| [Lo que mi madre guardaba en el fondo del cajón](https://youtu.be/BDty7O2pdzw) | emotivo | 0.5 | 33 | +33 | 0 |
+| [Por qué mi hermano nunca aró esa linde](https://youtu.be/AUsOnP5aQng) | emotivo | 0.6 | 1241 | +1241 | 30 |
+| [Por qué el autobús de medianoche cambiaba su ruta](https://youtu.be/YlHgsBNRkts) | emotivo | 0.6 | 639 | +639 | 10 |
+| [El secreto tras las fotos borrosas del abuelo](https://youtu.be/8W0HCTJ27X0) | emotivo | 0.6 | 419 | +419 | 11 |
+| [Por qué mi padre guardaba billetes de tren caducados](https://youtu.be/I9HQuVit4zU) | emotivo | 0.5 | 324 | +324 | 10 |
+| [La carta de amor que tardó treinta años en llegar](https://youtu.be/EAH4DHJD0tY) | emotivo | 0.5 | 109 | +109 | 3 |
+| [por qué mi madre guardaba folletos de farmacia](https://youtu.be/FaxDopQprBo) | emotivo | 0.5 | 62 | +62 | 2 |
+| [Por qué el viejo relojero atrasaba las horas](https://youtu.be/RO8H-y46srs) | emotivo | 0.6 | 43 | +43 | 1 |
+| [Lo que mi madre guardaba en el fondo del cajón](https://youtu.be/BDty7O2pdzw) | emotivo | 0.6 | 38 | +38 | 0 |
 | [Por qué aparecían guantes de lana en aquel viejo farol](https://youtu.be/vzzoGOX0yoI) | emotivo | 0.5 | 25 | +25 | 0 |
 
 ## Vídeos largos
@@ -37,17 +37,17 @@
 |---|---|---|---|---|
 |  | · | · | · | pronto |
 | ¿Y si las señales del espacio son un planeta gritando? | · | · | · | pronto |
-| El secreto tras las fotos borrosas del abuelo | 398 | · | · | pronto |
-| Lo que mi madre guardaba en el fondo del cajón | 33 | · | · | pronto |
+| El secreto tras las fotos borrosas del abuelo | 419 | · | · | pronto |
+| Lo que mi madre guardaba en el fondo del cajón | 38 | · | · | pronto |
 | Lo que mi abuelo guardaba en aquella vieja hucha | · | · | · | pronto |
-| Por qué el viejo relojero atrasaba las horas | 42 | · | · | pronto |
-| Por qué mi hermano nunca aró esa linde | 1237 | · | · | pronto |
-| Por qué el autobús de medianoche cambiaba su ruta | 608 | · | · | pronto |
+| Por qué el viejo relojero atrasaba las horas | 43 | · | · | pronto |
+| Por qué mi hermano nunca aró esa linde | 1241 | · | · | pronto |
+| Por qué el autobús de medianoche cambiaba su ruta | 639 | · | · | pronto |
 | ¿Cómo arreglar un tornillo pasado en madera? | · | · | · | pronto |
 | Por qué el viejo abrigo de papá sigue en el recibidor | · | · | · | pronto |
-| La carta de amor que tardó treinta años en llegar | 104 | · | · | pronto |
-| por qué mi madre guardaba folletos de farmacia | 59 | · | · | pronto |
-| Por qué mi padre guardaba billetes de tren caducados | 250 | · | · | pronto |
+| La carta de amor que tardó treinta años en llegar | 109 | · | · | pronto |
+| por qué mi madre guardaba folletos de farmacia | 62 | · | · | pronto |
+| Por qué mi padre guardaba billetes de tren caducados | 324 | · | · | pronto |
 | Por qué aparecían guantes de lana en aquel viejo farol | 25 | · | · | pronto |
 
 ## Aprendizaje: Vídeos largos
