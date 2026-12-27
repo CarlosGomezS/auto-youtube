@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-27T18:21:32+00:00",
-  "buffer_fecha": "2026-12-27T18:21:32+00:00",
+  "fecha": "2026-12-27T18:23:48+00:00",
+  "buffer_fecha": "2026-12-27T18:23:48+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
     "nombre": "Un Minuto para Sentir",
@@ -11,9 +11,9 @@
     "short": {
       "youtube": {
         "videos": 9,
-        "visitas": 2671,
-        "mediana": 85,
-        "likes": 63,
+        "visitas": 2716,
+        "mediana": 104,
+        "likes": 64,
         "comments": 0,
         "shares": 0,
         "saves": 0
@@ -33,7 +33,7 @@
   },
   "dias": {
     "2026-12-27": {
-      "youtube": 369,
+      "youtube": 421,
       "tiktok": 0,
       "suscriptores": 2240
     }
@@ -41,7 +41,7 @@
   "curva": {
     "17": 7.0,
     "18": 229.0,
-    "19": 131.0
+    "19": 183.0
   },
   "dias_de_curva": 1,
   "horas": {
@@ -733,8 +733,8 @@
       "text": "Mi padre guardaba billetes de tren gastados en el fondo de la cartera. Todos estaban caducados desde hacía años. Ninguno servía ya para viajar a ninguna parte. Me extrañó ver tantos papeles inútiles. Hasta que miré la fecha exacta del último cartón. Coincidía con el día de aquella función escolar. Yo creí que él no había podido venir por trabajo. Pero allí estaba su asiento pagado, en la última fila. Viajó horas solo para verme actuar sin que yo le viera. Nunca me dijo que estuvo allí. Solo guardó el billete para recordar que nunca me dejó solo.",
       "networks": {
         "youtube": {
-          "days": 0.3,
-          "views": 316,
+          "days": 0.31,
+          "views": 314,
           "likes": 10,
           "comments": 0,
           "sent": "2026-12-27T11:04:32Z",
@@ -783,7 +783,7 @@
       "networks": {
         "youtube": {
           "days": 0.31,
-          "views": 62,
+          "views": 60,
           "likes": 2,
           "comments": 0,
           "sent": "2026-12-27T10:55:07Z",
@@ -832,7 +832,7 @@
       "networks": {
         "youtube": {
           "days": 0.32,
-          "views": 85,
+          "views": 104,
           "likes": 3,
           "comments": 0,
           "sent": "2026-12-27T10:40:13Z",
@@ -881,7 +881,7 @@
       "networks": {
         "youtube": {
           "days": 0.4,
-          "views": 569,
+          "views": 602,
           "likes": 9,
           "comments": 0,
           "sent": "2026-12-27T08:52:21Z",
@@ -979,8 +979,8 @@
       "networks": {
         "youtube": {
           "days": 0.4,
-          "views": 39,
-          "likes": 0,
+          "views": 38,
+          "likes": 1,
           "comments": 0,
           "sent": "2026-12-27T08:40:59Z",
           "url": "https://youtu.be/RO8H-y46srs"
@@ -1069,7 +1069,7 @@
       "networks": {
         "youtube": {
           "days": 0.46,
-          "views": 33,
+          "views": 31,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T07:15:44Z",
