@@ -10,7 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any
 
-from . import tts, visuals
+from . import pieces, tts, visuals
 from .config import video_size
 from .long_script import add_chapters
 from .media import MediaError, duration, ffmpeg, probe
@@ -305,6 +305,11 @@ def build_long_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, 
     seconds = validate_video(final, video_size(cfg), total, tolerance=3)
     log.info("MP4 validado: %.1f min, %.0f MB", seconds / 60, final.stat().st_size / 1e6)
 
+    if sleep.get("collection") and words:
+        try:  # para sacar luego cada historia en vertical; si falla, el largo sale igual
+            pieces.cut_material(chapters, voice, ends, words, sleep["chapter_pause"], output / "trozos.zip")
+        except Exception as exc:  # noqa: BLE001
+            log.warning("No se ha guardado el material para los trozos: %s", str(exc)[-200:])
     script["description"] = add_chapters(script["description"], [c["title"] for c in chapters], starts, script["footer"])
     log.info("Descripción: %s", script["description"].replace("\n", " / "))
     if not cover.exists():

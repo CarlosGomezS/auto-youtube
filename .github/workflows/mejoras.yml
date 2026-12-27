@@ -1,0 +1,52 @@
+name: Mejoras del día
+# Canales a seguir, segunda oportunidad a los vídeos flojos, listas de reproducción y, los domingos, el resumen.
+
+on:
+  schedule:
+    - cron: "40 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-youtube-mejoras
+  cancel-in-progress: false
+
+jobs:
+  mejorar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Mejorar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python -m src.improve
+      - name: Guardar
+        if: always()
+        run: |
+          for f in canales rescates listas semana; do [ -f "state/$f.json" ] && git add "state/$f.json"; done
+          [ -d state/cambios ] && git add state/cambios
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "chore: mejoras del día [skip ci]"
+          for intento in 1 2 3 4 5; do
+            git push -q && exit 0
+            git pull -q --rebase
+            sleep 5
+          done
+          exit 1

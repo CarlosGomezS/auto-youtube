@@ -33,14 +33,14 @@ def _release() -> dict:
         "body": "Almacén automático: vídeos ya montados que aún faltan en alguna red. Se borran solos."}).json()
 
 
-def save(video: Path, name: str) -> str:
+def save(video: Path, name: str, kind: str = ".mp4") -> str:
     """Dirección del vídeo guardado, o '' si no se ha podido guardar."""
     if not os.environ.get("GITHUB_TOKEN"):
         return ""
     try:
         url = _release()["upload_url"].split("{")[0]
-        asset = request("POST", url, params={"name": f"{name}.mp4"}, data=video.read_bytes(), timeout=600,
-                        headers={**_headers(), "Content-Type": "video/mp4"}).json()
+        asset = request("POST", url, params={"name": f"{name}{kind}"}, data=video.read_bytes(), timeout=600,
+                        headers={**_headers(), "Content-Type": "video/mp4" if kind == ".mp4" else "application/zip"}).json()
         log.info("Vídeo guardado para reintentarlo sin volver a crearlo: %s", name)
         return asset["url"]
     except (requests.RequestException, MediaError, KeyError) as exc:

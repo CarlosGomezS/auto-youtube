@@ -1,0 +1,66 @@
+name: Trozos de los largos
+# Una historia de un vídeo largo, en vertical, para TikTok e Instagram. Usa la voz ya grabada.
+
+on:
+  schedule:
+    - cron: "47 12-18/2 * * *"
+  workflow_dispatch:
+    inputs:
+      cuando:
+        description: "ahora | programado (a la mejor hora libre)"
+        type: choice
+        options: [programado, ahora]
+        default: programado
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-youtube-trozos
+  cancel-in-progress: false
+
+jobs:
+  trozo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      CUANDO: ${{ inputs.cuando || 'programado' }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: ¿Toca alguno?
+        id: turno
+        run: python -m src.piece_plan
+      - name: Instalar
+        if: steps.turno.outputs.falta == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fluidsynth fluid-soundfont-gm
+          pip install -q -r requirements.txt
+      - name: Montar y publicar
+        if: steps.turno.outputs.falta == 'true'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python -m src.pieces
+      - name: Guardar
+        if: always()
+        run: |
+          [ -d state/trozos ] || exit 0
+          git add state/trozos
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "chore: trozo de un largo [skip ci]"
+          for intento in 1 2 3 4 5; do
+            git push -q && exit 0
+            git pull -q --rebase
+            sleep 5
+          done
+          exit 1

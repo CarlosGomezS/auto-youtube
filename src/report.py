@@ -8,7 +8,7 @@ import sys
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-from . import learning
+from . import learning, planner
 from .config import ROOT, ConfigError, load_config, require_env
 from .experiment import summarize_themes
 from .llm import PROVIDERS, LLMError
@@ -72,7 +72,7 @@ def main() -> int:
         quota = QuotaTracker(ROOT / cfg["state"]["quota_file"], cfg["quota"])
         rows = OutlierFinder(cfg, build_youtube_reader(require_env("YOUTUBE_API_KEY")), quota, state).own_results()
         current.update({r["id"]: r["vistas"] for r in rows})
-        history_rows[form] = learning.gather(state.entries, rows, posts if form == "short" else [], aliases)
+        history_rows[form] = learning.gather(planner.full(form, state.entries), rows, posts if form == "short" else [], aliases)
         for video in history_rows[form]:
             video["text"] = video["text"] or texts.get(video["id"], "")
         opts = cfg["experiment"]
