@@ -92,6 +92,20 @@ def _channels(key: str, services: list[str]) -> tuple[str, list[dict[str, str]]]
     return organization, ready
 
 
+def disconnected() -> list[str]:
+    """Redes que Buffer ha perdido y hay que volver a conectar a mano."""
+    key = os.environ.get("BUFFER_API_KEY", "").strip()
+    if not key:
+        return []
+    try:
+        organization = _query(key, "query { account { organizations { id } } }")["account"]["organizations"][0]["id"]
+        found = _query(key, "query { channels(input: { organizationId: %s }) { service isDisconnected } }" % json.dumps(organization))["channels"]
+        return sorted({c["service"].lower() for c in found if c["isDisconnected"]})
+    except (requests.RequestException, MediaError, BufferError, KeyError, IndexError, TypeError, ValueError) as exc:
+        log.warning("No se sabe si las cuentas siguen conectadas: %s", exc)
+        return []
+
+
 def ready_services(opts: dict[str, Any]) -> list[str]:
     key = os.environ.get("BUFFER_API_KEY", "").strip()
     return [c["service"] for c in _channels(key, opts["services"])[1]] if key and opts["enabled"] else []

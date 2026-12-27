@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from . import learning, planner, settings
+from . import changes, learning, order_writer, orders, planner, settings
 from .config import ROOT, ConfigError, apply_theme, load_config, require_env
 from .distributor import share_everywhere
 from .experiment import choose_theme, report
@@ -71,6 +71,19 @@ def choose_and_write(cfg: dict[str, Any], generator: ScriptGenerator | LongScrip
     return None
 
 
+def find_video(video: str) -> dict[str, Any] | None:
+    """Un vídeo del canal, corto o largo, por su identificador."""
+    for name in dict.fromkeys(planner.STATE.values()):
+        for e in json.loads(name.read_text(encoding="utf-8"))["entries"] if name.exists() else []:
+            if video in (e.get("youtube_id"), e["video_hash"]) and e.get("title"):
+                if not e.get("text"):
+                    replicas = ROOT / "state" / "replicas.json"
+                    found = [r for r in json.loads(replicas.read_text(encoding="utf-8")) if r["youtube_id"] == video] if replicas.exists() else []
+                    e = {**e, "text": " ".join(s["narration"] for r in found for s in r["scenes"])}
+                return e
+    return None
+
+
 def run(cfg: dict[str, Any], output: Path) -> int:
     dry_run = cfg["dry_run"]
     form, opts = cfg["content"]["format"], cfg["upload"]
@@ -85,11 +98,12 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     scheduled = os.environ.get("GITHUB_EVENT_NAME") == "schedule"
     decided = settings.load()
     now, moments = datetime.now(timezone.utc), {}
-    if scheduled and planner.made_today(state.entries, now, ("uploaded", "dry_run") if dry_run else ("uploaded",)) >= settings.per_day(decided, form):
+    order = None if dry_run else orders.pending(decided, state.entries, form)  # lo pedido desde la app va primero
+    if scheduled and not order and planner.made_today(state.entries, now, ("uploaded", "dry_run") if dry_run else ("uploaded",)) >= settings.per_day(decided, form):
         summarize(["### Nada que hacer: los vídeos de hoy ya están hechos, o el panel está en pausa"])
         return 0
     if scheduled or os.environ.get("CUANDO") == "programado":
-        moments = planner.plan(form, decided, state.entries, now)
+        moments = planner.plan(form, decided, changes.apply(state.entries), now, extra=bool(order))
         if not moments:
             summarize(["### Nada que hacer: ya está todo programado para hoy y mañana"])
             return 0
@@ -138,10 +152,19 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     log.info("Estilo: %s | voz: %s | música: %s", style, voice, sound)
     memory = StoryMemory([ROOT / p for p in cfg["state"]["memory_files"]])
     generator.memory = memory
-    ideas = select_ideas(generator.llm, cfg, candidates, signals, state,
-                         [r for r in results if r["tipo"] == cfg["content"]["theme"]][:25], memory, learned, generator.lessons, decided["excluded"])
+    source = find_video(order["like"]) if order and order["like"] else None
+    if order:
+        log.info("Pedido de la app: %s", f"otro como «{source['title']}»" if source else order["idea"])
+        if source and source.get("style") in get_theme(cfg).styles:
+            style = source["style"]
+        ideas = order_writer.ideas_for(generator.llm, cfg, order, source, memory.summaries())
+    else:
+        ideas = select_ideas(generator.llm, cfg, candidates, signals, state,
+                             [r for r in results if r["tipo"] == cfg["content"]["theme"]][:25], memory, learned, generator.lessons, decided["excluded"])
     chosen = choose_and_write(cfg, generator, ideas, state, style, memory)
     if not chosen:
+        if order:
+            orders.give_up(order, state)
         summarize(["### Ninguna idea ha dado un guion válido. Revisa el registro."])
         return 1
     idea, script = chosen
@@ -168,7 +191,8 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     lines += [f"- Actualidad: {s.title}" for s in idea.signals]
     lines += [f"- Ángulo propio: {script['original_angle']}", f"- Duración: {built.seconds:.1f} s"]
     details = {"theme": cfg["content"]["theme"], "title": script["title"], "field": idea.field_name, "style": style, "voice": voice,
-               "twist": script["original_angle"][:300], "clips": built.clips, "sound": sound}
+               "twist": script["original_angle"][:300], "clips": built.clips, "sound": sound,
+               **({"order": order["id"]} if order else {}), **({"like": order["like"]} if source else {})}
     if form == "long":
         details["text"] = " / ".join(f"{c['title']}: {c['summary']}" for c in script["chapters"])[:2500]
         details["stories"] = [{"title": c["title"], "plot": c["summary"][:300], "sketch": sketch(" ".join(c["paragraphs"]))}

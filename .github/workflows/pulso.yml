@@ -5,6 +5,14 @@ on:
   schedule:
     - cron: "*/20 * * * *"
   workflow_dispatch:
+    inputs:
+      probar_aviso:
+        description: "Mandar un aviso de prueba al móvil"
+        type: boolean
+        default: false
+  workflow_run:              # tras crear o cambiar un vídeo, la app se entera enseguida
+    workflows: ["Shorts", "Vídeos largos", "Cambios desde la app"]
+    types: [completed]
 
 permissions:
   contents: write
@@ -28,10 +36,17 @@ jobs:
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          PROBAR_AVISO: ${{ inputs.probar_aviso }}
         run: python -m src.panel
       - name: Guardar
         run: |
-          git add state/panel.json state/pulso.json state/horas.json
+          git add state/panel.json state/pulso.json state/horas.json state/audiencia.json
+          [ -f state/respuestas.json ] && git add state/respuestas.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
