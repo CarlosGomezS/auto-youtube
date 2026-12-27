@@ -9,6 +9,15 @@
       "status": "dry_run",
       "youtube_id": null,
       "date": "2026-12-26T19:30:52+00:00"
+    },
+    {
+      "video_hash": "f9e4a2064d637f6335996df2",
+      "topic_hash": "5f6b98b487362cbc149c9bd8",
+      "source_topic_hash": "f3b3424b50f51e759ab8e98c",
+      "topic": "limite observable universo",
+      "status": "uploaded",
+      "youtube_id": "TByLhi9rKzQ",
+      "date": "2026-12-27T05:49:53+00:00"
     }
   ]
 }
