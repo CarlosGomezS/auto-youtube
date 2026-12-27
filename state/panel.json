@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-27T19:39:32+00:00",
+  "fecha": "2026-12-27T19:43:16+00:00",
   "buffer_fecha": "2026-12-27T19:39:32+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,8 +11,8 @@
     "short": {
       "youtube": {
         "videos": 9,
-        "visitas": 2822,
-        "mediana": 109,
+        "visitas": 2816,
+        "mediana": 104,
         "likes": 65,
         "comments": 0,
         "shares": 0,
@@ -33,7 +33,7 @@
   },
   "dias": {
     "2026-12-27": {
-      "youtube": 690,
+      "youtube": 697,
       "tiktok": 0,
       "suscriptores": 2240
     }
@@ -42,7 +42,7 @@
     "17": 7.0,
     "18": 229.0,
     "19": 190.0,
-    "20": 262.0
+    "20": 269.0
   },
   "dias_de_curva": 1,
   "horas": {
@@ -520,6 +520,18 @@
       "2026-12-27": 0.0
     }
   },
+  "diario": [],
+  "observa": {
+    "videos": 0,
+    "visitas": 2820,
+    "gestos": 65,
+    "comentarios": 0,
+    "curvas": 0,
+    "horas": 4,
+    "titulos": 0,
+    "canales": 0,
+    "decisiones": 0
+  },
   "trozos": {
     "esperan": 0,
     "hechos": 0
@@ -607,12 +619,26 @@
     "short": {
       "style": {},
       "field": {},
-      "sound": {}
+      "sound": {},
+      "titulo": {},
+      "titulo_largo": {},
+      "arranque": {},
+      "protagonista": {},
+      "duracion": {},
+      "hora": {},
+      "dia": {}
     },
     "long": {
       "style": {},
       "field": {},
-      "sound": {}
+      "sound": {},
+      "titulo": {},
+      "titulo_largo": {},
+      "arranque": {},
+      "protagonista": {},
+      "duracion": {},
+      "hora": {},
+      "dia": {}
     }
   },
   "tendencias": {
@@ -632,7 +658,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 0.24,
+          "days": 0.25,
           "views": 0,
           "likes": 0,
           "comments": 0,
@@ -644,6 +670,13 @@
       "style": "estaciones",
       "field": "perdón entre dos que no se hablaban",
       "sound": "piano y coro",
+      "rasgos": {
+        "titulo": "colección de historias",
+        "titulo_largo": "título de 7 a 10 palabras",
+        "protagonista": "otras personas",
+        "hora": "a mediodía",
+        "dia": "en fin de semana"
+      },
       "score": null,
       "form": "long"
     },
@@ -670,6 +703,13 @@
       "style": "lugares",
       "field": "soledad y compañía",
       "sound": "caja de música",
+      "rasgos": {
+        "titulo": "colección de historias",
+        "titulo_largo": "título de más de 10 palabras",
+        "protagonista": "otras personas",
+        "hora": "a mediodía",
+        "dia": "en fin de semana"
+      },
       "score": null,
       "form": "long"
     },
@@ -696,6 +736,13 @@
       "style": "edades",
       "field": "taxistas, camareros y conserjes",
       "sound": "guitarra y cuerdas",
+      "rasgos": {
+        "titulo": "colección de historias",
+        "titulo_largo": "título de más de 10 palabras",
+        "protagonista": "otras personas",
+        "hora": "a mediodía",
+        "dia": "en fin de semana"
+      },
       "score": null,
       "form": "long"
     },
@@ -710,7 +757,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 0.33,
+          "days": 0.34,
           "views": 2,
           "likes": 0,
           "comments": 0,
@@ -722,6 +769,13 @@
       "style": "crescendo",
       "field": "maestros y alumnos",
       "sound": "piano y cuerdas",
+      "rasgos": {
+        "titulo": "colección de historias",
+        "titulo_largo": "título de 7 a 10 palabras",
+        "protagonista": "otras personas",
+        "hora": "a mediodía",
+        "dia": "en fin de semana"
+      },
       "score": null,
       "form": "long"
     },
@@ -736,7 +790,7 @@
       "text": "Yo creía que aquellos guantes de lana colgados del farol eran un despiste. Cada fin de año, mientras el pueblo entero brindaba, mi quitanieves limpiaba la plaza. El frío cortaba la cara y mis manos apenas respondían al volante. Aun así, junto a la bombilla, siempre aparecía un par limpio y seco. Hasta que una medianoche vi una luz encendida en la antigua relojería. El viejo relojero me miraba tiritar desde su mesa de trabajo. Él tejía cada par pensando en mis manos durante la helada. Hay quien cuida de los demás sin hacer ningún ruido.",
       "networks": {
         "youtube": {
-          "days": 0.35,
+          "days": 0.36,
           "views": 25,
           "likes": 0,
           "comments": 0,
@@ -772,6 +826,13 @@
       "style": "carta",
       "field": "invierno y Navidad",
       "sound": "guitarra y coro",
+      "rasgos": {
+        "titulo": "empieza por «Por qué»",
+        "titulo_largo": "título de 7 a 10 palabras",
+        "protagonista": "otras personas",
+        "hora": "a mediodía",
+        "dia": "en fin de semana"
+      },
       "score": null,
       "form": "short"
     },
@@ -822,6 +883,13 @@
       "style": "historia",
       "field": "padres e hijos",
       "sound": "celesta y cuerdas",
+      "rasgos": {
+        "titulo": "empieza por «Por qué»",
+        "titulo_largo": "título de 7 a 10 palabras",
+        "protagonista": "padres",
+        "hora": "a mediodía",
+        "dia": "en fin de semana"
+      },
       "score": null,
       "form": "short"
     },
@@ -836,8 +904,8 @@
       "text": "¿Por qué mi madre guardaba cada folleto de la farmacia en una caja? Al vaciar sus cajones aparecieron cuadernos con renglones muy torcidos. Eran letras infantiles firmadas con su nombre, con pulso tembloroso. Pensé que eran tareas perdidas de cuando éramos pequeños. Pero la fecha de la última libreta era de hace unos meses. De mayor, había aprendido a juntar las vocales despacio. Lo hacía a escondidas, sentada en la cocina, con una lupa. Nunca nos leyó cuentos porque a ella nadie le enseñó a leer. Ahora entiendo por qué sonreía tanto cuando le regalábamos libros. Quería descifrar el mundo para leernos la vida en voz alta.",
       "networks": {
         "youtube": {
-          "days": 0.36,
-          "views": 62,
+          "days": 0.37,
+          "views": 60,
           "likes": 2,
           "comments": 0,
           "sent": "2026-12-27T10:55:07Z",
@@ -872,6 +940,13 @@
       "style": "reflexion",
       "field": "madres e hijos",
       "sound": "piano y chelo",
+      "rasgos": {
+        "titulo": "empieza por «Por qué»",
+        "titulo_largo": "título de 7 a 10 palabras",
+        "protagonista": "madres",
+        "hora": "por la mañana",
+        "dia": "en fin de semana"
+      },
       "score": null,
       "form": "short"
     },
@@ -886,8 +961,8 @@
       "text": "Hoy se han abrazado en la plaza tras treinta años de silencio. Entre sus dedos temblorosos sostenían una carta con un sello gastado. Ayer, al mover un estante de la estafeta, el cartero encontró ese sobre. Llevaba tres décadas escondido en una grieta del suelo. En aquellas líneas, ella le pedía que no subiera a aquel tren. Durante años, los dos creyeron que el otro prefirió callar. Una simple carta perdida guardaba la verdad que los separó. Hay miradas que no envejecen cuando el perdón llega a tiempo.",
       "networks": {
         "youtube": {
-          "days": 0.37,
-          "views": 109,
+          "days": 0.38,
+          "views": 104,
           "likes": 3,
           "comments": 0,
           "sent": "2026-12-27T10:40:13Z",
@@ -922,6 +997,13 @@
       "style": "reencuentro",
       "field": "amor que llega",
       "sound": "arpa y chelo",
+      "rasgos": {
+        "titulo": "nombra a una persona o un objeto",
+        "titulo_largo": "título de 7 a 10 palabras",
+        "protagonista": "otras personas",
+        "hora": "por la mañana",
+        "dia": "en fin de semana"
+      },
       "score": null,
       "form": "short"
     },
@@ -937,7 +1019,7 @@
       "networks": {
         "youtube": {
           "days": 0.45,
-          "views": 608,
+          "views": 602,
           "likes": 9,
           "comments": 0,
           "sent": "2026-12-27T08:52:21Z",
@@ -972,6 +1054,13 @@
       "style": "dos_vidas",
       "field": "desconocidos buenos",
       "sound": "caja de música",
+      "rasgos": {
+        "titulo": "empieza por «Por qué»",
+        "titulo_largo": "título de 7 a 10 palabras",
+        "protagonista": "otras personas",
+        "hora": "por la mañana",
+        "dia": "en fin de semana"
+      },
       "score": null,
       "form": "short"
     },
@@ -986,7 +1075,7 @@
       "text": "¿Por qué mi hermano mayor dejó esa franja de tierra sin sembrar? Llevábamos veinte años sin cruzarnos ni una sola palabra. Nos separamos tras repartir el viejo campo familiar. Yo creía que era puro orgullo de los dos. Hoy, al preparar la tierra antes de Nochevieja, miré mejor. Aquella linde intacta era el paso exacto hacia el abrevadero. Él la dejó libre para que mis ovejas pudieran beber. Caminé hasta su puerta con el corazón en un puño. Él solo me abrió y dijo que ya refrescaba. A veces el rencor calla, pero el cuidado permanece.",
       "networks": {
         "youtube": {
-          "days": 0.45,
+          "days": 0.46,
           "views": 1241,
           "likes": 30,
           "comments": 0,
@@ -1022,6 +1111,13 @@
       "style": "conversacion",
       "field": "hermanos",
       "sound": "guitarra y cuerdas",
+      "rasgos": {
+        "titulo": "empieza por «Por qué»",
+        "titulo_largo": "título de 7 a 10 palabras",
+        "protagonista": "hermanos",
+        "hora": "por la mañana",
+        "dia": "en fin de semana"
+      },
       "score": null,
       "form": "short"
     },
@@ -1072,6 +1168,13 @@
       "style": "gesto",
       "field": "trabajo y barrio",
       "sound": "piano y cuerdas",
+      "rasgos": {
+        "titulo": "empieza por «Por qué»",
+        "titulo_largo": "título de 7 a 10 palabras",
+        "protagonista": "un oficio",
+        "hora": "por la mañana",
+        "dia": "en fin de semana"
+      },
       "score": null,
       "form": "short"
     },
@@ -1113,6 +1216,13 @@
       "style": "recuerdo",
       "field": "infancia",
       "sound": null,
+      "rasgos": {
+        "titulo": "empieza por «Lo que»",
+        "titulo_largo": "título de 7 a 10 palabras",
+        "protagonista": "abuelos",
+        "hora": "por la tarde",
+        "dia": "en fin de semana"
+      },
       "score": null,
       "form": "short"
     },
@@ -1128,7 +1238,7 @@
       "networks": {
         "youtube": {
           "days": 0.52,
-          "views": 30,
+          "views": 31,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T07:15:44Z",
@@ -1163,6 +1273,13 @@
       "style": "objeto",
       "field": "madres y padres",
       "sound": null,
+      "rasgos": {
+        "titulo": "empieza por «Lo que»",
+        "titulo_largo": "título de 7 a 10 palabras",
+        "protagonista": "madres",
+        "hora": "por la mañana",
+        "dia": "en fin de semana"
+      },
       "score": null,
       "form": "short"
     },
@@ -1178,7 +1295,7 @@
       "networks": {
         "youtube": {
           "days": 0.52,
-          "views": 391,
+          "views": 397,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-27T07:10:39Z",
@@ -1213,6 +1330,13 @@
       "style": "relato",
       "field": "abuelos",
       "sound": null,
+      "rasgos": {
+        "titulo": "empieza por «El secreto»",
+        "titulo_largo": "título de 7 a 10 palabras",
+        "protagonista": "abuelos",
+        "hora": "por la mañana",
+        "dia": "en fin de semana"
+      },
       "score": null,
       "form": "short"
     }
