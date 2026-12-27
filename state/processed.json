@@ -331,6 +331,38 @@
         "pixabay-v204241"
       ],
       "sound": "piano y chelo"
+    },
+    {
+      "video_hash": "4cf71b94d046dbbbb967e305",
+      "topic_hash": "6f524c62b435e56964b2fefe",
+      "source_topic_hash": "7114e51a86c410aad78fa2d2",
+      "topic": "billetes caducados padre tren",
+      "status": "uploaded",
+      "youtube_id": "I9HQuVit4zU",
+      "date": "2026-12-27T11:03:55+00:00",
+      "theme": "emotivo",
+      "title": "Por qué mi padre guardaba billetes de tren caducados",
+      "field": "padres e hijos",
+      "style": "historia",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "Enfoque en la culpa superada al descubrir que el padre nunca faltó a ninguna representación escolar.",
+      "clips": [
+        "pixabay-v149984",
+        "pixabay-v271715",
+        "pixabay-i8288419",
+        "pixabay-v221290",
+        "pixabay-v84005",
+        "pixabay-v197976",
+        "pixabay-v145631",
+        "pixabay-v190007",
+        "pixabay-v197970",
+        "pixabay-v62825",
+        "pixabay-v172846",
+        "pixabay-v125430",
+        "pixabay-v177254",
+        "pixabay-v552"
+      ],
+      "sound": "celesta y cuerdas"
     }
   ]
 }
