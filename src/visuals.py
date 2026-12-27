@@ -4,6 +4,7 @@ from __future__ import annotations
 import colorsys
 import logging
 import random
+import re
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Protocol
@@ -25,6 +26,7 @@ class Asset:
     kind: str  # video | image
     author: str
     page: str
+    tags: str = ""
 
 
 class VisualProvider(Protocol):
@@ -62,12 +64,19 @@ class Pexels:
         return assets
 
 
+def relevance(query: str, tags: str) -> int:
+    """Cuántas palabras de la búsqueda aparecen en las etiquetas del clip (sin contar plurales)."""
+    def stems(text: str) -> set[str]:
+        return {w.rstrip("s") for w in re.findall(r"[a-z]+", text.lower()) if len(w) > 2}
+    return len(stems(query) & stems(tags))
+
+
 class Pixabay:
     def __init__(self) -> None:
         self.key = require_env("PIXABAY_API_KEY")
 
     def _get(self, url: str, query: str, **extra: Any) -> list[dict[str, Any]]:
-        params = {"key": self.key, "q": query[:100], "per_page": 15, "safesearch": "true", **extra}
+        params = {"key": self.key, "q": query[:100], "per_page": 50, "safesearch": "true", **extra}
         return request("GET", url, params=params).json().get("hits", [])
 
     def search(self, query: str, portrait: bool) -> list[Asset]:
@@ -75,15 +84,20 @@ class Pixabay:
         for hit in self._get("https://pixabay.com/api/videos/", query):
             best = pick_file([f for f in hit["videos"].values() if f.get("url")], portrait)  # 'large' puede venir vacío
             if best and hit["duration"] >= 3:
-                assets.append(Asset(f"pixabay-v{hit['id']}", best["url"], "video", hit["user"], hit["pageURL"]))
+                assets.append(Asset(f"pixabay-v{hit['id']}", best["url"], "video", hit["user"], hit["pageURL"],
+                                    hit.get("tags", "")))
                 vertical[assets[-1].uid] = best["height"] > best["width"]
-        if portrait:  # Pixabay no filtra vídeos por orientación: primero los que ya son verticales
-            assets.sort(key=lambda a: not vertical[a.uid])
+        # Primero los que de verdad tratan de lo que se busca; a igualdad, los verticales si el vídeo lo es.
+        assets.sort(key=lambda a: (-relevance(query, a.tags), portrait and not vertical[a.uid]))
+        needed = min(2, len(query.split()))
+        loose = [a for a in assets if relevance(query, a.tags) < needed]
+        assets = [a for a in assets if relevance(query, a.tags) >= needed]
         if len(assets) < 3:
             for hit in self._get("https://pixabay.com/api/", query, image_type="photo",
                                  orientation="vertical" if portrait else "horizontal"):
-                assets.append(Asset(f"pixabay-i{hit['id']}", hit["largeImageURL"], "image", hit["user"], hit["pageURL"]))
-        return assets
+                assets.append(Asset(f"pixabay-i{hit['id']}", hit["largeImageURL"], "image", hit["user"], hit["pageURL"],
+                                    hit.get("tags", "")))
+        return assets + loose[:3]  # antes una foto que encaje que un vídeo que no
 
 
 class Offline:

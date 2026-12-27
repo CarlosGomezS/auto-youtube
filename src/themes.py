@@ -146,7 +146,9 @@ que me quería. Hasta que encontré sus llaves». Sin saludos ni presentaciones.
 - Se leerá con voz sintética: sin emojis, acotaciones, abreviaturas ni símbolos raros. Usa puntos y comas para que respire.
 - Cada escena es un plano. visual_query va en inglés, de 2 a 5 palabras, y describe algo filmable, cálido y sereno que \
 acompañe a esa frase. Como los clips son de personas distintas, elige manos, espaldas, siluetas, objetos, casas y paisajes \
-antes que caras ("elderly hands holding", "child running field sunset", "empty chair window light"). Nunca marcas ni texto.
+antes que caras ("elderly hands", "old camera", "empty chair window"). Nombra primero el objeto o la acción exacta de la \
+frase, con palabras corrientes: si se habla de una cámara vieja, "old camera"; de una hucha, "coins jar". Nada de ideas \
+abstractas ("memory", "nostalgia", "secret"), que traen clips sin relación. Nunca marcas ni texto.
 
 Metadatos
 - Decide primero la palabra clave: las 2 a 4 palabras que alguien escribiría en el buscador ("carta a mamá", "historia \
