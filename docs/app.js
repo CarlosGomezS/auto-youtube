@@ -281,7 +281,7 @@ function cieloDelDia(curva, marcas) {
     s('defs', {}, s('linearGradient', { id: 'cielo' }, paradas.map(([o, c]) => s('stop', { offset: o, 'stop-color': c })))), s('rect', { width: 640, height: 262, fill: 'url(#cielo)' }),
     ...(hay ? [s('path', { d: `${linea}V190H${pts[0][0]}Z`, fill: '#fff', opacity: .34 }), s('path', { d: linea, fill: 'none', stroke: '#fff', 'stroke-width': 4 })] : []),
     s('rect', { y: 190, width: 640, height: 72, fill: '#1f2559' }), s('path', { d: `M${X(ahora[0] * 60 + +ahora[1])} 40V190`, stroke: '#fff', 'stroke-width': 2, 'stroke-dasharray': '4 6' }),
-    [0, 6, 12, 18, 24].map(i => Object.assign(s('text', { x: Math.min(612, Math.max(26, X(i * 60))), y: 250, 'text-anchor': 'middle', fill: '#fff', style: 'font:700 18px Figtree' }), { textContent: i + ' h' })),
+    [0, 6, 12, 18, 24].map(i => Object.assign(s('text', { x: Math.min(590, Math.max(46, X(i * 60))), y: 250, 'text-anchor': 'middle', fill: '#fff', style: 'font:700 18px Figtree' }), { textContent: i + ' h' })),
     marcas.map(({ t, r }) => { const [a, b] = t.split(':'); return s('circle', { cx: X(a * 60 + +b), cy: { youtube: 200, tiktok: 213, instagram: 226 }[r], r: 7, fill: { youtube: '#ff5d73', tiktok: '#35d0dd', instagram: '#d38bf5' }[r], stroke: '#1f2559', 'stroke-width': 2 }); })));
 }
 function horas() {
