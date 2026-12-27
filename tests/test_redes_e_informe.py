@@ -84,3 +84,16 @@ def test_every_theme_in_the_experiment_is_ready(form, monkeypatch):
         cfg = load_config()
         apply_theme(cfg, name)
         assert cfg["content"]["keywords"] and THEMES[name].styles and THEMES[name].fields
+
+
+def test_waits_when_asked_to_slow_down(monkeypatch):
+    from types import SimpleNamespace
+
+    from src import media
+    replies = [SimpleNamespace(status_code=429, headers={"Retry-After": "40"}, raise_for_status=lambda: None),
+               SimpleNamespace(status_code=429, headers={}, raise_for_status=lambda: None),
+               SimpleNamespace(status_code=200, headers={}, raise_for_status=lambda: None)]
+    waits = []
+    monkeypatch.setattr(media.requests, "request", lambda *a, **k: replies.pop(0))
+    monkeypatch.setattr(media.time, "sleep", waits.append)
+    assert media.request("GET", "https://x").status_code == 200 and waits == [40, 50]

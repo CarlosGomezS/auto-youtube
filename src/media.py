@@ -48,15 +48,19 @@ def request(method: str, url: str, attempts: int = 4, **kwargs: Any) -> requests
     kwargs.setdefault("timeout", 60)
     for attempt in range(attempts):
         last = attempt == attempts - 1
+        wait = 2 ** (attempt + 1)
         try:
             response = requests.request(method, url, **kwargs)
             if (response.status_code != 429 and response.status_code < 500) or last:
                 response.raise_for_status()
                 return response
+            if response.status_code == 429:  # piden ir más despacio: se espera lo que digan, no se cambia de archivo
+                asked = response.headers.get("Retry-After", "")
+                wait = min(int(asked), 120) if asked.isdigit() else 25 * (attempt + 1)
         except (requests.ConnectionError, requests.Timeout):
             if last:
                 raise
-        time.sleep(2 ** (attempt + 1))
+        time.sleep(wait)
     raise MediaError("sin intentos disponibles")
 
 
