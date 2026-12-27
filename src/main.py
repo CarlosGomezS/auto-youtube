@@ -22,6 +22,7 @@ from .music_maker import PALETTES
 from .outlier_finder import OutlierFinder, build_youtube_reader, fetch_transcript
 from .quota import QuotaExceeded, QuotaTracker
 from .script_generator import ScriptError, ScriptGenerator, UnsuitableTopic
+from .replicate import keep_pending
 from .state_store import StateStore, write_json
 from .themes import get_theme
 from .story_memory import StoryMemory, sketch
@@ -171,6 +172,8 @@ def run(cfg: dict[str, Any], output: Path) -> int:
             upload_thumbnail(youtube_upload, video_id, built.thumbnail, quota)
         if form == "short" and opts["privacy_status"] == "public":
             networks = share_everywhere(built.video, script, cfg["social"])
+            if os.environ.get("BUFFER_API_KEY", "").strip():
+                keep_pending(built.video, script, video_id, networks, cfg["social"]["services"])
             lines.append(f"- Otras redes: {', '.join(networks) or 'ninguna'}")
         lines.append(f"- Subido ({opts['privacy_status']}): https://youtu.be/{video_id}")
     send_to_telegram(built.video, script, "Vídeo de prueba: no se ha subido a YouTube" if dry_run

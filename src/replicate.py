@@ -13,6 +13,7 @@ import sys
 import tempfile
 from pathlib import Path
 
+from . import vault
 from .config import ROOT, apply_theme, load_config
 from .distributor import ready_services, share_everywhere
 from .logging_utils import setup_logging
@@ -24,6 +25,18 @@ from .video_builder import build_video
 
 log = logging.getLogger("replicas")
 PENDING = ROOT / "state" / "replicas.json"
+
+
+def keep_pending(video: Path, script: dict, youtube_id: str, done: list[str], services: list[str]) -> None:
+    """Un Short recién publicado en YouTube que no ha llegado a todas las redes: se guarda para reintentarlo tal cual."""
+    if set(services) <= set(done):
+        return
+    url = vault.save(video, youtube_id)
+    if url:
+        items = json.loads(PENDING.read_text(encoding="utf-8")) if PENDING.exists() else []
+        items.append({"youtube_id": youtube_id, "title": script["title"], "description": script["description"],
+                      "scenes": script["scenes"], "done": done, "file": url})
+        write_json(PENDING, items)
 
 
 def main() -> int:
@@ -54,6 +67,7 @@ def replicate_next() -> list[str] | None:
     """Redes en las que se ha publicado el siguiente de la lista; None si no queda ninguno."""
     items = json.loads(PENDING.read_text(encoding="utf-8")) if PENDING.exists() else []
     cfg = load_config()
+    cfg_services = list(cfg["social"]["services"])
     ready = ready_services(cfg["social"])
     index = next((i for i, item in enumerate(items) if set(ready) - set(item["done"])), None)
     if index is None:
@@ -61,19 +75,30 @@ def replicate_next() -> list[str] | None:
         return None
     item = items[index]
     log.info("Short: %s", item["title"])
-    apply_theme(cfg, "emotivo")
     cfg["social"]["services"] = missing = [s for s in ready if s not in item["done"]]
     log.info("Falta en: %s", ", ".join(missing))
-    cfg["music"]["palette"] = list(PALETTES)[index % len(PALETTES)]
-    script = {**item, "thumbnail_text": "", "description": f"{item['description']}\n\nRelato de ficción."}
-    script["thumbnail_text"] = " ".join(item["title"].split()[:3])
-    workdir = Path(tempfile.mkdtemp(prefix="replica_"))
-    try:
-        built = build_video(script, cfg, ROOT / "output", workdir)
-    finally:
-        shutil.rmtree(workdir, ignore_errors=True)
-    shared = share_everywhere(built.video, script, cfg["social"])
+    output = ROOT / "output"
+    output.mkdir(exist_ok=True)
+    if item.get("file"):
+        log.info("Se usa el vídeo ya creado: no gasta voz")
+        video, script = vault.load(item["file"], output / "guardado.mp4"), item
+    else:
+        apply_theme(cfg, "emotivo")
+        cfg["music"]["palette"] = list(PALETTES)[index % len(PALETTES)]
+        script = {**item, "description": f"{item['description']}\n\nRelato de ficción.",
+                  "thumbnail_text": " ".join(item["title"].split()[:3])}
+        workdir = Path(tempfile.mkdtemp(prefix="replica_"))
+        try:
+            video = build_video(script, cfg, output, workdir).video
+        finally:
+            shutil.rmtree(workdir, ignore_errors=True)
+    shared = share_everywhere(video, script, cfg["social"])
     item["done"] += shared
+    if set(cfg_services) - set(item["done"]):
+        if not item.get("file"):
+            item["file"], item["description"] = vault.save(video, item["youtube_id"]), script["description"]
+    elif item.get("file"):
+        vault.remove(item.pop("file"))
     write_json(PENDING, items)
     log.info("Publicado en: %s. Quedan %d", ", ".join(shared) or "ninguna red",
              sum(bool(set(ready) - set(i["done"])) for i in items))

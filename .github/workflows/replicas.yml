@@ -41,6 +41,7 @@ jobs:
           CUANTOS: ${{ inputs.cuantos || '1' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: python -m src.replicate
       - name: Guardar lo hecho

@@ -122,7 +122,7 @@ No hay que activar nada: en cuanto existe el secreto `YOUTUBE_REFRESH_TOKEN`, se
 
 | Workflow | Qué publica | Empieza | Repesca |
 |---|---|---|---|
-| `largos.yml` | 3 vídeos largos | 09:37, 13:37 y 18:37 | 21:37 y 22:37 |
+| `largos.yml` | 2 vídeos largos | 09:37 y 18:37 | 21:37 y 22:37 |
 | `auto_youtube.yml` | 3 Shorts sentimentales | 09:17, 14:17 y 20:17 | 21:17 y 22:17 |
 | `informe.yml` | `INFORME.md` con las visitas por tipo | 19:10 | |
 
@@ -135,7 +135,7 @@ Los largos necesitan el **teléfono verificado** en youtube.com/verify: sin eso,
 
 Para pararlo del todo: Actions > entra en cada workflow > ··· > Disable workflow.
 
-**Sobre la cantidad.** La [política de spam](https://support.google.com/youtube/answer/2801973) de YouTube prohíbe usar IA para producir en masa vídeos parecidos y puede costar la monetización o el canal. Por eso rotan el campo temático, la estructura narrativa y la música, y no se repiten temas. Aun así, seis al día tiene más riesgo que uno: si llega un aviso, baja `max_per_day` en `config.yaml`.
+**Sobre la cantidad.** La [política de spam](https://support.google.com/youtube/answer/2801973) de YouTube prohíbe usar IA para producir en masa vídeos parecidos y puede costar la monetización o el canal. Por eso rotan el campo temático, la estructura narrativa y la música, y no se repiten temas. Aun así, cinco al día tiene más riesgo que uno: si llega un aviso, baja `max_per_day` en `config.yaml`.
 
 ### Cuándo te necesitará
 GitHub te avisa por correo si una ejecución falla. Lo más probable: que Google retire el permiso del canal (repite el paso 5) o que Google cambie los modelos gratuitos (actualiza `gemini_models` en `config.yaml`).
