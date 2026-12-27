@@ -22,6 +22,7 @@ _LIST = {"type": "array", "items": _STR}
 OUTLINE_SCHEMA = _obj({
     "suitable": {"type": "boolean"}, "unsuitable_reason": _STR,
     "topic": {"type": "string", "description": "Tema en 3 a 8 palabras"},
+    "fiction": {"type": "boolean", "description": "true si la historia o sus personajes son inventados"},
     "original_angle": {"type": "string", "description": "Qué recorrido hace esta historia y qué la distingue"},
     "title_variants": _LIST, "title": _STR, "description": _STR, "tags": _LIST,
     "thumbnail_text": {"type": "string", "description": "De 2 a 5 palabras"},
@@ -47,6 +48,7 @@ cámara, sin elementos modernos si la época es antigua, sin marcas ni texto.
 que inviten a escuchar; una pregunta amable («¿Desde dónde nos escuchas?»); y en la última línea, 3 hashtags. No pongas la \
 lista de capítulos: se añade sola.
 - tags: de 10 a 15. thumbnail_text: evocador y corto («Una noche en Roma»).
+- fiction=true si es un relato inventado: entonces ni los títulos ni la descripción pueden decir que ocurrió de verdad.
 - suitable=false solo si el tema no puede contarse sin inventar hechos."""
 
 CHAPTERS_REQUEST = """Índice completo de la historia:
@@ -154,7 +156,7 @@ class LongScriptGenerator:
     def generate(self, idea: Idea, style: str = "", published: list[dict[str, str]] | None = None) -> dict[str, Any]:
         theme, count = get_theme(self.cfg), self.sleep["chapters"]
         words = int(self.sleep["minutes"] * self.sleep["words_per_minute"] / count)
-        minimum = int(words * 0.62)
+        minimum = int(words * 0.45)  # el modelo tiende a quedarse corto; el total se comprueba al final
         system = theme.script.format(language=self.cfg["content"]["language"],
                                      today=datetime.now(ZoneInfo(self.cfg["trends"]["timezone"])).strftime("%d/%m/%Y"))
         source: dict[str, Any] = {"tema": idea.topic, "gancho": idea.hook, "angulo": idea.angle}
@@ -192,7 +194,8 @@ class LongScriptGenerator:
         log.info("Final: %s", outline["chapters"][-1]["paragraphs"][-1])
         description = re.sub(r"[<>]", "", outline["description"].strip())
         outline["description"] = description[:1].upper() + description[1:]
-        outline["footer"] = (self.cfg["upload"].get("description_footer") or "").strip()
+        footer = (self.cfg["upload"].get("description_footer") or "").strip()
+        outline["footer"] = f"Relato de ficción. {footer}" if outline["fiction"] else footer
         outline["tags"] = clean_tags(outline["tags"])
         return outline
 

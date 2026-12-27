@@ -149,7 +149,9 @@ def prepare_clips(chapters: list[dict[str, Any]], cover_query: str, cfg: dict[st
 def sleep_music(seed: str, cfg: dict[str, Any], workdir: Path) -> Path:
     """Varias piezas distintas encadenadas con fundidos largos; después se repite el conjunto."""
     count = cfg["sleep"]["music_pieces"]
-    pieces = [make_music(240, f"{seed}-{i}", workdir, name=f"nana_{i}", sleep=True) for i in range(count)]
+    calm = cfg["sleep"]["calm_music"]
+    pieces = [make_music(240 if calm else 90, f"{seed}-{i}", workdir, name=f"nana_{i}", sleep=calm,
+                         palette=cfg["music"].get("palette", "piano y cuerdas")) for i in range(count)]
     if count == 1:
         return pieces[0]
     graph, label = [], "[0:a]"

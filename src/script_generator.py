@@ -90,7 +90,7 @@ def missing_accents(text: str) -> list[str]:
 
 
 def validate_script(data: Any, *, min_words: int, max_words: int, source_title: str = "",
-                    source_text: str = "", spanish: bool = False) -> list[str]:
+                    source_text: str = "", spanish: bool = False, banned: str = "") -> list[str]:
     """Lista de problemas; vacía si el guion es válido."""
     errors = [f"{'/'.join(map(str, e.path)) or 'raíz'}: {e.message}"
               for e in Draft202012Validator(SCRIPT_SCHEMA).iter_errors(data)]
@@ -125,6 +125,10 @@ def validate_script(data: Any, *, min_words: int, max_words: int, source_title: 
         errors.append(f"la narración tiene {count} palabras y debe tener entre {min_words} y {max_words}")
     if re.search(r"https?://|[*#\[\]]", narration):
         errors.append("la narración se lee en voz alta: sin enlaces, hashtags, asteriscos ni corchetes")
+    if banned:
+        found = re.search(banned, " ".join([data["title"], data["description"], narration]), re.I)
+        if found:
+            errors.append(f"tema no permitido en este tipo de vídeo ('{found.group(0)}'): cambia el enfoque o marca suitable=false")
     if spanish:
         visible = " ".join([*data["title_variants"], re.sub(r"#\w+", "", data["description"]), data["thumbnail_text"], narration])
         wrong = missing_accents(visible)
@@ -259,7 +263,7 @@ class ScriptGenerator:
         if outlier:
             sources += [outlier.description, outlier.transcript or ""]
         checks = dict(min_words=low, max_words=high, source_title=outlier.title if outlier else "",
-                      source_text="\n".join(sources), spanish=self.cfg["upload"]["language_code"].startswith("es"))
+                      source_text="\n".join(sources), spanish=self.cfg["upload"]["language_code"].startswith("es"), banned=theme.banned)
         data = self._valid_answer(system, messages, checks)
         if self.opts["review_pass"]:
             messages.append({"role": "user", "content": REVIEW.format(min_words=low, max_words=high)})

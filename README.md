@@ -110,13 +110,21 @@ python scripts/setup_oauth.py client_secret.json
 
 Te llegará cada vídeo con su título, descripción y etiquetas, se suba a YouTube o no.
 
+### TikTok e Instagram (opcional, gratis)
+Cada Short se publica también allí a través de [Buffer](https://buffer.com), cuyo plan gratuito admite tres cuentas e incluye la clave de API.
+1. Crea la cuenta de TikTok y la de Instagram (esta, de tipo profesional) y conéctalas en Buffer.
+2. En `publish.buffer.com/settings/api` crea una clave y guárdala como secreto `BUFFER_API_KEY`. Nada más: detecta solo las cuentas conectadas.
+
+Si falla, el vídeo de YouTube no se ve afectado. Los largos no se replican.
+
 ### 6. Automático
 No hay que activar nada: en cuanto existe el secreto `YOUTUBE_REFRESH_TOKEN`, se publica solo, en **público** (horas de España en invierno; una más en verano):
 
 | Workflow | Qué publica | Empieza | Repesca |
 |---|---|---|---|
 | `largos.yml` | 3 vídeos largos | 07:37, 13:37 y 18:37 | 21:37 y 22:37 |
-| `auto_youtube.yml` | 3 Shorts | 09:17, 14:17 y 20:17 | 21:17 y 22:17 |
+| `auto_youtube.yml` | 5 Shorts, uno de cada tipo | 08:17, 11:17, 14:17, 17:17 y 20:17 | 21:17, 22:17 y 23:17 |
+| `informe.yml` | `INFORME.md` con las visitas por tipo | 19:10 | |
 
 Los largos necesitan el **teléfono verificado** en youtube.com/verify: sin eso, YouTube no admite vídeos de más de 15 minutos ni miniaturas propias.
 
@@ -127,7 +135,7 @@ Los largos necesitan el **teléfono verificado** en youtube.com/verify: sin eso,
 
 Para pararlo del todo: Actions > entra en cada workflow > ··· > Disable workflow.
 
-**Sobre la cantidad.** La [política de spam](https://support.google.com/youtube/answer/2801973) de YouTube prohíbe usar IA para producir en masa vídeos parecidos y puede costar la monetización o el canal. Por eso rotan el campo temático, la estructura narrativa y la voz, y no se repiten temas. Aun así, seis al día tiene más riesgo que uno: si llega un aviso, baja `max_per_day` en `config.yaml`.
+**Sobre la cantidad.** La [política de spam](https://support.google.com/youtube/answer/2801973) de YouTube prohíbe usar IA para producir en masa vídeos parecidos y puede costar la monetización o el canal. Por eso rotan el campo temático, la estructura narrativa y la voz, y no se repiten temas. Aun así, ocho al día tiene más riesgo que uno: si llega un aviso, baja `max_per_day` en `config.yaml`.
 
 ### Cuándo te necesitará
 GitHub te avisa por correo si una ejecución falla. Lo más probable: que Google retire el permiso del canal (repite el paso 5) o que Google cambie los modelos gratuitos (actualiza `gemini_models` en `config.yaml`).
@@ -157,14 +165,14 @@ El programa prueba varios tipos y acaba dedicándose al mejor (`experiment` en `
 
 | Shorts | Largos |
 |---|---|
-| `emotivo`: relatos que tocan la fibra | `dormir`: historias de 45 minutos para dormir |
-| `enigmas`: ciencia y curiosidades | `misterios`: misterios antiguos contados con calma |
-| `reales`: historias reales increíbles | `documental`: documentales amenos de 14 minutos |
-| `mente`: por qué hacemos lo que hacemos | |
+| `trucos`: trucos de casa | (sin largo: el material de archivo no puede enseñar los pasos) |
+| `emotivo`: historias sentimentales | `relatos`: relatos emotivos, 14 min |
+| `epico`: hazañas reales | `epico_largo`: documental épico, 14 min |
+| `quepasaria`: ¿qué pasaría si...? | `quepasaria_largo`, 14 min |
+| `miedo`: relatos y leyendas | `miedo_largo`, 14 min |
+| | `dormir`: historias para dormir, unos 45 min |
 
-1. Reparte las publicaciones por igual hasta que cada tipo tenga varios vídeos con al menos 2 días.
-2. Compara la **mediana** de vistas, para que un golpe de suerte no decida.
-3. El ganador se lleva alrededor del 80 % de las publicaciones; el resto sigue a prueba por si cambian las tornas.
+En reserva: `enigmas`, `reales`, `mente`, `misterios` y `documental`.
 
 La clasificación sale en el resumen de cada ejecución. Shorts y largos se comparan por separado. No hace falta borrar los vídeos que no funcionan: hacerlo descuenta sus horas vistas.
 

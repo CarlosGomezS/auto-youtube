@@ -6,13 +6,13 @@ dry_run: true
 # Experimento: prueba varios tipos de vídeo y acaba dedicándose al que mejor funciona.
 experiment:
   enabled: true            # false = usa siempre content.theme
-  themes: [emotivo, enigmas, reales, mente]
+  themes: [trucos, emotivo, epico, quepasaria, miedo]   # en reserva: enigmas, reales, mente
   min_videos: 4            # vídeos con datos que necesita cada tipo antes de elegir ganador
   min_days: 2              # días publicado para contar un vídeo
   explore: 0.2             # con ganador, parte de los vídeos que se sigue dedicando a los demás
 
 content:
-  theme: emotivo         # Shorts: emotivo, enigmas, reales, mente. Largos: dormir, misterios, documental
+  theme: emotivo         # solo cuenta si el experimento está apagado
   channel_name: Historias a Media Luz
   language: "español de España"
   keywords:            # cada palabra clave gasta 1 búsqueda por cada orden de search_orders
@@ -122,7 +122,7 @@ render:
 
 upload:
   privacy_status: public   # private | unlisted | public
-  max_per_day: 3           # por formato. YouTube sanciona la producción masiva y repetitiva con IA
+  max_per_day: 5           # Shorts (los largos, en profiles.long). YouTube sanciona la producción masiva y repetitiva con IA
   category_id: 22          # 22 gente y blogs, 27 educación, 28 ciencia y tecnología, 24 entretenimiento
   language_code: es
   made_for_kids: false
@@ -130,6 +130,11 @@ upload:
   notify_subscribers: true # solo avisa del primer vídeo del día
   include_stock_credits: false     # Pixabay no lo exige y ensucia la descripción
   description_footer: "Guion y voz creados con ayuda de inteligencia artificial."
+
+social:                    # el mismo Short en otras redes, con la clave BUFFER_API_KEY
+  enabled: true
+  services: [instagram, tiktok]
+  caption_limit: 2000
 
 quota:                     # límites diarios gratuitos por contador, con algo de margen
   search: 45               # la mitad para Shorts y la otra mitad para largos
@@ -146,7 +151,7 @@ state:
 profiles:
   long:
     experiment:
-      themes: [dormir, misterios, documental]
+      themes: [epico_largo, quepasaria_largo, miedo_largo, relatos, dormir]   # en reserva: misterios, documental
       min_videos: 3
     content:
       theme: dormir
@@ -170,7 +175,8 @@ profiles:
       shots_per_chapter: 5
       chapters_per_call: 2 # más = menos cupo de Gemini, pero capítulos más cortos
       words_per_minute: 128
-      min_minutes: 25      # si sale más corto, se descarta
+      calm_music: true
+      min_minutes: 20      # si sale más corto, se descarta
       paragraph_pause: 1.3
       chapter_pause: 4
       tail_seconds: 120    # música sola al final
@@ -191,6 +197,7 @@ profiles:
       grade: night
     upload:
       category_id: 27
+      max_per_day: 3
     state:
       processed_file: state/processed_long.json
       quota_file: state/quota_long.json
@@ -216,7 +223,7 @@ theme_settings:
     content:
       keywords: [misterios para dormir, civilizaciones perdidas documental, misterios antiguos relajante, ciudades perdidas documental]
     sleep: {label: Misterios para dormir}
-  documental:
+  documental: &documental
     content:
       keywords: [documental historia, documental ciencia, documental curiosidades, historia explicada, cómo se construyó]
     outliers: {source_duration: medium}
@@ -233,7 +240,66 @@ theme_settings:
       shot_seconds: 9
       slow_motion: 1.15
       noise_db: -90
+      calm_music: false
+      music_pieces: 3
     voice: {edge_rate: "-3%", edge_pitch: "+0Hz"}
     visuals: {fallback_query: world landscape aerial}
-    music: {loudness_lufs: -30}
+    music: {loudness_lufs: -30, palettes: [curiosa]}
     render: {grade: warm, loudness_lufs: -15}
+
+  trucos:
+    <<: *agil
+    content:
+      keywords: [trucos caseros, trucos para casa, arreglos fáciles en casa, trucos de limpieza, trucos de cocina]
+    visuals: {fallback_query: home kitchen hands}
+    music: {palettes: [curiosa]}
+    upload: {category_id: 26}
+  epico:
+    <<: *agil
+    content:
+      keywords: [historia épica real, hazaña histórica, la batalla más épica, exploradores historia, rescate imposible]
+    visuals: {fallback_query: storm sea dramatic}
+    music: {palettes: [épica], loudness_lufs: -19}
+  quepasaria:
+    <<: *agil
+    content:
+      keywords: [qué pasaría si, qué pasaría si la tierra, qué pasaría si la luna, qué pasaría si desaparece, what if tierra]
+    visuals: {fallback_query: planet earth space}
+    music: {palettes: [curiosa, misterio]}
+  miedo:
+    content:
+      keywords: [historias de miedo, relatos de terror cortos, leyendas de terror, historia de terror, creepypasta español]
+    script: {words_per_minute: 138}
+    voice: {edge_rate: "-5%", edge_pitch: "-6Hz"}
+    visuals: {fallback_query: dark foggy forest}
+    render: {grade: night}
+    music: {palettes: [misterio]}
+    upload: {category_id: 24}
+  epico_largo:
+    <<: *documental
+    content:
+      keywords: [documental historia épica, grandes exploradores documental, batallas historia documental, rescate histórico]
+    visuals: {fallback_query: storm sea dramatic}
+    music: {palettes: [épica], loudness_lufs: -28}
+  quepasaria_largo:
+    <<: *documental
+    content:
+      keywords: [qué pasaría si documental, qué pasaría si la tierra, si desapareciera la luna, futuro de la tierra]
+    visuals: {fallback_query: planet earth space}
+  relatos:
+    <<: *documental
+    content:
+      keywords: [relato emotivo, audiolibro corto emotivo, historia de vida para llorar, relatos cortos narrados]
+    voice: {edge_rate: "-8%", edge_pitch: "-2Hz"}
+    visuals: {fallback_query: warm sunset light nature}
+    music: {palettes: [piano y cuerdas, guitarra y cuerdas, arpa y chelo], loudness_lufs: -27}
+    upload: {category_id: 24}
+  miedo_largo:
+    <<: *documental
+    content:
+      keywords: [relatos de terror narrados, historias de miedo largas, leyendas de terror, historias de terror para dormir]
+    voice: {edge_rate: "-8%", edge_pitch: "-6Hz"}
+    visuals: {fallback_query: dark foggy forest}
+    render: {grade: night, loudness_lufs: -16}
+    music: {palettes: [misterio], loudness_lufs: -29}
+    upload: {category_id: 24}

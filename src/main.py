@@ -12,6 +12,7 @@ from pathlib import Path
 from typing import Any
 
 from .config import ROOT, ConfigError, apply_theme, load_config, require_env
+from .distributor import share_everywhere
 from .experiment import choose_theme, report
 from .llm import LLMUnavailable
 from .logging_utils import redact, setup_logging
@@ -102,7 +103,7 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     style = least_recent(list(get_theme(cfg).styles), state.recent("style"))
     voice = least_recent(cfg["voice"]["edge_voices"], state.recent("voice"))
     cfg["voice"]["edge_voice"] = voice
-    sound = least_recent(list(PALETTES), state.recent("sound"))
+    sound = least_recent(cfg["music"].get("palettes") or list(PALETTES), state.recent("sound"))
     cfg["music"]["palette"], cfg["visuals"]["avoid"] = sound, state.recent_clips()
     log.info("Estilo: %s | voz: %s | música: %s", style, voice, sound)
     ideas = select_ideas(generator.llm, cfg, candidates, signals, state,
@@ -150,6 +151,9 @@ def run(cfg: dict[str, Any], output: Path) -> int:
                   status="uploaded", youtube_id=video_id, **details)
         if form == "long":
             upload_thumbnail(youtube_upload, video_id, built.thumbnail, quota)
+        if form == "short" and opts["privacy_status"] == "public":
+            networks = share_everywhere(built.video, script, cfg["social"])
+            lines.append(f"- Otras redes: {', '.join(networks) or 'ninguna'}")
         lines.append(f"- Subido ({opts['privacy_status']}): https://youtu.be/{video_id}")
     send_to_telegram(built.video, script, "Vídeo de prueba: no se ha subido a YouTube" if dry_run
                      else f"Subido a YouTube ({opts['privacy_status']}): https://youtu.be/{video_id}")

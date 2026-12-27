@@ -27,6 +27,17 @@ PALETTES = {
     "piano y coro": (0, 52, 42),
     "arpa y chelo": (46, 48, 42),
 }
+# Paletas con carácter propio, solo para los tipos que las piden en config.yaml.
+SPECIAL = {
+    "épica": (60, 48, 43),        # trompa, cuerdas y contrabajo
+    "misterio": (8, 44, 43),      # celesta, trémolo y contrabajo
+    "curiosa": (11, 45, 32),      # vibráfono, pizzicato y bajo
+}
+MOODS = {  # (pulsaciones mínimas y máximas, progresiones)
+    "épica": ((88, 98), [[5, 3, 0, 4], [5, 5, 3, 4]]),
+    "misterio": ((54, 62), [[5, 1, 5, 2], [5, 3, 1, 2]]),
+    "curiosa": ((96, 108), [[0, 5, 3, 4], [0, 2, 3, 4]]),
+}
 
 
 def _pitch(degree: int, root: int) -> int:
@@ -36,8 +47,9 @@ def _pitch(degree: int, root: int) -> int:
 def compose(seconds: float, seed: str, palette: str = "piano y cuerdas") -> mido.MidiFile:
     rng = random.Random(seed)
     root = rng.choice([48, 50, 51, 53, 55, 56])  # Do, Re, Mib, Fa, Sol, Lab
-    bpm = rng.uniform(62, 74)
-    progression, arpeggio = rng.choice(PROGRESSIONS), rng.choice(ARPEGGIOS)
+    tempo, chords = MOODS.get(palette, ((62, 74), PROGRESSIONS))
+    bpm = rng.uniform(*tempo)
+    progression, arpeggio = rng.choice(chords), rng.choice(ARPEGGIOS)
     motif_a, motif_b = rng.sample(MOTIFS, 2)
     beat = 60 / bpm
     bars = max(4, int(seconds / (beat * 4)))
@@ -78,7 +90,7 @@ def compose(seconds: float, seed: str, palette: str = "piano y cuerdas") -> mido
     for step in (0, 2, 4):
         play(end, beat * 3.6, STRINGS, _pitch(step, root), 66)
 
-    return _to_midi(notes, PALETTES[palette])
+    return _to_midi(notes, {**PALETTES, **SPECIAL}[palette])
 
 
 def compose_sleep(seconds: float, seed: str) -> mido.MidiFile:

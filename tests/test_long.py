@@ -17,7 +17,7 @@ def cfg(monkeypatch):
 
 
 def outline(count):
-    return {"suitable": True, "unsuitable_reason": "", "topic": "Una noche en Roma", "original_angle": "Paseo",
+    return {"suitable": True, "unsuitable_reason": "", "topic": "Una noche en Roma", "fiction": False, "original_angle": "Paseo",
             "title_variants": [f"Una noche en la antigua Roma {i} | Historia para dormir" for i in range(3)],
             "title": "Una noche en la antigua Roma 0 | Historia para dormir", "description": "Roma de noche.\n\n#dormir",
             "tags": ["roma", "dormir", "relax"], "thumbnail_text": "Una noche en Roma", "thumbnail_query": "rome night",

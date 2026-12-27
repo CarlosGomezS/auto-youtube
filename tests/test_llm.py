@@ -40,15 +40,21 @@ def test_sends_schema_and_roles():
     assert "original_angle" in json.dumps(body["generationConfig"])
 
 
-@pytest.mark.parametrize("code,calls", [(429, 3), (404, 2), (503, 3)])
-def test_falls_back_to_next_free_model(code, calls):
+@pytest.mark.parametrize("code,left", [(429, 2), (404, 1), (503, 2)])
+def test_falls_back_to_next_free_model(code, left):
     llm, seen = gemini(lambda url: error(code) if "modelo-a" in url else answer())
     assert llm.ask("s", MESSAGES, SCRIPT_SCHEMA) == "{}"
-    assert len(seen) == calls and llm.models == ["modelo-b"]
+    assert len(seen) == 2 and len(llm.models) == left
+
+
+def test_saturated_models_are_tried_again():
+    answers = [error(503), error(503), error(503), answer('{"b": 2}')]
+    llm, seen = gemini(lambda url: answers.pop(0))
+    assert llm.ask("s", MESSAGES, SCRIPT_SCHEMA) == '{"b": 2}' and len(seen) == 4
 
 
 def test_all_models_exhausted_and_bad_key():
-    with pytest.raises(LLMUnavailable, match="mañana"):
+    with pytest.raises(LLMUnavailable, match="próximo turno"):
         gemini(lambda url: error(429))[0].ask("s", MESSAGES, SCRIPT_SCHEMA)
     with pytest.raises(LLMUnavailable, match="GEMINI_API_KEY"):
         gemini(lambda url: error(403))[0].ask("s", MESSAGES, SCRIPT_SCHEMA)

@@ -7,6 +7,8 @@ from typing import Any
 
 import yaml
 
+from .themes import THEMES
+
 ROOT = Path(__file__).resolve().parent.parent
 
 # variable de entorno -> ruta dentro de config.yaml
@@ -19,7 +21,7 @@ ENV_OVERRIDES = {
 }
 
 CHOICES = {
-    ("content", "theme"): {"emotivo", "enigmas", "reales", "mente", "dormir", "misterios", "documental"},
+    ("content", "theme"): set(THEMES),
     ("subtitles", "animation"): {"pop", "fade"},
     ("render", "grade"): {"none", "warm", "night"},
     ("content", "format"): {"short", "long"},
@@ -76,7 +78,7 @@ def apply_theme(cfg: dict[str, Any], theme: str) -> None:
 
 def validate(cfg: dict[str, Any]) -> None:
     for section in ("content", "outliers", "trends", "script", "voice", "visuals", "subtitles",
-                    "music", "render", "upload", "quota", "state"):
+                    "music", "render", "upload", "social", "quota", "state"):
         if not isinstance(cfg.get(section), dict):
             raise ConfigError(f"Falta la sección '{section}' en config.yaml")
     for (section, key), allowed in CHOICES.items():

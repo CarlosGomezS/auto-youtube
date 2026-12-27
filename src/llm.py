@@ -32,11 +32,13 @@ class GeminiLLM:
 
     REFUSALS = {"SAFETY", "PROHIBITED_CONTENT", "BLOCKLIST", "SPII", "RECITATION"}
 
-    def __init__(self, opts: dict[str, Any], client: Any | None = None, sleep: Any = time.sleep):
+    def __init__(self, opts: dict[str, Any], client: Any | None = None, sleep: Any = time.sleep,
+                 rounds: int = 6):
         from google import genai
         self.models, self.max_tokens, self.sleep = list(opts["gemini_models"]), opts["max_tokens"], sleep
+        self.rounds = rounds
         self.client = client or genai.Client(api_key=require_env("GEMINI_API_KEY"),
-                                             http_options=genai.types.HttpOptions(timeout=100_000))
+                                             http_options=genai.types.HttpOptions(timeout=75_000))
 
     def ask(self, system: str, messages: list[dict[str, str]], schema: dict[str, Any]) -> str:
         import httpx2
@@ -45,9 +47,8 @@ class GeminiLLM:
                                   parts=[types.Part(text=m["content"])]) for m in messages]
         config = types.GenerateContentConfig(system_instruction=system, response_mime_type="application/json",
                                              response_json_schema=schema, max_output_tokens=self.max_tokens)
-        while self.models:
-            model = self.models[0]
-            for attempt in range(2):
+        for turn in range(self.rounds):
+            for model in list(self.models):
                 try:
                     return self._read(self.client.models.generate_content(model=model, contents=contents, config=config))
                 except errors.APIError as exc:
@@ -56,14 +57,15 @@ class GeminiLLM:
                     if exc.code == 400:
                         raise LLMError(f"Gemini rechaza la petición: {exc}") from exc
                     log.warning("%s no disponible (error %s)", model, exc.code)
-                    if exc.code == 404:  # modelo retirado: esperar no ayuda
-                        break
+                    if exc.code == 404 or (exc.code == 429 and "PerDay" in str(exc)):
+                        self.models.remove(model)  # retirado o sin cupo hasta mañana
                 except (httpx2.TransportError, OSError) as exc:
                     log.warning("%s: fallo de red (%s)", model, type(exc).__name__)
-                if attempt == 0:
-                    self.sleep(25)  # saturación o límite por minuto; si sigue, se cambia de modelo
-            self.models.pop(0)  # se descarta para el resto de la ejecución
-        raise LLMUnavailable("Ningún modelo gratuito de Gemini responde; mañana se renueva el cupo")
+            if not self.models:
+                break
+            if turn < self.rounds - 1:
+                self.sleep(min(20 * (turn + 1), 90))  # saturación o límite por minuto: se pasa solo
+        raise LLMUnavailable("Ningún modelo gratuito de Gemini responde ahora mismo; se intentará en el próximo turno")
 
     def _read(self, response: Any) -> str:
         if not response.candidates:
