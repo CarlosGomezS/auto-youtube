@@ -5,6 +5,7 @@ Cada plano se codifica una sola vez y después se unen sin recodificar: así 45 
 from __future__ import annotations
 
 import logging
+import shutil
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any
@@ -15,7 +16,9 @@ from .long_script import add_chapters
 from .media import MediaError, duration, ffmpeg, probe
 from .music_maker import make_music
 from .narrator import Narrator, NarratorUnavailable
+from .subtitles import write_subtitles
 from .thumbnail import build_night_thumbnail
+from .tts import Word
 from .video_builder import FONTS, GRADES, BuiltVideo, plan_shots, render_shot, validate_video
 from .visual_match import build_looker, match_scenes
 
@@ -26,9 +29,10 @@ WORKERS = 4
 
 
 def tell_stories(chapters: list[dict[str, Any]], narrator: Narrator, sleep: dict[str, Any],
-                 workdir: Path) -> tuple[Path, list[float], list[float]]:
+                 workdir: Path) -> tuple[Path, list[float], list[float], list[Word]]:
     """Narrador expresivo: varias historias por petición (el cupo diario es corto) y silencio entre ellas."""
     pieces: list[Path] = []
+    words: list[Word] = []
     starts, ends, clock, step = [], [], 0.0, sleep["stories_per_request"]
     for first in range(0, len(chapters), step):
         batch = chapters[first:first + step]
@@ -43,6 +47,7 @@ def tell_stories(chapters: list[dict[str, Any]], narrator: Narrator, sleep: dict
             ffmpeg("-i", take.audio, "-af", f"atrim={begin:.3f}:{finish:.3f},asetpts=PTS-STARTPTS,"
                    f"apad=pad_dur={sleep['chapter_pause']}", "-ar", 48000, "-ac", 1, piece)
             starts.append(clock)
+            words += [Word(w, clock + s - begin, clock + e - begin) for w, s, e in take.words if begin <= s < finish]
             ends += [clock + e - begin for e in take.ends[used:used + size]]
             clock += duration(piece)
             ends[-1] = clock
@@ -52,11 +57,11 @@ def tell_stories(chapters: list[dict[str, Any]], narrator: Narrator, sleep: dict
     listing, audio = workdir / "voz.txt", workdir / "voz.wav"
     listing.write_text("".join(f"file '{p.name}'\n" for p in pieces), encoding="utf-8")
     ffmpeg("-f", "concat", "-safe", 0, "-i", listing, "-c", "copy", audio)
-    return audio, starts, ends
+    return audio, starts, ends, words
 
 
-def narrate(chapters: list[dict[str, Any]], cfg: dict[str, Any], workdir: Path) -> tuple[Path, list[float], list[float]]:
-    """(audio, segundo en que empieza cada capítulo, segundo en que termina cada párrafo). Sintetiza varios párrafos a la vez."""
+def narrate(chapters: list[dict[str, Any]], cfg: dict[str, Any], workdir: Path) -> tuple[Path, list[float], list[float], list[Word]]:
+    """(audio, segundo en que empieza cada capítulo, segundo en que termina cada párrafo, palabras para los subtítulos). Sintetiza varios párrafos a la vez."""
     opts, sleep = cfg["voice"], cfg["sleep"]
     if opts["provider"] == "narrador" and sleep.get("collection"):
         try:
@@ -96,7 +101,7 @@ def narrate(chapters: list[dict[str, Any]], cfg: dict[str, Any], workdir: Path) 
     ffmpeg("-f", "concat", "-safe", 0, "-i", listing, "-af", opts.get("tone_filter") or "anull", audio)
     for path, _ in spoken:
         path.unlink()
-    return audio, starts, ends
+    return audio, starts, ends, []
 
 
 def render_clip(source: Path, kind: str, target: Path, cfg: dict[str, Any]) -> float:
@@ -187,7 +192,7 @@ def prepare_clips(chapters: list[dict[str, Any]], cover_query: str, cfg: dict[st
 
 
 def story_clips(chapters: list[dict[str, Any]], ends: list[float], total: float, cfg: dict[str, Any],
-                cover_query: str, workdir: Path) -> tuple[list[str], visuals.VisualLibrary, Path]:
+                cover_query: str, workdir: Path, words: list[Word]) -> tuple[list[str], visuals.VisualLibrary, Path]:
     """Un plano para cada frase, justo lo que dura la frase. Devuelve los planos en orden."""
     library, size, fps = visuals.VisualLibrary(cfg["visuals"], video_size(cfg), workdir), video_size(cfg), cfg["render"]["fps"]
     scenes = [s for c in chapters for s in zip(c["paragraphs"], c["visual_queries"])]
@@ -202,11 +207,19 @@ def story_clips(chapters: list[dict[str, Any]], ends: list[float], total: float,
     source.unlink(missing_ok=True)
     shots = plan_shots(ends, total, cfg["sleep"]["shot_seconds"], fps)
     order = [f"p_{i:03d}.mp4" for i in range(len(shots))]
+    subtitles = ""
+    if words and cfg["subtitles"]["enabled"]:
+        shutil.copytree(FONTS, workdir / "fonts", dirs_exist_ok=True)
+        subtitles = f"ass={write_subtitles(words, cfg, size, workdir)[0]}:fontsdir={workdir / 'fonts'}"
+    begins = [sum(frames for _, frames in shots[:i]) / fps for i in range(len(shots))]
 
     def look(i: int) -> str:
         """Fundido a negro al cambiar de historia, para que se note dónde acaba una y empieza otra."""
         first = scenes[shots[i][0]] in openings and (i == 0 or shots[i - 1][0] != shots[i][0])
-        return GRADES[cfg["render"]["grade"]] + (f",fade=t=in:d={FADE}" if first else "")
+        parts = [GRADES[cfg["render"]["grade"]]] + ([f"fade=t=in:d={FADE}"] if first else [])
+        if subtitles:  # cada plano lleva ya su trozo de subtítulos: no hay que codificar el vídeo dos veces
+            parts += [f"setpts=PTS+{begins[i]:.4f}/TB", subtitles, "setpts=PTS-STARTPTS"]
+        return ",".join(parts)
 
     openings = [(c["paragraphs"][0], c["visual_queries"][0]) for c in chapters]
 
@@ -258,7 +271,7 @@ def sleep_music(seed: str, cfg: dict[str, Any], workdir: Path) -> Path:
 def build_long_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, workdir: Path) -> BuiltVideo:
     output.mkdir(parents=True, exist_ok=True)
     chapters, sleep = script["chapters"], cfg["sleep"]
-    voice, starts, ends = narrate(chapters, cfg, workdir)
+    voice, starts, ends, words = narrate(chapters, cfg, workdir)
     spoken = ends[-1]
     total = round(spoken + sleep["tail_seconds"], 1)
     log.info("Narración lista: %.1f min", spoken / 60)
@@ -266,7 +279,7 @@ def build_long_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, 
         raise MediaError(f"La narración solo dura {spoken / 60:.1f} minutos")
 
     if sleep.get("collection"):
-        order, library, cover = story_clips(chapters, ends, total, cfg, script["thumbnail_query"], workdir)
+        order, library, cover = story_clips(chapters, ends, total, cfg, script["thumbnail_query"], workdir, words)
     else:
         clips, library, cover = prepare_clips(chapters, script["thumbnail_query"], cfg, workdir)
         order = sequence([*starts[1:], total], clips, total + 1)

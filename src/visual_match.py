@@ -70,7 +70,7 @@ def _review(looker: Looker, library: VisualLibrary, scenes: list[tuple[int, str,
         parts.append(f"ESCENA {i}. Narrador: «{text}» (se buscó: {query})")
         for n, asset in enumerate(options[i], 1):
             if thumbs.get(asset.uid):
-                parts += [f"Escena {i}, imagen {n}:", thumbs[asset.uid]]
+                parts += [f"Escena {i}, imagen {n} ({'foto' if asset.kind == 'image' else 'vídeo'}):", thumbs[asset.uid]]
     answer = json.loads(looker.look(SYSTEM, parts, SCHEMA))
     result = {}
     for item in answer["scenes"]:
@@ -78,6 +78,7 @@ def _review(looker: Looker, library: VisualLibrary, scenes: list[tuple[int, str,
         if i in options:
             good = [options[i][n - 1] for n in dict.fromkeys(item["fits"]) if 1 <= n <= len(options[i])
                     and thumbs.get(options[i][n - 1].uid)]
+            good.sort(key=lambda a: a.kind == "image")  # si hay un vídeo que encaja, antes que una foto
             result[i] = (good, item["better_query"].strip())
     return result
 
