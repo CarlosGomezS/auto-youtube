@@ -66,6 +66,19 @@
       "field": "paso del tiempo",
       "style": "carta",
       "voice": "es-ES-XimenaNeural"
+    },
+    {
+      "video_hash": "0900c9956d8b5679ec6f0bef",
+      "topic_hash": "ee37e078dafb78e462f7fc63",
+      "source_topic_hash": "61096fd7cd15388bf7fae48d",
+      "topic": "abuelo borrosas fotos secreto",
+      "status": "uploaded",
+      "youtube_id": "8W0HCTJ27X0",
+      "date": "2026-12-27T07:10:18+00:00",
+      "title": "El secreto tras las fotos borrosas del abuelo",
+      "field": "abuelos",
+      "style": "relato",
+      "voice": "es-ES-AlvaroNeural"
     }
   ]
 }
