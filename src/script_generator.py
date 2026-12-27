@@ -76,7 +76,7 @@ UNACCENTED = re.compile(
 
 
 def unescape(value: Any) -> Any:
-    """Algunos modelos escriben la secuencia '\\\\n' en vez de un salto de línea real."""
+    """Algunos modelos escriben una barra y una ene en vez de un salto de línea real."""
     if isinstance(value, str):
         return value.replace("\\r", "").replace("\\n", "\n").replace('\\"', '"')
     if isinstance(value, list):

@@ -111,4 +111,5 @@ def test_spanish_text_without_accents_is_rejected():
 
 
 def test_literal_newlines_are_repaired():
-    assert unescape({"d": "Uno\\n\\n#dos", "t": ["a\\"b"], "ok": True}) == {"d": "Uno\n\n#dos", "t": ['a"b'], "ok": True}
+    broken = {"d": r"Uno\n\n#dos", "t": [r"a\"b"], "ok": True}
+    assert unescape(broken) == {"d": "Uno\n\n#dos", "t": ['a"b'], "ok": True}
