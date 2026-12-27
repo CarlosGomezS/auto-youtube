@@ -85,7 +85,8 @@
       }
     ],
     "done": [
-      "tiktok"
+      "tiktok",
+      "instagram"
     ]
   },
   {
@@ -127,7 +128,8 @@
       }
     ],
     "done": [
-      "tiktok"
+      "tiktok",
+      "instagram"
     ]
   },
   {
@@ -177,7 +179,8 @@
       }
     ],
     "done": [
-      "tiktok"
+      "tiktok",
+      "instagram"
     ]
   },
   {
@@ -230,7 +233,10 @@
         "visual_query": "father son holding hands"
       }
     ],
-    "done": []
+    "done": [
+      "instagram",
+      "tiktok"
+    ]
   },
   {
     "youtube_id": "K79R4Rd5qxE",
@@ -270,7 +276,10 @@
         "visual_query": "grandfather child walking"
       }
     ],
-    "done": []
+    "done": [
+      "instagram",
+      "tiktok"
+    ]
   },
   {
     "youtube_id": "8W0HCTJ27X0",
