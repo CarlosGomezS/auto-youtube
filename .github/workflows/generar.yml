@@ -1,0 +1,89 @@
+name: Generar un vídeo
+# Pasos comunes. Lo llaman "Shorts" (auto_youtube.yml) y "Vídeos largos" (largos.yml).
+
+on:
+  workflow_call:
+    inputs:
+      format:
+        type: string         # short | long
+        required: true
+      dry_run:
+        type: string         # solo en los lanzamientos manuales: true | false
+        default: "true"
+
+permissions:
+  contents: write
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    env:
+      # Manual: lo que marques. Cron: publica en cuanto existe el permiso del canal.
+      # Para pararlo, crea la variable de repositorio DRY_RUN con valor true.
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || vars.DRY_RUN || (secrets.YOUTUBE_REFRESH_TOKEN == '' && 'true' || 'false') }}
+      VIDEO_FORMAT: ${{ inputs.format }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}   # al relanzar un trabajo, usa el historial más reciente
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Instalar FFmpeg, sintetizador y dependencias
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fluidsynth fluid-soundfont-gm
+          pip install -q -r requirements.txt
+
+      - name: Pruebas unitarias
+        run: python -m pytest -q
+
+      - name: Generar (y subir si procede)
+        id: generar
+        env:
+          PRIVACY_STATUS: ${{ vars.PRIVACY_STATUS }}
+          SCRIPT_PROVIDER: ${{ vars.SCRIPT_PROVIDER }}
+          TTS_PROVIDER: ${{ vars.TTS_PROVIDER }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python -m src.main
+
+      # Se ejecuta aunque falle algo: si el vídeo ya se subió, hay que recordarlo.
+      - name: Guardar historial
+        if: always()
+        run: |
+          git add state/
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: actualizar historial [skip ci]"
+          for intento in 1 2 3 4 5; do
+            git push && exit 0
+            git pull --rebase
+            sleep 5
+          done
+          exit 1
+
+      - name: Guardar vídeo y registro
+        if: always() && (env.DRY_RUN != 'false' || failure())
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ inputs.format }}-${{ github.run_number }}-${{ github.run_attempt }}
+          path: output/
+          if-no-files-found: ignore
+          retention-days: 7

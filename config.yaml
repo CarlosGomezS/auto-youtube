@@ -1,0 +1,334 @@
+# Todo lo editable está aquí. Las claves NO: van en GitHub Secrets.
+
+# Modo seguro en local. En GitHub decide el workflow: publica en cuanto existe YOUTUBE_REFRESH_TOKEN.
+dry_run: true
+
+# Experimento: prueba varios tipos de vídeo y acaba dedicándose al que mejor funciona.
+experiment:
+  enabled: true            # false = usa siempre content.theme
+  themes: [emotivo]        # en reserva: trucos, epico, quepasaria, miedo, enigmas, reales, mente
+  min_videos: 4            # vídeos con datos que necesita cada tipo antes de elegir ganador
+  min_days: 2              # días publicado para contar un vídeo
+  explore: 0.2             # con ganador, parte de los vídeos que se sigue dedicando a los demás
+
+content:
+  theme: emotivo         # solo cuenta si el experimento está apagado
+  channel_name: Historias a Media Luz
+  language: "español de España"
+  keywords:            # cada palabra clave gasta 1 búsqueda por cada orden de search_orders
+    - historia emotiva
+    - historia triste familia
+    - carta para mamá
+    - reencuentro emotivo
+    - historia de hermanos
+    - amor verdadero historia
+    - historia de bondad
+  format: short        # short (1080x1920) | long (1920x1080)
+  target_seconds:
+    short: 50          # siempre por debajo de 60
+    long: 480
+
+outliers:
+  min_age_days: 1      # un vídeo de pocas horas aún no tiene datos fiables
+  max_age_days: 14
+  min_subscribers: 100
+  max_subscribers: 50000
+  min_views: 10000
+  min_subs_ratio: 5        # vistas / suscriptores
+  min_median_ratio: 3      # vistas / mediana del propio canal
+  channel_history: 15      # vídeos usados para la mediana
+  max_channels_analyzed: 40
+  max_uploads_per_day: 4   # por encima se considera granja de contenido
+  max_hashtags_in_title: 4
+  min_duration_seconds: 15
+  source_duration: any     # any | short (<4 min) | medium (4-20) | long (>20)
+  search_orders: [viewCount]   # con varios vídeos al día no hay cuota para más órdenes
+  search_language: es      # "" para cualquier idioma
+  region: ES               # "" para no filtrar
+  transcript_languages: [es, en]
+  seed_channels: []        # opcional: IDs "UC..." vigilados por RSS, sin gastar cuota
+
+trends:                    # actualidad: el editor cruza esto con los outliers para elegir tema
+  enabled: true
+  geo: ES                  # país de las tendencias de búsqueda de Google
+  timezone: Europe/Madrid
+  news_feeds:              # cualquier RSS de noticias
+    - https://news.google.com/rss?hl=es&gl=ES&ceid=ES:es
+    - https://news.google.com/rss/search?q=historia+emotiva+gesto+solidario+when:7d&hl=es&gl=ES&ceid=ES:es
+  max_news_per_feed: 15
+  max_outliers: 25         # vídeos virales que se le enseñan al editor
+  ideas: 5
+
+script:
+  provider: gemini         # gemini (gratis) | claude (de pago)
+  gemini_models:           # por orden; cada uno tiene su cupo gratuito diario
+    - gemini-3.6-flash     # el 3.8 es mejor, pero en el plan gratuito suele estar saturado
+    - gemini-3.8-flash
+    - gemini-3.5-flash-lite
+  claude_model: claude-sonnet-5-6
+  max_tokens: 16000
+  words_per_minute: 116
+  max_attempts: 3
+  max_candidates: 3        # outliers que se prueban si el primero no es apto
+  review_pass: true        # segunda pasada como editor: elimina datos dudosos
+  max_transcript_chars: 8000
+
+voice:
+  provider: edge           # edge (gratis) | openai y elevenlabs (de pago) | offline (tono de prueba)
+  scene_gap_seconds: 0.5   # silencios para que respire
+  edge_voices:             # si hay varias, se van turnando
+    - es-ES-AlvaroNeural   # hombre, castellano de España
+  edge_rate: "-14%"        # más lento = más calmado
+  edge_pitch: "-14Hz"      # más bajo = más grave
+  # Cuerpo en los graves, algo de presencia para que se entienda bien y sin sibilancias.
+  tone_filter: "volume=-4dB,bass=g=3.5:f=130:w=0.7,equalizer=f=2800:t=q:w=1.2:g=1.5,treble=g=-1.5:f=8000"
+  openai_model: gpt-4o-mini-tts
+  openai_voice: onyx
+  elevenlabs_voice_id: ""  # obligatorio si usas elevenlabs
+  elevenlabs_model: eleven_multilingual_v2
+
+visuals:
+  provider: pixabay        # pixabay | pexels (no da claves nuevas desde dic. 2026) | offline (degradados)
+  fallback_query: warm sunset light nature
+  match:                   # Gemini mira las miniaturas y elige la que cuadra con cada frase
+    enabled: true
+    models: [gemini-3.5-flash-lite, gemini-3.6-flash, gemini-3.8-flash]
+    candidates: 5          # imágenes que mira por escena
+    batch: 12              # escenas por consulta
+    rounds: 3              # si ninguna encaja, busca otra cosa y vuelve a mirar
+  max_shot_seconds:
+    short: 5
+    long: 6
+
+subtitles:
+  enabled: true
+  font: Crimson Text SemiBold   # o Anton (ambas en assets/fonts)
+  uppercase: false
+  animation: fade          # fade (suave) | pop (con golpe)
+  color: "#FFFFFF"
+  highlight_color: "#FFD98A"
+  short: {size: 122, outline: 5, margin_bottom: 560, max_words: 5, max_chars: 26}
+  long: {size: 64, outline: 4, margin_bottom: 70, max_words: 7, max_chars: 42}
+
+music:
+  enabled: true
+  folder: assets/music     # si pones pistas aquí, se usan esas
+  compose: true            # si no, compone una pieza original de piano y cuerdas para cada vídeo
+  loudness_lufs: -23       # más alto (-17) = música más presente
+  ducking: 3               # cuánto baja la música cuando habla la voz
+
+render:
+  fps: 30
+  crf: 20
+  preset: medium
+  loudness_lufs: -14
+  crossfade_seconds: 0.5   # fundido entre planos; 0 para cortes secos
+  tail_seconds: 2.2        # segundos de música tras la última frase
+  grade: warm              # warm (cálido) | none
+
+upload:
+  privacy_status: public   # private | unlisted | public
+  max_per_day: 3           # Shorts (los largos, en profiles.long). YouTube sanciona la producción masiva y repetitiva con IA
+  category_id: 22          # 22 gente y blogs, 27 educación, 28 ciencia y tecnología, 24 entretenimiento
+  language_code: es
+  made_for_kids: false
+  contains_synthetic_media: true   # declara a YouTube que hay contenido generado con IA
+  notify_subscribers: true # solo avisa del primer vídeo del día
+  include_stock_credits: false     # Pixabay no lo exige y ensucia la descripción
+  description_footer: "Guion y voz creados con ayuda de inteligencia artificial."
+
+social:                    # el mismo Short en otras redes, con la clave BUFFER_API_KEY
+  enabled: true
+  services: [instagram, tiktok]
+  caption_limit: 2000
+
+quota:                     # límites diarios gratuitos por contador, con algo de margen
+  search: 45               # la mitad para Shorts y la otra mitad para largos
+  upload: 45
+  general: 4500
+
+state:
+  processed_file: state/processed.json
+  quota_file: state/quota.json
+  topic_similarity: 0.6    # parecido (0-1) a partir del cual un tema cuenta como repetido
+  remember_dry_runs: true  # los temas de prueba tampoco se repiten
+
+# Ajustes propios de cada formato: se aplican encima de todo lo anterior.
+profiles:
+  long:
+    experiment:
+      themes: [historias]    # en reserva: relatos, dormir, misterios, documental, epico_largo, quepasaria_largo, miedo_largo
+      min_videos: 3
+    content:
+      theme: dormir
+      keywords:
+        - historia para dormir
+        - relato para dormir adultos
+        - documental para dormir
+        - historia relajante universo
+        - vida en la edad media para dormir
+    outliers:
+      max_age_days: 45
+      min_views: 3000
+      source_duration: long
+    trends:
+      news_feeds: []       # la actualidad no ayuda a dormir
+      enabled: false
+    sleep:                 # montaje de los vídeos largos
+      label: Historia para dormir   # rótulo de la miniatura
+      minutes: 45
+      chapters: 14
+      shots_per_chapter: 5
+      chapters_per_call: 2 # más = menos cupo de Gemini, pero capítulos más cortos
+      words_per_minute: 128
+      calm_music: true
+      min_minutes: 20      # si sale más corto, se descarta
+      paragraph_pause: 1.3
+      chapter_pause: 4
+      tail_seconds: 120    # música sola al final
+      shot_seconds: 28
+      slow_motion: 1.8
+      noise_db: -44        # murmullo suave de fondo, tipo lluvia lejana
+      music_pieces: 4      # piezas distintas de 4 minutos que se van alternando
+    voice:
+      edge_rate: "-16%"
+      edge_pitch: "-4Hz"
+    visuals:
+      fallback_query: night sky stars
+    music:
+      loudness_lufs: -31
+    render:
+      fps: 24
+      loudness_lufs: -19
+      grade: night
+    upload:
+      category_id: 27
+      max_per_day: 3
+    state:
+      processed_file: state/processed_long.json
+      quota_file: state/quota_long.json
+
+# Ajustes propios de cada tipo de vídeo: se aplican al elegirlo.
+theme_settings:
+  enigmas: &agil
+    content:
+      keywords: [misterios sin resolver, curiosidades de la ciencia, curiosidades del universo, qué pasaría si, por qué pasa esto explicación]
+    script: {words_per_minute: 150}
+    voice: {edge_rate: "+2%", scene_gap_seconds: 0.2}
+    visuals: {fallback_query: night sky stars}
+    upload: {category_id: 27}
+  reales:
+    <<: *agil
+    content:
+      keywords: [historia real increíble, casos reales sorprendentes, supervivencia historia real, curiosidades de la historia, inventos por accidente]
+  mente:
+    <<: *agil
+    content:
+      keywords: [curiosidades de la mente, por qué hacemos esto, psicología curiosidades, el cerebro curiosidades, por qué soñamos]
+  misterios:
+    content:
+      keywords: [misterios para dormir, civilizaciones perdidas documental, misterios antiguos relajante, ciudades perdidas documental]
+    sleep: {label: Misterios para dormir}
+  documental: &documental
+    content:
+      keywords: [documental historia, documental ciencia, documental curiosidades, historia explicada, cómo se construyó]
+    outliers: {source_duration: medium}
+    sleep:
+      label: ""
+      minutes: 14
+      chapters: 6
+      shots_per_chapter: 7
+      words_per_minute: 145
+      min_minutes: 8.5     # YouTube permite anuncios intermedios desde los 8 minutos
+      paragraph_pause: 0.5
+      chapter_pause: 1.4
+      tail_seconds: 6
+      shot_seconds: 9
+      slow_motion: 1.15
+      noise_db: -90
+      calm_music: false
+      music_pieces: 3
+    voice: {edge_rate: "-3%", edge_pitch: "+0Hz"}
+    visuals: {fallback_query: world landscape aerial}
+    music: {loudness_lufs: -30, palettes: [curiosa]}
+    render: {grade: warm, loudness_lufs: -15}
+
+  trucos:
+    <<: *agil
+    content:
+      keywords: [trucos caseros, trucos para casa, arreglos fáciles en casa, trucos de limpieza, trucos de cocina]
+    visuals: {fallback_query: home kitchen hands}
+    music: {palettes: [curiosa]}
+    upload: {category_id: 26}
+  epico:
+    <<: *agil
+    content:
+      keywords: [historia épica real, hazaña histórica, la batalla más épica, exploradores historia, rescate imposible]
+    visuals: {fallback_query: storm sea dramatic}
+    music: {palettes: [épica], loudness_lufs: -19}
+  quepasaria:
+    <<: *agil
+    content:
+      keywords: [qué pasaría si, qué pasaría si la tierra, qué pasaría si la luna, qué pasaría si desaparece, what if tierra]
+    visuals: {fallback_query: planet earth space}
+    music: {palettes: [curiosa, misterio]}
+  miedo:
+    content:
+      keywords: [historias de miedo, relatos de terror cortos, leyendas de terror, historia de terror, creepypasta español]
+    script: {words_per_minute: 138}
+    voice: {edge_rate: "-5%", edge_pitch: "-6Hz"}
+    visuals: {fallback_query: dark foggy forest}
+    render: {grade: night}
+    music: {palettes: [misterio]}
+    upload: {category_id: 24}
+  epico_largo:
+    <<: *documental
+    content:
+      keywords: [documental historia épica, grandes exploradores documental, batallas historia documental, rescate histórico]
+    visuals: {fallback_query: storm sea dramatic}
+    music: {palettes: [épica], loudness_lufs: -28}
+  quepasaria_largo:
+    <<: *documental
+    content:
+      keywords: [qué pasaría si documental, qué pasaría si la tierra, si desapareciera la luna, futuro de la tierra]
+    visuals: {fallback_query: planet earth space}
+  relatos:
+    <<: *documental
+    content:
+      keywords: [relato emotivo, audiolibro corto emotivo, historia de vida para llorar, relatos cortos narrados]
+    voice: {edge_rate: "-8%", edge_pitch: "-2Hz"}
+    visuals: {fallback_query: warm sunset light nature}
+    music: {palettes: [piano y cuerdas, guitarra y cuerdas, arpa y chelo], loudness_lufs: -27}
+    upload: {category_id: 24}
+  miedo_largo:
+    <<: *documental
+    content:
+      keywords: [relatos de terror narrados, historias de miedo largas, leyendas de terror, historias de terror para dormir]
+    voice: {edge_rate: "-8%", edge_pitch: "-6Hz"}
+    visuals: {fallback_query: dark foggy forest}
+    render: {grade: night, loudness_lufs: -16}
+    music: {palettes: [misterio], loudness_lufs: -29}
+    upload: {category_id: 24}
+  historias:
+    content:
+      keywords: [historias emotivas, relatos emotivos narrados, historias para reflexionar, historias de vida que emocionan]
+    outliers: {source_duration: any}
+    sleep:
+      collection: true     # varias historias independientes, con un plano por frase
+      label: Historias emotivas
+      minutes: 22
+      chapters: 8
+      words_per_minute: 116
+      min_minutes: 12
+      paragraph_pause: 0.55
+      chapter_pause: 3
+      tail_seconds: 10
+      shot_seconds: 9
+      noise_db: -90
+      calm_music: false
+      music_pieces: 6
+    voice: {edge_rate: "-14%", edge_pitch: "-14Hz"}
+    visuals: {fallback_query: warm sunset light nature}
+    music: {loudness_lufs: -30}
+    render: {grade: warm, loudness_lufs: -16}
+    upload: {category_id: 24}

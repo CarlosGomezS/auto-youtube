@@ -1,0 +1,88 @@
+"""Publica el mismo Short en Instagram y TikTok a través de Buffer (plan gratuito, una sola clave).
+
+TikTok solo deja publicar en abierto a aplicaciones auditadas y no admite las de uso personal: por eso se usa Buffer.
+"""
+from __future__ import annotations
+
+import base64
+import json
+import logging
+import os
+from pathlib import Path
+from typing import Any
+
+import requests
+
+from .media import MediaError, request
+
+log = logging.getLogger("redes")
+
+GRAPHQL, UPLOADS = "https://api.buffer.com", "https://uploads.buffer.com/uploads"
+
+
+class BufferError(RuntimeError):
+    """Buffer no ha aceptado la petición."""
+
+
+def _query(key: str, query: str, attempts: int = 4) -> dict[str, Any]:
+    body = request("POST", GRAPHQL, headers={"Authorization": f"Bearer {key}"}, json={"query": query},
+                   attempts=attempts).json()
+    if body.get("errors"):
+        raise BufferError("; ".join(str(e.get("message")) for e in body["errors"])[:300])
+    return body["data"]
+
+
+def _upload(key: str, organization: str, video: Path) -> str:
+    meta = ",".join(f"{k} {base64.b64encode(v.encode()).decode()}" for k, v in
+                    (("filename", "video.mp4"), ("organizationId", organization)))
+    data = video.read_bytes()
+    asset = request("POST", UPLOADS, timeout=600, data=data, headers={
+        "Authorization": f"Bearer {key}", "Tus-Resumable": "1.0.0", "Content-Type": "application/offset+octet-stream",
+        "Upload-Length": str(len(data)), "Upload-Metadata": meta}).json()
+    if asset.get("status") == "failed" or not asset.get("id"):
+        raise BufferError("Buffer no ha podido procesar el vídeo")
+    return asset["id"]
+
+
+def caption(script: dict[str, Any], limit: int) -> str:
+    text = f"{script['title']}\n\n{script['description']}"
+    return text if len(text) <= limit else text[:limit - 1].rsplit(" ", 1)[0] + "…"
+
+
+def _mutation(channel: str, service: str, asset: str, text: str) -> str:
+    # Instagram exige el tipo de publicación; en ambas redes se declara que hay contenido creado con IA.
+    metadata = {"instagram": "metadata: { instagram: { type: reel, shouldShareToFeed: true, isAiGenerated: true } }",
+                "tiktok": "metadata: { tiktok: { isAiGenerated: true } }"}[service]
+    return ("mutation { createPost(input: { text: %s, channelId: %s, schedulingType: automatic, mode: shareNow, %s, "
+            "assets: [{ video: { id: %s, metadata: { thumbnailOffset: 1500 } } }] }) "
+            "{ ... on PostActionSuccess { post { id } } ... on MutationError { message } } }"
+            % (json.dumps(text, ensure_ascii=False), json.dumps(channel), metadata, json.dumps(asset)))
+
+
+def share_everywhere(video: Path, script: dict[str, Any], opts: dict[str, Any]) -> list[str]:
+    """Devuelve las redes en las que se ha publicado. Un fallo aquí nunca afecta a YouTube."""
+    key = os.environ.get("BUFFER_API_KEY", "").strip()
+    if not key or not opts["enabled"]:
+        log.info("Otras redes sin configurar")
+        return []
+    done: list[str] = []
+    try:
+        organization = _query(key, "query { account { organizations { id } } }")["account"]["organizations"][0]["id"]
+        channels = _query(key, "query { channels(input: { organizationId: %s }) { id service } }" % json.dumps(organization))
+        targets = [c for c in channels["channels"] if c["service"].lower() in opts["services"]]
+        if not targets:
+            log.warning("En Buffer no hay ninguna cuenta de %s conectada", " ni ".join(opts["services"]))
+            return []
+        asset = _upload(key, organization, video)
+        for channel in targets:
+            service = channel["service"].lower()
+            mutation = _mutation(channel["id"], service, asset, caption(script, opts["caption_limit"]))
+            result = _query(key, mutation, attempts=1)["createPost"]  # sin reintentos: podría publicarse dos veces
+            if result.get("message"):
+                log.warning("%s: %s", service, result["message"])
+            else:
+                done.append(service)
+                log.info("Publicado en %s", service)
+    except (requests.RequestException, MediaError, BufferError, KeyError, IndexError, TypeError, ValueError, OSError) as exc:
+        log.warning("No se ha podido publicar en otras redes: %s", exc)
+    return done

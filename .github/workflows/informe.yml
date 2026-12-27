@@ -1,0 +1,39 @@
+name: Informe diario
+
+on:
+  schedule:
+    - cron: "10 18 * * *"   # 19:10 en España en invierno
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  informe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Reunir las visitas
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python -m src.report
+      - name: Guardar el informe
+        run: |
+          git checkout -- state/quota.json state/quota_long.json
+          git add INFORME.md state/visitas.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: informe diario [skip ci]"
+          for intento in 1 2 3 4 5; do
+            git push && exit 0
+            git pull --rebase
+            sleep 5
+          done
+          exit 1

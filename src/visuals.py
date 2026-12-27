@@ -1,0 +1,174 @@
+"""Adaptadores de B-roll: Pixabay, Pexels y un modo sin red."""
+from __future__ import annotations
+
+import colorsys
+import logging
+import random
+import re
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Any, Protocol
+
+import requests
+
+from .config import require_env
+from .media import MediaError, download, ffmpeg, request
+
+log = logging.getLogger("visuales")
+
+MAX_CLIP_BYTES = 80_000_000  # los 4K largos pesan demasiado para usar 3 segundos
+
+
+@dataclass(frozen=True)
+class Asset:
+    uid: str
+    url: str
+    kind: str  # video | image
+    author: str
+    page: str
+    tags: str = ""
+    thumb: str = ""
+
+
+class VisualProvider(Protocol):
+    def search(self, query: str, portrait: bool) -> list[Asset]: ...
+
+
+def pick_file(files: list[dict[str, Any]], portrait: bool) -> dict[str, Any] | None:
+    """El archivo más pequeño que llene la pantalla sin ampliarse; si ninguno llega, el mayor."""
+    width, height = (1080, 1920) if portrait else (1920, 1080)
+    files = [f for f in files if f.get("width") and f.get("height") and (f.get("size") or 0) <= MAX_CLIP_BYTES]
+    if not files:
+        return None
+    enough = [f for f in files if f["width"] >= width and f["height"] >= height]
+    return min(enough, key=lambda f: f["width"] * f["height"]) if enough else max(files, key=lambda f: f["width"] * f["height"])
+
+
+class Pexels:
+    def __init__(self) -> None:
+        self.headers = {"Authorization": require_env("PEXELS_API_KEY")}
+
+    def _get(self, url: str, query: str, portrait: bool) -> dict[str, Any]:
+        return request("GET", url, headers=self.headers, params={
+            "query": query, "per_page": 15, "orientation": "portrait" if portrait else "landscape"}).json()
+
+    def search(self, query: str, portrait: bool) -> list[Asset]:
+        assets = []
+        for video in self._get("https://api.pexels.com/videos/search", query, portrait).get("videos", []):
+            best = pick_file([f for f in video["video_files"] if f.get("file_type") == "video/mp4"], portrait)
+            if best and video["duration"] >= 3:
+                assets.append(Asset(f"pexels-v{video['id']}", best["link"], "video", video["user"]["name"], video["url"]))
+        if len(assets) < 3:
+            for photo in self._get("https://api.pexels.com/v1/search", query, portrait).get("photos", []):
+                assets.append(Asset(f"pexels-i{photo['id']}", photo["src"]["large2x"], "image",
+                                    photo["photographer"], photo["url"]))
+        return assets
+
+
+def relevance(query: str, tags: str) -> int:
+    """Cuántas palabras de la búsqueda aparecen en las etiquetas del clip (sin contar plurales)."""
+    def stems(text: str) -> set[str]:
+        return {w.rstrip("s") for w in re.findall(r"[a-z]+", text.lower()) if len(w) > 2}
+    return len(stems(query) & stems(tags))
+
+
+class Pixabay:
+    def __init__(self) -> None:
+        self.key = require_env("PIXABAY_API_KEY")
+
+    def _get(self, url: str, query: str, **extra: Any) -> list[dict[str, Any]]:
+        params = {"key": self.key, "q": query[:100], "per_page": 50, "safesearch": "true", **extra}
+        return request("GET", url, params=params).json().get("hits", [])
+
+    def search(self, query: str, portrait: bool) -> list[Asset]:
+        assets, vertical = [], {}
+        for hit in self._get("https://pixabay.com/api/videos/", query):
+            best = pick_file([f for f in hit["videos"].values() if f.get("url")], portrait)  # 'large' puede venir vacío
+            if best and hit["duration"] >= 3:
+                assets.append(Asset(f"pixabay-v{hit['id']}", best["url"], "video", hit["user"], hit["pageURL"],
+                                    hit.get("tags", ""), best.get("thumbnail") or ""))
+                vertical[assets[-1].uid] = best["height"] > best["width"]
+        # Primero los que de verdad tratan de lo que se busca; a igualdad, los verticales si el vídeo lo es.
+        assets.sort(key=lambda a: (-relevance(query, a.tags), portrait and not vertical[a.uid]))
+        needed = min(2, len(query.split()))
+        loose = [a for a in assets if relevance(query, a.tags) < needed]
+        assets = [a for a in assets if relevance(query, a.tags) >= needed]
+        if len(assets) < 3:
+            for hit in self._get("https://pixabay.com/api/", query, image_type="photo",
+                                 orientation="vertical" if portrait else "horizontal"):
+                assets.append(Asset(f"pixabay-i{hit['id']}", hit["largeImageURL"], "image", hit["user"], hit["pageURL"],
+                                    hit.get("tags", ""), hit.get("webformatURL") or ""))
+        return assets + loose[:3]  # antes una foto que encaje que un vídeo que no
+
+
+class Offline:
+    def search(self, query: str, portrait: bool) -> list[Asset]:
+        return []
+
+
+PROVIDERS = {"pexels": Pexels, "pixabay": Pixabay, "offline": Offline}
+
+
+def make_background(target: Path, size: tuple[int, int], seed: str) -> Path:
+    """Fondo degradado propio, para cuando no hay ningún clip disponible."""
+    rng = random.Random(seed)
+    hue = rng.random()
+    colors = ["0x" + "".join(f"{int(c * 255):02x}" for c in colorsys.hsv_to_rgb((hue + shift) % 1, 0.7, value))
+              for shift, value in ((0, 0.55), (0.12, 0.2))]
+    ffmpeg("-f", "lavfi", "-i", f"gradients=s={size[0]}x{size[1]}:c0={colors[0]}:c1={colors[1]}:x0=0:y0=0:"
+           f"x1={size[0]}:y1={size[1]}:d=1", "-frames:v", 1, target)
+    return target
+
+
+class VisualLibrary:
+    """Entrega planos sin repetir clip y anota la autoría."""
+
+    def __init__(self, opts: dict[str, Any], size: tuple[int, int], workdir: Path, provider: VisualProvider | None = None):
+        self.size, self.workdir = size, workdir
+        self.fallback_query = opts["fallback_query"]
+        self.provider = provider or PROVIDERS[opts["provider"]]()
+        self.cache: dict[str, list[Asset]] = {}
+        self.used: set[str] = set(opts.get("avoid") or [])  # clips de vídeos anteriores
+        self.chosen: dict[int, list[Asset]] = {}  # planos ya revisados para cada escena
+        self.credits: dict[str, str] = {}
+        self.generated = 0
+
+    def _search(self, query: str) -> list[Asset]:
+        if query not in self.cache:
+            try:
+                self.cache[query] = self.provider.search(query, self.size[1] > self.size[0])
+            except requests.HTTPError as exc:
+                if exc.response is not None and exc.response.status_code in (400, 401, 403):
+                    raise MediaError("El banco de vídeos rechaza la clave de API") from exc
+                log.warning("Búsqueda '%s' fallida: %s", query, exc)
+                self.cache[query] = []
+            except requests.RequestException as exc:
+                log.warning("Búsqueda '%s' fallida: %s", query, exc)
+                self.cache[query] = []
+        return self.cache[query]
+
+    def available(self, query: str) -> list[Asset]:
+        return [a for a in self._search(query) if a.uid not in self.used]
+
+    def _options(self, query: str, scene: int | None) -> Any:
+        yield self.chosen.get(scene, []) if scene is not None else []
+        for candidate in (query, " ".join(query.split()[:2]), self.fallback_query):
+            yield self._search(candidate)
+
+    def get(self, query: str, index: int, scene: int | None = None) -> tuple[Path, str]:
+        """(archivo, 'video' o 'image') para el plano `index`."""
+        for options in self._options(query, scene):
+            for asset in options:
+                if asset.uid in self.used:
+                    continue
+                self.used.add(asset.uid)
+                target = self.workdir / f"clip_{index:03d}{'.mp4' if asset.kind == 'video' else '.jpg'}"
+                try:
+                    download(asset.url, target)
+                except (requests.RequestException, MediaError) as exc:
+                    log.warning("Descarga fallida de %s: %s", asset.uid, exc)
+                    continue
+                self.credits[asset.uid] = f"{asset.author} ({asset.page})"
+                return target, "image" if asset.kind == "image" else "video"
+        self.generated += 1
+        return make_background(self.workdir / f"clip_{index:03d}.png", self.size, f"{query}{index}"), "image"
