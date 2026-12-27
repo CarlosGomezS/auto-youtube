@@ -157,6 +157,7 @@ quota:                     # límites diarios gratuitos por contador, con algo d
   general: 4500
 
 state:
+  memory_files: [state/processed.json, state/processed_long.json]   # ninguna historia se repite entre formatos
   processed_file: state/processed.json
   quota_file: state/quota.json
   topic_similarity: 0.6    # parecido (0-1) a partir del cual un tema cuenta como repetido

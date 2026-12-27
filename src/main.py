@@ -24,6 +24,7 @@ from .quota import QuotaExceeded, QuotaTracker
 from .script_generator import ScriptError, ScriptGenerator, UnsuitableTopic
 from .state_store import StateStore, write_json
 from .themes import get_theme
+from .story_memory import StoryMemory, sketch
 from .topic_selector import Idea, select_ideas
 from .trends import fetch_signals
 from .variety import least_recent
@@ -41,13 +42,13 @@ def summarize(lines: list[str]) -> None:
 
 
 def choose_and_write(cfg: dict[str, Any], generator: ScriptGenerator | LongScriptGenerator, ideas: list[Idea],
-                     state: StateStore, style: str) -> tuple[Idea, dict[str, Any]] | None:
+                     state: StateStore, style: str, memory: StoryMemory | None = None) -> tuple[Idea, dict[str, Any]] | None:
     """Prueba las mejores ideas por orden hasta obtener un guion apto."""
     for idea in ideas[:cfg["script"]["max_candidates"]]:
         if idea.outlier and idea.outlier.transcript is None:
             idea.outlier.transcript = fetch_transcript(idea.outlier.video_id, cfg["outliers"]["transcript_languages"])
         try:
-            script = generator.generate(idea, style, state.recent_stories())
+            script = generator.generate(idea, style, memory.summaries() if memory else state.recent_stories())
         except UnsuitableTopic as exc:
             log.warning("Descartado '%s': %s", idea.topic, exc)
             state.add(video_id=idea.key, source_title=idea.source_title, topic=idea.topic, status="rejected")
@@ -58,6 +59,10 @@ def choose_and_write(cfg: dict[str, Any], generator: ScriptGenerator | LongScrip
         if state.topic_seen(script["topic"]):
             log.info("El tema '%s' ya se trató; siguiente idea", script["topic"])
             state.add(video_id=idea.key, source_title=idea.source_title, topic=script["topic"], status="rejected")
+            continue
+        repeated = memory.repeats(script["narration_script"]) if memory and script.get("narration_script") else ""
+        if repeated:
+            log.warning("Se parece demasiado a «%s», ya contada; siguiente idea", repeated)
             continue
         return idea, script
     return None
@@ -112,9 +117,11 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     sound = least_recent(cfg["music"].get("palettes") or list(PALETTES), state.recent("sound"))
     cfg["music"]["palette"], cfg["visuals"]["avoid"] = sound, state.recent_clips()
     log.info("Estilo: %s | voz: %s | música: %s", style, voice, sound)
+    memory = StoryMemory([ROOT / p for p in cfg["state"]["memory_files"]])
+    generator.memory = memory
     ideas = select_ideas(generator.llm, cfg, candidates, signals, state,
-                         [r for r in results if r["tipo"] == cfg["content"]["theme"]][:25])
-    chosen = choose_and_write(cfg, generator, ideas, state, style)
+                         [r for r in results if r["tipo"] == cfg["content"]["theme"]][:25], memory)
+    chosen = choose_and_write(cfg, generator, ideas, state, style, memory)
     if not chosen:
         summarize(["### Ninguna idea ha dado un guion válido. Revisa el registro."])
         return 1
@@ -143,6 +150,11 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     lines += [f"- Ángulo propio: {script['original_angle']}", f"- Duración: {built.seconds:.1f} s"]
     details = {"theme": cfg["content"]["theme"], "title": script["title"], "field": idea.field_name, "style": style, "voice": voice,
                "twist": script["original_angle"][:300], "clips": built.clips, "sound": sound}
+    if form == "long":
+        details["stories"] = [{"title": c["title"], "plot": c["summary"][:300], "sketch": sketch(" ".join(c["paragraphs"]))}
+                              for c in script["chapters"]]
+    else:
+        details["sketch"] = sketch(script["narration_script"])
     if dry_run:
         if cfg["state"]["remember_dry_runs"]:
             state.add(video_id=idea.key, source_title=idea.source_title, topic=script["topic"],

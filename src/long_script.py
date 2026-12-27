@@ -43,6 +43,9 @@ COLLECTION_REQUEST = """Prepara el índice de {kind} de unos {minutes} minutos: 
 
 - Exactamente {chapters} capítulos, y cada uno es una historia completa y distinta. title: su título, de 2 a 6 palabras, que \
 el narrador leerá en voz alta («El banco de la estación»).
+- Variedad de verdad: como mucho dos de las historias tratan de madres, padres, hijos, hermanos o abuelos. Las demás, de mundos \
+distintos: amistad, amor a cualquier edad, vecinos, oficios, viajes, el mar, un hospital de noche, una escuela, músicos, un pueblo, \
+un equipo, animales, desconocidos. Ninguna se parece a las de ya_publicados_no_repetir, ni en el giro ni en el objeto.
 - Un protagonista por historia, con nombres, edades y oficios distintos. Como mucho UNA historia gira en torno a una carta, una nota o \
 un papel encontrado, y como mucho otra en torno a un objeto heredado: el resto, encuentros, conversaciones, decisiones, \
 esperas, gestos, disculpas y segundas oportunidades.
@@ -56,6 +59,14 @@ lista de historias: se añade sola.
 - tags: de 10 a 15. thumbnail_text: evocador y corto. thumbnail_query: una imagen sencilla y melancólica, sin caras.
 - fiction=true: son inventadas, y ni los títulos ni la descripción pueden decir que ocurrieron de verdad.
 - suitable=false solo si el tema no es apto para todos los públicos."""
+
+REVIEW_COLLECTION = """Revisa este índice como un editor exigente y devuelve la versión definitiva completa, con {chapters} historias.
+1. Lógica: en cada historia, ¿alguien preguntaría «¿y eso por qué?» sin tener respuesta? ¿Cuadran edades, años, distancias y quién \
+sabía qué? ¿El giro explica lo que intrigaba? Lo que no cuadre, cámbialo de raíz.
+2. Variedad: sustituye las que se parezcan entre sí o a las de ya_publicados_no_repetir (mismo giro, mismo objeto, mismo tipo de \
+personaje). Como mucho dos de familia y una con algo encontrado.
+3. Emoción: que cada una tenga un momento concreto que apriete la garganta y un final que consuele, sin tópicos.
+4. Ortografía y mayúsculas impecables, castellano de España. suitable y los demás campos se conservan."""
 
 STORY_REQUEST = """Escribe completa esta historia, y solo esta:
 
@@ -209,13 +220,23 @@ class LongScriptGenerator:
                          {"role": "user", "content": "Corrige esto y devuelve el JSON completo:\n- " + "\n- ".join(errors)}]
         raise ScriptError("No se ha obtenido un guion largo válido: " + "; ".join(errors)[:300])
 
+    memory: Any = None  # historias de todos los vídeos anteriores
+
+    def _check_story(self, data: Any, minimum: int, told: list[str]) -> list[str]:
+        errors = validate_story(data, minimum, self.spanish, told)
+        if not errors and self.memory:
+            repeated = self.memory.repeats(" ".join(s["text"] for s in data["scenes"]))
+            if repeated:
+                errors = [f"se parece demasiado a «{repeated}», ya contada en otro vídeo: cambia personaje, lugar y detalles"]
+        return errors
+
     def _write_stories(self, system: str, chapters: list[dict[str, Any]], words: int, minimum: int) -> None:
         told: list[str] = []
         for number, chapter in enumerate(chapters, 1):
             others = "; ".join(c["title"] for c in chapters if c is not chapter)
             answer = self._ask(system, STORY_REQUEST.format(title=chapter["title"], summary=chapter["summary"], others=others,
                                                             words=words, minimum=minimum),
-                               STORY_SCHEMA, lambda d: validate_story(d, minimum, self.spanish, told))
+                               STORY_SCHEMA, lambda d: self._check_story(d, minimum, told))
             scenes = answer["scenes"]
             for scene in scenes:
                 scene["text"] = capitalize(scene["text"])
@@ -244,6 +265,10 @@ class LongScriptGenerator:
             OUTLINE_SCHEMA, lambda d: validate_outline(d, count, self.spanish, not collection))
         if not outline["suitable"]:
             raise UnsuitableTopic(outline["unsuitable_reason"] or "tema no apto")
+        if collection:
+            outline = self._ask(system, f"<idea>\n{payload}\n</idea>\n\n<indice>\n{json.dumps(outline, ensure_ascii=False)}\n</indice>\n\n"
+                                + REVIEW_COLLECTION.format(chapters=count), OUTLINE_SCHEMA,
+                                lambda d: validate_outline(d, count, self.spanish, False))
         log.info("Índice: '%s' | %s", outline["title"], " · ".join(c["title"] for c in outline["chapters"]))
 
         index = "\n".join(f"{i}. {c['title']}: {c['summary']}" for i, c in enumerate(outline["chapters"], 1))

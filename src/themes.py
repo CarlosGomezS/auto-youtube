@@ -219,9 +219,14 @@ EMOTIVE_STYLES = {
     "reflexion": "Una reflexión sobre el paso del tiempo construida con momentos concretos, del desayuno a la vejez, que acaba en hoy.",
     "historia": "Una historia real muy conocida y documentada de lealtad, amor o bondad, contada con hechos exactos (fiction=false).",
 }
-EMOTIVE_FIELDS = ["madres e hijos", "padres e hijos", "hermanos", "abuelos y nietos", "amor que llega", "amor que se va",
-                  "amistad", "maestros y alumnos", "animales fieles", "desconocidos buenos", "emigrar y volver",
-                  "trabajo y barrio", "infancia", "soledad y compañía", "perdón", "sueños cumplidos tarde", "despedidas"]
+FAMILY_FIELDS = ["madres e hijos", "padres e hijos", "hermanos", "abuelos y nietos"]
+EMOTIVE_FIELDS = [*FAMILY_FIELDS, "primer amor", "amor en la madurez", "un matrimonio de muchos años", "amor que se va",
+                  "amistad de toda la vida", "vecinos", "compañeros de trabajo", "el último día en un oficio", "gente del mar",
+                  "trenes y viajes", "enfermeras y médicos de noche", "maestros y alumnos", "músicos y canciones",
+                  "el equipo del barrio", "animales fieles", "perdón entre dos que no se hablaban", "segundas oportunidades",
+                  "empezar de cero", "emigrar y volver", "un pueblo que se vacía", "soledad y compañía", "desconocidos buenos",
+                  "promesas cumplidas", "sueños cumplidos tarde", "adiós a una casa", "artesanos y oficios antiguos",
+                  "libros y bibliotecas", "invierno y Navidad", "taxistas, camareros y conserjes", "la montaña y el campo"]
 
 
 SLEEP_SELECTOR = """Eres el editor jefe de «{channel}», un canal de YouTube en {language} de historias largas para dormir: \
