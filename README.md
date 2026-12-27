@@ -195,6 +195,7 @@ Desde la app también se puede:
 - **Trozos de los largos** (`trozos.yml`, `src/pieces.py`): cada historia de un largo, en vertical, para TikTok e Instagram, con la voz ya grabada.
 - **Segunda oportunidad** (`src/rescue.py`): otro título si un vídeo no arranca en dos días, y mide si ha servido.
 - **Listas de reproducción** (`src/playlists.py`), **canales a seguir** (`src/followed.py`) y **resumen del domingo** (`src/weekly.py`). Los lanza cada tarde `mejoras.yml`.
+- **Aprender de todo**: además de las visitas, `src/observe.py` mide el tipo de título, cómo empieza, quién protagoniza, la duración, la hora y el día, y lee comentarios, títulos cambiados y lo que decides tú. Lo que descubre cada día queda en `state/diario.json`.
 - **Recibir avisos** con ntfy (secreto `NTFY_TOPIC`, `src/alerts.py`).
 - **Leer comentarios** con una respuesta sugerida (`src/replies.py`); la envías tú.
 

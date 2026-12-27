@@ -10,7 +10,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from typing import Any
 
-from . import alerts, audience, distributor, learning, orders, piece_plan, planner, replies, settings
+from . import alerts, audience, distributor, learning, observe, orders, piece_plan, planner, replies, settings
 from .config import ROOT, load_config, require_env
 from .logging_utils import setup_logging
 from .outlier_finder import build_youtube_reader
@@ -126,6 +126,16 @@ def summary(rows: dict[str, list[dict[str, Any]]]) -> dict[str, Any]:
                    for name, group in networks.items()} for form, networks in table.items()}
 
 
+def observed(rows: dict[str, list[dict[str, Any]]], pulse: dict[str, Any], decided: dict[str, Any], entries: dict[str, list[dict[str, Any]]]) -> dict[str, int]:
+    """Cuánto lleva visto de cada cosa."""
+    videos = [v for group in rows.values() for v in group]
+    seen = [n for v in videos for n in v["networks"].values() if n.get("views") is not None]
+    return {"videos": sum(v.get("score") is not None for v in videos), "visitas": sum(n["views"] for n in seen), "gestos": sum((n.get(k) or 0) for n in seen for k in ("likes", "shares", "saves")),
+            "comentarios": sum(n.get("comments") or 0 for n in seen), "curvas": sum("curva" in (v.get("retencion") or {}) for v in videos), "horas": len(pulse.get("horas", {})),
+            "titulos": len(_read("rescates.json", {})), "canales": len(_read("canales.json", {})),
+            "decisiones": sum(len(x) for x in observe.owner_choices([e for group in entries.values() for e in group], decided).values())}
+
+
 def main() -> int:
     setup_logging()
     os.environ["VIDEO_FORMAT"] = "short"
@@ -180,10 +190,11 @@ def main() -> int:
         "dias_de_curva": len({s[:10] for s in pulse.get("horas", {})}), "horas": hours, "horas_recomendadas": chosen,
         "lecciones": _read("lecciones.json", {}), "permisos": {**heard.get("permisos", {}), "falta_api": bool(heard.get("falta_api")), "avisos": bool(os.environ.get("NTFY_TOPIC", "").strip())},
         "audiencia": {k: heard[k] for k in ("horas", "visitas_shorts_90", "ingresos", "horas_dia") if k in heard},
+        "diario": _read("diario.json", [])[-20:], "observa": observed(rows, pulse, decided, entries),
         "trozos": {"esperan": sum(i["status"] == "pending" for i in piece_plan.load()), "hechos": sum(i["status"] == "uploaded" for i in piece_plan.load())},
         "rescates": _read("rescates.json", {}), "listas": _read("listas.json", {}), "canales": _read("canales.json", {}), "semana": _read("semana.json", None),
         "pedidos": {k: v for form in entries for k, v in orders.progress({**decided, "orders": [o for o in decided["orders"] if o["form"] == form]}, entries[form]).items()}, "voz": voice_today(), "temas": EMOTIVE_FIELDS,
-        "ventajas": {form: {f: {v: [round(a, 3), n] for v, (a, n) in learning.effects(rows[form], f).items()} for f in learning.FEATURES}
+        "ventajas": {form: {f: {v: [round(a, 3), n] for v, (a, n) in learning.effects(rows[form], f).items()} for f in (*learning.FEATURES, *observe.TRAITS)}
                      for form in rows},
         "tendencias": {form: _read(f"tendencias_{form}.json", [])[-20:] for form in rows},
         "pendientes": [{"titulo": r["title"], "faltan": [n for n in cfg["social"]["services"] if n not in r["done"]]}
