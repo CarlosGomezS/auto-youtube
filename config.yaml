@@ -154,7 +154,8 @@ profiles:
       enabled: false
     sleep:
       minutes: 45
-      chapters: 10
+      chapters: 14
+      shots_per_chapter: 5
       chapters_per_call: 2 # más = menos cupo de Gemini, pero capítulos más cortos
       words_per_minute: 128
       min_minutes: 25      # si sale más corto, se descarta

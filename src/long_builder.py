@@ -106,7 +106,7 @@ def prepare_clips(chapters: list[dict[str, Any]], cover_query: str, cfg: dict[st
                   workdir: Path) -> tuple[list[list[tuple[str, float]]], visuals.VisualLibrary, Path]:
     library = visuals.VisualLibrary(cfg["visuals"], video_size(cfg), workdir)
     cover = workdir / "portada.png"
-    jobs = [(c, q) for c, chapter in enumerate(chapters) for q in chapter["visual_queries"][:7]]
+    jobs = [(c, q) for c, chapter in enumerate(chapters) for q in chapter["visual_queries"][:cfg["sleep"]["shots_per_chapter"]]]
 
     def work(index: int, source: Path, kind: str) -> float | None:
         target = workdir / f"p_{index:03d}.mp4"

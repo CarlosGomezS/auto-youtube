@@ -37,17 +37,17 @@ def test_long_script_is_written_in_parts(cfg):
     def ask(system, messages, schema):
         calls.append(messages[0]["content"])
         if "title_variants" in schema["properties"]:
-            return json.dumps(outline(10))
+            return json.dumps(outline(14))
         return json.dumps({"chapters": [{"paragraphs": ["La luz caía así, despacio, también sobre el río. " * 10] * 7}] * 2})
     script = LongScriptGenerator(cfg, SimpleNamespace(ask=ask)).generate(Idea("Roma"), "paseo")
-    assert len(calls) == 6 and len(script["chapters"]) == 10
+    assert len(calls) == 8 and len(script["chapters"]) == 14
     assert "terminaba así" not in calls[1] and "terminaba así" in calls[2]
     assert all(len(p.split()) <= 95 for c in script["chapters"] for p in c["paragraphs"])
 
 
 def test_short_chapters_are_rejected(cfg):
     def ask(system, messages, schema):
-        return json.dumps(outline(10) if "title_variants" in schema["properties"] else {"chapters": [{"paragraphs": ["Así."]}] * 2})
+        return json.dumps(outline(14) if "title_variants" in schema["properties"] else {"chapters": [{"paragraphs": ["Así."]}] * 2})
     with pytest.raises(ScriptError, match="palabras"):
         LongScriptGenerator(cfg, SimpleNamespace(ask=ask)).generate(Idea("Roma"), "paseo")
 
