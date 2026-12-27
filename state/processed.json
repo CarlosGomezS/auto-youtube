@@ -27,6 +27,19 @@
       "status": "dry_run",
       "youtube_id": null,
       "date": "2026-12-27T06:01:43+00:00"
+    },
+    {
+      "video_hash": "6a7c84d62f1c03870a58a58d",
+      "topic_hash": "4a85ef974820d22d373f3f21",
+      "source_topic_hash": "b055b9b58cccd08076863689",
+      "topic": "biologica funcion hipertimesia olvido",
+      "status": "dry_run",
+      "youtube_id": null,
+      "date": "2026-12-27T06:26:25+00:00",
+      "title": "¿Tener memoria perfecta te hace más listo?",
+      "field": "cuerpo y mente",
+      "style": "pregunta",
+      "voice": "es-ES-AlvaroNeural"
     }
   ]
 }
