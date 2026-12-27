@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-27T21:27:39+00:00",
-  "buffer_fecha": "2026-12-27T19:58:11+00:00",
+  "fecha": "2026-12-27T22:07:50+00:00",
+  "buffer_fecha": "2026-12-27T22:07:50+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
     "nombre": "Un Minuto para Sentir",
@@ -11,9 +11,9 @@
     "short": {
       "youtube": {
         "videos": 9,
-        "visitas": 2844,
-        "mediana": 111,
-        "likes": 65,
+        "visitas": 2907,
+        "mediana": 109,
+        "likes": 67,
         "comments": 0,
         "shares": 0,
         "saves": 0
@@ -22,8 +22,8 @@
     "long": {
       "youtube": {
         "videos": 4,
-        "visitas": 5,
-        "mediana": 1.0,
+        "visitas": 7,
+        "mediana": 1.5,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -33,7 +33,7 @@
   },
   "dias": {
     "2026-12-27": {
-      "youtube": 796,
+      "youtube": 863,
       "tiktok": 0,
       "suscriptores": 2240
     }
@@ -44,7 +44,8 @@
     "19": 190.0,
     "20": 282.0,
     "21": 58.0,
-    "22": 28.0
+    "22": 28.0,
+    "23": 67.0
   },
   "dias_de_curva": 1,
   "horas": {
@@ -135,23 +136,23 @@
           "videos": 0
         },
         "21": {
-          "valor": 0.666,
+          "valor": 0.661,
           "partida": 0.65,
-          "audiencia": 0.016,
+          "audiencia": 0.011,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.353,
+          "valor": 0.417,
           "partida": 0.4,
-          "audiencia": -0.047,
+          "audiencia": 0.017,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.029,
+          "valor": 0.096,
           "partida": 0.1,
-          "audiencia": -0.071,
+          "audiencia": -0.004,
           "resultado": 0.0,
           "videos": 0
         }
@@ -242,23 +243,23 @@
           "videos": 0
         },
         "21": {
-          "valor": 0.666,
+          "valor": 0.661,
           "partida": 0.65,
-          "audiencia": 0.016,
+          "audiencia": 0.011,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.353,
+          "valor": 0.417,
           "partida": 0.4,
-          "audiencia": -0.047,
+          "audiencia": 0.017,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.029,
+          "valor": 0.096,
           "partida": 0.1,
-          "audiencia": -0.071,
+          "audiencia": -0.004,
           "resultado": 0.0,
           "videos": 0
         }
@@ -349,23 +350,23 @@
           "videos": 0
         },
         "21": {
-          "valor": 0.666,
+          "valor": 0.661,
           "partida": 0.65,
-          "audiencia": 0.016,
+          "audiencia": 0.011,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.353,
+          "valor": 0.417,
           "partida": 0.4,
-          "audiencia": -0.047,
+          "audiencia": 0.017,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.029,
+          "valor": 0.096,
           "partida": 0.1,
-          "audiencia": -0.071,
+          "audiencia": -0.004,
           "resultado": 0.0,
           "videos": 0
         }
@@ -458,23 +459,23 @@
           "videos": 0
         },
         "21": {
-          "valor": 0.666,
+          "valor": 0.661,
           "partida": 0.65,
-          "audiencia": 0.016,
+          "audiencia": 0.011,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.353,
+          "valor": 0.417,
           "partida": 0.4,
-          "audiencia": -0.047,
+          "audiencia": 0.017,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.029,
+          "valor": 0.096,
           "partida": 0.1,
-          "audiencia": -0.071,
+          "audiencia": -0.004,
           "resultado": 0.0,
           "videos": 0
         }
@@ -525,11 +526,11 @@
   "diario": [],
   "observa": {
     "videos": 0,
-    "visitas": 2849,
-    "gestos": 65,
+    "visitas": 2914,
+    "gestos": 67,
     "comentarios": 0,
     "curvas": 0,
-    "horas": 6,
+    "horas": 7,
     "titulos": 0,
     "canales": 0,
     "decisiones": 0
@@ -660,8 +661,8 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 0.32,
-          "views": 0,
+          "days": 0.35,
+          "views": 1,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T13:48:56Z",
@@ -693,8 +694,8 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 0.35,
-          "views": 0,
+          "days": 0.38,
+          "views": 1,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T13:03:03Z",
@@ -726,7 +727,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 0.38,
+          "days": 0.41,
           "views": 2,
           "likes": 0,
           "comments": 0,
@@ -759,7 +760,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 0.41,
+          "days": 0.44,
           "views": 3,
           "likes": 0,
           "comments": 0,
@@ -792,8 +793,8 @@
       "text": "Yo creía que aquellos guantes de lana colgados del farol eran un despiste. Cada fin de año, mientras el pueblo entero brindaba, mi quitanieves limpiaba la plaza. El frío cortaba la cara y mis manos apenas respondían al volante. Aun así, junto a la bombilla, siempre aparecía un par limpio y seco. Hasta que una medianoche vi una luz encendida en la antigua relojería. El viejo relojero me miraba tiritar desde su mesa de trabajo. Él tejía cada par pensando en mis manos durante la helada. Hay quien cuida de los demás sin hacer ningún ruido.",
       "networks": {
         "youtube": {
-          "days": 0.43,
-          "views": 29,
+          "days": 0.46,
+          "views": 31,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T11:10:39Z",
@@ -813,7 +814,7 @@
           "watch": 0
         },
         "tiktok": {
-          "days": 0.3,
+          "days": 0.4,
           "views": null,
           "sent": "2026-12-27T13:15:22.944Z",
           "updated": "2026-12-27T13:13:39.883Z",
@@ -849,8 +850,8 @@
       "text": "Mi padre guardaba billetes de tren gastados en el fondo de la cartera. Todos estaban caducados desde hacía años. Ninguno servía ya para viajar a ninguna parte. Me extrañó ver tantos papeles inútiles. Hasta que miré la fecha exacta del último cartón. Coincidía con el día de aquella función escolar. Yo creí que él no había podido venir por trabajo. Pero allí estaba su asiento pagado, en la última fila. Viajó horas solo para verme actuar sin que yo le viera. Nunca me dijo que estuvo allí. Solo guardó el billete para recordar que nunca me dejó solo.",
       "networks": {
         "youtube": {
-          "days": 0.43,
-          "views": 322,
+          "days": 0.46,
+          "views": 324,
           "likes": 10,
           "comments": 0,
           "sent": "2026-12-27T11:04:32Z",
@@ -906,7 +907,7 @@
       "text": "¿Por qué mi madre guardaba cada folleto de la farmacia en una caja? Al vaciar sus cajones aparecieron cuadernos con renglones muy torcidos. Eran letras infantiles firmadas con su nombre, con pulso tembloroso. Pensé que eran tareas perdidas de cuando éramos pequeños. Pero la fecha de la última libreta era de hace unos meses. De mayor, había aprendido a juntar las vocales despacio. Lo hacía a escondidas, sentada en la cocina, con una lupa. Nunca nos leyó cuentos porque a ella nadie le enseñó a leer. Ahora entiendo por qué sonreía tanto cuando le regalábamos libros. Quería descifrar el mundo para leernos la vida en voz alta.",
       "networks": {
         "youtube": {
-          "days": 0.44,
+          "days": 0.47,
           "views": 63,
           "likes": 2,
           "comments": 0,
@@ -927,7 +928,7 @@
           "watch": 0
         },
         "instagram": {
-          "days": 0.2,
+          "days": 0.3,
           "views": null,
           "sent": "2026-12-27T16:07:37.673Z",
           "updated": "2026-12-27T16:03:07.169Z",
@@ -963,8 +964,8 @@
       "text": "Hoy se han abrazado en la plaza tras treinta años de silencio. Entre sus dedos temblorosos sostenían una carta con un sello gastado. Ayer, al mover un estante de la estafeta, el cartero encontró ese sobre. Llevaba tres décadas escondido en una grieta del suelo. En aquellas líneas, ella le pedía que no subiera a aquel tren. Durante años, los dos creyeron que el otro prefirió callar. Una simple carta perdida guardaba la verdad que los separó. Hay miradas que no envejecen cuando el perdón llega a tiempo.",
       "networks": {
         "youtube": {
-          "days": 0.45,
-          "views": 111,
+          "days": 0.48,
+          "views": 109,
           "likes": 3,
           "comments": 0,
           "sent": "2026-12-27T10:40:13Z",
@@ -1020,9 +1021,9 @@
       "text": "Cada noche de invierno, Manuel desviaba el último autobús dos minutos. Entraba en una calleja a oscuras y encendía un segundo las luces largas. Ningún pasajero bajaba allí jamás, ni había parada. Para los vecinos, era solo un motor encendido a medianoche. Pero en la segunda planta, una anciana esperaba en penumbra. Con su vista cansada, ya no alcanzaba a ver el reloj. Cuando la luz amarilla cruzaba el techo, ella sonreía satisfecha. Sabía que el último viaje había pasado sin novedad y ya podía descansar. A veces, velar por alguien cabe en un destello.",
       "networks": {
         "youtube": {
-          "days": 0.52,
-          "views": 608,
-          "likes": 9,
+          "days": 0.55,
+          "views": 639,
+          "likes": 10,
           "comments": 0,
           "sent": "2026-12-27T08:52:21Z",
           "public": true,
@@ -1077,9 +1078,9 @@
       "text": "¿Por qué mi hermano mayor dejó esa franja de tierra sin sembrar? Llevábamos veinte años sin cruzarnos ni una sola palabra. Nos separamos tras repartir el viejo campo familiar. Yo creía que era puro orgullo de los dos. Hoy, al preparar la tierra antes de Nochevieja, miré mejor. Aquella linde intacta era el paso exacto hacia el abrevadero. Él la dejó libre para que mis ovejas pudieran beber. Caminé hasta su puerta con el corazón en un puño. Él solo me abrió y dijo que ya refrescaba. A veces el rencor calla, pero el cuidado permanece.",
       "networks": {
         "youtube": {
-          "days": 0.53,
-          "views": 1237,
-          "likes": 29,
+          "days": 0.56,
+          "views": 1241,
+          "likes": 30,
           "comments": 0,
           "sent": "2026-12-27T08:46:51Z",
           "public": true,
@@ -1134,7 +1135,7 @@
       "text": "El viejo relojero apagó la luz dejando sus relojes cinco minutos adelantados. El barrio entero pensó que al anciano se le había ido la cabeza. Nadie entendía por qué adelantaba las manecillas antes de cerrar para siempre. En la pared aún colgaba el horario de los autobuses de la mañana. Cada día, los vecinos corrían al trabajo mirando de reojo ese escaparate. Creían que era tarde, apretaban el paso, y siempre llegaban a tiempo. Él nunca dijo nada. Solo les regalaba cinco minutos cada mañana. A veces, el mayor acto de amor es silencioso y lleva cuerda.",
       "networks": {
         "youtube": {
-          "days": 0.53,
+          "days": 0.56,
           "views": 43,
           "likes": 1,
           "comments": 0,
@@ -1191,7 +1192,7 @@
       "text": "En el fondo del desván encontré la vieja hucha de hojalata que creía perdida. Sonaba pesada, llena de aquellas monedas antiguas que ya no sirven para comprar nada. Las volqué sobre la mesa de madera con una sonrisa llena de nostalgia. Entre el metal apareció una nota doblada con la letra temblorosa de mi abuelo. Decía que cada una de esas monedas equivalía al paquete de tabaco que decidió no comprar. Durante años me regalaba dulces mientras él se negaba su propio vicio en silencio. Aquel dinero nunca fue una gran fortuna. Era el peso exacto de alguien que ya estaba pagando mi mañana.",
       "networks": {
         "tiktok": {
-          "days": 0.2,
+          "days": 0.3,
           "views": null,
           "sent": "2026-12-27T15:31:11.555Z",
           "updated": "2026-12-27T15:30:04.385Z",
@@ -1203,7 +1204,7 @@
           "watch": 0
         },
         "instagram": {
-          "days": 0.2,
+          "days": 0.3,
           "views": null,
           "sent": "2026-12-27T15:29:50.680Z",
           "updated": "2026-12-27T15:28:51.603Z",
@@ -1239,8 +1240,8 @@
       "text": "Tras las fiestas, ordenando la cómoda de mi madre, encontré un sobre olvidado. Estaba lleno de billetes usados, doblados con paciencia durante años. Me extrañó ver tanto dinero guardado en el fondo, sin motivo aparente. Ella siempre ajustaba las cuentas del mes y nunca compraba nada para sí misma. Abrí una pequeña libreta que acompañaba a los billetes. Cada fecha anotada correspondía a una urgencia de sus hijos o nietos. No era dinero para caprichos, sino su colchón para rescatarnos sin avisar. Su mayor riqueza nunca fue lo que guardó, sino lo que estuvo dispuesta a dar.",
       "networks": {
         "youtube": {
-          "days": 0.59,
-          "views": 33,
+          "days": 0.62,
+          "views": 38,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T07:15:44Z",
@@ -1296,8 +1297,8 @@
       "text": "El abuelo jamás aprendió a encuadrar bien una sola foto. En cada cumpleaños, sacaba retratos movidos, torcidos y oscuros. De niños nos burlábamos al ver las copias en la mesa. En ninguna salíamos enteros; faltaba una frente o media sonrisa. Él las guardaba en una caja de latón con un cariño misterioso. Decía que eran perfectas, exactamente como las había vivido. Años después, al vaciar su armario, apareció aquella vieja cámara. Entre la funda había una pequeña nota escrita a lápiz. Jamás miraba por el visor. Disparaba apoyando el objetivo en su pecho para mirarnos fijamente a los ojos. Prefería una foto borrosa a perderse un segundo de nuestra alegría real.",
       "networks": {
         "youtube": {
-          "days": 0.6,
-          "views": 398,
+          "days": 0.62,
+          "views": 419,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-27T07:10:39Z",
@@ -1305,7 +1306,7 @@
           "url": "https://youtu.be/8W0HCTJ27X0"
         },
         "tiktok": {
-          "days": 0.2,
+          "days": 0.3,
           "views": null,
           "sent": "2026-12-27T15:58:18.297Z",
           "updated": "2026-12-27T15:56:35.668Z",
@@ -1317,7 +1318,7 @@
           "watch": 0
         },
         "instagram": {
-          "days": 0.2,
+          "days": 0.3,
           "views": null,
           "sent": "2026-12-27T15:56:02.625Z",
           "updated": "2026-12-27T15:55:04.633Z",
