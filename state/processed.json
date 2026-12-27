@@ -108,6 +108,33 @@
       "style": "recuerdo",
       "voice": "es-ES-XimenaNeural",
       "twist": "En el desván aparece una hucha con monedas y una nota: el abuelo ahorraba lo que dejaba de gastar en tabaco."
+    },
+    {
+      "video_hash": "df308204554af8d351305b87",
+      "topic_hash": "a52300d2644d7bd95ffeeeef",
+      "source_topic_hash": "c3e1943584f654013312f11b",
+      "topic": "barrio gesto relojero secreto viejo",
+      "status": "uploaded",
+      "youtube_id": "RO8H-y46srs",
+      "date": "2026-12-27T08:40:30+00:00",
+      "title": "Por qué el viejo relojero atrasaba las horas",
+      "field": "trabajo y barrio",
+      "style": "gesto",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "Centra la atención en cómo la puntualidad de todo un barrio dependía de un pequeño truco altruista e ignorado.",
+      "clips": [
+        "pixabay-v198473",
+        "pixabay-v24745",
+        "pixabay-v57257",
+        "pixabay-v207982",
+        "pixabay-v139365",
+        "pixabay-v29331",
+        "pixabay-v38590",
+        "pixabay-v6096",
+        "pixabay-v136740",
+        "pixabay-v66822"
+      ],
+      "sound": "piano y cuerdas"
     }
   ]
 }
