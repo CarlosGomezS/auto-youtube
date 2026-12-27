@@ -47,8 +47,9 @@ def permissions() -> dict[str, Any]:
         try:
             result[kind] = credentials(kind) is not None
         except RefreshError as exc:
-            # invalid_grant: Google ha retirado el permiso entero y ya no se puede ni subir.
-            result[kind] = False if "invalid_grant" in str(exc) else None
+            # Caducado o retirado, o creado con otro ID de cliente: ya no se puede ni subir.
+            broken = ("invalid_grant", "unauthorized_client", "invalid_client", "deleted_client")
+            result[kind] = False if any(b in str(exc) for b in broken) else None
         except GoogleAuthError:
             result[kind] = None
     return result

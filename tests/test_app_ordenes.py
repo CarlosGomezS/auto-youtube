@@ -153,3 +153,13 @@ def test_alert_channel_never_reaches_the_log(monkeypatch, caplog):
 
 def test_video_length():
     assert [panel.seconds(t) for t in ("PT1M5S", "PT18M", "PT1H2M3S", "", "P0D")] == [65, 1080, 3723, 0, 0]
+
+
+def test_a_token_from_another_client_counts_as_broken(monkeypatch):
+    from google.auth.exceptions import RefreshError
+    from src import owner
+
+    def fail(kind):
+        raise RefreshError("unauthorized_client: Unauthorized")
+    monkeypatch.setattr(owner, "credentials", fail)
+    assert owner.permissions()["subir"] is False
