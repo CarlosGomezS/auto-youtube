@@ -216,7 +216,7 @@ profiles:
       grade: night
     upload:
       category_id: 27
-      max_per_day: 3
+      max_per_day: 2
     state:
       processed_file: state/processed_long.json
       quota_file: state/quota_long.json

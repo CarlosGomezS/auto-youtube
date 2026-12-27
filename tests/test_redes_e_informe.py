@@ -129,3 +129,22 @@ def test_a_batch_stops_when_the_list_or_the_voice_runs_out(monkeypatch):
         raise NarratorUnavailable("sin cupo")
     monkeypatch.setattr(replicate, "replicate_next", no_voice)
     assert replicate.main() == 1
+
+
+def test_a_finished_video_is_never_made_twice(tmp_path, monkeypatch):
+    from src import replicate
+    calls = []
+    monkeypatch.setattr(replicate, "PENDING", tmp_path / "r.json")
+    monkeypatch.setattr(replicate, "ROOT", tmp_path)
+    monkeypatch.setattr(replicate, "ready_services", lambda o: ["instagram", "tiktok"])
+    monkeypatch.setattr(replicate.vault, "save", lambda video, name: calls.append("guardar") or "url")
+    monkeypatch.setattr(replicate.vault, "load", lambda url, target: calls.append("recuperar") or target)
+    monkeypatch.setattr(replicate.vault, "remove", lambda url: calls.append("borrar"))
+    monkeypatch.setattr(replicate, "build_video", lambda *a: pytest.fail("no debe volver a montarse"))
+    script = {**SCRIPT, "scenes": []}
+    replicate.keep_pending(tmp_path / "v.mp4", script, "yt1", ["instagram", "tiktok"], ["instagram", "tiktok"])
+    assert calls == []
+    replicate.keep_pending(tmp_path / "v.mp4", script, "yt1", ["tiktok"], ["instagram", "tiktok"])
+    monkeypatch.setattr(replicate, "share_everywhere", lambda video, s, opts: list(opts["services"]))
+    assert replicate.replicate_next() == ["instagram"] and calls == ["guardar", "recuperar", "borrar"]
+    assert replicate.replicate_next() is None
