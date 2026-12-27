@@ -8,7 +8,7 @@ from src.config import load_config, parse_dry_run
 from src.outlier_finder import Outlier
 from src.topic_selector import Idea
 from src.script_generator import (ScriptGenerator, UnsuitableTopic, clean_tags, copied_sequence, finalize,
-                                  missing_accents, validate_script)
+                                  missing_accents, unescape, validate_script)
 
 VALID = {
     "suitable": True, "unsuitable_reason": "", "topic": "Explosión de Tunguska",
@@ -108,3 +108,7 @@ def test_spanish_text_without_accents_is_rejected():
     assert "anos" in missing_accents("Hace millones de anos")
     assert any("casi sin tildes" in e for e in validate_script(
         changed(scenes=[{"narration": "palabra " * 35, "visual_query": "x"}] * 3), **LIMITS, spanish=True))
+
+
+def test_literal_newlines_are_repaired():
+    assert unescape({"d": "Uno\\n\\n#dos", "t": ["a\\"b"], "ok": True}) == {"d": "Uno\n\n#dos", "t": ['a"b'], "ok": True}

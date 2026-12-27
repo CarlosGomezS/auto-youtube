@@ -75,6 +75,15 @@ UNACCENTED = re.compile(
     r"increible|todavia|habia|podria|tenia|traves|galactic[oa]s?|crater|area|arbol)\b", re.I)
 
 
+def unescape(value: Any) -> Any:
+    """Algunos modelos escriben la secuencia '\\\\n' en vez de un salto de línea real."""
+    if isinstance(value, str):
+        return value.replace("\\r", "").replace("\\n", "\n").replace('\\"', '"')
+    if isinstance(value, list):
+        return [unescape(v) for v in value]
+    return {k: unescape(v) for k, v in value.items()} if isinstance(value, dict) else value
+
+
 def missing_accents(text: str) -> list[str]:
     return sorted({m.group(0).lower() for m in UNACCENTED.finditer(text)})
 
@@ -186,7 +195,7 @@ Guion
 - Entre {min_words} y {max_words} palabras de narración en total. Es un límite estricto.
 - La primera frase (unas 8 a 12 palabras) debe crear intriga en menos de 3 segundos. Sin saludos ni presentaciones.
 - Frases cortas y habladas. Abre una pregunta pronto y resuélvela cerca del final. La última frase remata la idea y enlaza \
-con la primera, para que apetezca volver a verlo. Sin pedir suscripciones.
+con la primera en sentido, sin repetir sus palabras, para que apetezca volver a verlo. Sin pedir suscripciones.
 - Se leerá con voz sintética: sin emojis, acotaciones, abreviaturas ni símbolos raros.
 - Cada escena es un cambio de plano. visual_query va en inglés y describe algo filmable y genérico \
 ("stormy forest night"), nunca marcas, personas concretas ni texto.
@@ -251,7 +260,7 @@ class ScriptGenerator:
             text = self._ask(system, messages)
             messages.append({"role": "assistant", "content": text})
             try:
-                data = json.loads(text)
+                data = unescape(json.loads(text))
                 errors = validate_script(data, **checks)
             except ValueError as exc:
                 errors = [f"JSON no válido: {exc}"]
