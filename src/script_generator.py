@@ -178,7 +178,10 @@ REVIEW = """Revisa tu guion como editor escéptico y devuelve la versión defini
 1. Elimina o matiza cualquier dato, fecha, cifra o nombre del que no estés seguro.
 2. Refuerza la primera frase si no atrapa en 3 segundos, corta el relleno y cambia cualquier tópico por un detalle concreto.
 3. Corrige la ortografía (tildes, eñes, ¿ ¡). Mejora título y descripción: palabra clave al principio, más ganas de verlo y ninguna promesa que el vídeo no cumpla.
-4. Mantén la longitud entre {min_words} y {max_words} palabras de narración."""
+4. Comprueba la lógica paso a paso, como un espectador puntilloso: que el giro explique de verdad lo que intrigaba, que las \
+causas lleven a esas consecuencias (tiempos, cantidades, quién sabía qué, delante o detrás, antes o después) y que nada se \
+contradiga. Si algo no cuadra, cambia la historia, no lo disimules.
+5. Mantén la longitud entre {min_words} y {max_words} palabras de narración."""
 
 
 def word_limits(cfg: dict[str, Any]) -> tuple[int, int]:

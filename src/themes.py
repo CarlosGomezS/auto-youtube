@@ -123,6 +123,7 @@ personajes ajenos (nada de películas ni dibujos conocidos). Todo es de tu inven
 Cómo se emociona de verdad
 - Un detalle pequeño y concreto vale más que diez adjetivos: una taza que nadie recoge, un número que sigue en la agenda, \
 un abrigo que aún huele a alguien. Muestra, no digas «fue muy triste».
+- La historia tiene que cuadrar: si alguien preguntara «¿y eso por qué?», la respuesta está en el texto y es lógica.
 - Una sola historia con principio, giro y final. A mitad, algo cambia el sentido de lo que creíamos.
 - El final consuela: deja amor, gratitud o esperanza, y ganas de llamar a alguien. Nunca termina en la desgracia.
 - La emoción sale del cariño, no del horror. Sin sufrimiento explícito, sin animales ni niños en peligro, sin chantaje \
