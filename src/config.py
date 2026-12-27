@@ -27,7 +27,7 @@ CHOICES = {
     ("content", "format"): {"short", "long"},
     ("upload", "privacy_status"): {"private", "unlisted", "public"},
     ("script", "provider"): {"gemini", "claude"},
-    ("voice", "provider"): {"edge", "openai", "elevenlabs", "offline"},
+    ("voice", "provider"): {"narrador", "edge", "openai", "elevenlabs", "offline"},
     ("visuals", "provider"): {"pexels", "pixabay", "offline"},
     ("outliers", "source_duration"): {"any", "short", "medium", "long"},
 }

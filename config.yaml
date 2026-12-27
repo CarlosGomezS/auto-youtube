@@ -74,7 +74,14 @@ script:
   max_transcript_chars: 8000
 
 voice:
-  provider: edge           # edge (gratis) | openai y elevenlabs (de pago) | offline (tono de prueba)
+  provider: narrador       # narrador (gratis, expresivo; si se acaba el cupo usa edge) | edge (gratis) | openai y elevenlabs (de pago) | offline (tono de prueba)
+  narrator:                # voz expresiva de Gemini; unas 10 peticiones gratis al día por modelo
+    voice: es-es-podcaster-7   # la eligió Carlos: locutor de radio de 51 años, grave, castellano de España
+    models: [gemini-3.8-flash-tts, gemini-3.8-flash-lite-tts]
+    style: melancólico, tierno y muy calmado, conteniendo la emoción, despacio y con pausas
+    whisper: base          # reconoce el audio para cuadrar imagen y subtítulos
+    min_match: 0.8
+    wait_seconds: 21
   scene_gap_seconds: 0.5   # silencios para que respire
   edge_voices:             # si hay varias, se van turnando
     - es-ES-AlvaroNeural   # hombre, castellano de España
@@ -114,14 +121,14 @@ music:
   enabled: true
   folder: assets/music     # si pones pistas aquí, se usan esas
   compose: true            # si no, compone una pieza original de piano y cuerdas para cada vídeo
-  loudness_lufs: -23       # más alto (-17) = música más presente
+  loudness_lufs: -33       # la voz va a -15: más alto (-28) = música más presente
   ducking: 3               # cuánto baja la música cuando habla la voz
 
 render:
   fps: 30
   crf: 20
   preset: medium
-  loudness_lufs: -14
+  loudness_lufs: -15
   crossfade_seconds: 0.5   # fundido entre planos; 0 para cortes secos
   tail_seconds: 2.2        # segundos de música tras la última frase
   grade: warm              # warm (cálido) | none
@@ -179,6 +186,7 @@ profiles:
       minutes: 45
       chapters: 14
       shots_per_chapter: 5
+      stories_per_request: 2   # solo en colecciones: historias que se narran de una vez
       chapters_per_call: 2 # más = menos cupo de Gemini, pero capítulos más cortos
       words_per_minute: 128
       calm_music: true
@@ -329,6 +337,6 @@ theme_settings:
       music_pieces: 6
     voice: {edge_rate: "-14%", edge_pitch: "-14Hz"}
     visuals: {fallback_query: warm sunset light nature}
-    music: {loudness_lufs: -30}
+    music: {loudness_lufs: -34}
     render: {grade: warm, loudness_lufs: -16}
     upload: {category_id: 24}
