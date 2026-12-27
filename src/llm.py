@@ -38,7 +38,7 @@ class GeminiLLM:
         self.models, self.max_tokens, self.sleep = list(opts["gemini_models"]), opts["max_tokens"], sleep
         self.rounds = rounds
         self.client = client or genai.Client(api_key=require_env("GEMINI_API_KEY"),
-                                             http_options=genai.types.HttpOptions(timeout=75_000))
+                                             http_options=genai.types.HttpOptions(timeout=240_000))
 
     def ask(self, system: str, messages: list[dict[str, str]], schema: dict[str, Any]) -> str:
         from google.genai import types

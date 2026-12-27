@@ -4,6 +4,7 @@ import json
 from src import visual_match
 from src.config import apply_theme, load_config
 from src.long_script import LongScriptGenerator, validate_story
+from src.script_generator import capitalize
 from src.topic_selector import Idea
 from src.visuals import Asset, VisualLibrary
 
@@ -51,9 +52,10 @@ def test_without_vision_the_video_still_works(tmp_path):
     assert visual_match.match_scenes(Blind(), lib, [("a", "mano")], OPTS) == 0
 
 
-def story(words=22, scenes=14):
+def story(words=22, scenes=14, seed=0):
     text = ("Julián abrió la panadería a las cinco, como cada mañana, y dejó una barra más en el mostrador para quien llegó sin nada " * 2).split()
-    return {"scenes": [{"text": " ".join(text[:words]) + ".", "visual_query": f"bread {i}"} for i in range(scenes)]}
+    mark = lambda i: " ".join(f"palabra{chr(97 + seed)}{chr(97 + i)}{chr(97 + k)}" for k in range(6))
+    return {"scenes": [{"text": " ".join(text[:words]) + " " + mark(i) + ".", "visual_query": f"bread {i}"} for i in range(scenes)]}
 
 
 def test_long_video_is_a_collection_of_stories(monkeypatch):
@@ -71,7 +73,7 @@ def test_long_video_is_a_collection_of_stories(monkeypatch):
     class Writer:
         def ask(self, system, messages, schema):
             asked.append(system)
-            return json.dumps(outline if len(asked) == 1 else story())
+            return json.dumps(outline if len(asked) == 1 else story(seed=len(asked)))
     script = LongScriptGenerator(cfg, Writer()).generate(Idea("t", "g", "a", "p", 9, "campo"))
     assert len(asked) == count + 1 and "Castellano de España" in asked[0]
     first = script["chapters"][0]
@@ -83,3 +85,10 @@ def test_story_limits():
     assert validate_story(story(), 200, True) == []
     assert validate_story(story(scenes=3), 200, True)
     assert "demasiado largas" in validate_story({"scenes": [{"text": "Él " + "camina " * 60, "visual_query": "a"}] * 4}, 100, False)[0]
+
+
+def test_repeated_stories_and_missing_capitals():
+    text = " ".join(s["text"] for s in story()["scenes"])
+    assert "repite otra" in validate_story(story(), 200, True, [text])[0]
+    assert validate_story(story(seed=5), 200, True, [text]) == []
+    assert capitalize("¿por qué? era ella. sí… quizá") == "¿Por qué? Era ella. Sí… Quizá"

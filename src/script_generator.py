@@ -76,6 +76,11 @@ UNACCENTED = re.compile(
     r"increible|todavia|habia|podria|tenia|traves|galactic[oa]s?|crater|area|arbol)\b", re.I)
 
 
+def capitalize(text: str) -> str:
+    """Mayúscula al empezar cada frase: algunos modelos lo escriben todo en minúsculas."""
+    return re.sub(r"(^|[.!?…]\s+|\n\s*)([¿¡«\"]*)([a-záéíóúñü])", lambda m: m[1] + m[2] + m[3].upper(), text)
+
+
 def unescape(value: Any) -> Any:
     """Algunos modelos escriben una barra y una ene en vez de un salto de línea real."""
     if isinstance(value, str):
@@ -157,9 +162,9 @@ def clean_tags(tags: list[str]) -> list[str]:
 
 
 def finalize(data: dict[str, Any], footer: str) -> dict[str, Any]:
+    data = {**data, "title": capitalize(data["title"]), "scenes": [{**s, "narration": capitalize(s["narration"].strip())} for s in data["scenes"]]}
     out = dict(data)
-    description = re.sub(r"[<>]", "", data["description"].strip())
-    description = description[:1].upper() + description[1:]
+    description = capitalize(re.sub(r"[<>]", "", data["description"].strip()))
     if data["fiction"]:
         footer = f"Relato de ficción. {footer.strip()}"
     if footer.strip():

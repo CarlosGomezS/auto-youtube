@@ -163,7 +163,7 @@ La media geométrica premia a los vídeos que destacan en los dos ratios a la ve
 ## Experimento: qué tipo de vídeo funciona
 El programa prueba varios tipos y acaba dedicándose al mejor (`experiment` en `config.yaml`):
 
-**Ahora mismo solo están activos los sentimentales**: `emotivo` en Shorts e `historias` en largos (ocho historias cortas seguidas, con un plano por frase). El resto queda en reserva: basta añadirlos a `experiment.themes`.
+**Ahora mismo solo están activos los sentimentales**: `emotivo` en Shorts e `historias` en largos (nueve historias cortas seguidas, con un plano por frase). El resto queda en reserva: basta añadirlos a `experiment.themes`.
 
 | Shorts | Largos |
 |---|---|
