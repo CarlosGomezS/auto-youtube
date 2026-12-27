@@ -44,3 +44,14 @@ def test_without_quota_the_backup_voice_is_requested(telling, monkeypatch):
     monkeypatch.setattr(N.Narrator, "_speak", speak)
     with pytest.raises(N.NarratorUnavailable):
         teller.tell(["Hola"], [""], target)
+
+
+def test_without_recognition_times_are_shared_out(telling, monkeypatch):
+    teller, target = telling
+    monkeypatch.setattr(N.Narrator, "_speak", lambda self, model, text: b"x")
+
+    def broken(self, audio):
+        raise TypeError("versión incompatible")
+    monkeypatch.setattr(N.Narrator, "_listen", broken)
+    take = teller.tell(["Hola", "mundo"], ["", ""], target)
+    assert take.words == [("Hola", 0.0, 1.0), ("mundo", 1.0, 2.0)] and take.ends[-1] == 2.0

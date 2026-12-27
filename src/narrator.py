@@ -101,7 +101,12 @@ class Narrator:
         if Narrator._whisper is None:
             from faster_whisper import WhisperModel
             Narrator._whisper = WhisperModel(self.opts["whisper"], device="cpu", compute_type="int8")
-        segments, _ = Narrator._whisper.transcribe(str(audio), language="es", word_timestamps=True, beam_size=2,
+        import numpy
+        plain = audio.with_suffix(".f32")  # se decodifica con FFmpeg: así no depende de la versión de PyAV
+        ffmpeg("-i", audio, "-ar", 16000, "-ac", 1, "-f", "f32le", plain)
+        sound = numpy.fromfile(plain, dtype=numpy.float32)
+        plain.unlink()
+        segments, _ = Narrator._whisper.transcribe(sound, language="es", word_timestamps=True, beam_size=2,
                                                    condition_on_previous_text=False)
         return [(w.word.strip(), w.start, w.end) for s in segments for w in s.words]
 
@@ -117,7 +122,14 @@ class Narrator:
                 raw.write_bytes(self._speak(model, text))
                 ffmpeg("-i", raw, "-ar", 48000, "-ac", 1, target)
                 raw.unlink()
-                words, ends, matched = align(texts, self._listen(target), duration(target))
+                try:
+                    heard = self._listen(target)
+                except Exception as exc:  # sin Whisper se reparte el tiempo por igual entre las palabras
+                    log.warning("No se ha podido reconocer el audio (%s): tiempos aproximados", exc)
+                    heard = []
+                words, ends, matched = align(texts, heard, duration(target))
+                if not heard:
+                    matched = 1.0
                 if matched >= self.opts["min_match"]:
                     log.info("%s: %.1f s, %d palabras, %.0f %% reconocidas", model, duration(target), len(words), matched * 100)
                     self.sleep(self.opts["wait_seconds"])  # el plan gratuito admite 3 peticiones por minuto
