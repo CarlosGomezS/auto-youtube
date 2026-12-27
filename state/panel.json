@@ -1,19 +1,19 @@
 {
-  "fecha": "2026-12-27T19:30:58+00:00",
+  "fecha": "2026-12-27T19:33:10+00:00",
   "buffer_fecha": "2026-12-27T18:32:21+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
     "nombre": "Un Minuto para Sentir",
     "suscriptores": 2240,
-    "visitas": 542307
+    "visitas": 542343
   },
   "resumen": {
     "short": {
       "youtube": {
         "videos": 9,
-        "visitas": 2841,
-        "mediana": 110,
-        "likes": 63,
+        "visitas": 2816,
+        "mediana": 104,
+        "likes": 65,
         "comments": 0,
         "shares": 0,
         "saves": 0
@@ -22,7 +22,7 @@
     "long": {
       "youtube": {
         "videos": 4,
-        "visitas": 5,
+        "visitas": 4,
         "mediana": 1.0,
         "likes": 0,
         "comments": 0,
@@ -33,7 +33,7 @@
   },
   "dias": {
     "2026-12-27": {
-      "youtube": 659,
+      "youtube": 672,
       "tiktok": 0,
       "suscriptores": 2240
     }
@@ -42,7 +42,7 @@
     "17": 7.0,
     "18": 229.0,
     "19": 190.0,
-    "20": 231.0
+    "20": 244.0
   },
   "dias_de_curva": 1,
   "horas": {
@@ -522,21 +522,36 @@
     "hechos": 0
   },
   "rescates": {},
-  "listas": {},
+  "listas": {
+    "familia": {
+      "id": "PLQQqcTHVGzdQ",
+      "titulo": "Historias de familia que emocionan",
+      "videos": [
+        "I9HQuVit4zU",
+        "FaxDopQprBo",
+        "AUsOnP5aQng"
+      ]
+    },
+    "largos": {
+      "id": "PLPEygqueecLw",
+      "titulo": "Historias emotivas para escuchar con calma",
+      "videos": []
+    }
+  },
   "canales": {},
   "semana": {
     "fecha": "2026-12-27",
     "cifras": {
-      "visitas": 428,
+      "visitas": 659,
       "visitas_antes": 0,
       "dias_medidos": 1,
       "suscriptores": 0,
       "videos": 14
     },
-    "titular": "Semana con pocos datos y diferencias claras entre formatos.",
-    "bien": "Lo que mejor ha funcionado ha sido el corto 'Por qué mi hermano nunca aró esa linde', alcanzando 1231 visitas gracias al interés por las historias familiares cercanas.",
-    "mal": "Los vídeos largos no han conectado, destacando el título 'Historias emotivas: nueve disculpas que tardaron veinte años en llegar' con cero visitas.",
-    "cambio": "Para la semana que viene vamos a centrarnos en replicar el formato corto de historias personales y dejar de lado los recopilatorios largos que no han funcionado."
+    "titular": "Tus cortos sobre la familia y la memoria conectan muy bien.",
+    "bien": "El corto \"Por qué mi hermano nunca aró esa linde\" ha funcionado muy bien al captar la atención rápido, llegando a 1228 visitas.",
+    "mal": "Tenemos pocos datos y los vídeos con menos de dos días aún no se pueden juzgar, así que toca esperar.",
+    "cambio": "Aún estás aprendiendo con cada historia y ahora mismo quieres comprobar qué temas enganchan más desde el primer segundo."
   },
   "pedidos": {},
   "voz": {
@@ -688,7 +703,7 @@
       "networks": {
         "youtube": {
           "days": 0.33,
-          "views": 3,
+          "views": 2,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T11:38:43Z",
@@ -714,7 +729,7 @@
       "networks": {
         "youtube": {
           "days": 0.35,
-          "views": 27,
+          "views": 25,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T11:10:39Z",
@@ -764,7 +779,7 @@
       "networks": {
         "youtube": {
           "days": 0.35,
-          "views": 320,
+          "views": 314,
           "likes": 10,
           "comments": 0,
           "sent": "2026-12-27T11:04:32Z",
@@ -814,7 +829,7 @@
       "networks": {
         "youtube": {
           "days": 0.36,
-          "views": 63,
+          "views": 60,
           "likes": 2,
           "comments": 0,
           "sent": "2026-12-27T10:55:07Z",
@@ -864,7 +879,7 @@
       "networks": {
         "youtube": {
           "days": 0.37,
-          "views": 110,
+          "views": 104,
           "likes": 3,
           "comments": 0,
           "sent": "2026-12-27T10:40:13Z",
@@ -913,8 +928,8 @@
       "text": "Cada noche de invierno, Manuel desviaba el último autobús dos minutos. Entraba en una calleja a oscuras y encendía un segundo las luces largas. Ningún pasajero bajaba allí jamás, ni había parada. Para los vecinos, era solo un motor encendido a medianoche. Pero en la segunda planta, una anciana esperaba en penumbra. Con su vista cansada, ya no alcanzaba a ver el reloj. Cuando la luz amarilla cruzaba el techo, ella sonreía satisfecha. Sabía que el último viaje había pasado sin novedad y ya podía descansar. A veces, velar por alguien cabe en un destello.",
       "networks": {
         "youtube": {
-          "days": 0.44,
-          "views": 613,
+          "days": 0.45,
+          "views": 602,
           "likes": 9,
           "comments": 0,
           "sent": "2026-12-27T08:52:21Z",
@@ -964,8 +979,8 @@
       "networks": {
         "youtube": {
           "days": 0.45,
-          "views": 1228,
-          "likes": 28,
+          "views": 1241,
+          "likes": 30,
           "comments": 0,
           "sent": "2026-12-27T08:46:51Z",
           "public": true,
@@ -1105,7 +1120,7 @@
       "networks": {
         "youtube": {
           "days": 0.51,
-          "views": 35,
+          "views": 31,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T07:15:44Z",
@@ -1154,8 +1169,8 @@
       "text": "El abuelo jamás aprendió a encuadrar bien una sola foto. En cada cumpleaños, sacaba retratos movidos, torcidos y oscuros. De niños nos burlábamos al ver las copias en la mesa. En ninguna salíamos enteros; faltaba una frente o media sonrisa. Él las guardaba en una caja de latón con un cariño misterioso. Decía que eran perfectas, exactamente como las había vivido. Años después, al vaciar su armario, apareció aquella vieja cámara. Entre la funda había una pequeña nota escrita a lápiz. Jamás miraba por el visor. Disparaba apoyando el objetivo en su pecho para mirarnos fijamente a los ojos. Prefería una foto borrosa a perderse un segundo de nuestra alegría real.",
       "networks": {
         "youtube": {
-          "days": 0.51,
-          "views": 403,
+          "days": 0.52,
+          "views": 397,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-27T07:10:39Z",
@@ -1175,7 +1190,7 @@
           "watch": 0
         },
         "instagram": {
-          "days": 0.1,
+          "days": 0.2,
           "views": null,
           "sent": "2026-12-27T15:56:02.625Z",
           "updated": "2026-12-27T15:55:04.633Z",
