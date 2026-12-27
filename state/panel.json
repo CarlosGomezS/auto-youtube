@@ -1,0 +1,1126 @@
+{
+  "fecha": "2026-12-27T16:31:34+00:00",
+  "buffer_fecha": "2026-12-27T16:31:34+00:00",
+  "canal": {
+    "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
+    "nombre": "Un Minuto para Sentir",
+    "suscriptores": 2240,
+    "visitas": 542343
+  },
+  "resumen": {
+    "short": {
+      "youtube": {
+        "videos": 9,
+        "visitas": 2463,
+        "mediana": 85,
+        "likes": 62,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      "tiktok": {
+        "videos": 10,
+        "visitas": 0,
+        "mediana": 0.0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      }
+    },
+    "long": {
+      "youtube": {
+        "videos": 4,
+        "visitas": 4,
+        "mediana": 1.0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      }
+    }
+  },
+  "dias": {
+    "2026-12-27": {
+      "youtube": 2,
+      "tiktok": 0,
+      "suscriptores": 2240
+    }
+  },
+  "curva": {},
+  "dias_de_curva": 0,
+  "horas": {
+    "short": {
+      "youtube": {
+        "9": {
+          "valor": 0.05,
+          "partida": 0.05,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "10": {
+          "valor": 0.05,
+          "partida": 0.05,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "11": {
+          "valor": 0.1,
+          "partida": 0.1,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "12": {
+          "valor": 0.2,
+          "partida": 0.2,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "13": {
+          "valor": 0.45,
+          "partida": 0.45,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "14": {
+          "valor": 0.45,
+          "partida": 0.45,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "15": {
+          "valor": 0.3,
+          "partida": 0.3,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "16": {
+          "valor": 0.25,
+          "partida": 0.25,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "17": {
+          "valor": 0.4,
+          "partida": 0.4,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "18": {
+          "valor": 0.65,
+          "partida": 0.65,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "19": {
+          "valor": 0.6,
+          "partida": 0.6,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "20": {
+          "valor": 0.6,
+          "partida": 0.6,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "21": {
+          "valor": 0.65,
+          "partida": 0.65,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "22": {
+          "valor": 0.4,
+          "partida": 0.4,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "23": {
+          "valor": 0.1,
+          "partida": 0.1,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        }
+      },
+      "tiktok": {
+        "9": {
+          "valor": 0.05,
+          "partida": 0.05,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "10": {
+          "valor": 0.05,
+          "partida": 0.05,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "11": {
+          "valor": 0.1,
+          "partida": 0.1,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "12": {
+          "valor": 0.2,
+          "partida": 0.2,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "13": {
+          "valor": 0.45,
+          "partida": 0.45,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "14": {
+          "valor": 0.45,
+          "partida": 0.45,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "15": {
+          "valor": 0.3,
+          "partida": 0.3,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "16": {
+          "valor": 0.25,
+          "partida": 0.25,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "17": {
+          "valor": 0.4,
+          "partida": 0.4,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "18": {
+          "valor": 0.65,
+          "partida": 0.65,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "19": {
+          "valor": 0.6,
+          "partida": 0.6,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "20": {
+          "valor": 0.6,
+          "partida": 0.6,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "21": {
+          "valor": 0.65,
+          "partida": 0.65,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "22": {
+          "valor": 0.4,
+          "partida": 0.4,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "23": {
+          "valor": 0.1,
+          "partida": 0.1,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        }
+      },
+      "instagram": {
+        "9": {
+          "valor": 0.05,
+          "partida": 0.05,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "10": {
+          "valor": 0.05,
+          "partida": 0.05,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "11": {
+          "valor": 0.1,
+          "partida": 0.1,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "12": {
+          "valor": 0.2,
+          "partida": 0.2,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "13": {
+          "valor": 0.45,
+          "partida": 0.45,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "14": {
+          "valor": 0.45,
+          "partida": 0.45,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "15": {
+          "valor": 0.3,
+          "partida": 0.3,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "16": {
+          "valor": 0.25,
+          "partida": 0.25,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "17": {
+          "valor": 0.4,
+          "partida": 0.4,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "18": {
+          "valor": 0.65,
+          "partida": 0.65,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "19": {
+          "valor": 0.6,
+          "partida": 0.6,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "20": {
+          "valor": 0.6,
+          "partida": 0.6,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "21": {
+          "valor": 0.65,
+          "partida": 0.65,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "22": {
+          "valor": 0.4,
+          "partida": 0.4,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "23": {
+          "valor": 0.1,
+          "partida": 0.1,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        }
+      }
+    },
+    "long": {
+      "youtube": {
+        "9": {
+          "valor": 0.05,
+          "partida": 0.05,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "10": {
+          "valor": 0.05,
+          "partida": 0.05,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "11": {
+          "valor": 0.1,
+          "partida": 0.1,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "12": {
+          "valor": 0.2,
+          "partida": 0.2,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "13": {
+          "valor": 0.45,
+          "partida": 0.45,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "14": {
+          "valor": 0.45,
+          "partida": 0.45,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "15": {
+          "valor": 0.3,
+          "partida": 0.3,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "16": {
+          "valor": 0.25,
+          "partida": 0.25,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "17": {
+          "valor": 0.4,
+          "partida": 0.4,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "18": {
+          "valor": 0.65,
+          "partida": 0.65,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "19": {
+          "valor": 0.6,
+          "partida": 0.6,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "20": {
+          "valor": 0.6,
+          "partida": 0.6,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "21": {
+          "valor": 0.65,
+          "partida": 0.65,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "22": {
+          "valor": 0.4,
+          "partida": 0.4,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        },
+        "23": {
+          "valor": 0.1,
+          "partida": 0.1,
+          "audiencia": 0.0,
+          "resultado": 0.0,
+          "videos": 0
+        }
+      }
+    }
+  },
+  "horas_recomendadas": {
+    "short": {
+      "youtube": [
+        "13:10",
+        "18:10",
+        "21:10"
+      ],
+      "tiktok": [
+        "13:00",
+        "18:00",
+        "21:00"
+      ],
+      "instagram": [
+        "13:20",
+        "18:20",
+        "21:20"
+      ]
+    },
+    "long": {
+      "youtube": [
+        "18:10",
+        "21:10"
+      ]
+    }
+  },
+  "lecciones": {},
+  "voz": {
+    "usadas": 0,
+    "tope": 20,
+    "agotada": false
+  },
+  "temas": [
+    "madres e hijos",
+    "padres e hijos",
+    "hermanos",
+    "abuelos y nietos",
+    "primer amor",
+    "amor en la madurez",
+    "un matrimonio de muchos años",
+    "amor que se va",
+    "amistad de toda la vida",
+    "vecinos",
+    "compañeros de trabajo",
+    "el último día en un oficio",
+    "gente del mar",
+    "trenes y viajes",
+    "enfermeras y médicos de noche",
+    "maestros y alumnos",
+    "músicos y canciones",
+    "el equipo del barrio",
+    "animales fieles",
+    "perdón entre dos que no se hablaban",
+    "segundas oportunidades",
+    "empezar de cero",
+    "emigrar y volver",
+    "un pueblo que se vacía",
+    "soledad y compañía",
+    "desconocidos buenos",
+    "promesas cumplidas",
+    "sueños cumplidos tarde",
+    "adiós a una casa",
+    "artesanos y oficios antiguos",
+    "libros y bibliotecas",
+    "invierno y Navidad",
+    "taxistas, camareros y conserjes",
+    "la montaña y el campo"
+  ],
+  "ventajas": {
+    "short": {
+      "style": {},
+      "field": {},
+      "sound": {}
+    },
+    "long": {
+      "style": {},
+      "field": {},
+      "sound": {}
+    }
+  },
+  "tendencias": {
+    "short": [],
+    "long": []
+  },
+  "pendientes": [],
+  "videos": [
+    {
+      "id": "ShD3VGZKMe4",
+      "plan": {},
+      "youtube_id": "ShD3VGZKMe4",
+      "title": "Historias emotivas: nueve disculpas que tardaron veinte años en llegar",
+      "date": "2026-12-27T13:42:53+00:00",
+      "text": "",
+      "networks": {
+        "youtube": {
+          "days": 0.11,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "sent": "2026-12-27T13:48:56Z",
+          "url": "https://youtu.be/ShD3VGZKMe4"
+        }
+      },
+      "style": "estaciones",
+      "field": "perdón entre dos que no se hablaban",
+      "sound": "piano y coro",
+      "score": null,
+      "form": "long"
+    },
+    {
+      "id": "dcN58le8ygs",
+      "plan": {},
+      "youtube_id": "dcN58le8ygs",
+      "title": "Historias emotivas: nueve luces encendidas en la noche para recordar que alguien espera",
+      "date": "2026-12-27T12:58:37+00:00",
+      "text": "",
+      "networks": {
+        "youtube": {
+          "days": 0.14,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "sent": "2026-12-27T13:03:03Z",
+          "url": "https://youtu.be/dcN58le8ygs"
+        }
+      },
+      "style": "lugares",
+      "field": "soledad y compañía",
+      "sound": "caja de música",
+      "score": null,
+      "form": "long"
+    },
+    {
+      "id": "_K8h8HMXaP0",
+      "plan": {},
+      "youtube_id": "_K8h8HMXaP0",
+      "title": "Historias emotivas: nueve relatos sobre el calor que alguien dejó encendido",
+      "date": "2026-12-27T12:12:55+00:00",
+      "text": "",
+      "networks": {
+        "youtube": {
+          "days": 0.18,
+          "views": 2,
+          "likes": 0,
+          "comments": 0,
+          "sent": "2026-12-27T12:17:31Z",
+          "url": "https://youtu.be/_K8h8HMXaP0"
+        }
+      },
+      "style": "edades",
+      "field": "taxistas, camareros y conserjes",
+      "sound": "guitarra y cuerdas",
+      "score": null,
+      "form": "long"
+    },
+    {
+      "id": "ovVTsVQvaLQ",
+      "plan": {},
+      "youtube_id": "ovVTsVQvaLQ",
+      "title": "Historias emotivas: nueve vidas que cambiaron en silencio",
+      "date": "2026-12-27T11:33:01+00:00",
+      "text": "",
+      "networks": {
+        "youtube": {
+          "days": 0.2,
+          "views": 2,
+          "likes": 0,
+          "comments": 0,
+          "sent": "2026-12-27T11:38:43Z",
+          "url": "https://youtu.be/ovVTsVQvaLQ"
+        }
+      },
+      "style": "crescendo",
+      "field": "maestros y alumnos",
+      "sound": "piano y cuerdas",
+      "score": null,
+      "form": "long"
+    },
+    {
+      "id": "vzzoGOX0yoI",
+      "plan": {},
+      "youtube_id": "vzzoGOX0yoI",
+      "title": "Por qué aparecían guantes de lana en aquel viejo farol",
+      "date": "2026-12-27T11:10:13+00:00",
+      "text": "Yo creía que aquellos guantes de lana colgados del farol eran un despiste. Cada fin de año, mientras el pueblo entero brindaba, mi quitanieves limpiaba la plaza. El frío cortaba la cara y mis manos apenas respondían al volante. Aun así, junto a la bombilla, siempre aparecía un par limpio y seco. Hasta que una medianoche vi una luz encendida en la antigua relojería. El viejo relojero me miraba tiritar desde su mesa de trabajo. Él tejía cada par pensando en mis manos durante la helada. Hay quien cuida de los demás sin hacer ningún ruido.",
+      "networks": {
+        "youtube": {
+          "days": 0.22,
+          "views": 20,
+          "likes": 0,
+          "comments": 0,
+          "sent": "2026-12-27T11:10:39Z",
+          "url": "https://youtu.be/vzzoGOX0yoI"
+        },
+        "instagram": {
+          "days": 0.1,
+          "views": null,
+          "sent": "2026-12-27T14:56:02.369Z",
+          "updated": "2026-12-27T14:55:03.415Z",
+          "url": "https://www.instagram.com/reel/DhdMLbGufHW/",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        },
+        "tiktok": {
+          "days": 0.1,
+          "views": 0,
+          "sent": "2026-12-27T13:15:22.944Z",
+          "updated": "2026-12-27T13:13:39.883Z",
+          "url": "https://tiktok.com/@unminparasentir/video/7723971386414271777",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        }
+      },
+      "style": "carta",
+      "field": "invierno y Navidad",
+      "sound": "guitarra y coro",
+      "score": null,
+      "form": "short"
+    },
+    {
+      "id": "I9HQuVit4zU",
+      "plan": {},
+      "youtube_id": "I9HQuVit4zU",
+      "title": "Por qué mi padre guardaba billetes de tren caducados",
+      "date": "2026-12-27T11:03:55+00:00",
+      "text": "Mi padre guardaba billetes de tren gastados en el fondo de la cartera. Todos estaban caducados desde hacía años. Ninguno servía ya para viajar a ninguna parte. Me extrañó ver tantos papeles inútiles. Hasta que miré la fecha exacta del último cartón. Coincidía con el día de aquella función escolar. Yo creí que él no había podido venir por trabajo. Pero allí estaba su asiento pagado, en la última fila. Viajó horas solo para verme actuar sin que yo le viera. Nunca me dijo que estuvo allí. Solo guardó el billete para recordar que nunca me dejó solo.",
+      "networks": {
+        "youtube": {
+          "days": 0.23,
+          "views": 254,
+          "likes": 10,
+          "comments": 0,
+          "sent": "2026-12-27T11:04:32Z",
+          "url": "https://youtu.be/I9HQuVit4zU"
+        },
+        "tiktok": {
+          "days": 0.0,
+          "views": 0,
+          "sent": "2026-12-27T15:24:49.310Z",
+          "updated": "2026-12-27T15:23:06.792Z",
+          "url": "https://tiktok.com/@unminparasentir/video/7724004746834611489",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        },
+        "instagram": {
+          "days": 0.0,
+          "views": null,
+          "sent": "2026-12-27T15:22:55.005Z",
+          "updated": "2026-12-27T15:21:55.427Z",
+          "url": "https://www.instagram.com/reel/DhdPQRSusjR/",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        }
+      },
+      "style": "historia",
+      "field": "padres e hijos",
+      "sound": "celesta y cuerdas",
+      "score": null,
+      "form": "short"
+    },
+    {
+      "id": "FaxDopQprBo",
+      "plan": {},
+      "youtube_id": "FaxDopQprBo",
+      "title": "por qué mi madre guardaba folletos de farmacia",
+      "date": "2026-12-27T10:53:51+00:00",
+      "text": "¿Por qué mi madre guardaba cada folleto de la farmacia en una caja? Al vaciar sus cajones aparecieron cuadernos con renglones muy torcidos. Eran letras infantiles firmadas con su nombre, con pulso tembloroso. Pensé que eran tareas perdidas de cuando éramos pequeños. Pero la fecha de la última libreta era de hace unos meses. De mayor, había aprendido a juntar las vocales despacio. Lo hacía a escondidas, sentada en la cocina, con una lupa. Nunca nos leyó cuentos porque a ella nadie le enseñó a leer. Ahora entiendo por qué sonreía tanto cuando le regalábamos libros. Quería descifrar el mundo para leernos la vida en voz alta.",
+      "networks": {
+        "youtube": {
+          "days": 0.23,
+          "views": 36,
+          "likes": 2,
+          "comments": 0,
+          "sent": "2026-12-27T10:55:07Z",
+          "url": "https://youtu.be/FaxDopQprBo"
+        },
+        "tiktok": {
+          "days": 0.0,
+          "views": 0,
+          "sent": "2026-12-27T16:09:39.402Z",
+          "updated": "2026-12-27T16:06:38.411Z",
+          "url": "https://tiktok.com/@unminparasentir/video/7724016151352708385",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        },
+        "instagram": {
+          "days": 0.0,
+          "views": null,
+          "sent": "2026-12-27T16:07:37.673Z",
+          "updated": "2026-12-27T16:03:07.169Z",
+          "url": "https://www.instagram.com/reel/DhdULQ7PAsR/",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        }
+      },
+      "style": "reflexion",
+      "field": "madres e hijos",
+      "sound": "piano y chelo",
+      "score": null,
+      "form": "short"
+    },
+    {
+      "id": "EAH4DHJD0tY",
+      "plan": {},
+      "youtube_id": "EAH4DHJD0tY",
+      "title": "La carta de amor que tardó treinta años en llegar",
+      "date": "2026-12-27T10:39:47+00:00",
+      "text": "Hoy se han abrazado en la plaza tras treinta años de silencio. Entre sus dedos temblorosos sostenían una carta con un sello gastado. Ayer, al mover un estante de la estafeta, el cartero encontró ese sobre. Llevaba tres décadas escondido en una grieta del suelo. En aquellas líneas, ella le pedía que no subiera a aquel tren. Durante años, los dos creyeron que el otro prefirió callar. Una simple carta perdida guardaba la verdad que los separó. Hay miradas que no envejecen cuando el perdón llega a tiempo.",
+      "networks": {
+        "youtube": {
+          "days": 0.24,
+          "views": 85,
+          "likes": 3,
+          "comments": 0,
+          "sent": "2026-12-27T10:40:13Z",
+          "url": "https://youtu.be/EAH4DHJD0tY"
+        },
+        "instagram": {
+          "days": 0.1,
+          "views": null,
+          "sent": "2026-12-27T15:13:51.313Z",
+          "updated": "2026-12-27T15:08:26.185Z",
+          "url": "https://www.instagram.com/reel/DhdOKqHhf1M/",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        },
+        "tiktok": {
+          "days": 0.1,
+          "views": 0,
+          "sent": "2026-12-27T14:18:58.801Z",
+          "updated": "2026-12-27T14:17:16.400Z",
+          "url": "https://tiktok.com/@unminparasentir/video/7723987791956331815",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        }
+      },
+      "style": "reencuentro",
+      "field": "amor que llega",
+      "sound": "arpa y chelo",
+      "score": null,
+      "form": "short"
+    },
+    {
+      "id": "YlHgsBNRkts",
+      "plan": {},
+      "youtube_id": "YlHgsBNRkts",
+      "title": "Por qué el autobús de medianoche cambiaba su ruta",
+      "date": "2026-12-27T08:51:52+00:00",
+      "text": "Cada noche de invierno, Manuel desviaba el último autobús dos minutos. Entraba en una calleja a oscuras y encendía un segundo las luces largas. Ningún pasajero bajaba allí jamás, ni había parada. Para los vecinos, era solo un motor encendido a medianoche. Pero en la segunda planta, una anciana esperaba en penumbra. Con su vista cansada, ya no alcanzaba a ver el reloj. Cuando la luz amarilla cruzaba el techo, ella sonreía satisfecha. Sabía que el último viaje había pasado sin novedad y ya podía descansar. A veces, velar por alguien cabe en un destello.",
+      "networks": {
+        "youtube": {
+          "days": 0.32,
+          "views": 549,
+          "likes": 9,
+          "comments": 0,
+          "sent": "2026-12-27T08:52:21Z",
+          "url": "https://youtu.be/YlHgsBNRkts"
+        },
+        "instagram": {
+          "days": 0.1,
+          "views": null,
+          "sent": "2026-12-27T15:04:56.266Z",
+          "updated": "2026-12-27T15:01:45.228Z",
+          "url": "https://www.instagram.com/reel/DhdNE0MhWik/",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        },
+        "tiktok": {
+          "days": 0.1,
+          "views": 0,
+          "sent": "2026-12-27T14:11:37.535Z",
+          "updated": "2026-12-27T14:09:55.157Z",
+          "url": "https://tiktok.com/@unminparasentir/video/7723985880431578401",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        }
+      },
+      "style": "dos_vidas",
+      "field": "desconocidos buenos",
+      "sound": "caja de música",
+      "score": null,
+      "form": "short"
+    },
+    {
+      "id": "AUsOnP5aQng",
+      "plan": {},
+      "youtube_id": "AUsOnP5aQng",
+      "title": "Por qué mi hermano nunca aró esa linde",
+      "date": "2026-12-27T08:46:33+00:00",
+      "text": "¿Por qué mi hermano mayor dejó esa franja de tierra sin sembrar? Llevábamos veinte años sin cruzarnos ni una sola palabra. Nos separamos tras repartir el viejo campo familiar. Yo creía que era puro orgullo de los dos. Hoy, al preparar la tierra antes de Nochevieja, miré mejor. Aquella linde intacta era el paso exacto hacia el abrevadero. Él la dejó libre para que mis ovejas pudieran beber. Caminé hasta su puerta con el corazón en un puño. Él solo me abrió y dijo que ya refrescaba. A veces el rencor calla, pero el cuidado permanece.",
+      "networks": {
+        "youtube": {
+          "days": 0.32,
+          "views": 1148,
+          "likes": 26,
+          "comments": 0,
+          "sent": "2026-12-27T08:46:51Z",
+          "url": "https://youtu.be/AUsOnP5aQng"
+        },
+        "instagram": {
+          "days": 0.1,
+          "views": null,
+          "sent": "2026-12-27T15:18:24.282Z",
+          "updated": "2026-12-27T15:15:08.777Z",
+          "url": "https://www.instagram.com/reel/DhdOiSPhHsy/",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        },
+        "tiktok": {
+          "days": 0.1,
+          "views": 0,
+          "sent": "2026-12-27T14:24:43.310Z",
+          "updated": "2026-12-27T14:23:00.600Z",
+          "url": "https://tiktok.com/@unminparasentir/video/7723989269114522919",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        }
+      },
+      "style": "conversacion",
+      "field": "hermanos",
+      "sound": "guitarra y cuerdas",
+      "score": null,
+      "form": "short"
+    },
+    {
+      "id": "RO8H-y46srs",
+      "plan": {},
+      "youtube_id": "RO8H-y46srs",
+      "title": "Por qué el viejo relojero atrasaba las horas",
+      "date": "2026-12-27T08:40:30+00:00",
+      "text": "El viejo relojero apagó la luz dejando sus relojes cinco minutos adelantados. El barrio entero pensó que al anciano se le había ido la cabeza. Nadie entendía por qué adelantaba las manecillas antes de cerrar para siempre. En la pared aún colgaba el horario de los autobuses de la mañana. Cada día, los vecinos corrían al trabajo mirando de reojo ese escaparate. Creían que era tarde, apretaban el paso, y siempre llegaban a tiempo. Él nunca dijo nada. Solo les regalaba cinco minutos cada mañana. A veces, el mayor acto de amor es silencioso y lleva cuerda.",
+      "networks": {
+        "youtube": {
+          "days": 0.33,
+          "views": 38,
+          "likes": 1,
+          "comments": 0,
+          "sent": "2026-12-27T08:40:59Z",
+          "url": "https://youtu.be/RO8H-y46srs"
+        },
+        "tiktok": {
+          "days": 0.0,
+          "views": 0,
+          "sent": "2026-12-27T16:29:38.329Z",
+          "updated": "2026-12-27T16:27:56.018Z",
+          "url": "https://tiktok.com/@unminparasentir/video/7724021463757458727",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        },
+        "instagram": {
+          "days": 0.0,
+          "views": null,
+          "sent": "2026-12-27T16:27:23.718Z",
+          "updated": "2026-12-27T16:24:24.699Z",
+          "url": "https://www.instagram.com/reel/DhdWeKIpNLR/",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        }
+      },
+      "style": "gesto",
+      "field": "trabajo y barrio",
+      "sound": "piano y cuerdas",
+      "score": null,
+      "form": "short"
+    },
+    {
+      "id": "K79R4Rd5qxE",
+      "plan": {},
+      "youtube_id": "K79R4Rd5qxE",
+      "title": "Lo que mi abuelo guardaba en aquella vieja hucha",
+      "date": "2026-12-27T07:26:04+00:00",
+      "text": "En el fondo del desván encontré la vieja hucha de hojalata que creía perdida. Sonaba pesada, llena de aquellas monedas antiguas que ya no sirven para comprar nada. Las volqué sobre la mesa de madera con una sonrisa llena de nostalgia. Entre el metal apareció una nota doblada con la letra temblorosa de mi abuelo. Decía que cada una de esas monedas equivalía al paquete de tabaco que decidió no comprar. Durante años me regalaba dulces mientras él se negaba su propio vicio en silencio. Aquel dinero nunca fue una gran fortuna. Era el peso exacto de alguien que ya estaba pagando mi mañana.",
+      "networks": {
+        "tiktok": {
+          "days": 0.0,
+          "views": 0,
+          "sent": "2026-12-27T15:31:11.555Z",
+          "updated": "2026-12-27T15:30:04.385Z",
+          "url": "https://tiktok.com/@unminparasentir/video/7724006558975266081",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        },
+        "instagram": {
+          "days": 0.0,
+          "views": null,
+          "sent": "2026-12-27T15:29:50.680Z",
+          "updated": "2026-12-27T15:28:51.603Z",
+          "url": "https://www.instagram.com/reel/DhdQDLTBA8t/",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        }
+      },
+      "style": "recuerdo",
+      "field": "infancia",
+      "sound": null,
+      "score": null,
+      "form": "short"
+    },
+    {
+      "id": "BDty7O2pdzw",
+      "plan": {},
+      "youtube_id": "BDty7O2pdzw",
+      "title": "Lo que mi madre guardaba en el fondo del cajón",
+      "date": "2026-12-27T07:15:20+00:00",
+      "text": "Tras las fiestas, ordenando la cómoda de mi madre, encontré un sobre olvidado. Estaba lleno de billetes usados, doblados con paciencia durante años. Me extrañó ver tanto dinero guardado en el fondo, sin motivo aparente. Ella siempre ajustaba las cuentas del mes y nunca compraba nada para sí misma. Abrí una pequeña libreta que acompañaba a los billetes. Cada fecha anotada correspondía a una urgencia de sus hijos o nietos. No era dinero para caprichos, sino su colchón para rescatarnos sin avisar. Su mayor riqueza nunca fue lo que guardó, sino lo que estuvo dispuesta a dar.",
+      "networks": {
+        "youtube": {
+          "days": 0.39,
+          "views": 21,
+          "likes": 0,
+          "comments": 0,
+          "sent": "2026-12-27T07:15:44Z",
+          "url": "https://youtu.be/BDty7O2pdzw"
+        },
+        "tiktok": {
+          "days": 0.0,
+          "views": 0,
+          "sent": "2026-12-27T16:19:43.665Z",
+          "updated": "2026-12-27T16:18:01.110Z",
+          "url": "https://tiktok.com/@unminparasentir/video/7724018913763265831",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        },
+        "instagram": {
+          "days": 0.0,
+          "views": null,
+          "sent": "2026-12-27T16:17:45.681Z",
+          "updated": "2026-12-27T16:14:29.749Z",
+          "url": "https://www.instagram.com/reel/DhdVV_6NrrH/",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        }
+      },
+      "style": "objeto",
+      "field": "madres y padres",
+      "sound": null,
+      "score": null,
+      "form": "short"
+    },
+    {
+      "id": "8W0HCTJ27X0",
+      "plan": {},
+      "youtube_id": "8W0HCTJ27X0",
+      "title": "El secreto tras las fotos borrosas del abuelo",
+      "date": "2026-12-27T07:10:18+00:00",
+      "text": "El abuelo jamás aprendió a encuadrar bien una sola foto. En cada cumpleaños, sacaba retratos movidos, torcidos y oscuros. De niños nos burlábamos al ver las copias en la mesa. En ninguna salíamos enteros; faltaba una frente o media sonrisa. Él las guardaba en una caja de latón con un cariño misterioso. Decía que eran perfectas, exactamente como las había vivido. Años después, al vaciar su armario, apareció aquella vieja cámara. Entre la funda había una pequeña nota escrita a lápiz. Jamás miraba por el visor. Disparaba apoyando el objetivo en su pecho para mirarnos fijamente a los ojos. Prefería una foto borrosa a perderse un segundo de nuestra alegría real.",
+      "networks": {
+        "youtube": {
+          "days": 0.39,
+          "views": 312,
+          "likes": 11,
+          "comments": 0,
+          "sent": "2026-12-27T07:10:39Z",
+          "url": "https://youtu.be/8W0HCTJ27X0"
+        },
+        "tiktok": {
+          "days": 0.0,
+          "views": 0,
+          "sent": "2026-12-27T15:58:18.297Z",
+          "updated": "2026-12-27T15:56:35.668Z",
+          "url": "https://tiktok.com/@unminparasentir/video/7724013380633120033",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        },
+        "instagram": {
+          "days": 0.0,
+          "views": null,
+          "sent": "2026-12-27T15:56:02.625Z",
+          "updated": "2026-12-27T15:55:04.633Z",
+          "url": "https://www.instagram.com/reel/DhdTDGJOwso/",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        }
+      },
+      "style": "relato",
+      "field": "abuelos",
+      "sound": null,
+      "score": null,
+      "form": "short"
+    }
+  ]
+}
