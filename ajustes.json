@@ -36,5 +36,17 @@
   },
   "horas_vistas": 0,
   "indicaciones": "",
-  "temas_apagados": []
+  "temas_apagados": [],
+  "solo": {
+    "2026-12-28": {
+      "shorts": {
+        "youtube": 5,
+        "tiktok": 5,
+        "instagram": 5
+      },
+      "largos": {
+        "youtube": 3
+      }
+    }
+  }
 }

@@ -3,8 +3,10 @@ from __future__ import annotations
 
 import json
 import re
+from datetime import datetime
 from pathlib import Path
 from typing import Any
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 FILE = ROOT / "ajustes.json"
@@ -18,8 +20,11 @@ def _number(value: Any, default: int, top: int) -> int:
     return max(0, min(top, value)) if isinstance(value, int) and not isinstance(value, bool) else default
 
 
-def load(path: Path = FILE) -> dict[str, Any]:
-    """Ajustes siempre utilizables: lo que falte o no tenga sentido toma su valor normal."""
+def load(path: Path = FILE, day: str | None = None) -> dict[str, Any]:
+    """Ajustes siempre utilizables: lo que falte o no tenga sentido toma su valor normal.
+
+    `solo` cambia las cantidades de un día suelto: {"2026-12-28": {"shorts": {"youtube": 5}}}.
+    """
     try:
         raw = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
@@ -35,8 +40,10 @@ def load(path: Path = FILE) -> dict[str, Any]:
                                         "notes": raw["indicaciones"].strip()[:600] if isinstance(raw.get("indicaciones"), str) else "",
                                         "excluded": [t for t in raw.get("temas_apagados") or [] if isinstance(t, str)]
                                         if isinstance(raw.get("temas_apagados"), list) else []}
+    special = part(part(raw, "solo"), day or datetime.now(ZoneInfo("Europe/Madrid")).date().isoformat())
     for form, name in KINDS.items():
-        clean["count"][form] = {n: _number(part(raw, name).get(n), DEFAULTS[form], LIMITS[form]) for n in NETWORKS[form]}
+        clean["count"][form] = {n: _number(part(special, name).get(n), _number(part(raw, name).get(n), DEFAULTS[form], LIMITS[form]), LIMITS[form])
+                                for n in NETWORKS[form]}
         clean["hours"][form] = {}
         for network in NETWORKS[form]:
             listed = part(hours, name).get(network)
