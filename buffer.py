@@ -5,9 +5,13 @@ def q(text):
         headers={"Authorization": f"Bearer {K}", "Content-Type": "application/json", "User-Agent": "auto-youtube"})
     try: return json.load(urllib.request.urlopen(r, timeout=60))
     except urllib.error.HTTPError as e: return {"error": f"{e.code} {e.read()[:500].decode(errors='replace')}".replace(K, "***")}
-
-o = q("query { account { organizations { id } } }")["data"]["account"]["organizations"][0]["id"]
-r = q('query { posts(first: 50, input: { organizationId: %s, filter: { status: [sent] } }) { edges { node { id channelService externalLink sentAt metricsUpdatedAt text metrics { type value unit } } } } }' % json.dumps(o))
-print("RES", str(r)[:400] if not r.get("data") else "ok")
-for e in (((r.get("data") or {}).get("posts") or {}).get("edges") or []):
-    n = e["node"]; print("POST", n["id"], n["channelService"], n["externalLink"], n["sentAt"], n["metricsUpdatedAt"], n["text"][:40].replace("\n", " "), {m["type"]: m["value"] for m in n["metrics"] or []})
+T = "name kind ofType { name kind ofType { name kind ofType { name kind } } }"
+def nm(t):
+    while t.get("ofType"): t = dict(t["ofType"], nn=t.get("nn") or t["kind"] == "NON_NULL")
+    return str(t["name"]) + ("!" if t.get("nn") else "")
+r = q("{ __schema { mutationType { fields { name args { name type { %s } } type { %s } } } } }" % (T, T))
+for f in r["data"]["__schema"]["mutationType"]["fields"]:
+    print("MUT", f["name"], [(a["name"], nm(a["type"])) for a in f["args"]], nm(f["type"]))
+for t in ("EditPostInput", "UpdatePostInput", "DeletePostInput", "DeletePostPayload", "CreatePostInput", "PostActionPayload", "EditPostPayload", "Channel", "ShareMode"):
+    d = (q('{ __type(name: "%s") { name inputFields { name type { %s } } fields { name type { %s } } possibleTypes { name } enumValues { name } } }' % (t, T, T)).get("data") or {}).get("__type")
+    if d: print("TIPO", t, [(x["name"], nm(x["type"])) for x in (d["inputFields"] or d["fields"] or [])], [x["name"] for x in d["possibleTypes"] or d["enumValues"] or []])
