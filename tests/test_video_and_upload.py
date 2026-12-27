@@ -84,6 +84,7 @@ def test_only_one_video_per_day(monkeypatch, tmp_path, event, dry_run, status, s
     cfg = load_config()
     cfg["dry_run"] = dry_run
     cfg["state"].update(processed_file=str(tmp_path / "p.json"), quota_file=str(tmp_path / "q.json"))
+    cfg["upload"]["max_per_day"] = 1
     main.StateStore(tmp_path / "p.json").add(video_id="a", source_title="b", topic="c", status=status)
     monkeypatch.setenv("GITHUB_EVENT_NAME", event)
     monkeypatch.delenv("GITHUB_STEP_SUMMARY", raising=False)

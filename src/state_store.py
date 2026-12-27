@@ -72,7 +72,13 @@ class StateStore:
         today = datetime.now(timezone.utc).date().isoformat()
         return sum(e["status"] in statuses and e["date"][:10] == today for e in self.entries)
 
-    def add(self, *, video_id: str, source_title: str, topic: str, status: str, youtube_id: str | None = None) -> None:
+    def recent(self, key: str) -> list[str | None]:
+        """Valores de `key` en los vídeos hechos, del más antiguo al más reciente."""
+        return [e.get(key) for e in self.entries if e["status"] != "rejected"]
+
+    def add(self, *, video_id: str, source_title: str, topic: str, status: str, youtube_id: str | None = None,
+            **details: str) -> None:
+        """`details` guarda lo que da variedad: title, field, style y voice."""
         normalized = normalize_topic(topic)
         self.entries.append({
             "video_hash": sha(video_id),
@@ -82,5 +88,6 @@ class StateStore:
             "status": status,  # uploaded | dry_run | rejected
             "youtube_id": youtube_id,
             "date": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            **details,
         })
         write_json(self.path, self.data)

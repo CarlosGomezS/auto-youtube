@@ -21,6 +21,7 @@ from .script_generator import ScriptError, ScriptGenerator, UnsuitableTopic
 from .state_store import StateStore, write_json
 from .topic_selector import Idea, select_ideas
 from .trends import fetch_signals
+from .variety import STYLES, least_recent
 
 log = logging.getLogger("main")
 
@@ -35,13 +36,13 @@ def summarize(lines: list[str]) -> None:
 
 
 def choose_and_write(cfg: dict[str, Any], generator: ScriptGenerator, ideas: list[Idea],
-                     state: StateStore) -> tuple[Idea, dict[str, Any]] | None:
+                     state: StateStore, style: str) -> tuple[Idea, dict[str, Any]] | None:
     """Prueba las mejores ideas por orden hasta obtener un guion apto."""
     for idea in ideas[:cfg["script"]["max_candidates"]]:
         if idea.outlier and idea.outlier.transcript is None:
             idea.outlier.transcript = fetch_transcript(idea.outlier.video_id, cfg["outliers"]["transcript_languages"])
         try:
-            script = generator.generate(idea)
+            script = generator.generate(idea, style)
         except UnsuitableTopic as exc:
             log.warning("Descartado '%s': %s", idea.topic, exc)
             state.add(video_id=idea.key, source_title=idea.source_title, topic=idea.topic, status="rejected")
@@ -66,12 +67,12 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     needed = ["videos.insert"] + (["thumbnails.set"] if form == "long" else [])
 
     youtube_upload = None
-    # El cron tiene varios intentos al día: solo trabaja si aún falta el vídeo de hoy.
+    # El cron tiene varios intentos al día: solo trabaja si aún falta algún vídeo de hoy.
     # Un lanzamiento manual es una orden expresa: no se le aplica el máximo.
     scheduled = os.environ.get("GITHUB_EVENT_NAME") == "schedule"
     counted = ("uploaded", "dry_run") if dry_run else ("uploaded",)
     if scheduled and state.made_today(*counted) >= opts["max_per_day"]:
-        summarize([f"### Nada que hacer: el vídeo de hoy ya está hecho (máximo diario: {opts['max_per_day']})"])
+        summarize([f"### Nada que hacer: los vídeos de hoy ya están hechos (máximo diario: {opts['max_per_day']})"])
         return 0
     if not dry_run:
         if not quota.can_afford(*needed):
@@ -88,7 +89,12 @@ def run(cfg: dict[str, Any], output: Path) -> int:
                    "Baja `min_views` o `min_subs_ratio`, o añade palabras clave en `config.yaml`."])
         return 0
     generator = ScriptGenerator(cfg)
-    chosen = choose_and_write(cfg, generator, select_ideas(generator.llm, cfg, candidates, signals, state), state)
+    style = least_recent(list(STYLES), state.recent("style"))
+    voice = least_recent(cfg["voice"]["edge_voices"], state.recent("voice"))
+    cfg["voice"]["edge_voice"] = voice
+    log.info("Estilo: %s | voz: %s", style, voice)
+    ideas = select_ideas(generator.llm, cfg, candidates, signals, state, finder.own_results())
+    chosen = choose_and_write(cfg, generator, ideas, state, style)
     if not chosen:
         summarize(["### Ninguna idea ha dado un guion válido. Revisa el registro."])
         return 1
@@ -112,16 +118,19 @@ def run(cfg: dict[str, Any], output: Path) -> int:
         lines.append(f"- Outlier: [{o.title}]({o.url}) · score **{o.score}** · {o.ratio_subs}x suscriptores · {o.ratio_median}x mediana")
     lines += [f"- Actualidad: {s.title}" for s in idea.signals]
     lines += [f"- Ángulo propio: {script['original_angle']}", f"- Duración: {built.seconds:.1f} s"]
+    details = {"title": script["title"], "field": idea.field_name, "style": style, "voice": voice}
     if dry_run:
         if cfg["state"]["remember_dry_runs"]:
-            state.add(video_id=idea.key, source_title=idea.source_title, topic=script["topic"], status="dry_run")
+            state.add(video_id=idea.key, source_title=idea.source_title, topic=script["topic"],
+                      status="dry_run", **details)
         lines.append("- **DRY_RUN**: no se ha subido; descarga el MP4 en Artifacts")
     else:
         body = build_body(script, opts, built.credits)
-        video_id = upload_video(youtube_upload, built.video, body, quota, opts["notify_subscribers"])
+        notify = opts["notify_subscribers"] and state.made_today("uploaded") == 0  # un solo aviso al día
+        video_id = upload_video(youtube_upload, built.video, body, quota, notify)
         # Se guarda antes que la miniatura: a partir de aquí el tema no puede repetirse.
         state.add(video_id=idea.key, source_title=idea.source_title, topic=script["topic"],
-                  status="uploaded", youtube_id=video_id)
+                  status="uploaded", youtube_id=video_id, **details)
         if form == "long":
             upload_thumbnail(youtube_upload, video_id, built.thumbnail, quota)
         lines.append(f"- Subido ({opts['privacy_status']}): https://youtu.be/{video_id}")

@@ -31,8 +31,8 @@ def test_signals_survive_a_broken_source(monkeypatch):
     assert signals == [Signal("tendencia", "avión", 'Un avión "cae" (Diario)', "2000+"), Signal("noticia", "Titular", "Texto")]
 
 
-def row(topic, interest, outlier=-1, signals=()):
-    return {"topic": topic, "hook": "h", "angle": "a", "why_now": "w", "outlier_id": outlier, "signal_ids": list(signals), "interest": interest}
+def row(topic, interest, outlier=-1, signals=(), field="historia"):
+    return {"field": field, "topic": topic, "hook": "h", "angle": "a", "why_now": "w", "outlier_id": outlier, "signal_ids": list(signals), "interest": interest}
 
 
 def test_best_ideas_first_without_repeats(tmp_path):
@@ -63,3 +63,29 @@ def test_script_from_news_without_video():
     llm = SimpleNamespace(ask=lambda system, messages, schema: seen.append(messages[0]["content"]) or json.dumps(VALID))
     ScriptGenerator(load_config(), llm).generate(Idea("Rayos volcánicos", "h", "a", "w", 9, signals=[Signal("noticia", "Volcán", "")]))
     assert "<idea>" in seen[0] and "<actualidad>" in seen[0] and "<video_original>" not in seen[0]
+
+
+def test_rotation_and_field_variety(tmp_path):
+    from src.variety import STYLES, least_recent
+    assert least_recent(["a", "b", "c"], ["a", "b", None]) == "c"
+    assert least_recent(["a", "b"], ["b", "a", "b"]) == "a"
+    state, seen = StateStore(tmp_path / "p.json"), []
+    for i in range(len(STYLES)):
+        style = least_recent(list(STYLES), state.recent("style"))
+        seen.append(style)
+        state.add(video_id=str(i), source_title=f"s{i}", topic=f"asunto{i}", status="uploaded", style=style, field="universo")
+    assert sorted(seen) == sorted(STYLES)
+    answer = {"ideas": [row("Agujeros negros", 10, field="universo"), row("Vikingos", 7)]}
+    llm = SimpleNamespace(ask=lambda *a: json.dumps(answer))
+    assert select_ideas(llm, load_config(), [], [], state)[0].topic == "Vikingos"
+
+
+def test_learns_from_own_videos(tmp_path):
+    from src.outlier_finder import OutlierFinder
+    from src.quota import QuotaTracker
+    state, cfg = StateStore(tmp_path / "p.json"), load_config()
+    state.add(video_id="a", source_title="b", topic="c", status="uploaded", youtube_id="yt1")
+    item = {"snippet": {"title": "Mi vídeo", "publishedAt": "2026-01-01T00:00:00Z"}, "statistics": {"viewCount": "900"}}
+    api = SimpleNamespace(videos=lambda: SimpleNamespace(list=lambda **k: SimpleNamespace(execute=lambda num_retries: {"items": [item]})))
+    rows = OutlierFinder(cfg, api, QuotaTracker(tmp_path / "q.json", cfg["quota"]), state).own_results()
+    assert rows[0]["titulo"] == "Mi vídeo" and rows[0]["vistas"] == 900

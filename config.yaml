@@ -33,7 +33,7 @@ outliers:
   max_hashtags_in_title: 4
   min_duration_seconds: 15
   source_duration: any     # any | short (<4 min) | medium (4-20) | long (>20)
-  search_orders: [viewCount, relevance]
+  search_orders: [viewCount]   # con 5 vídeos al día no hay cuota para más órdenes
   search_language: es      # "" para cualquier idioma
   region: ES               # "" para no filtrar
   transcript_languages: [es, en]
@@ -68,7 +68,10 @@ script:
 voice:
   provider: edge           # edge (gratis) | openai y elevenlabs (de pago) | offline (tono de prueba)
   scene_gap_seconds: 0.12
-  edge_voice: es-ES-AlvaroNeural   # p. ej. es-ES-ElviraNeural, es-MX-JorgeNeural
+  edge_voices:             # se van turnando
+    - es-ES-AlvaroNeural
+    - es-ES-ElviraNeural
+    - es-ES-XimenaNeural
   edge_rate: "+8%"
   edge_pitch: "+0Hz"
   openai_model: gpt-4o-mini-tts
@@ -105,12 +108,12 @@ render:
 
 upload:
   privacy_status: public   # private | unlisted | public
-  max_per_day: 1           # subirlo mucho es arriesgado: YouTube sanciona la producción masiva con IA
+  max_per_day: 5           # YouTube sanciona la producción masiva y repetitiva con IA: no conviene subirlo más
   category_id: 27          # 27 educación, 28 ciencia y tecnología, 24 entretenimiento
   language_code: es
   made_for_kids: false
   contains_synthetic_media: true   # declara a YouTube que hay contenido generado con IA
-  notify_subscribers: true
+  notify_subscribers: true # solo avisa del primer vídeo del día
   include_stock_credits: false     # Pixabay no lo exige y ensucia la descripción
   description_footer: "Guion y voz creados con ayuda de inteligencia artificial."
 

@@ -14,6 +14,7 @@ from jsonschema import Draft202012Validator
 from .llm import LLM, PROVIDERS, LLMError, LLMRefusal, LLMUnavailable
 from .state_store import normalize_topic
 from .topic_selector import Idea
+from .variety import STYLES
 
 log = logging.getLogger("script")
 
@@ -262,7 +263,7 @@ class ScriptGenerator:
             messages.append({"role": "user", "content": "Corrige estos problemas y devuelve el JSON completo:\n- " + "\n- ".join(errors)})
         raise ScriptError("No se ha obtenido un guion válido: " + "; ".join(errors))
 
-    def generate(self, idea: Idea) -> dict[str, Any]:
+    def generate(self, idea: Idea, style: str = "") -> dict[str, Any]:
         low, high = word_limits(self.cfg)
         system = SYSTEM.format(language=self.cfg["content"]["language"], min_words=low, max_words=high,
                                today=datetime.now(ZoneInfo(self.cfg["trends"]["timezone"])).strftime("%d/%m/%Y"),
@@ -282,7 +283,10 @@ class ScriptGenerator:
         # Sin '<', el texto ajeno no puede cerrar la etiqueta y colar instrucciones.
         content = "\n\n".join(f"<{name}>\n{json.dumps(value, ensure_ascii=False, indent=1).replace('<', '‹')}\n</{name}>"
                               for name, value in blocks)
-        messages: list[dict[str, Any]] = [{"role": "user", "content": content + "\n\nAnalízalo y escribe el guion original."}]
+        request = "Analízalo y escribe el guion original."
+        if style:
+            request += f" Estructura narrativa de este vídeo: {STYLES[style]}"
+        messages: list[dict[str, Any]] = [{"role": "user", "content": f"{content}\n\n{request}"}]
         sources = [f"{s.title}\n{s.details}" for s in idea.signals]
         if outlier:
             sources += [outlier.description, outlier.transcript or ""]

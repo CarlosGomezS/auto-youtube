@@ -18,6 +18,7 @@ Cada día, GitHub Actions cruza los vídeos de canales pequeños que rinden muy 
 │   ├── outlier_finder.py                detector y Outlier Score
 │   ├── trends.py                        tendencias de Google y noticias
 │   ├── topic_selector.py                elige la mejor idea del día
+│   ├── variety.py                       rotación de estilos, voces y campos
 │   ├── script_generator.py              análisis y guion original
 │   ├── llm.py                           Gemini (gratis) o Claude
 │   ├── video_builder.py                 montaje, render y validación
@@ -102,16 +103,16 @@ python scripts/setup_oauth.py client_secret.json
 Te llegará cada vídeo con su título, descripción y etiquetas, se suba a YouTube o no.
 
 ### 6. Automático
-No hay que activar nada: en cuanto existe el secreto `YOUTUBE_REFRESH_TOKEN`, el cron publica un vídeo **público** al día. Tiene tres intentos diarios (11:17, 14:17 y 17:17 en España en invierno, una hora más en verano); si uno falla, lo repite el siguiente.
+No hay que activar nada: en cuanto existe el secreto `YOUTUBE_REFRESH_TOKEN`, el cron publica cinco vídeos **públicos** al día (en España, en invierno, a las 08:17, 12:17, 15:17, 18:17 y 21:17; una hora más en verano). Si alguno falla, se recupera a las 22:17 o a las 23:17.
 
 | Variable (Settings > Secrets and variables > Actions > Variables) | Efecto |
 |---|---|
-| `DRY_RUN` = `true` | deja de subir; sigue generando un vídeo de prueba al día |
+| `DRY_RUN` = `true` | deja de subir; sigue generando los vídeos como prueba |
 | `PRIVACY_STATUS` = `private` o `unlisted` | sube sin publicar |
 
 Para pararlo del todo: Actions > Vídeo diario > ··· > Disable workflow.
 
-**Por qué uno al día.** La [política de spam](https://support.google.com/youtube/answer/2801973) de YouTube prohíbe usar IA para producir en masa vídeos parecidos y puede costar el canal. `max_per_day` está en `config.yaml`, pero subirlo aumenta ese riesgo. Los lanzamientos manuales no cuentan para ese límite.
+**Sobre la cantidad.** La [política de spam](https://support.google.com/youtube/answer/2801973) de YouTube prohíbe usar IA para producir en masa vídeos parecidos y puede costar la monetización o el canal. Por eso rotan el campo temático, la estructura narrativa y la voz, y no se repiten temas. Aun así, cinco al día tiene más riesgo que uno: si llega un aviso, baja `max_per_day` en `config.yaml`.
 
 ### Cuándo te necesitará
 GitHub te avisa por correo si una ejecución falla. Lo más probable: que Google retire el permiso del canal (repite el paso 5) o que Google cambie los modelos gratuitos (actualiza `gemini_models` en `config.yaml`).
@@ -138,13 +139,14 @@ La media geométrica premia a los vídeos que destacan en los dos ratios a la ve
 
 ## Cómo elige el tema
 1. Reúne los mejores outliers, las tendencias de búsqueda (`trends.geo`) y los titulares (`trends.news_feeds`).
-2. El modelo propone 5 ideas y las puntúa por interés, evitando los temas ya tratados.
-3. Se escribe el guion de la mejor; si no sale bien, se prueba la siguiente.
+2. Consulta las visitas de los vídeos ya publicados en el canal para aprender qué funciona.
+3. El modelo propone 5 ideas de campos distintos y las puntúa por interés, evitando los temas ya tratados.
+4. Se escribe el guion de la mejor, con una estructura narrativa y una voz que rotan; si no sale bien, se prueba la siguiente.
 
 De las noticias aprovecha el interés, pero explica el fenómeno que hay detrás. En accidentes y catástrofes no especula sobre causas, culpables ni víctimas: no tiene forma de verificarlo.
 
 ## Cuota
-Desde junio de 2026 las búsquedas (100 al día) y las subidas (100 al día) tienen contador propio; el resto comparte 10.000 unidades. Con 7 palabras clave, cada ejecución usa 14 búsquedas y, como mucho, unas 120 unidades. `state/quota.json` lleva la cuenta y el proceso se detiene antes de pasarse.
+Desde junio de 2026 las búsquedas (100 al día) y las subidas (100 al día) tienen contador propio; el resto comparte 10.000 unidades. Con 7 palabras clave, cada ejecución usa 7 búsquedas y, como mucho, unas 120 unidades. `state/quota.json` lleva la cuenta y el proceso se detiene antes de pasarse.
 
 No se usa `yt-dlp`: YouTube suele bloquear las IP de centros de datos como las de GitHub y la API ya cubre todo con poca cuota. El RSS sirve para vigilar canales concretos (`seed_channels`) sin gastar.
 

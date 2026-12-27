@@ -115,4 +115,4 @@ def test_finder_end_to_end(tmp_path):
     assert [r.video_id for r in results] == ["win1"]
     assert (results[0].ratio_subs, results[0].ratio_median) == (25, 50)
     assert results[0].score == pytest.approx(35.36)
-    assert quota.used["search"] == len(cfg["content"]["keywords"]) * 2
+    assert quota.used["search"] == len(cfg["content"]["keywords"]) * len(cfg["outliers"]["search_orders"])

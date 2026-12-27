@@ -36,7 +36,7 @@ class GeminiLLM:
         from google import genai
         self.models, self.max_tokens, self.sleep = list(opts["gemini_models"]), opts["max_tokens"], sleep
         self.client = client or genai.Client(api_key=require_env("GEMINI_API_KEY"),
-                                             http_options=genai.types.HttpOptions(timeout=300_000))
+                                             http_options=genai.types.HttpOptions(timeout=100_000))
 
     def ask(self, system: str, messages: list[dict[str, str]], schema: dict[str, Any]) -> str:
         import httpx2
@@ -47,7 +47,7 @@ class GeminiLLM:
                                              response_json_schema=schema, max_output_tokens=self.max_tokens)
         while self.models:
             model = self.models[0]
-            for attempt in range(4):
+            for attempt in range(2):
                 try:
                     return self._read(self.client.models.generate_content(model=model, contents=contents, config=config))
                 except errors.APIError as exc:
@@ -60,8 +60,8 @@ class GeminiLLM:
                         break
                 except (httpx2.TransportError, OSError) as exc:
                     log.warning("%s: fallo de red (%s)", model, type(exc).__name__)
-                if attempt < 3:
-                    self.sleep(30 * (attempt + 1))  # las saturaciones y el límite por minuto se pasan solos
+                if attempt == 0:
+                    self.sleep(25)  # saturación o límite por minuto; si sigue, se cambia de modelo
             self.models.pop(0)  # se descarta para el resto de la ejecución
         raise LLMUnavailable("Ningún modelo gratuito de Gemini responde; mañana se renueva el cupo")
 

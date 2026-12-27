@@ -187,6 +187,17 @@ class OutlierFinder:
         same = views([v for v in recent if short(v) == short(video)])
         return (same if len(same) >= 5 else views(recent)), len(recent) / span_days
 
+    def own_results(self) -> list[dict[str, Any]]:
+        """Visitas públicas de los vídeos ya subidos (1 unidad de cuota), para que el editor aprenda."""
+        ids = [e["youtube_id"] for e in self.state.entries if e.get("youtube_id")][-50:]
+        now, rows = datetime.now(timezone.utc), []
+        for video in self._list_by_id("videos.list", ids, "snippet,statistics"):
+            days = max((now - parse_time(video["snippet"]["publishedAt"])).total_seconds() / 86400, 0.5)
+            views = int(video.get("statistics", {}).get("viewCount", 0))
+            rows.append({"titulo": video["snippet"]["title"], "vistas": views, "vistas_por_dia": round(views / days),
+                         "me_gusta": int(video.get("statistics", {}).get("likeCount", 0)), "dias": round(days, 1)})
+        return sorted(rows, key=lambda r: r["vistas_por_dia"], reverse=True)
+
     def find(self) -> list[Outlier]:
         """Candidatos válidos ordenados por Outlier Score; el primero es el ganador del día."""
         now = datetime.now(timezone.utc)
