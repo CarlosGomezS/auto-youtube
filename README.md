@@ -2,6 +2,8 @@
 
 Cada día, GitHub Actions busca un vídeo de un canal pequeño que esté rindiendo muy por encima de lo normal, escribe un guion original sobre ese tema, monta el vídeo y lo sube a tu canal.
 
+[Política de privacidad](PRIVACIDAD.md) · [Condiciones del servicio](CONDICIONES.md)
+
 ```
 .
 ├── .github/workflows/auto_youtube.yml   cron diario y lanzamiento manual
@@ -49,7 +51,7 @@ En el plan gratuito, el texto que recibe Gemini (datos públicos del vídeo enco
 Se puede hacer entera desde el navegador, sin instalar nada. Cada dato que copies va a un **secreto** de GitHub: Settings > Secrets and variables > Actions > New repository secret.
 
 ### 1. Repositorio
-Crea un repositorio **privado** en GitHub y sube estos archivos, incluida la carpeta oculta `.github`. En uno público, cualquiera podría descargar los vídeos de prueba. Después, edita `keywords` en `config.yaml`.
+Crea un repositorio en GitHub y sube estos archivos, incluida la carpeta oculta `.github`. Tiene que ser **público** al menos hasta completar el paso 5, porque Google exige una página principal y una política de privacidad accesibles. Los secretos nunca se ven, pero el código, el historial y los vídeos de prueba sí. Después, edita `keywords` en `config.yaml`.
 
 ### 2. Dos claves gratuitas
 | Dónde | Secreto |
@@ -67,7 +69,11 @@ Actions > **Vídeo diario** > Run workflow, con *Generar sin subir* marcado. Al 
 ### 5. Permiso para subir a tu canal
 En el mismo proyecto de Google Cloud:
 1. Google Auth Platform: tipo **Externo**, con tu correo.
-2. Público > **Publicar aplicación**, hasta que ponga *En producción*. Hazlo antes de seguir: en *Prueba*, el permiso caduca a los 7 días. Si el botón está desactivado, completa antes los datos de la sección Marca.
+2. Público > **Publicar aplicación**, hasta que ponga *En producción*. Hazlo antes de seguir: en *Prueba*, el permiso caduca a los 7 días. Si el botón está desactivado, completa antes *Información de la marca* (sustituye `USUARIO`) y guarda:
+   - Página principal: `https://github.com/USUARIO/auto-youtube`
+   - Política de privacidad: `https://github.com/USUARIO/auto-youtube/blob/main/PRIVACIDAD.md`
+   - Condiciones: `https://github.com/USUARIO/auto-youtube/blob/main/CONDICIONES.md`
+   - Dominio autorizado: `github.com`
 
 Ahora elige una vía:
 
