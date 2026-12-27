@@ -327,7 +327,10 @@
         "visual_query": "children running garden"
       }
     ],
-    "done": []
+    "done": [
+      "instagram",
+      "tiktok"
+    ]
   },
   {
     "youtube_id": "FaxDopQprBo",
@@ -375,7 +378,10 @@
         "visual_query": "open book pages light"
       }
     ],
-    "done": []
+    "done": [
+      "instagram",
+      "tiktok"
+    ]
   },
   {
     "youtube_id": "BDty7O2pdzw",
@@ -415,7 +421,10 @@
         "visual_query": "mother daughter hug"
       }
     ],
-    "done": []
+    "done": [
+      "instagram",
+      "tiktok"
+    ]
   },
   {
     "youtube_id": "RO8H-y46srs",
@@ -455,6 +464,9 @@
         "visual_query": "pocket watch mechanism"
       }
     ],
-    "done": []
+    "done": [
+      "instagram",
+      "tiktok"
+    ]
   }
 ]
