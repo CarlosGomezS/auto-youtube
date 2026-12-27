@@ -51,7 +51,7 @@ def pick(rows: dict[str, list[dict[str, Any]]], local: datetime, permissions: di
                     found.append((f"tiro:{name}:{video['id']}:{step}", "🚀 Este vídeo va como un tiro",
                                   f"«{video['title']}» lleva {number(n['views'])} visitas en {NAMES[name]}.", n.get("url") or APP))
     if permissions.get("subir") is False:
-        found.append((f"permiso:{local.date()}", "YouTube te necesita", "Ha caducado el permiso para subir vídeos. Hay que renovarlo.", APP))
+        found.append((f"permiso:{local.date()}", "YouTube te necesita", "No se pueden subir vídeos: hay que renovar el permiso. Los pasos están en Mando > Conexiones.", APP))
     for name in broken:
         found.append((f"buffer:{name}:{local.date()}", f"{NAMES.get(name, name)} te necesita", "Se ha desconectado de Buffer. Entra en buffer.com y vuelve a conectarlo.", "https://publish.buffer.com/channels"))
     if local.hour >= 21:

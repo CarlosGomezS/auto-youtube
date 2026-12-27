@@ -265,6 +265,7 @@ function inicio() {
     h('div', { clase: 'redes' }, Object.keys(REDES).map(r => h('button', { clase: 'red ' + r, type: 'button', onclick: () => { E.filtro.red = r; ir('videos'); } }, sello(r), h('span', {}, REDES[r]), h('b', { clase: 'cifra' }, r !== 'youtube' && !p.resumen.short?.[r] ? '–' : corto(total(r))),
       h('small', {}, r === 'youtube' ? `${corto(E.canalVivo?.suscriptores ?? p.canal.suscriptores)} te siguen` : !p.resumen.short?.[r] ? 'Datos en camino' : 'visitas')))),
     !guardado.leer('token') && h('div', { clase: 'estreno' }, h('h2', {}, 'Ponte al mando'), h('p', {}, 'Conecta la app con tu GitHub y podrás decidir cuántos vídeos salen, a qué hora y crear uno cuando quieras.'), h('button', { clase: 'boton', type: 'button', onclick: () => llevarA('llave-token') }, 'Conectar ahora')),
+    p.permisos?.subir === false && h('button', { clase: 'alerta', style: 'border:0;width:100%;text-align:left', type: 'button', onclick: () => llevarA('permisos-youtube') }, 'YouTube no deja subir vídeos: hay que arreglar el permiso. Toca para ver cómo.'),
     E.ajustes.pausado && h('p', { clase: 'alerta' }, 'El canal está en pausa. Lo que ya estaba programado sale, pero no se crea nada nuevo.'),
     p.voz.agotada ? h('p', { clase: 'alerta' }, 'Por hoy se ha acabado la voz gratis. Mañana a las 9:00 vuelve y se crean los vídeos del día.') : fallos > 0 && h('p', { clase: 'alerta' }, `${fallos === 1 ? 'Un vídeo no ha salido' : `${fallos} vídeos no han salido`} hoy a la primera. Se vuelve a intentar solo.`),
     titulo('Lo próximo que sale'),
@@ -436,7 +437,7 @@ function guiaPermisos() {
   const x = E.panel.permisos || {}, todo = x.cambiar && x.audiencia;
   const comprobar = h('button', { clase: 'boton fuerte', type: 'button', onclick: alPulsar(() => lanzar('pulso.yml', undefined, 'Comprobando. Mira aquí en dos minutos.')) }, 'Comprobar');
   return h('details', { id: 'permisos-youtube' }, h('summary', {}, 'Permisos de YouTube', estadoDe(todo && !x.falta_api, 'Dados', x.falta_api ? 'Falta un paso' : 'Faltan')), h('div', {}, h('p', { clase: 'suave' }, 'Para cambiar, mover o cancelar vídeos, saber en qué segundo se va la gente y contar las horas y el dinero.'),
-    x.subir === false && h('p', { clase: 'alerta', style: 'margin-top:12px' }, 'Ahora mismo no se puede subir a YouTube: repite estos pasos.'),
+    x.subir === false && h('p', { clase: 'alerta', style: 'margin-top:12px' }, 'Ahora mismo no se puede subir a YouTube. El Refresh token no encaja con tu ID de cliente o ha caducado: repite estos pasos.'),
     todo && !x.falta_api ? null : pasosDe(
       [h('span', {}, 'Activa la API de estadísticas, en el mismo proyecto de Google.'), h('a', { clase: 'boton', href: 'https://console.cloud.google.com/apis/library/youtubeanalytics.googleapis.com', target: '_blank', rel: 'noopener' }, 'Activar la API')],
       ...(todo ? [] : [[h('span', {}, 'Copia los permisos. Luego abre OAuth Playground y, en la rueda de arriba, marca «Use your own OAuth credentials» con tu ID y tu secreto de cliente.'), h('button', { clase: 'boton', type: 'button', onclick: copiar(PERMISOS, 'Permisos copiados') }, 'Copiar los permisos'), h('a', { clase: 'boton', href: 'https://developers.google.com/oauthplayground/', target: '_blank', rel: 'noopener' }, 'Abrir OAuth Playground')],
