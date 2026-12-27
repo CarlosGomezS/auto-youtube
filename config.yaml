@@ -116,7 +116,7 @@ subtitles:
   color: "#FFFFFF"
   highlight_color: "#FFD98A"
   short: {size: 122, outline: 5, margin_bottom: 560, max_words: 5, max_chars: 26}
-  long: {size: 64, outline: 4, margin_bottom: 70, max_words: 7, max_chars: 42}
+  long: {size: 88, outline: 5, margin_bottom: 80, max_words: 7, max_chars: 38}
 
 music:
   enabled: true
