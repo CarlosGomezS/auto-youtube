@@ -12,6 +12,7 @@ from jsonschema import Draft202012Validator
 
 from .llm import LLM, PROVIDERS, LLMError, LLMRefusal, LLMUnavailable
 from .script_generator import ScriptError, UnsuitableTopic, _obj, capitalize, clean_tags, missing_accents, unescape
+from .story_memory import SAME_STORY, overlap, sketch
 from .themes import get_theme
 from .topic_selector import Idea
 
@@ -154,12 +155,6 @@ def validate_chapters(data: Any, count: int, minimum: int, spanish: bool) -> lis
     return errors
 
 
-def similar(a: str, b: str) -> float:
-    """Parte de las palabras con contenido de `a` que ya estaban en `b`."""
-    one, two = ({w for w in re.findall(r"\w{5,}", t.lower())} for t in (a, b))
-    return len(one & two) / max(len(one), 1)
-
-
 def validate_story(data: Any, minimum: int, spanish: bool, told: list[str] | None = None) -> list[str]:
     errors = [e.message for e in Draft202012Validator(STORY_SCHEMA).iter_errors(data)]
     if errors:
@@ -167,7 +162,7 @@ def validate_story(data: Any, minimum: int, spanish: bool, told: list[str] | Non
     if any(not s["text"].strip() or not s["visual_query"].strip() for s in data["scenes"]):
         errors.append("todas las escenas necesitan text y visual_query")
     text = " ".join(s["text"] for s in data["scenes"])
-    if any(similar(text, other) > 0.42 for other in told or []):
+    if any(overlap(sketch(text), sketch(other)) > SAME_STORY for other in told or []):
         errors.append("esta historia repite otra del mismo vídeo: escribe la del argumento que se te ha dado")
     long = [s["text"][:40] for s in data["scenes"] if len(s["text"].split()) > 48]
     if long:

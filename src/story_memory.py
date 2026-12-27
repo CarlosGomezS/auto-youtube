@@ -10,6 +10,7 @@ from .state_store import StateStore
 
 FAMILY = re.compile(r"\b(madres?|padres?|mam[aá]|pap[aá]|abuel\w*|hij[oa]s?|niet[oa]s?|herman[oa]s?)\b", re.I)
 SKETCH = 60
+SAME_STORY = 0.24  # medido con guiones reales: las repetidas dan 0,28 o más; las distintas, 0,18 como mucho
 
 
 def sketch(text: str) -> list[str]:
@@ -23,7 +24,7 @@ def overlap(a: list[str], b: list[str]) -> float:
 
 
 class StoryMemory:
-    def __init__(self, paths: list[Path], similarity: float = 0.38):
+    def __init__(self, paths: list[Path], similarity: float = SAME_STORY):
         entries = [e for p in paths for e in StateStore(p).entries if e["status"] != "rejected"]
         self.entries = sorted(entries, key=lambda e: e["date"])
         self.similarity = similarity
