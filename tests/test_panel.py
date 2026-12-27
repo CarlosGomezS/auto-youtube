@@ -67,3 +67,12 @@ def test_voice_quota_stops_new_attempts(tmp_path, monkeypatch):
     assert P.voice_left(NOW)
     (tmp_path / "state" / "voz_short.json").write_text('{"dia": "2027-01-04", "usos": {}, "agotada": true}')
     assert not P.voice_left(NOW) and P.voice_left(NOW + timedelta(days=1))
+
+
+def test_un_dia_suelto_cambia_las_cantidades_y_luego_vuelven(tmp_path):
+    from src import settings
+    file = tmp_path / "a.json"
+    file.write_text('{"shorts": {"youtube": 2}, "solo": {"2026-12-28": {"shorts": {"youtube": 5}, "largos": {"youtube": 3}}}}')
+    special, normal = settings.load(file, "2026-12-28"), settings.load(file, "2026-12-29")
+    assert (special["count"]["short"]["youtube"], special["count"]["long"]["youtube"]) == (5, 3)
+    assert (normal["count"]["short"]["youtube"], normal["count"]["long"]["youtube"]) == (2, 2)

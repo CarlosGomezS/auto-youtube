@@ -301,6 +301,10 @@ function horas() {
 // ---------- Mando ----------
 const ESTADO = { success: 'Hecho', failure: 'No ha salido', cancelled: 'Cancelado', skipped: 'Sin trabajo' };
 const TRABAJO = { 'Shorts': 'Crear un corto', 'Vídeos largos': 'Crear un largo', 'Informe diario': 'Aprender de los vídeos', 'Shorts anteriores a otras redes': 'Repartir a TikTok e Instagram' };
+const especiales = a => Object.entries(a.solo || {}).filter(([dia]) => dia >= new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' })).map(([dia, x]) => {
+  const cortos = Math.max(...Object.values({ ...a.shorts, ...x.shorts })), largos = x.largos?.youtube ?? a.largos.youtube;
+  return `Solo el ${new Date(dia + 'T12:00').toLocaleDateString('es-ES', { day: 'numeric', month: 'long' })}: ${cortos} cortos y ${largos} largos. Después, lo de siempre.`;
+});
 function mando() {
   const a = E.ajustes, p = E.panel, token = guardado.leer('token');
   const contador = (f, r, tope) => h('div', { clase: 'fila ' + r }, h('div', { clase: 'crece' }, nombre(r), h('div', { clase: 'moviles ' + f }, Array.from({ length: tope }, (_, i) => h('i', { clase: i < a[f][r] ? '' : 'no' })))), h('div', { clase: 'contador' },
@@ -313,6 +317,7 @@ function mando() {
   };
   const vivos = (E.trabajos || []).slice(0, 8);
   return [h('label', { clase: 'hoja', style: 'display:flex;gap:14px;align-items:center;margin-top:10px' }, h('span', { clase: 'crece' }, h('h3', {}, a.pausado ? 'Canal en pausa' : 'Canal en marcha'), h('span', { clase: 'suave' }, a.pausado ? 'No se crea nada nuevo.' : 'Crea y publica solo cada día.')), h('input', { type: 'checkbox', clase: 'interruptor', checked: !a.pausado, onchange(e) { a.pausado = !e.target.checked; pintar(); } })),
+    ...especiales(a).map(t => h('p', { clase: 'alerta' }, t)),
     titulo('Cortos al día'), h('div', { clase: 'hoja' }, Object.keys(REDES).map(r => contador('shorts', r, 6))), titulo('Largos al día'), h('div', { clase: 'hoja' }, contador('largos', 'youtube', 3)),
     h('div', { clase: 'hoja' }, h('div', { clase: 'meta', style: 'margin:0' }, h('div', {}, h('span', {}, 'Voz gratis que gasta tu plan'), h('b', {}, `${voz} de ${p.voz.tope}`)), h('div', { clase: 'barra' }, h('i', { clase: mucho ? 'mucho' : 'ok', style: `width:${Math.min(100, voz / p.voz.tope * 100)}%` })), h('p', { clase: 'suave' }, mucho ? 'Vas muy justo: algún día puede quedarse un vídeo sin hacer.' : 'Un corto gasta 1 y un largo 3. Llevarlo a las tres redes no gasta más.'))),
     titulo('Crear ahora', p.voz.agotada && 'La voz gratis de hoy se ha acabado. Vuelve a las 9:00.'),
