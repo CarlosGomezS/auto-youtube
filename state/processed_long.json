@@ -1,1 +1,19 @@
-{"version": 1, "entries": []}
+{
+  "version": 1,
+  "entries": [
+    {
+      "video_hash": "470548b6abe04e4c815b210d",
+      "topic_hash": "1aff77979dc5bfb4c495570e",
+      "source_topic_hash": "29fbca3c23ee9b102e1fbae7",
+      "topic": "ano bosque entero hayas",
+      "status": "dry_run",
+      "youtube_id": null,
+      "date": "2026-12-27T08:23:14+00:00",
+      "title": "Un año en el bosque de hayas | Historia para dormir",
+      "field": "bosques y animales",
+      "style": "paseo",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "Se acompaña el ciclo del agua, el cambio de las hojas, la preparación de los refugios de los animales y el sonido del viento, mostrando la perfecta sincronía de la naturaleza."
+    }
+  ]
+}
