@@ -93,9 +93,15 @@ def run(cfg: dict[str, Any], output: Path) -> int:
         theme, reason = choose_theme(cfg["experiment"], results, published_themes)
         apply_theme(cfg, theme)
         log.info("Tipo de vídeo: %s (%s)", theme, reason)
-    candidates = finder.find()
+    try:
+        candidates = finder.find()
+    except QuotaExceeded as exc:  # las historias se inventan: sin búsquedas también se puede trabajar
+        if not cfg["upload"]["works_without_search"]:
+            raise
+        log.warning("%s: se eligen las ideas sin mirar otros vídeos", exc)
+        candidates = []
     signals = fetch_signals(cfg["trends"])
-    if not candidates and not signals:
+    if not candidates and not signals and not cfg["upload"]["works_without_search"]:
         summarize(["### Hoy no hay ningún tema que cumpla los filtros",
                    "Baja `min_views` o `min_subs_ratio`, o añade palabras clave en `config.yaml`."])
         return 0

@@ -74,13 +74,14 @@ script:
   max_transcript_chars: 8000
 
 voice:
-  provider: narrador       # narrador (gratis, expresivo; si se acaba el cupo usa edge) | edge (gratis) | openai y elevenlabs (de pago) | offline (tono de prueba)
+  provider: narrador       # narrador (gratis, expresivo) | edge (gratis) | openai y elevenlabs (de pago) | offline (tono de prueba)
   narrator:                # voz expresiva de Gemini; unas 10 peticiones gratis al día por modelo
     voice: es-es-podcaster-7   # la eligió Carlos: locutor de radio de 51 años, grave, castellano de España
     models: [gemini-3.8-flash-tts, gemini-3.8-flash-lite-tts]
     style: melancólico, tierno y muy calmado, conteniendo la emoción, despacio y con pausas
     whisper: base          # reconoce el audio para cuadrar imagen y subtítulos
     min_match: 0.8
+    backup_voice: false    # false = sin cupo no se publica con otra voz: se espera al siguiente turno
     wait_seconds: 21
   scene_gap_seconds: 0.5   # silencios para que respire
   edge_voices:             # si hay varias, se van turnando
@@ -135,6 +136,7 @@ render:
 
 upload:
   privacy_status: public   # private | unlisted | public
+  works_without_search: true   # sin cuota de búsqueda, inventa la historia igualmente
   max_per_day: 3           # Shorts (los largos, en profiles.long). YouTube sanciona la producción masiva y repetitiva con IA
   category_id: 22          # 22 gente y blogs, 27 educación, 28 ciencia y tecnología, 24 entretenimiento
   language_code: es
@@ -186,7 +188,7 @@ profiles:
       minutes: 45
       chapters: 14
       shots_per_chapter: 5
-      stories_per_request: 2   # solo en colecciones: historias que se narran de una vez
+      stories_per_request: 3   # solo en colecciones: historias que se narran de una vez
       chapters_per_call: 2 # más = menos cupo de Gemini, pero capítulos más cortos
       words_per_minute: 128
       calm_music: true
@@ -324,10 +326,10 @@ theme_settings:
     sleep:
       collection: true     # varias historias independientes, con un plano por frase
       label: Historias emotivas
-      minutes: 22
+      minutes: 19
       chapters: 8
-      words_per_minute: 116
-      min_minutes: 12
+      words_per_minute: 130
+      min_minutes: 14
       paragraph_pause: 0.55
       chapter_pause: 3
       tail_seconds: 10
