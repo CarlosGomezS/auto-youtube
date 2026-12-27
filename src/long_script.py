@@ -47,7 +47,9 @@ el narrador leerá en voz alta («El banco de la estación»).
 - Variedad de verdad: como mucho dos de las historias tratan de madres, padres, hijos, hermanos o abuelos. Las demás, de mundos \
 distintos: amistad, amor a cualquier edad, vecinos, oficios, viajes, el mar, un hospital de noche, una escuela, músicos, un pueblo, \
 un equipo, animales, desconocidos. Ninguna se parece a las de ya_publicados_no_repetir, ni en el giro ni en el objeto.
-- Un protagonista por historia, con nombres, edades y oficios distintos. Como mucho UNA historia gira en torno a una carta, una nota o \
+- Un protagonista por historia, con nombres, edades y oficios distintos. Reparte las edades de verdad: niños, \
+adolescentes, veinteañeros, gente de cuarenta y mayores; como mucho tres pasan de los sesenta. Repasa que no todos los títulos \
+sean objetos («El reloj de...»): usa también momentos, personas y frases. Como mucho UNA historia gira en torno a una carta, una nota o \
 un papel encontrado, y como mucho otra en torno a un objeto heredado: el resto, encuentros, conversaciones, decisiones, \
 esperas, gestos, disculpas y segundas oportunidades.
 - summary: 4 o 5 frases con la historia entera: quién es (nombre, edad, oficio), dónde y cuándo, qué quiere, qué giro hay y \
