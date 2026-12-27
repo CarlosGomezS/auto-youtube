@@ -98,7 +98,7 @@ def main() -> int:
         log.error("Petición no válida")
         return 1
     now = datetime.now(timezone.utc)
-    entry = next((e for path in planner.STATE.values() if path.exists() for e in changes.apply(json.loads(path.read_text(encoding="utf-8"))["entries"])
+    entry = next((e for form, path in planner.STATE.items() if path.exists() for e in planner.full(form, json.loads(path.read_text(encoding="utf-8"))["entries"])
                   if video in (e.get("youtube_id"), e["video_hash"]) and e["status"] == "uploaded"), None)
     if not entry:
         log.error("Ese vídeo no está en el historial")

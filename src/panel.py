@@ -10,7 +10,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from typing import Any
 
-from . import alerts, audience, changes, distributor, learning, orders, planner, replies, settings
+from . import alerts, audience, distributor, learning, orders, piece_plan, planner, replies, settings
 from .config import ROOT, load_config, require_env
 from .logging_utils import setup_logging
 from .outlier_finder import build_youtube_reader
@@ -38,10 +38,10 @@ def youtube_stats(youtube: Any, ids: list[str]) -> tuple[list[dict[str, Any]], d
     """Estadísticas públicas de los vídeos y del canal. Dos o tres unidades de cuota."""
     now, rows, channel = datetime.now(timezone.utc), [], {}
     for start in range(0, len(ids), 50):
-        for v in youtube.videos().list(part="snippet,statistics,contentDetails", id=",".join(ids[start:start + 50])).execute().get("items", []):
+        for v in youtube.videos().list(part="snippet,statistics,contentDetails,status", id=",".join(ids[start:start + 50])).execute().get("items", []):
             stats, sent = v.get("statistics", {}), v["snippet"]["publishedAt"]
             rows.append({"id": v["id"], "vistas": int(stats.get("viewCount", 0)), "me_gusta": int(stats.get("likeCount", 0)),
-                         "comentarios": int(stats.get("commentCount", 0)), "publicado": sent, "segundos": seconds(v.get("contentDetails", {}).get("duration", "")), "dias": round(learning._days(sent, now), 2)})
+                         "comentarios": int(stats.get("commentCount", 0)), "publicado": sent, "publico": v.get("status", {}).get("privacyStatus", "public") == "public", "segundos": seconds(v.get("contentDetails", {}).get("duration", "")), "dias": round(learning._days(sent, now), 2)})
             channel.setdefault("id", v["snippet"]["channelId"])
     if channel:
         found = youtube.channels().list(part="snippet,statistics", id=channel["id"]).execute()["items"][0]
@@ -131,7 +131,7 @@ def main() -> int:
     os.environ["VIDEO_FORMAT"] = "short"
     cfg = load_config()
     now, decided = datetime.now(timezone.utc), settings.load()
-    entries = {f: changes.apply(_read(p.name, {"entries": []})["entries"]) for f, p in planner.STATE.items()}
+    entries = {f: planner.full(f, _read(p.name, {"entries": []})["entries"]) for f, p in planner.STATE.items()}
     replicas = _read("replicas.json", [])
     ids = [e["youtube_id"] for f in entries for e in entries[f] if e.get("youtube_id")][-300:]
     youtube = build_youtube_reader(require_env("YOUTUBE_API_KEY"))
@@ -179,7 +179,9 @@ def main() -> int:
         "resumen": summary(rows), "dias": dict(list(pulse["dias"].items())[-60:]), "curva": curve,
         "dias_de_curva": len({s[:10] for s in pulse.get("horas", {})}), "horas": hours, "horas_recomendadas": chosen,
         "lecciones": _read("lecciones.json", {}), "permisos": {**heard.get("permisos", {}), "falta_api": bool(heard.get("falta_api")), "avisos": bool(os.environ.get("NTFY_TOPIC", "").strip())},
-        "audiencia": {k: heard[k] for k in ("horas", "visitas_shorts_90", "ingresos") if k in heard},
+        "audiencia": {k: heard[k] for k in ("horas", "visitas_shorts_90", "ingresos", "horas_dia") if k in heard},
+        "trozos": {"esperan": sum(i["status"] == "pending" for i in piece_plan.load()), "hechos": sum(i["status"] == "uploaded" for i in piece_plan.load())},
+        "rescates": _read("rescates.json", {}), "listas": _read("listas.json", {}), "canales": _read("canales.json", {}), "semana": _read("semana.json", None),
         "pedidos": {k: v for form in entries for k, v in orders.progress({**decided, "orders": [o for o in decided["orders"] if o["form"] == form]}, entries[form]).items()}, "voz": voice_today(), "temas": EMOTIVE_FIELDS,
         "ventajas": {form: {f: {v: [round(a, 3), n] for v, (a, n) in learning.effects(rows[form], f).items()} for f in learning.FEATURES}
                      for form in rows},

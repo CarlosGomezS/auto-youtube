@@ -118,6 +118,7 @@ def update(rows: list[dict[str, Any]], now: datetime, youtube: Any = None) -> di
             if youtube:
                 try:
                     known["horas"], alive = public_hours(session, year, youtube)
+                    known["horas_dia"] = dict(sorted({**known.get("horas_dia", {}), now.date().isoformat(): known["horas"]}.items())[-60:])
                     log.info("Horas en un año: %s en total, %s en los %d largos públicos", known["horas_todas"], known["horas"], alive)
                 except Exception as exc:  # noqa: BLE001 - sin este dato se sigue pudiendo apuntar a mano
                     log.warning("No se saben las horas de los vídeos públicos: %s", str(exc)[:200])

@@ -21,7 +21,7 @@ from typing import Any
 
 import requests
 
-from . import audience
+from . import audience, followed
 from .config import ROOT
 from .distributor import BufferError, _query
 from .llm import LLM, LLMError
@@ -94,7 +94,7 @@ def gather(entries: list[dict[str, Any]], youtube: list[dict[str, Any]], posts: 
         if e.get("status") == "uploaded":
             videos[e.get("youtube_id") or e["video_hash"]] = {"id": e.get("youtube_id") or e["video_hash"], "plan": e.get("plan") or {},
                 "posts": e.get("posts") or {}, "youtube_id": e.get("youtube_id"), "title": e.get("title") or "", "theme": e.get("theme"),
-                                       "cancelled": bool(e.get("cancelled")), "like": e.get("like"), "date": e["date"], "text": e.get("text", ""), "networks": {},
+                                       "cancelled": bool(e.get("cancelled")), **({"piece": e["piece"]} if e.get("piece") else {"order": True} if e.get("order") else {}), "like": e.get("like"), "date": e["date"], "text": e.get("text", ""), "networks": {},
                                        **{f: e.get(f) for f in FEATURES}}
     by_title = {_title_key(v["title"]): i for i, v in videos.items() if v["title"]} | {_title_key(t): i for t, i in aliases.items()}
     by_post = {p: i for i, v in videos.items() for p in v["posts"].values()}
@@ -102,7 +102,7 @@ def gather(entries: list[dict[str, Any]], youtube: list[dict[str, Any]], posts: 
         if i in stats:
             r = stats[i]
             video["networks"]["youtube"] = {"days": r["dias"], "views": r["vistas"], "likes": r["me_gusta"], "comments": r.get("comentarios", 0),
-                                             "sent": r.get("publicado", ""), "url": f"https://youtu.be/{i}"}
+                                             "sent": r.get("publicado", ""), "public": r.get("publico", True), "url": f"https://youtu.be/{i}"}
     for post in posts:
         video = videos.get(by_post.get(post.get("id", ""), "") or by_title.get(post["title"], ""))
         if video:
@@ -220,7 +220,7 @@ def write_lessons(llm: LLM, form: str) -> dict[str, Any] | None:
             "videos_propios": [{"titulo": r["title"], "nota": r["score"], "redes": r["networks"], "tema": r["field"],
                                 "estructura": r["style"], "aguante": {k: v for k, v in (r.get("retencion") or {}).items() if k != "curva"}, "texto": r["text"][:900]} for r in shown],
             "ventajas": {f: {v: {"nota": round(a, 2), "videos": n} for v, (a, n) in effects(rows, f).items()} for f in FEATURES},
-            "videos_ajenos_con_exito": trends[-30:], "lecciones_anteriores": lessons.get(form, {})}
+            "videos_ajenos_con_exito": trends[-30:] + followed.as_trends(form)[:15], "lecciones_anteriores": lessons.get(form, {})}
     try:
         answer = json.loads(llm.ask(ANALYST, [{"role": "user", "content": json.dumps(data, ensure_ascii=False).replace("<", "‹")}],
                                     LESSONS_SCHEMA))

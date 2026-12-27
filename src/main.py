@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from . import changes, learning, order_writer, orders, planner, settings
+from . import changes, learning, order_writer, orders, pieces, planner, settings
 from .config import ROOT, ConfigError, apply_theme, load_config, require_env
 from .distributor import share_everywhere
 from .experiment import choose_theme, report
@@ -103,7 +103,7 @@ def run(cfg: dict[str, Any], output: Path) -> int:
         summarize(["### Nada que hacer: los vídeos de hoy ya están hechos, o el panel está en pausa"])
         return 0
     if scheduled or os.environ.get("CUANDO") == "programado":
-        moments = planner.plan(form, decided, changes.apply(state.entries), now, extra=bool(order))
+        moments = planner.plan(form, decided, planner.full(form, state.entries), now, extra=bool(order))
         if not moments:
             summarize(["### Nada que hacer: ya está todo programado para hoy y mañana"])
             return 0
@@ -217,6 +217,8 @@ def run(cfg: dict[str, Any], output: Path) -> int:
                   status="uploaded", youtube_id=video_id or None, plan=plan, posts=posts, **details)
         if form == "long" and on_youtube:
             upload_thumbnail(youtube_upload, video_id, built.thumbnail, quota)
+            if any(decided["pieces"].values()):
+                lines.append(f"- Historias guardadas para TikTok e Instagram: {pieces.keep(video_id, idea.field_name, sound, output / 'trozos.zip')}")
         others = [n for n in networks_wanted if n in cfg["social"]["services"]]
         if form == "short" and others and opts["privacy_status"] == "public":
             networks = share_everywhere(built.video, script, {**cfg["social"], "services": others}, moments, posts)

@@ -192,6 +192,9 @@ Desde la app también se puede:
 - **Pedir vídeos** («Haz otro como este» y «Cuéntame una idea»). Quedan en `pedidos`, dentro de `ajustes.json`, y se crean en cuanto hay voz, además de los del día.
 - **Cambiar lo que aún no ha salido**: título, hora o que no salga (`cambios.yml` y `src/manage.py`). Si YouTube falla, no se toca ninguna red.
 - **Ver cuánto aguanta la gente** cada vídeo (`src/audience.py`, con la YouTube Analytics API activada). También lo usa el aprendizaje.
+- **Trozos de los largos** (`trozos.yml`, `src/pieces.py`): cada historia de un largo, en vertical, para TikTok e Instagram, con la voz ya grabada.
+- **Segunda oportunidad** (`src/rescue.py`): otro título si un vídeo no arranca en dos días, y mide si ha servido.
+- **Listas de reproducción** (`src/playlists.py`), **canales a seguir** (`src/followed.py`) y **resumen del domingo** (`src/weekly.py`). Los lanza cada tarde `mejoras.yml`.
 - **Recibir avisos** con ntfy (secreto `NTFY_TOPIC`, `src/alerts.py`).
 - **Leer comentarios** con una respuesta sugerida (`src/replies.py`); la envías tú.
 

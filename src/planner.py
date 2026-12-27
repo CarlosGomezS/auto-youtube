@@ -15,7 +15,7 @@ from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
 
-from . import changes, orders, settings as S
+from . import changes, orders, piece_plan, settings as S
 
 LOCAL = ZoneInfo("Europe/Madrid")
 HOURS_FILE = S.ROOT / "state" / "horas.json"
@@ -71,9 +71,14 @@ def hours_for(form: str, network: str, settings: dict[str, Any], learned: dict[s
     return best_hours(values, count, MINUTES[network])
 
 
+def full(form: str, entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Historial con los cambios de la app y, en los cortos, los trozos de los largos: también ocupan hora."""
+    return changes.apply(entries + (piece_plan.as_entries() if form == "short" else []))
+
+
 def _entries(form: str) -> list[dict[str, Any]]:
     try:
-        return changes.apply(json.loads(STATE[form].read_text(encoding="utf-8"))["entries"])
+        return full(form, json.loads(STATE[form].read_text(encoding="utf-8"))["entries"])
     except (OSError, ValueError, KeyError):
         return []
 

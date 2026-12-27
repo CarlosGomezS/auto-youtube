@@ -40,6 +40,9 @@ def load(path: Path = FILE, day: str | None = None) -> dict[str, Any]:
                                         "notes": raw["indicaciones"].strip()[:600] if isinstance(raw.get("indicaciones"), str) else "",
                                         "excluded": [t for t in raw.get("temas_apagados") or [] if isinstance(t, str)]
                                         if isinstance(raw.get("temas_apagados"), list) else []}
+    clean["pieces"] = {n: _number(part(raw, "trozos").get(n), 2, 3) for n in ("tiktok", "instagram")}
+    clean["rescue"], clean["playlists"] = raw.get("segunda_oportunidad") is not False, raw.get("listas") is not False
+    clean["channels"] = [c for c in raw.get("canales") if isinstance(c, str) and re.fullmatch(r"@[\w.\-·]{3,40}", c)][:12] if isinstance(raw.get("canales"), list) else []
     clean["orders"] = []
     for o in raw.get("pedidos") if isinstance(raw.get("pedidos"), list) else []:
         if isinstance(o, dict) and re.fullmatch(r"[\w-]{4,40}", str(o.get("id") or "")) and o.get("forma") in KINDS:

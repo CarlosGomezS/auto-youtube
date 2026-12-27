@@ -134,15 +134,17 @@ def validate_video(path: Path, size: tuple[int, int], expected: float, limit: fl
     return seconds
 
 
-def build_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, workdir: Path) -> BuiltVideo:
+def build_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, workdir: Path,
+                narration: tts.Narration | None = None) -> BuiltVideo:
+    """Con `narration` se usa una voz ya grabada, sin límite de un minuto."""
     output.mkdir(parents=True, exist_ok=True)
     workdir.mkdir(parents=True, exist_ok=True)
     size, fps = video_size(cfg), cfg["render"]["fps"]
     form = cfg["content"]["format"]
-    limit = SHORT_LIMIT if form == "short" else None
+    limit = SHORT_LIMIT if form == "short" and not narration else None
     tail = float(cfg["render"]["tail_seconds"])  # respiro final para que la música termine
 
-    narration = tts.build_narration([s["narration"] for s in script["scenes"]], cfg["voice"], workdir,
+    narration = narration or tts.build_narration([s["narration"] for s in script["scenes"]], cfg["voice"], workdir,
                                     max_seconds=limit - tail - 0.2 if limit else None)
     total = math.ceil((narration.seconds + tail) * fps) / fps
     log.info("Voz lista: %.1f s, %d palabras", narration.seconds, len(narration.words))
@@ -189,7 +191,7 @@ def build_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, workd
     (workdir / "planos.txt").write_text("".join(f"file '{s.name}'\n" for s in joined), encoding="utf-8")
 
     # Rutas relativas con cwd=workdir: evita escapar ':' y '\' en los filtros de FFmpeg.
-    inputs: list[Any] = ["-f", "concat", "-safe", 0, "-i", "planos.txt", "-i", narration.audio.name]
+    inputs: list[Any] = ["-f", "concat", "-safe", 0, "-i", "planos.txt", "-i", narration.audio.resolve()]
     # La voz ya llega a su volumen final; normalizar la mezcla subiría la música en los silencios.
     finish = f"alimiter=limit=0.84:level=false,apad,atrim=0:{total:.3f}[a]"
     burn = "ass=subtitulos.ass:fontsdir=fonts" if cfg["subtitles"]["enabled"] else "null"
