@@ -1,30 +1,31 @@
-import json, os, pathlib, time, urllib.request, urllib.error
-from google import genai
+import base64, json, os, pathlib, time, urllib.request, urllib.error
 K = os.environ["GEMINI_API_KEY"]
-out = pathlib.Path("voces"); out.mkdir(exist_ok=True)
-c = genai.Client(api_key=K); log = {}
-def safe(e): return f"{type(e).__name__}: {str(e)[:500]}".replace(K, "***")
-def rest(path, body=None):
-    q = urllib.request.Request("https://generativelanguage.googleapis.com/" + path, data=json.dumps(body).encode() if body else None,
+out = pathlib.Path("voces"); out.mkdir(exist_ok=True); log = {}
+def rest(path, body):
+    q = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/" + path, data=json.dumps(body).encode(),
                                headers={"x-goog-api-key": K, "Content-Type": "application/json"})
-    try: return json.load(urllib.request.urlopen(q, timeout=120))
-    except urllib.error.HTTPError as e: return {"error": f"{e.code} {e.read()[:300].decode(errors='replace')}".replace(K, "***")}
-r = rest("v1beta/voices?language_code=es-ES&page_size=200"); log["lista"] = r if "error" in r else [{k: v for k, v in x.items() if "audio" not in k.lower()} for x in r.get("voices", [])]
-r = rest("v1beta/models?pageSize=1000"); log["tts"] = r if "error" in r else [m["name"] for m in r["models"] if "tts" in m["name"]]
+    try: return json.load(urllib.request.urlopen(q, timeout=180))
+    except urllib.error.HTTPError as e: return {"error": f"{e.code} {e.read()[:700].decode(errors='replace')}".replace(K, "***")}
 TEXT = ("Mi padre dejaba cada noche la luz del portal encendida. <short pause> Yo creía que era un despiste. "
         "El día que me fui de casa, siguió haciéndolo. Y al año siguiente, también. <short pause> "
         "Ayer volví, muy tarde, sin avisar. La luz estaba encendida. <long pause> "
         "Entonces lo entendí. No era un despiste. Era su manera de esperarme.")
-STYLE = "calmada, melancólica y tierna, conteniendo la emoción, como un recuerdo que duele y a la vez consuela; despacio, con pausas, en castellano de España"
-for voice in ("Algieba", "Algenib", "Enceladus", "Charon"):
-    log[voice] = {}
-    for model in ("gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts", "gemini-3.1-flash-tts-preview"):
+STYLE = "melancólico, tierno y muy calmado, conteniendo la emoción, despacio y con pausas"
+def speak(key, voice):
+    for model in ("gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"):
+        time.sleep(21)
+        r = rest(f"models/{model}:generateContent", {"contents": [{"role": "user", "parts": [{"text": TEXT, "speechMetadata": {"style": STYLE}}]}],
+                 "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"voice": voice}}}})
         try:
-            time.sleep(21)
-            part = {"text": TEXT, "speech_metadata": {"style": STYLE}} if "3.8" in model else {"text": f"Lee con voz {STYLE}:\n{TEXT.replace('<', '[').replace('>', ']')}"}
-            r = c.models.generate_content(model=model, contents=[{"role": "user", "parts": [part]}],
-                config={"response_modalities": ["AUDIO"], "speech_config": {"voice_config": {"voice": voice} if "3.8" in model else {"prebuilt_voice_config": {"voice_name": voice}}}})
-            p = r.candidates[0].content.parts[0].inline_data
-            (out / f"{voice}.wav").write_bytes(p.data); log[voice] |= {"mime": p.mime_type, "model": model, "bytes": len(p.data)}; break
-        except Exception as e: log[voice][f"error_{model}"] = safe(e)
+            p = r["candidates"][0]["content"]["parts"][0]["inlineData"]
+            data = base64.b64decode(p["data"]); (out / f"{key}.wav").write_bytes(data)
+            log[key] = log.get(key, {}) | {"voz": voice, "mime": p["mimeType"], "model": model, "bytes": len(data), "uso": r.get("usageMetadata")}; return
+        except (KeyError, IndexError): log[key] = log.get(key, {}) | {f"error_{model}": str(r)[:700]}
+for key, name, desc in (
+  ("1_a_medida_mayor", "Narrador a media luz", "Hombre español de unos 65 años, de Castilla, con voz muy grave, cálida y aterciopelada, algo rota por los años. Habla castellano de España, despacio y cerca del micrófono, con pena serena."),
+  ("2_a_medida_actor", "Actor de doblaje", "Actor de doblaje español de unos 50 años, de Madrid, con voz de barítono profunda, limpia y envolvente. Castellano de España, íntimo y conmovido, como quien narra una película triste.")):
+    r = rest("voices", {"store": True, "voice": {"model": "gemini-3.8-flash-tts", "type": "prompted", "display_name": name, "gender": "male", "language_code": "es-ES", "prompted": {"input": desc}}})
+    vid = r.get("id") or (r.get("voice") or {}).get("id"); log[key] = {"crear": {k: v for k, v in r.items() if "audio" not in k.lower()}}
+    if vid: speak(key, vid)
+for key, voice in (("3_grave_59", "es-es-assistant-3"), ("4_radio_51", "es-es-podcaster-7"), ("5_consuelo_46", "es-es-advisor-8")): speak(key, voice)
 (out / "voces.json").write_text(json.dumps(log, ensure_ascii=False, indent=1))
