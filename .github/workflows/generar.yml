@@ -10,6 +10,9 @@ on:
       dry_run:
         type: string         # solo en los lanzamientos manuales: true | false
         default: "true"
+      cuando:
+        type: string         # ahora | programado
+        default: programado
 
 permissions:
   contents: write
@@ -23,6 +26,8 @@ jobs:
       # Para pararlo, crea la variable de repositorio DRY_RUN con valor true.
       DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || vars.DRY_RUN || (secrets.YOUTUBE_REFRESH_TOKEN == '' && 'true' || 'false') }}
       VIDEO_FORMAT: ${{ inputs.format }}
+      CUANDO: ${{ inputs.cuando }}
+      VOZ: ${{ inputs.format }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -31,19 +36,25 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
-          cache: pip
+
+      - name: ¿Falta algún vídeo?
+        id: turno
+        run: python -m src.planner ${{ inputs.format }}
 
       - name: Instalar FFmpeg, sintetizador y dependencias
+        if: steps.turno.outputs.falta == 'true'
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fluidsynth fluid-soundfont-gm
           pip install -q -r requirements.txt
 
       - name: Pruebas unitarias
+        if: steps.turno.outputs.falta == 'true'
         run: python -m pytest -q
 
       - name: Generar (y subir si procede)
         id: generar
+        if: steps.turno.outputs.falta == 'true'
         env:
           PRIVACY_STATUS: ${{ vars.PRIVACY_STATUS }}
           SCRIPT_PROVIDER: ${{ vars.SCRIPT_PROVIDER }}

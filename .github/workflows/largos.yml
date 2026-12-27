@@ -2,18 +2,19 @@ name: Vídeos largos
 
 on:
   schedule:
-    # Horas en UTC; en España, una más en invierno y dos en verano.
-    - cron: "37 8 * * *"
-    - cron: "37 17 * * *"
-    # Repesca: solo trabajan si alguno de los dos ha fallado.
-    - cron: "37 20 * * *"
-    - cron: "37 21 * * *"
+    # Igual que los Shorts: solo trabaja si falta algún largo de los que pide ajustes.json.
+    - cron: "37 8-20/2 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
         description: "Generar sin subir"
         type: boolean
         default: true
+      cuando:
+        description: "ahora | programado (a la mejor hora libre)"
+        type: choice
+        options: [ahora, programado]
+        default: ahora
 
 permissions:
   contents: write            # para guardar state/
@@ -28,4 +29,5 @@ jobs:
     with:
       format: long
       dry_run: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.dry_run) || 'true' }}
+      cuando: ${{ inputs.cuando || 'programado' }}
     secrets: inherit

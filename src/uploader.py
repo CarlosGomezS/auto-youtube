@@ -68,7 +68,7 @@ def build_uploader_client() -> Any:
     return build("youtube", "v3", credentials=credentials, cache_discovery=False)
 
 
-def build_body(script: dict[str, Any], opts: dict[str, Any], credits: list[str]) -> dict[str, Any]:
+def build_body(script: dict[str, Any], opts: dict[str, Any], credits: list[str], publish_at: str = "") -> dict[str, Any]:
     description = script["description"]
     if opts["include_stock_credits"] and credits:
         extra = "\n\nImágenes de stock:\n" + "\n".join(credits)
@@ -82,7 +82,9 @@ def build_body(script: dict[str, Any], opts: dict[str, Any], credits: list[str])
         },
         "status": {
             # Siempre explícito: si se omite, YouTube publica en 'public'.
-            "privacyStatus": opts["privacy_status"],
+            # Programado: YouTube exige que esté en privado hasta la hora prevista.
+            "privacyStatus": "private" if publish_at else opts["privacy_status"],
+            **({"publishAt": publish_at} if publish_at else {}),
             "selfDeclaredMadeForKids": bool(opts["made_for_kids"]),
             "containsSyntheticMedia": bool(opts["contains_synthetic_media"]),
         },

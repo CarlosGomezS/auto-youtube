@@ -1,0 +1,40 @@
+{
+  "pausado": false,
+  "shorts": {
+    "youtube": 3,
+    "tiktok": 3,
+    "instagram": 3
+  },
+  "largos": {
+    "youtube": 2
+  },
+  "horas": {
+    "modo": "auto",
+    "shorts": {
+      "youtube": [
+        "13:30",
+        "18:30",
+        "21:30"
+      ],
+      "tiktok": [
+        "13:00",
+        "18:00",
+        "21:00"
+      ],
+      "instagram": [
+        "14:00",
+        "19:00",
+        "21:30"
+      ]
+    },
+    "largos": {
+      "youtube": [
+        "18:00",
+        "21:00"
+      ]
+    }
+  },
+  "horas_vistas": 0,
+  "indicaciones": "",
+  "temas_apagados": []
+}

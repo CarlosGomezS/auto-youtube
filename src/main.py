@@ -8,10 +8,11 @@ import os
 import shutil
 import sys
 import tempfile
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from . import learning
+from . import learning, planner, settings
 from .config import ROOT, ConfigError, apply_theme, load_config, require_env
 from .distributor import share_everywhere
 from .experiment import choose_theme, report
@@ -82,12 +83,23 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     # El cron tiene varios intentos al día: solo trabaja si aún falta algún vídeo de hoy.
     # Un lanzamiento manual es una orden expresa: no se le aplica el máximo.
     scheduled = os.environ.get("GITHUB_EVENT_NAME") == "schedule"
-    counted = ("uploaded", "dry_run") if dry_run else ("uploaded",)
-    if scheduled and state.made_today(*counted) >= opts["max_per_day"]:
-        summarize([f"### Nada que hacer: los vídeos de hoy ya están hechos (máximo diario: {opts['max_per_day']})"])
+    decided = settings.load()
+    now, moments = datetime.now(timezone.utc), {}
+    if scheduled and planner.made_today(state.entries, now, ("uploaded", "dry_run") if dry_run else ("uploaded",)) >= settings.per_day(decided, form):
+        summarize(["### Nada que hacer: los vídeos de hoy ya están hechos, o el panel está en pausa"])
         return 0
+    if scheduled or os.environ.get("CUANDO") == "programado":
+        moments = planner.plan(form, decided, state.entries, now)
+        if not moments:
+            summarize(["### Nada que hacer: ya está todo programado para hoy y mañana"])
+            return 0
+        log.info("Saldrá: %s", ", ".join(f"{n} {datetime.fromisoformat(t).astimezone(planner.LOCAL):%d/%m %H:%M}" for n, t in moments.items()))
+        networks_wanted = list(moments)
+    else:  # lanzamiento manual: sale en cuanto esté, en las redes que tienen algún vídeo al día
+        networks_wanted = [n for n, c in decided["count"][form].items() if c] or ["youtube"]
+    on_youtube = "youtube" in networks_wanted
     if not dry_run:
-        if not quota.can_afford(*needed):
+        if on_youtube and not quota.can_afford(*needed):
             raise QuotaExceeded("No queda cuota para subir; se aborta antes de gastar en guion y vídeo")
         # Se comprueba el acceso al principio: si el token ha caducado, mejor saberlo ya.
         from .uploader import build_body, build_uploader_client, upload_thumbnail, upload_video
@@ -115,6 +127,8 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     generator = LongScriptGenerator(cfg) if form == "long" else ScriptGenerator(cfg)
     learned = learning.load(form)
     generator.lessons = learning.lessons_for(form)
+    if decided["notes"]:
+        generator.lessons = {**generator.lessons, "indicaciones_del_dueño_del_canal": decided["notes"]}
     learning.remember_trends(form, candidates)
     style = learning.choose(list(get_theme(cfg).styles), "style", learned, state.recent("style"), least_recent)
     voice = least_recent(cfg["voice"]["edge_voices"], state.recent("voice"))
@@ -125,7 +139,7 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     memory = StoryMemory([ROOT / p for p in cfg["state"]["memory_files"]])
     generator.memory = memory
     ideas = select_ideas(generator.llm, cfg, candidates, signals, state,
-                         [r for r in results if r["tipo"] == cfg["content"]["theme"]][:25], memory, learned, generator.lessons)
+                         [r for r in results if r["tipo"] == cfg["content"]["theme"]][:25], memory, learned, generator.lessons, decided["excluded"])
     chosen = choose_and_write(cfg, generator, ideas, state, style, memory)
     if not chosen:
         summarize(["### Ninguna idea ha dado un guion válido. Revisa el registro."])
@@ -167,22 +181,29 @@ def run(cfg: dict[str, Any], output: Path) -> int:
                       status="dry_run", **details)
         lines.append("- **DRY_RUN**: no se ha subido; descarga el MP4 en Artifacts")
     else:
-        body = build_body(script, opts, built.credits)
-        notify = opts["notify_subscribers"] and state.made_today("uploaded") == 0  # un solo aviso al día
-        video_id = upload_video(youtube_upload, built.video, body, quota, notify)
-        # Se guarda antes que la miniatura: a partir de aquí el tema no puede repetirse.
+        video_id = ""
+        if on_youtube:
+            body = build_body(script, opts, built.credits, moments.get("youtube", ""))
+            notify = opts["notify_subscribers"] and state.made_today("uploaded") == 0  # un solo aviso al día
+            video_id = upload_video(youtube_upload, built.video, body, quota, notify)
+        posts: dict[str, str] = {}
+        plan = moments or {n: now.isoformat(timespec="seconds") for n in networks_wanted}
+        # Se guarda antes que nada más: a partir de aquí el tema no puede repetirse. `plan` y `posts` se completan después.
         state.add(video_id=idea.key, source_title=idea.source_title, topic=script["topic"],
-                  status="uploaded", youtube_id=video_id, **details)
-        if form == "long":
+                  status="uploaded", youtube_id=video_id or None, plan=plan, posts=posts, **details)
+        if form == "long" and on_youtube:
             upload_thumbnail(youtube_upload, video_id, built.thumbnail, quota)
-        if form == "short" and opts["privacy_status"] == "public":
-            networks = share_everywhere(built.video, script, cfg["social"])
+        others = [n for n in networks_wanted if n in cfg["social"]["services"]]
+        if form == "short" and others and opts["privacy_status"] == "public":
+            networks = share_everywhere(built.video, script, {**cfg["social"], "services": others}, moments, posts)
+            state.save()
             if os.environ.get("BUFFER_API_KEY", "").strip():
-                keep_pending(built.video, script, video_id, networks, cfg["social"]["services"])
+                keep_pending(built.video, script, video_id or state.entries[-1]["video_hash"], networks, others)
             lines.append(f"- Otras redes: {', '.join(networks) or 'ninguna'}")
-        lines.append(f"- Subido ({opts['privacy_status']}): https://youtu.be/{video_id}")
+        if video_id:
+            lines.append(f"- YouTube: https://youtu.be/{video_id}" + (f" (programado: {moments['youtube']})" if moments.get("youtube") else ""))
     send_to_telegram(built.video, script, "Vídeo de prueba: no se ha subido a YouTube" if dry_run
-                     else f"Subido a YouTube ({opts['privacy_status']}): https://youtu.be/{video_id}")
+                     else f"Vídeo creado: https://youtu.be/{video_id}")
     if cfg["experiment"]["enabled"]:
         lines += report(cfg["experiment"], results)
     lines.append(f"- Cuota usada hoy: {quota.summary()}")

@@ -50,15 +50,16 @@ def caption(script: dict[str, Any], limit: int) -> str:
     return text if len(text) <= limit else text[:limit - 1].rsplit(" ", 1)[0] + "…"
 
 
-def _mutation(channel: str, service: str, asset: str, text: str) -> str:
+def _mutation(channel: str, service: str, asset: str, text: str, due: str = "") -> str:
     # Instagram exige el tipo de publicación; en ambas redes se declara que hay contenido creado con IA.
     metadata = {"instagram": "metadata: { instagram: { type: reel, shouldShareToFeed: true, isAiGenerated: true } }",
                 "tiktok": "metadata: { tiktok: { isAiGenerated: true } }"}[service]
-    return ("mutation { createPost(input: { text: %s, channelId: %s, schedulingType: automatic, mode: shareNow, "
+    return ("mutation { createPost(input: { text: %s, channelId: %s, schedulingType: automatic, mode: %s, "
             "needsApproval: false, %s, "
             "assets: [{ video: { id: %s, metadata: { thumbnailOffset: 1500 } } }] }) "
             "{ ... on PostActionSuccess { post { id } } ... on MutationError { message } } }"
-            % (json.dumps(text, ensure_ascii=False), json.dumps(channel), metadata, json.dumps(asset)))
+            % (json.dumps(text, ensure_ascii=False), json.dumps(channel),
+               f"customScheduled, dueAt: {json.dumps(due)}" if due else "shareNow", metadata, json.dumps(asset)))
 
 
 def _outcome(key: str, post: str, checks: int = 5) -> tuple[str, str]:
@@ -96,8 +97,11 @@ def ready_services(opts: dict[str, Any]) -> list[str]:
     return [c["service"] for c in _channels(key, opts["services"])[1]] if key and opts["enabled"] else []
 
 
-def share_everywhere(video: Path, script: dict[str, Any], opts: dict[str, Any]) -> list[str]:
-    """Devuelve las redes en las que se ha publicado. Un fallo aquí nunca afecta a YouTube."""
+def share_everywhere(video: Path, script: dict[str, Any], opts: dict[str, Any], plan: dict[str, str] | None = None,
+                     posts: dict[str, str] | None = None) -> list[str]:
+    """Devuelve las redes en las que se ha publicado o programado. Un fallo aquí nunca afecta a YouTube.
+
+    `plan` dice cuándo sale en cada red (sin fecha, ahora mismo); en `posts` se apunta el identificador de cada publicación."""
     key = os.environ.get("BUFFER_API_KEY", "").strip()
     if not key or not opts["enabled"]:
         log.info("Otras redes sin configurar")
@@ -111,11 +115,17 @@ def share_everywhere(video: Path, script: dict[str, Any], opts: dict[str, Any]) 
         asset = _upload(key, organization, video)
         for channel in targets:
             service = channel["service"]
-            mutation = _mutation(channel["id"], service, asset, caption(script, opts["caption_limit"]))
+            mutation = _mutation(channel["id"], service, asset, caption(script, opts["caption_limit"]), (plan or {}).get(service, ""))
             result = _query(key, mutation, attempts=1)["createPost"]  # sin reintentos: podría publicarse dos veces
             if result.get("message"):
                 log.warning("%s: %s", service, result["message"])
             else:
+                if posts is not None:
+                    posts[service] = result["post"]["id"]
+                if (plan or {}).get(service):
+                    done.append(service)
+                    log.info("%s: programado para %s", service, plan[service])
+                    continue
                 state, detail = _outcome(key, result["post"]["id"])
                 if state == "error":
                     log.warning("%s no ha aceptado el vídeo: %s", service, detail)

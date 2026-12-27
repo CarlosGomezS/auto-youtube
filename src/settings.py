@@ -1,0 +1,50 @@
+"""Lo que Carlos decide desde el panel (ajustes.json): cuántos vídeos al día en cada red y a qué horas. Solo biblioteca estándar."""
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parent.parent
+FILE = ROOT / "ajustes.json"
+KINDS = {"short": "shorts", "long": "largos"}
+NETWORKS = {"short": ("youtube", "tiktok", "instagram"), "long": ("youtube",)}
+LIMITS = {"short": 6, "long": 3}  # el cupo de voz gratuito no da para más
+DEFAULTS = {"short": 3, "long": 2}
+
+
+def _number(value: Any, default: int, top: int) -> int:
+    return max(0, min(top, value)) if isinstance(value, int) and not isinstance(value, bool) else default
+
+
+def load(path: Path = FILE) -> dict[str, Any]:
+    """Ajustes siempre utilizables: lo que falte o no tenga sentido toma su valor normal."""
+    try:
+        raw = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        raw = {}
+    raw = raw if isinstance(raw, dict) else {}
+
+    def part(parent: Any, key: str) -> dict:
+        found = parent.get(key) if isinstance(parent, dict) else None
+        return found if isinstance(found, dict) else {}
+
+    hours, clean = part(raw, "horas"), {"paused": raw.get("pausado") is True, "auto": part(raw, "horas").get("modo") != "manual",
+                                        "count": {}, "hours": {},
+                                        "notes": raw["indicaciones"].strip()[:600] if isinstance(raw.get("indicaciones"), str) else "",
+                                        "excluded": [t for t in raw.get("temas_apagados") or [] if isinstance(t, str)]
+                                        if isinstance(raw.get("temas_apagados"), list) else []}
+    for form, name in KINDS.items():
+        clean["count"][form] = {n: _number(part(raw, name).get(n), DEFAULTS[form], LIMITS[form]) for n in NETWORKS[form]}
+        clean["hours"][form] = {}
+        for network in NETWORKS[form]:
+            listed = part(hours, name).get(network)
+            clean["hours"][form][network] = sorted({h for h in listed if isinstance(h, str) and re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", h)}) \
+                if isinstance(listed, list) else []
+    return clean
+
+
+def per_day(settings: dict[str, Any], form: str) -> int:
+    """Vídeos que hay que crear al día: los que pide la red que más quiere."""
+    return 0 if settings["paused"] else max(settings["count"][form].values())

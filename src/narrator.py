@@ -7,23 +7,44 @@ from __future__ import annotations
 
 import base64
 import difflib
+import json
 import logging
+import os
 import re
 import time
 import unicodedata
 from dataclasses import dataclass
+from datetime import datetime
 from pathlib import Path
 from typing import Any
+from zoneinfo import ZoneInfo
 
 import requests
 
-from .config import require_env
+from .config import ROOT, require_env
 from .media import MediaError, duration, ffmpeg
 
 log = logging.getLogger("narrador")
 
 API = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
 PAUSES = {"short": " <short pause> ", "long": " <long pause> "}
+
+
+def _voice_day() -> str:
+    """Día del cupo: se renueva a medianoche en el Pacífico, las 09:00 en España."""
+    return datetime.now(ZoneInfo("America/Los_Angeles")).date().isoformat()
+
+
+def note_use(model: str = "", exhausted: bool = False) -> None:
+    """Lleva la cuenta de las narraciones del día, para el panel y para no intentarlo en balde. Un archivo por trabajo."""
+    path = ROOT / "state" / f"voz_{os.environ.get('VOZ', 'local')}.json"
+    data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    if data.get("dia") != _voice_day():
+        data = {"dia": _voice_day(), "usos": {}, "agotada": False}
+    if model:
+        data["usos"][model] = data["usos"].get(model, 0) + 1
+    data["agotada"] = data["agotada"] or exhausted
+    path.write_text(json.dumps(data, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
 class NarratorUnavailable(MediaError):
@@ -120,6 +141,7 @@ class Narrator:
             try:
                 raw = target.with_suffix(".crudo.wav")
                 raw.write_bytes(self._speak(model, text))
+                note_use(model)
                 ffmpeg("-i", raw, "-ar", 48000, "-ac", 1, target)
                 raw.unlink()
                 try:
@@ -151,6 +173,7 @@ class Narrator:
                 self.models.pop(0)
                 failures = 0
             self.sleep(self.opts["wait_seconds"] * max(failures, 0.1))
+        note_use(exhausted=True)
         raise NarratorUnavailable("El narrador expresivo no está disponible hoy")
 
 

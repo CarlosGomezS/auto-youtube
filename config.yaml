@@ -137,7 +137,6 @@ render:
 upload:
   privacy_status: public   # private | unlisted | public
   works_without_search: true   # sin cuota de búsqueda, inventa la historia igualmente
-  max_per_day: 3           # Shorts (los largos, en profiles.long). YouTube sanciona la producción masiva y repetitiva con IA
   category_id: 22          # 22 gente y blogs, 27 educación, 28 ciencia y tecnología, 24 entretenimiento
   language_code: es
   made_for_kids: false
@@ -216,7 +215,6 @@ profiles:
       grade: night
     upload:
       category_id: 27
-      max_per_day: 2
     state:
       processed_file: state/processed_long.json
       quota_file: state/quota_long.json

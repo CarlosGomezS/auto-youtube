@@ -38,6 +38,7 @@ jobs:
       - name: Montar y publicar
         env:
           VIDEO_FORMAT: short
+          VOZ: replicas
           CUANTOS: ${{ inputs.cuantos || '1' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
@@ -47,7 +48,7 @@ jobs:
       - name: Guardar lo hecho
         if: always()
         run: |
-          git add state/replicas.json
+          git add state/replicas.json state/voz_replicas.json 2>/dev/null || git add state/replicas.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
