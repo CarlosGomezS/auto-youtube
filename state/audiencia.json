@@ -1,9 +1,10 @@
 {
-  "fecha": "2026-12-27T18:11:35+00:00",
+  "fecha": "2026-12-27T18:17:41+00:00",
   "permisos": {
-    "subir": true,
-    "cambiar": false,
-    "audiencia": false,
-    "dinero": false
-  }
+    "subir": null,
+    "cambiar": null,
+    "audiencia": null,
+    "dinero": null
+  },
+  "falta_api": false
 }
