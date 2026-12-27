@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-27T18:23:48+00:00",
-  "buffer_fecha": "2026-12-27T18:23:48+00:00",
+  "fecha": "2026-12-27T18:31:06+00:00",
+  "buffer_fecha": "2026-12-27T18:31:06+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
     "nombre": "Un Minuto para Sentir",
@@ -11,9 +11,9 @@
     "short": {
       "youtube": {
         "videos": 9,
-        "visitas": 2716,
+        "visitas": 2627,
         "mediana": 104,
-        "likes": 64,
+        "likes": 63,
         "comments": 0,
         "shares": 0,
         "saves": 0
@@ -33,7 +33,7 @@
   },
   "dias": {
     "2026-12-27": {
-      "youtube": 421,
+      "youtube": 428,
       "tiktok": 0,
       "suscriptores": 2240
     }
@@ -41,7 +41,7 @@
   "curva": {
     "17": 7.0,
     "18": 229.0,
-    "19": 183.0
+    "19": 190.0
   },
   "dias_de_curva": 1,
   "horas": {
@@ -505,14 +505,17 @@
   },
   "lecciones": {},
   "permisos": {
-    "subir": false,
-    "cambiar": false,
-    "audiencia": false,
-    "dinero": false,
+    "subir": true,
+    "cambiar": true,
+    "audiencia": true,
+    "dinero": true,
     "falta_api": false,
     "avisos": false
   },
-  "audiencia": {},
+  "audiencia": {
+    "horas": 904.7,
+    "visitas_shorts_90": 745
+  },
   "pedidos": {},
   "voz": {
     "usadas": 36,
@@ -584,7 +587,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 0.19,
+          "days": 0.2,
           "views": 0,
           "likes": 0,
           "comments": 0,
@@ -609,7 +612,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 0.22,
+          "days": 0.23,
           "views": 0,
           "likes": 0,
           "comments": 0,
@@ -634,7 +637,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 0.25,
+          "days": 0.26,
           "views": 2,
           "likes": 0,
           "comments": 0,
@@ -659,7 +662,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 0.28,
+          "days": 0.29,
           "views": 2,
           "likes": 0,
           "comments": 0,
@@ -684,7 +687,7 @@
       "text": "Yo creía que aquellos guantes de lana colgados del farol eran un despiste. Cada fin de año, mientras el pueblo entero brindaba, mi quitanieves limpiaba la plaza. El frío cortaba la cara y mis manos apenas respondían al volante. Aun así, junto a la bombilla, siempre aparecía un par limpio y seco. Hasta que una medianoche vi una luz encendida en la antigua relojería. El viejo relojero me miraba tiritar desde su mesa de trabajo. Él tejía cada par pensando en mis manos durante la helada. Hay quien cuida de los demás sin hacer ningún ruido.",
       "networks": {
         "youtube": {
-          "days": 0.3,
+          "days": 0.31,
           "views": 25,
           "likes": 0,
           "comments": 0,
@@ -734,7 +737,7 @@
       "networks": {
         "youtube": {
           "days": 0.31,
-          "views": 314,
+          "views": 250,
           "likes": 10,
           "comments": 0,
           "sent": "2026-12-27T11:04:32Z",
@@ -782,8 +785,8 @@
       "text": "¿Por qué mi madre guardaba cada folleto de la farmacia en una caja? Al vaciar sus cajones aparecieron cuadernos con renglones muy torcidos. Eran letras infantiles firmadas con su nombre, con pulso tembloroso. Pensé que eran tareas perdidas de cuando éramos pequeños. Pero la fecha de la última libreta era de hace unos meses. De mayor, había aprendido a juntar las vocales despacio. Lo hacía a escondidas, sentada en la cocina, con una lupa. Nunca nos leyó cuentos porque a ella nadie le enseñó a leer. Ahora entiendo por qué sonreía tanto cuando le regalábamos libros. Quería descifrar el mundo para leernos la vida en voz alta.",
       "networks": {
         "youtube": {
-          "days": 0.31,
-          "views": 60,
+          "days": 0.32,
+          "views": 59,
           "likes": 2,
           "comments": 0,
           "sent": "2026-12-27T10:55:07Z",
@@ -831,7 +834,7 @@
       "text": "Hoy se han abrazado en la plaza tras treinta años de silencio. Entre sus dedos temblorosos sostenían una carta con un sello gastado. Ayer, al mover un estante de la estafeta, el cartero encontró ese sobre. Llevaba tres décadas escondido en una grieta del suelo. En aquellas líneas, ella le pedía que no subiera a aquel tren. Durante años, los dos creyeron que el otro prefirió callar. Una simple carta perdida guardaba la verdad que los separó. Hay miradas que no envejecen cuando el perdón llega a tiempo.",
       "networks": {
         "youtube": {
-          "days": 0.32,
+          "days": 0.33,
           "views": 104,
           "likes": 3,
           "comments": 0,
@@ -881,7 +884,7 @@
       "networks": {
         "youtube": {
           "days": 0.4,
-          "views": 602,
+          "views": 571,
           "likes": 9,
           "comments": 0,
           "sent": "2026-12-27T08:52:21Z",
@@ -929,8 +932,8 @@
       "text": "¿Por qué mi hermano mayor dejó esa franja de tierra sin sembrar? Llevábamos veinte años sin cruzarnos ni una sola palabra. Nos separamos tras repartir el viejo campo familiar. Yo creía que era puro orgullo de los dos. Hoy, al preparar la tierra antes de Nochevieja, miré mejor. Aquella linde intacta era el paso exacto hacia el abrevadero. Él la dejó libre para que mis ovejas pudieran beber. Caminé hasta su puerta con el corazón en un puño. Él solo me abrió y dijo que ya refrescaba. A veces el rencor calla, pero el cuidado permanece.",
       "networks": {
         "youtube": {
-          "days": 0.4,
-          "views": 1230,
+          "days": 0.41,
+          "views": 1231,
           "likes": 28,
           "comments": 0,
           "sent": "2026-12-27T08:46:51Z",
@@ -978,9 +981,9 @@
       "text": "El viejo relojero apagó la luz dejando sus relojes cinco minutos adelantados. El barrio entero pensó que al anciano se le había ido la cabeza. Nadie entendía por qué adelantaba las manecillas antes de cerrar para siempre. En la pared aún colgaba el horario de los autobuses de la mañana. Cada día, los vecinos corrían al trabajo mirando de reojo ese escaparate. Creían que era tarde, apretaban el paso, y siempre llegaban a tiempo. Él nunca dijo nada. Solo les regalaba cinco minutos cada mañana. A veces, el mayor acto de amor es silencioso y lleva cuerda.",
       "networks": {
         "youtube": {
-          "days": 0.4,
-          "views": 38,
-          "likes": 1,
+          "days": 0.41,
+          "views": 42,
+          "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T08:40:59Z",
           "url": "https://youtu.be/RO8H-y46srs"
@@ -1068,8 +1071,8 @@
       "text": "Tras las fiestas, ordenando la cómoda de mi madre, encontré un sobre olvidado. Estaba lleno de billetes usados, doblados con paciencia durante años. Me extrañó ver tanto dinero guardado en el fondo, sin motivo aparente. Ella siempre ajustaba las cuentas del mes y nunca compraba nada para sí misma. Abrí una pequeña libreta que acompañaba a los billetes. Cada fecha anotada correspondía a una urgencia de sus hijos o nietos. No era dinero para caprichos, sino su colchón para rescatarnos sin avisar. Su mayor riqueza nunca fue lo que guardó, sino lo que estuvo dispuesta a dar.",
       "networks": {
         "youtube": {
-          "days": 0.46,
-          "views": 31,
+          "days": 0.47,
+          "views": 33,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T07:15:44Z",
