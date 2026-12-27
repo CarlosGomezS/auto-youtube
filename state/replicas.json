@@ -407,5 +407,45 @@
       }
     ],
     "done": []
+  },
+  {
+    "youtube_id": "RO8H-y46srs",
+    "title": "Por qué el viejo relojero adelantaba las horas",
+    "description": "El viejo relojero del barrio dejó sus relojes adelantados antes de cerrar para siempre.\n\nUn pequeño detalle en su escaparate escondía el gesto más generoso con sus vecinos.\n\n¿Alguna vez te ayudó alguien sin pedirte nada a cambio?\n\n#historias #relatos #emociones",
+    "scenes": [
+      {
+        "narration": "El viejo relojero apagó la luz dejando sus relojes cinco minutos adelantados.",
+        "visual_query": "old clock shop"
+      },
+      {
+        "narration": "El barrio entero pensó que al anciano se le había ido la cabeza.",
+        "visual_query": "old man thinking"
+      },
+      {
+        "narration": "Nadie entendía por qué adelantaba las manecillas antes de cerrar para siempre.",
+        "visual_query": "clock hands closeup"
+      },
+      {
+        "narration": "En la pared aún colgaba el horario de los autobuses de la mañana.",
+        "visual_query": "bus stop morning"
+      },
+      {
+        "narration": "Cada día, los vecinos corrían al trabajo mirando de reojo ese escaparate.",
+        "visual_query": "people walking street morning"
+      },
+      {
+        "narration": "Creían que era tarde, apretaban el paso, y siempre llegaban a tiempo.",
+        "visual_query": "people running bus"
+      },
+      {
+        "narration": "Él nunca dijo nada. Solo les regalaba cinco minutos cada mañana.",
+        "visual_query": "old watchmaker hands"
+      },
+      {
+        "narration": "A veces, el mayor acto de amor es silencioso y lleva cuerda.",
+        "visual_query": "pocket watch mechanism"
+      }
+    ],
+    "done": []
   }
 ]

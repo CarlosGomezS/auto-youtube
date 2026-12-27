@@ -115,3 +115,17 @@ def test_personal_instagram_is_skipped(tmp_path, monkeypatch):
     fake_buffer(monkeypatch, ["instagram-profile", "tiktok-account"])
     assert distributor.ready_services(OPTS) == ["tiktok"]
     assert distributor.share_everywhere(video, SCRIPT, OPTS) == ["tiktok"]
+
+
+def test_a_batch_stops_when_the_list_or_the_voice_runs_out(monkeypatch):
+    from src import replicate
+    from src.narrator import NarratorUnavailable
+    results = [["tiktok"], [], ["instagram"], None, ["no debería"]]
+    monkeypatch.setattr(replicate, "replicate_next", lambda: results.pop(0))
+    monkeypatch.setenv("CUANTOS", "9")
+    assert replicate.main() == 0 and results == [["no debería"]]
+
+    def no_voice():
+        raise NarratorUnavailable("sin cupo")
+    monkeypatch.setattr(replicate, "replicate_next", no_voice)
+    assert replicate.main() == 1
