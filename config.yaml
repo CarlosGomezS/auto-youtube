@@ -326,9 +326,11 @@ theme_settings:
     sleep:
       collection: true     # varias historias independientes, con un plano por frase
       label: Historias emotivas
-      minutes: 19
-      chapters: 8
-      words_per_minute: 130
+      minutes: 17
+      chapters: 9
+      words_per_story: 400      # se piden de más: el modelo se queda corto
+      min_words_per_story: 280  # 9 x 280 palabras son unos 16 minutos con esta voz
+      words_per_minute: 158
       min_minutes: 14
       paragraph_pause: 0.55
       chapter_pause: 3

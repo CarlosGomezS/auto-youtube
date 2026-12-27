@@ -11,7 +11,7 @@ from zoneinfo import ZoneInfo
 from jsonschema import Draft202012Validator
 
 from .llm import LLM, PROVIDERS, LLMError, LLMRefusal, LLMUnavailable
-from .script_generator import ScriptError, UnsuitableTopic, _obj, clean_tags, missing_accents, unescape
+from .script_generator import ScriptError, UnsuitableTopic, _obj, capitalize, clean_tags, missing_accents, unescape
 from .themes import get_theme
 from .topic_selector import Idea
 
@@ -43,6 +43,9 @@ COLLECTION_REQUEST = """Prepara el índice de {kind} de unos {minutes} minutos: 
 
 - Exactamente {chapters} capítulos, y cada uno es una historia completa y distinta. title: su título, de 2 a 6 palabras, que \
 el narrador leerá en voz alta («El banco de la estación»).
+- Un protagonista por historia, con nombres, edades y oficios distintos. Como mucho UNA historia gira en torno a una carta, una nota o \
+un papel encontrado, y como mucho otra en torno a un objeto heredado: el resto, encuentros, conversaciones, decisiones, \
+esperas, gestos, disculpas y segundas oportunidades.
 - summary: 4 o 5 frases con la historia entera: quién es (nombre, edad, oficio), dónde y cuándo, qué quiere, qué giro hay y \
 cómo termina. Repasa que cuadre: que cada cosa tenga su porqué y que el final se deduzca de lo contado.
 - visual_queries: lista vacía.
@@ -54,11 +57,15 @@ lista de historias: se añade sola.
 - fiction=true: son inventadas, y ni los títulos ni la descripción pueden decir que ocurrieron de verdad.
 - suitable=false solo si el tema no es apto para todos los públicos."""
 
-STORY_REQUEST = """Índice del vídeo:
-{outline}
+STORY_REQUEST = """Escribe completa esta historia, y solo esta:
 
-Escribe ahora completa la historia {number}, «{title}», y solo esa. Unas {words} palabras (nunca menos de {minimum}), en \
-escenas de 12 a 32 palabras. Tómate tu tiempo: presenta a la persona con un detalle, deja que la quieran, y no corras en el final.
+Título: {title}
+Argumento: {summary}
+
+El vídeo trae además estas otras, que ya están contadas aparte (no uses sus personajes, objetos ni giros): {others}
+
+Respeta el nombre, el lugar y el giro del argumento. Unas {words} palabras (nunca menos de {minimum}), en \
+escenas de 12 a 32 palabras. Son al menos 14 escenas. Tómate tu tiempo: presenta a la persona con un detalle, deja que la quieran, y no corras en el final.
 - No leas el título ni digas «historia». No la cierres con una moraleja.
 - Antes de responder, reléela como quien no la conoce: ¿se entiende todo a la primera?, ¿cuadra?, ¿cada visual_query enseña \
 lo que dice su frase? Corrige lo que falle."""
@@ -136,12 +143,21 @@ def validate_chapters(data: Any, count: int, minimum: int, spanish: bool) -> lis
     return errors
 
 
-def validate_story(data: Any, minimum: int, spanish: bool) -> list[str]:
+def similar(a: str, b: str) -> float:
+    """Parte de las palabras con contenido de `a` que ya estaban en `b`."""
+    one, two = ({w for w in re.findall(r"\w{5,}", t.lower())} for t in (a, b))
+    return len(one & two) / max(len(one), 1)
+
+
+def validate_story(data: Any, minimum: int, spanish: bool, told: list[str] | None = None) -> list[str]:
     errors = [e.message for e in Draft202012Validator(STORY_SCHEMA).iter_errors(data)]
     if errors:
         return errors
     if any(not s["text"].strip() or not s["visual_query"].strip() for s in data["scenes"]):
         errors.append("todas las escenas necesitan text y visual_query")
+    text = " ".join(s["text"] for s in data["scenes"])
+    if any(similar(text, other) > 0.42 for other in told or []):
+        errors.append("esta historia repite otra del mismo vídeo: escribe la del argumento que se te ha dado")
     long = [s["text"][:40] for s in data["scenes"] if len(s["text"].split()) > 48]
     if long:
         errors.append(f"escenas demasiado largas, divídelas: {'; '.join(long[:4])}")
@@ -193,12 +209,17 @@ class LongScriptGenerator:
                          {"role": "user", "content": "Corrige esto y devuelve el JSON completo:\n- " + "\n- ".join(errors)}]
         raise ScriptError("No se ha obtenido un guion largo válido: " + "; ".join(errors)[:300])
 
-    def _write_stories(self, system: str, chapters: list[dict[str, Any]], index: str, words: int, minimum: int) -> None:
+    def _write_stories(self, system: str, chapters: list[dict[str, Any]], words: int, minimum: int) -> None:
+        told: list[str] = []
         for number, chapter in enumerate(chapters, 1):
-            answer = self._ask(system, STORY_REQUEST.format(outline=index, number=number, title=chapter["title"], words=words,
-                                                            minimum=minimum),
-                               STORY_SCHEMA, lambda d: validate_story(d, minimum, self.spanish))
+            others = "; ".join(c["title"] for c in chapters if c is not chapter)
+            answer = self._ask(system, STORY_REQUEST.format(title=chapter["title"], summary=chapter["summary"], others=others,
+                                                            words=words, minimum=minimum),
+                               STORY_SCHEMA, lambda d: validate_story(d, minimum, self.spanish, told))
             scenes = answer["scenes"]
+            for scene in scenes:
+                scene["text"] = capitalize(scene["text"])
+            told.append(" ".join(s["text"] for s in scenes))
             # El narrador anuncia el título; se oye sobre la primera imagen de la historia.
             chapter["paragraphs"] = [chapter["title"].rstrip(".") + ".", *(re.sub(r"\s+", " ", s["text"]).strip() for s in scenes)]
             chapter["visual_queries"] = [scenes[0]["visual_query"], *(s["visual_query"].strip() for s in scenes)]
@@ -227,7 +248,7 @@ class LongScriptGenerator:
 
         index = "\n".join(f"{i}. {c['title']}: {c['summary']}" for i, c in enumerate(outline["chapters"], 1))
         if collection:
-            self._write_stories(system, outline["chapters"], index, words, minimum)
+            self._write_stories(system, outline["chapters"], self.sleep["words_per_story"], self.sleep["min_words_per_story"])
         step, last = self.sleep["chapters_per_call"], ""
         for start in range(0, 0 if collection else count, step):
             batch = outline["chapters"][start:start + step]

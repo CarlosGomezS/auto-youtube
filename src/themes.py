@@ -442,10 +442,10 @@ sentido de lo que creíamos y un final que consuela y se recuerda. Atrapa desde 
 assert COLLECTION_SCRIPT.count("colección") and "Cada historia está completa" in COLLECTION_SCRIPT  # los cambios se han aplicado
 
 COLLECTION_SELECTOR = _focused(EMOTIVE_SELECTOR.replace("de vídeos de menos de un minuto que", "de colecciones de historias que").replace(
-    "Se cuenta en 45 segundos y se", "Es el hilo que une ocho historias cortas distintas (reencuentros, cartas que llegaron tarde, gestos de "
+    "Se cuenta en 45 segundos y se", "Es el hilo que une nueve historias cortas distintas (reencuentros, cartas que llegaron tarde, gestos de "
     "desconocidos, la última vez, segundas oportunidades), y se"), """
 
-Cada idea es el sentimiento o la situación que comparten las ocho historias del vídeo, no una historia suelta.""")
+Cada idea es el sentimiento o la situación que comparten las nueve historias del vídeo, no una historia suelta.""")
 
 UNSAFE_TRICKS = (r"\b(lej[ií]a|amon[ií]ac\w*|salfum[aá]n|agua fuerte|sosa c[aá]ustica|[aá]cido clorh\w+|disolvente|gasolina|butano|"
                  r"gas|el[eé]ctric\w*|enchufes?|cables?|cuadro de luz|mechero|cerillas?|soplete|medicament\w*|cura[rn]?)\b")
@@ -483,7 +483,7 @@ THEMES = {
         "lugares": "Cada historia sucede en un lugar distinto: una estación, una cocina, un hospital, un puerto, una escuela.",
         "estaciones": "Las historias recorren el año, de un invierno al siguiente."}, EMOTIVE_FIELDS,
         "una colección de historias emotivas",
-        "digan qué se va a sentir y que son varias historias, con la palabra clave al principio. Por ejemplo: «Historias emotivas: ocho "
+        "digan qué se va a sentir y que son varias historias, con la palabra clave al principio. Por ejemplo: «Historias emotivas: nueve "
         "reencuentros que llegaron tarde». Nunca «reales»: son inventadas"),
     # Tipos del experimento actual
     "trucos": Theme(_focused(ENIGMA_SCRIPT, TRICKS_FOCUS), _focused(ENIGMA_SELECTOR, TRICKS_FOCUS), {

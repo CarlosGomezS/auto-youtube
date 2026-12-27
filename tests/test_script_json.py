@@ -62,7 +62,7 @@ def test_clean_tags_respects_youtube_limit():
 
 def test_finalize_derives_required_fields():
     out = finalize(VALID, "Pie")
-    assert out["narration_script"].startswith("palabra") and out["visual_queries"] == ["night forest"] * 3
+    assert out["narration_script"].startswith("Palabra") and out["visual_queries"] == ["night forest"] * 3
     assert out["description"].endswith("Pie")
 
 
