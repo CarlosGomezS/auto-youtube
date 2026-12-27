@@ -5,15 +5,9 @@ def q(text):
         headers={"Authorization": f"Bearer {K}", "Content-Type": "application/json", "User-Agent": "auto-youtube"})
     try: return json.load(urllib.request.urlopen(r, timeout=60))
     except urllib.error.HTTPError as e: return {"error": f"{e.code} {e.read()[:500].decode(errors='replace')}".replace(K, "***")}
-def t(x):
-    while x and not x.get("name"): x = x.get("ofType")
-    return (x or {}).get("name")
-F = "name type { name kind ofType { name kind ofType { name kind ofType { name } } } }"
-s = q('query { __schema { queryType { fields { name args { %s } %s } } } }' % (F, F))
-for f in s["data"]["__schema"]["queryType"]["fields"]: print("CONSULTA", f["name"], t(f["type"]), [(a["name"], t(a["type"])) for a in f["args"]])
-n = q('query { __schema { types { name } } }')
-names = [x["name"] for x in n["data"]["__schema"]["types"]]
-print("TIPOS", [x for x in names if any(k in x.lower() for k in ("metric", "analytic", "insight", "statistic"))])
-for name in ["Post", "PostsInput", "PostsFiltersInput"] + [x for x in names if any(k in x.lower() for k in ("metric", "analytic", "insight", "statistic"))][:14]:
-    z = (q('query { __type(name: "%s") { fields { %s } inputFields { %s } enumValues { name } } }' % (name, F, F)).get("data") or {}).get("__type") or {}
-    print("TIPO", name, [(f["name"], t(f["type"])) for f in (z.get("fields") or z.get("inputFields") or [])], [e["name"] for e in z.get("enumValues") or []][:60])
+
+o = q("query { account { organizations { id } } }")["data"]["account"]["organizations"][0]["id"]
+r = q('query { posts(first: 50, input: { organizationId: %s, filter: { status: [sent] } }) { edges { node { id channelService externalLink sentAt metricsUpdatedAt text metrics { type value unit } } } } }' % json.dumps(o))
+print("RES", str(r)[:400] if not r.get("data") else "ok")
+for e in (((r.get("data") or {}).get("posts") or {}).get("edges") or []):
+    n = e["node"]; print("POST", n["id"], n["channelService"], n["externalLink"], n["sentAt"], n["metricsUpdatedAt"], n["text"][:40].replace("\n", " "), {m["type"]: m["value"] for m in n["metrics"] or []})
