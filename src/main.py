@@ -1,4 +1,4 @@
-"""Orquestador: outlier -> guion -> vídeo -> subida -> historial."""
+"""Orquestador: outliers y actualidad -> idea -> guion -> vídeo -> subida -> historial."""
 from __future__ import annotations
 
 import argparse
@@ -15,10 +15,12 @@ from .config import ROOT, ConfigError, load_config, require_env
 from .llm import LLMUnavailable
 from .logging_utils import redact, setup_logging
 from .notifier import send_to_telegram
-from .outlier_finder import Outlier, OutlierFinder, build_youtube_reader, fetch_transcript
+from .outlier_finder import OutlierFinder, build_youtube_reader, fetch_transcript
 from .quota import QuotaExceeded, QuotaTracker
 from .script_generator import ScriptError, ScriptGenerator, UnsuitableTopic
 from .state_store import StateStore, write_json
+from .topic_selector import Idea, select_ideas
+from .trends import fetch_signals
 
 log = logging.getLogger("main")
 
@@ -32,25 +34,26 @@ def summarize(lines: list[str]) -> None:
     log.info("Resumen:\n%s", text)
 
 
-def choose_and_write(cfg: dict[str, Any], candidates: list[Outlier], state: StateStore) -> tuple[Outlier, dict[str, Any]] | None:
-    """Prueba los mejores outliers por orden hasta obtener un guion apto."""
-    generator = ScriptGenerator(cfg)
-    for outlier in candidates[:cfg["script"]["max_candidates"]]:
-        outlier.transcript = fetch_transcript(outlier.video_id, cfg["outliers"]["transcript_languages"])
+def choose_and_write(cfg: dict[str, Any], generator: ScriptGenerator, ideas: list[Idea],
+                     state: StateStore) -> tuple[Idea, dict[str, Any]] | None:
+    """Prueba las mejores ideas por orden hasta obtener un guion apto."""
+    for idea in ideas[:cfg["script"]["max_candidates"]]:
+        if idea.outlier and idea.outlier.transcript is None:
+            idea.outlier.transcript = fetch_transcript(idea.outlier.video_id, cfg["outliers"]["transcript_languages"])
         try:
-            script = generator.generate(outlier)
+            script = generator.generate(idea)
         except UnsuitableTopic as exc:
-            log.warning("Descartado '%s': %s", outlier.title, exc)
-            state.add(video_id=outlier.video_id, source_title=outlier.title, topic=outlier.title, status="rejected")
+            log.warning("Descartado '%s': %s", idea.topic, exc)
+            state.add(video_id=idea.key, source_title=idea.source_title, topic=idea.topic, status="rejected")
             continue
         except ScriptError as exc:
-            log.warning("Sin guion para '%s': %s", outlier.title, exc)
+            log.warning("Sin guion para '%s': %s", idea.topic, exc)
             continue
         if state.topic_seen(script["topic"]):
-            log.info("El tema '%s' ya se trató; siguiente candidato", script["topic"])
-            state.add(video_id=outlier.video_id, source_title=outlier.title, topic=script["topic"], status="rejected")
+            log.info("El tema '%s' ya se trató; siguiente idea", script["topic"])
+            state.add(video_id=idea.key, source_title=idea.source_title, topic=script["topic"], status="rejected")
             continue
-        return outlier, script
+        return idea, script
     return None
 
 
@@ -64,9 +67,10 @@ def run(cfg: dict[str, Any], output: Path) -> int:
 
     youtube_upload = None
     # El cron tiene varios intentos al día: solo trabaja si aún falta el vídeo de hoy.
+    # Un lanzamiento manual es una orden expresa: no se le aplica el máximo.
     scheduled = os.environ.get("GITHUB_EVENT_NAME") == "schedule"
     counted = ("uploaded", "dry_run") if dry_run else ("uploaded",)
-    if (scheduled or not dry_run) and state.made_today(*counted) >= opts["max_per_day"]:
+    if scheduled and state.made_today(*counted) >= opts["max_per_day"]:
         summarize([f"### Nada que hacer: el vídeo de hoy ya está hecho (máximo diario: {opts['max_per_day']})"])
         return 0
     if not dry_run:
@@ -78,17 +82,21 @@ def run(cfg: dict[str, Any], output: Path) -> int:
 
     finder = OutlierFinder(cfg, build_youtube_reader(require_env("YOUTUBE_API_KEY")), quota, state)
     candidates = finder.find()
-    if not candidates:
-        summarize(["### Hoy no hay ningún outlier que cumpla los filtros",
+    signals = fetch_signals(cfg["trends"])
+    if not candidates and not signals:
+        summarize(["### Hoy no hay ningún tema que cumpla los filtros",
                    "Baja `min_views` o `min_subs_ratio`, o añade palabras clave en `config.yaml`."])
         return 0
-    chosen = choose_and_write(cfg, candidates, state)
+    generator = ScriptGenerator(cfg)
+    chosen = choose_and_write(cfg, generator, select_ideas(generator.llm, cfg, candidates, signals, state), state)
     if not chosen:
-        summarize(["### Ningún candidato ha dado un guion válido. Revisa el registro."])
+        summarize(["### Ninguna idea ha dado un guion válido. Revisa el registro."])
         return 1
-    outlier, script = chosen
+    idea, script = chosen
     # La transcripción ajena se usa solo en memoria: no se guarda en el artifact.
-    write_json(output / "outlier.json", {k: v for k, v in outlier.to_dict().items() if k != "transcript"})
+    origin = {k: v for k, v in idea.outlier.to_dict().items() if k != "transcript"} if idea.outlier else None
+    write_json(output / "tema.json", {"tema": idea.topic, "gancho": idea.hook, "angulo": idea.angle, "por_que_ahora": idea.why_now,
+                                      "interes": idea.interest, "actualidad": [s.title for s in idea.signals], "outlier": origin})
     write_json(output / "guion.json", script)
 
     from .video_builder import build_video
@@ -98,18 +106,21 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     finally:
         shutil.rmtree(workdir, ignore_errors=True)
 
-    lines = [f"### {script['title']}", "", f"- Outlier: [{outlier.title}]({outlier.url})",
-             f"- Score **{outlier.score}** · {outlier.ratio_subs}x suscriptores · {outlier.ratio_median}x mediana",
-             f"- Ángulo propio: {script['original_angle']}", f"- Duración: {built.seconds:.1f} s"]
+    lines = [f"### {script['title']}", "", f"- Tema: {idea.topic}", f"- Por qué ahora: {idea.why_now or 'mejor puntuación'}"]
+    if idea.outlier:
+        o = idea.outlier
+        lines.append(f"- Outlier: [{o.title}]({o.url}) · score **{o.score}** · {o.ratio_subs}x suscriptores · {o.ratio_median}x mediana")
+    lines += [f"- Actualidad: {s.title}" for s in idea.signals]
+    lines += [f"- Ángulo propio: {script['original_angle']}", f"- Duración: {built.seconds:.1f} s"]
     if dry_run:
         if cfg["state"]["remember_dry_runs"]:
-            state.add(video_id=outlier.video_id, source_title=outlier.title, topic=script["topic"], status="dry_run")
+            state.add(video_id=idea.key, source_title=idea.source_title, topic=script["topic"], status="dry_run")
         lines.append("- **DRY_RUN**: no se ha subido; descarga el MP4 en Artifacts")
     else:
         body = build_body(script, opts, built.credits)
         video_id = upload_video(youtube_upload, built.video, body, quota, opts["notify_subscribers"])
         # Se guarda antes que la miniatura: a partir de aquí el tema no puede repetirse.
-        state.add(video_id=outlier.video_id, source_title=outlier.title, topic=script["topic"],
+        state.add(video_id=idea.key, source_title=idea.source_title, topic=script["topic"],
                   status="uploaded", youtube_id=video_id)
         if form == "long":
             upload_thumbnail(youtube_upload, video_id, built.thumbnail, quota)

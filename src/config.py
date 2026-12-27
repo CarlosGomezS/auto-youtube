@@ -54,7 +54,7 @@ def load_config(path: str | Path | None = None) -> dict[str, Any]:
 
 
 def validate(cfg: dict[str, Any]) -> None:
-    for section in ("content", "outliers", "script", "voice", "visuals", "subtitles",
+    for section in ("content", "outliers", "trends", "script", "voice", "visuals", "subtitles",
                     "music", "render", "upload", "quota", "state"):
         if not isinstance(cfg.get(section), dict):
             raise ConfigError(f"Falta la sección '{section}' en config.yaml")

@@ -1,6 +1,6 @@
 # Auto YouTube
 
-Cada día, GitHub Actions busca un vídeo de un canal pequeño que esté rindiendo muy por encima de lo normal, escribe un guion original sobre ese tema, monta el vídeo y lo sube a tu canal.
+Cada día, GitHub Actions cruza los vídeos de canales pequeños que rinden muy por encima de lo normal con lo más buscado en Google y las noticias del día. Elige el tema con más tirón, escribe un guion original, monta el vídeo y lo sube a tu canal.
 
 [Política de privacidad](PRIVACIDAD.md) · [Condiciones del servicio](CONDICIONES.md)
 
@@ -16,6 +16,8 @@ Cada día, GitHub Actions busca un vídeo de un canal pequeño que esté rindien
 ├── src/
 │   ├── main.py                          orquestador
 │   ├── outlier_finder.py                detector y Outlier Score
+│   ├── trends.py                        tendencias de Google y noticias
+│   ├── topic_selector.py                elige la mejor idea del día
 │   ├── script_generator.py              análisis y guion original
 │   ├── llm.py                           Gemini (gratis) o Claude
 │   ├── video_builder.py                 montaje, render y validación
@@ -109,7 +111,7 @@ No hay que activar nada: en cuanto existe el secreto `YOUTUBE_REFRESH_TOKEN`, el
 
 Para pararlo del todo: Actions > Vídeo diario > ··· > Disable workflow.
 
-**Por qué uno al día.** La [política de spam](https://support.google.com/youtube/answer/2801973) de YouTube prohíbe usar IA para producir en masa vídeos parecidos y puede costar el canal. `max_per_day` está en `config.yaml`, pero subirlo aumenta ese riesgo.
+**Por qué uno al día.** La [política de spam](https://support.google.com/youtube/answer/2801973) de YouTube prohíbe usar IA para producir en masa vídeos parecidos y puede costar el canal. `max_per_day` está en `config.yaml`, pero subirlo aumenta ese riesgo. Los lanzamientos manuales no cuentan para ese límite.
 
 ### Cuándo te necesitará
 GitHub te avisa por correo si una ejecución falla. Lo más probable: que Google retire el permiso del canal (repite el paso 5) o que Google cambie los modelos gratuitos (actualiza `gemini_models` en `config.yaml`).
@@ -134,8 +136,15 @@ score         = raíz(min(ratio_subs, 1000) × min(ratio_mediana, 1000))
 ```
 La media geométrica premia a los vídeos que destacan en los dos ratios a la vez. La mediana excluye al propio candidato y compara Shorts con Shorts si hay muestra suficiente.
 
+## Cómo elige el tema
+1. Reúne los mejores outliers, las tendencias de búsqueda (`trends.geo`) y los titulares (`trends.news_feeds`).
+2. El modelo propone 5 ideas y las puntúa por interés, evitando los temas ya tratados.
+3. Se escribe el guion de la mejor; si no sale bien, se prueba la siguiente.
+
+De las noticias aprovecha el interés, pero explica el fenómeno que hay detrás. En accidentes y catástrofes no especula sobre causas, culpables ni víctimas: no tiene forma de verificarlo.
+
 ## Cuota
-Desde junio de 2026 las búsquedas (100 al día) y las subidas (100 al día) tienen contador propio; el resto comparte 10.000 unidades. Con 3 palabras clave se usan 6 búsquedas y, como mucho, unas 100 unidades. `state/quota.json` lleva la cuenta y el proceso se detiene antes de pasarse.
+Desde junio de 2026 las búsquedas (100 al día) y las subidas (100 al día) tienen contador propio; el resto comparte 10.000 unidades. Con 7 palabras clave, cada ejecución usa 14 búsquedas y, como mucho, unas 120 unidades. `state/quota.json` lleva la cuenta y el proceso se detiene antes de pasarse.
 
 No se usa `yt-dlp`: YouTube suele bloquear las IP de centros de datos como las de GitHub y la API ya cubre todo con poca cuota. El RSS sirve para vigilar canales concretos (`seed_channels`) sin gastar.
 

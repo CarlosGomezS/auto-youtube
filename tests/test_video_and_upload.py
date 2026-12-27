@@ -76,6 +76,7 @@ def test_logs_never_contain_keys(monkeypatch):
 @pytest.mark.parametrize("event,dry_run,status,skips", [
     ("schedule", False, "uploaded", True), ("schedule", True, "dry_run", True),
     ("schedule", False, "dry_run", False), ("workflow_dispatch", True, "dry_run", False),
+    ("workflow_dispatch", False, "uploaded", False),
 ])
 def test_only_one_video_per_day(monkeypatch, tmp_path, event, dry_run, status, skips):
     from src import main
