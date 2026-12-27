@@ -123,3 +123,10 @@ def test_material_is_cut_per_story(tmp_path):
     pack = pieces.cut_material([chapter, chapter], tmp_path / "v.wav", ends, words, 2, tmp_path / "t.zip")
     data = json.loads(zipfile.ZipFile(pack).read("datos.json"))
     assert len(data) == 1 and data[0]["ends"] == [18, 38, 60.4] and data[0]["words"][0] == ["Uno", 1, 2] and len(data[0]["scenes"]) == 3
+
+
+def test_a_new_playlist_is_given_time():
+    from types import SimpleNamespace as N
+    answers, waits = [N(status_code=404, text="playlistNotFound"), N(status_code=409, text=""), N(status_code=200, text="")], []
+    session = N(post=lambda *a, **k: answers.pop(0))
+    assert playlists._add(session, "PL", "v", waits.append).status_code == 200 and waits == [4, 8, 1]
