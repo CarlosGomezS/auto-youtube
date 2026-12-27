@@ -122,7 +122,7 @@ No hay que activar nada: en cuanto existe el secreto `YOUTUBE_REFRESH_TOKEN`, se
 
 | Workflow | Qué publica | Empieza | Repesca |
 |---|---|---|---|
-| `largos.yml` | 3 vídeos largos | 07:37, 13:37 y 18:37 | 21:37 y 22:37 |
+| `largos.yml` | 3 vídeos largos | 09:37, 13:37 y 18:37 | 21:37 y 22:37 |
 | `auto_youtube.yml` | 3 Shorts sentimentales | 09:17, 14:17 y 20:17 | 21:17 y 22:17 |
 | `informe.yml` | `INFORME.md` con las visitas por tipo | 19:10 | |
 

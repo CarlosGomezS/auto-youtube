@@ -3,7 +3,7 @@ name: Vídeos largos
 on:
   schedule:
     # Horas en UTC; en España, una más en invierno y dos en verano.
-    - cron: "37 6 * * *"
+    - cron: "37 8 * * *"
     - cron: "37 12 * * *"
     - cron: "37 17 * * *"
     # Repesca: solo trabajan si alguno de los tres ha fallado.

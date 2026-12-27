@@ -61,11 +61,11 @@ def _mutation(channel: str, service: str, asset: str, text: str) -> str:
             % (json.dumps(text, ensure_ascii=False), json.dumps(channel), metadata, json.dumps(asset)))
 
 
-def _outcome(key: str, post: str, checks: int = 9) -> tuple[str, str]:
+def _outcome(key: str, post: str, checks: int = 5) -> tuple[str, str]:
     """(estado, enlace o error). La red tarda un rato en procesar el vídeo; si no contesta a tiempo se da por aceptado."""
     state = ""
     for _ in range(checks):
-        time.sleep(20)
+        time.sleep(40)  # pocas consultas: Buffer las cuenta al mes
         try:
             data = _query(key, "query { post(input: { id: %s }) { status externalLink error { message } } }" % json.dumps(post))["post"]
         except (requests.RequestException, MediaError, BufferError, KeyError, ValueError) as exc:
