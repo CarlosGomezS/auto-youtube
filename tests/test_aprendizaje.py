@@ -61,3 +61,10 @@ def test_lessons_reach_the_writers(tmp_path, monkeypatch):
     L.RESULTS.write_text(json.dumps({"short": L.score([video("a", v) for v in (5, 50, 500, 900)])}))
     assert L.write_lessons(Analyst(), "short")["videos"] == 4 and "Ajeno" in seen[0]
     assert L.lessons_for("short") == {"repetir": ["abrir con un gesto"], "probar": ["amistad"]} and L.lessons_for("long") == {}
+
+
+def test_un_cero_sin_medir_no_cuenta_como_cero():
+    post = {"updated": "2026-12-27T13:13:39.883Z", "sent": "2026-12-27T13:15:22.944Z", "views": 0}
+    assert not L.measured(post)
+    assert not L.measured({**post, "updated": None})
+    assert L.measured({**post, "updated": "2026-12-28T04:00:00.000Z"})

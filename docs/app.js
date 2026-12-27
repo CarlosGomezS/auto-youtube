@@ -196,11 +196,11 @@ function inicio() {
   const p = E.panel, futuros = p.videos.flatMap(v => Object.entries(v.plan || {}).filter(([, t]) => new Date(t) > Date.now()).map(([r, t]) => ({ v, r, t }))).sort((a, b) => a.t < b.t ? -1 : 1);
   const grupos = new Map(); for (const x of futuros) grupos.set(x.v.id, [...(grupos.get(x.v.id) || []), x]);
   const dias = Object.entries(p.dias).slice(-10), sumas = dias.map(([, d]) => (d.youtube || 0) + (d.tiktok || 0) + (d.instagram || 0));
-  const mejores = [...p.videos].filter(v => v.form === 'short').sort((a, b) => visitas(b, 'todas') - visitas(a, 'todas')).slice(0, 8), sinIG = !p.resumen.short?.instagram;
+  const mejores = [...p.videos].filter(v => v.form === 'short').sort((a, b) => visitas(b, 'todas') - visitas(a, 'todas')).slice(0, 8);
   const fallos = (E.trabajos || []).filter(r => r.conclusion === 'failure' && Date.now() - new Date(r.created_at) < 432e5).length;
   return [calle(),
-    h('div', { clase: 'redes' }, Object.keys(REDES).map(r => h('button', { clase: 'red ' + r, type: 'button', onclick: () => { E.filtro.red = r; ir('videos'); } }, sello(r), h('span', {}, REDES[r]), h('b', { clase: 'cifra' }, r === 'instagram' && sinIG ? '–' : corto(total(r))),
-      h('small', {}, r === 'youtube' ? `${corto(E.canalVivo?.suscriptores ?? p.canal.suscriptores)} te siguen` : r === 'instagram' && sinIG ? 'Datos en camino' : 'visitas')))),
+    h('div', { clase: 'redes' }, Object.keys(REDES).map(r => h('button', { clase: 'red ' + r, type: 'button', onclick: () => { E.filtro.red = r; ir('videos'); } }, sello(r), h('span', {}, REDES[r]), h('b', { clase: 'cifra' }, r !== 'youtube' && !p.resumen.short?.[r] ? '–' : corto(total(r))),
+      h('small', {}, r === 'youtube' ? `${corto(E.canalVivo?.suscriptores ?? p.canal.suscriptores)} te siguen` : !p.resumen.short?.[r] ? 'Datos en camino' : 'visitas')))),
     !guardado.leer('token') && h('div', { clase: 'estreno' }, h('h2', {}, 'Ponte al mando'), h('p', {}, 'Conecta la app con tu GitHub y podrás decidir cuántos vídeos salen, a qué hora y crear uno cuando quieras.'), h('button', { clase: 'boton', type: 'button', onclick: () => llevarA('llave-token') }, 'Conectar ahora')),
     E.ajustes.pausado && h('p', { clase: 'alerta' }, 'El canal está en pausa. Lo que ya estaba programado sale, pero no se crea nada nuevo.'),
     p.voz.agotada ? h('p', { clase: 'alerta' }, 'Por hoy se ha acabado la voz gratis. Mañana a las 9:00 vuelve y se crean los vídeos del día.') : fallos > 0 && h('p', { clase: 'alerta' }, `${fallos === 1 ? 'Un vídeo no ha salido' : `${fallos} vídeos no han salido`} hoy a la primera. Se vuelve a intentar solo.`),

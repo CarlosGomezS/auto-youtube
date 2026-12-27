@@ -74,6 +74,11 @@ def buffer_metrics() -> list[dict[str, Any]]:
     return rows
 
 
+def measured(post: dict[str, Any]) -> bool:
+    """False si Buffer aún no ha mirado el vídeo desde que se publicó: sus ceros no significan nada."""
+    return "updated" not in post or (post["updated"] or "") > post["sent"]
+
+
 def _days(when: str, now: datetime) -> float:
     return max((now - datetime.fromisoformat(when.replace("Z", "+00:00"))).total_seconds() / 86400, 0.01)
 
@@ -101,7 +106,7 @@ def gather(entries: list[dict[str, Any]], youtube: list[dict[str, Any]], posts: 
         video = videos.get(by_post.get(post.get("id", ""), "") or by_title.get(post["title"], ""))
         if video:
             video["networks"][post["network"]] = {
-                "days": round(_days(post["sent"], now), 1), "views": post.get("views"), "sent": post["sent"],
+                "days": round(_days(post["sent"], now), 1), "views": post.get("views") if measured(post) else None, "sent": post["sent"],
                 "updated": post.get("updated", ""), "url": post["url"],
                 "likes": post.get("likes", post.get("reactions", 0)), "shares": post.get("shares", 0), "saves": post.get("saves", 0),
                 "comments": post.get("comments", 0), "watch": post.get("averageTimeWatched", 0)}
