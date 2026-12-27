@@ -14,6 +14,7 @@ from .config import video_size
 from .long_script import add_chapters
 from .media import MediaError, duration, ffmpeg, probe
 from .music_maker import make_music
+from .narrator import Narrator, NarratorUnavailable
 from .thumbnail import build_night_thumbnail
 from .video_builder import FONTS, GRADES, BuiltVideo, plan_shots, render_shot, validate_video
 from .visual_match import build_looker, match_scenes
@@ -24,9 +25,44 @@ FADE = 0.9
 WORKERS = 4
 
 
+def tell_stories(chapters: list[dict[str, Any]], narrator: Narrator, sleep: dict[str, Any],
+                 workdir: Path) -> tuple[Path, list[float], list[float]]:
+    """Narrador expresivo: varias historias por petición (el cupo diario es corto) y silencio entre ellas."""
+    pieces: list[Path] = []
+    starts, ends, clock, step = [], [], 0.0, sleep["stories_per_request"]
+    for first in range(0, len(chapters), step):
+        batch = chapters[first:first + step]
+        texts = [p for c in batch for p in c["paragraphs"]]
+        pauses = [("long" if i in (0, len(c["paragraphs"]) - 1) else "") for c in batch for i in range(len(c["paragraphs"]))]
+        take = narrator.tell(texts, pauses, workdir / f"toma_{first:02d}.wav")
+        used, begin = 0, 0.0
+        for n, chapter in enumerate(batch):
+            size = len(chapter["paragraphs"])
+            finish = take.ends[used + size - 1]
+            piece = workdir / f"historia_{first + n:02d}.wav"
+            ffmpeg("-i", take.audio, "-af", f"atrim={begin:.3f}:{finish:.3f},asetpts=PTS-STARTPTS,"
+                   f"apad=pad_dur={sleep['chapter_pause']}", "-ar", 48000, "-ac", 1, piece)
+            starts.append(clock)
+            ends += [clock + e - begin for e in take.ends[used:used + size]]
+            clock += duration(piece)
+            ends[-1] = clock
+            pieces.append(piece)
+            used, begin = used + size, finish
+        take.audio.unlink()
+    listing, audio = workdir / "voz.txt", workdir / "voz.wav"
+    listing.write_text("".join(f"file '{p.name}'\n" for p in pieces), encoding="utf-8")
+    ffmpeg("-f", "concat", "-safe", 0, "-i", listing, "-c", "copy", audio)
+    return audio, starts, ends
+
+
 def narrate(chapters: list[dict[str, Any]], cfg: dict[str, Any], workdir: Path) -> tuple[Path, list[float], list[float]]:
     """(audio, segundo en que empieza cada capítulo, segundo en que termina cada párrafo). Sintetiza varios párrafos a la vez."""
     opts, sleep = cfg["voice"], cfg["sleep"]
+    if opts["provider"] == "narrador" and sleep.get("collection"):
+        try:
+            return tell_stories(chapters, Narrator(opts["narrator"]), sleep, workdir)
+        except NarratorUnavailable as exc:
+            log.warning("%s: se usa la voz de reserva en todo el vídeo", exc)
     provider = tts.PROVIDERS[opts["provider"]](opts)
     jobs = [(c, p, text, p == len(chapter["paragraphs"]) - 1)
             for c, chapter in enumerate(chapters) for p, text in enumerate(chapter["paragraphs"])]
@@ -237,14 +273,15 @@ def build_long_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, 
     music = sleep_music(script["title"], cfg, workdir)
     log.info("Mezcla final: %.1f min, %d planos", total / 60, len(order))
     fade = min(40, sleep["tail_seconds"] * 0.6)
-    graph = (f"[1:a]aformat=channel_layouts=stereo,apad=whole_dur={total},asplit[voz][guia];"
+    graph = (f"[1:a]aformat=channel_layouts=stereo,loudnorm=I={cfg['render']['loudness_lufs']}:TP=-2:LRA=9,aresample=48000,"
+             f"apad=whole_dur={total},asplit[voz][guia];"
              f"[2:a]aformat=channel_layouts=stereo,loudnorm=I={cfg['music']['loudness_lufs']}:TP=-6:LRA=9,aresample=48000,"
              f"atrim=0:{total},afade=t=in:d=2[m];"
-             "[m][guia]sidechaincompress=threshold=0.04:ratio=1.8:attack=200:release=1800[baja];"
+             "[m][guia]sidechaincompress=threshold=0.04:ratio=2:attack=200:release=1800[baja];"
              f"anoisesrc=color=brown:sample_rate=48000:duration={total},lowpass=f=900,volume={sleep['noise_db']}dB,"
              "aformat=channel_layouts=stereo[ruido];"
              "[voz][baja][ruido]amix=inputs=3:duration=first:normalize=0,"
-             f"loudnorm=I={cfg['render']['loudness_lufs']}:TP=-2:LRA=9,aresample=48000,atrim=0:{total},"
+             f"alimiter=limit=0.84:level=false,atrim=0:{total},"
              f"afade=t=out:st={total - fade}:d={fade}[a]")
     final = output / "video.mp4"
     ffmpeg("-f", "concat", "-safe", 0, "-i", "planos.txt", "-i", voice.name, "-stream_loop", -1, "-i", music.name,

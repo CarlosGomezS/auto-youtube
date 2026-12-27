@@ -12,6 +12,7 @@ from typing import Any, Protocol
 
 from .config import require_env
 from .media import MediaError, duration, ffmpeg, request
+from .narrator import Narrator, NarratorUnavailable
 
 log = logging.getLogger("voz")
 
@@ -130,7 +131,7 @@ class OfflineTTS:
         return []
 
 
-PROVIDERS = {"edge": EdgeTTS, "openai": OpenAITTS, "elevenlabs": ElevenLabsTTS, "offline": OfflineTTS}
+PROVIDERS = {"narrador": EdgeTTS, "edge": EdgeTTS, "openai": OpenAITTS, "elevenlabs": ElevenLabsTTS, "offline": OfflineTTS}
 
 
 @dataclass
@@ -141,9 +142,31 @@ class Narration:
     seconds: float
 
 
+def _speed(seconds: float, limit: float | None) -> float:
+    if not limit or seconds <= limit:
+        return 1.0
+    speed = seconds / limit + 0.002
+    if speed > 1.15:
+        raise MediaError(f"La narración dura {seconds:.1f} s y el máximo es {limit:.1f} s")
+    log.info("Narración de %.1f s: se acelera x%.3f", seconds, speed)
+    return speed
+
+
 def build_narration(scenes: list[str], opts: dict[str, Any], workdir: Path, max_seconds: float | None = None,
                     provider: TTSProvider | None = None) -> Narration:
-    """Sintetiza escena a escena, recorta silencios, une todo y, si hace falta, acelera hasta un 15 %."""
+    """Narrador expresivo si está disponible; si no, escena a escena. Si hace falta, acelera hasta un 15 %."""
+    if provider is None and opts["provider"] == "narrador":
+        try:
+            pauses = ["" for _ in scenes]
+            pauses[max(len(scenes) - 2, 0)] = "long"  # un silencio antes de la última frase
+            take = Narrator(opts["narrator"], sleep=lambda s: None if s < 5 else time.sleep(s)).tell(scenes, pauses, workdir / "toma.wav")
+            speed = _speed(take.ends[-1], max_seconds)
+            audio = workdir / "narracion.wav"
+            ffmpeg("-i", take.audio, "-af", f"atempo={speed:.5f}", "-ar", 48000, "-ac", 1, audio)
+            return Narration(audio, [Word(w, s / speed, e / speed) for w, s, e in take.words],
+                             [e / speed for e in take.ends], duration(audio))
+        except NarratorUnavailable as exc:
+            log.warning("%s: se usa la voz de reserva", exc)
     provider = provider or PROVIDERS[opts["provider"]](opts)
     gap = float(opts["scene_gap_seconds"])
     words: list[Word] = []
@@ -169,12 +192,8 @@ def build_narration(scenes: list[str], opts: dict[str, Any], workdir: Path, max_
 
     listing = workdir / "voz.txt"
     listing.write_text("".join(f"file '{f.name}'\n" for f in files), encoding="utf-8")
-    speed = 1.0
-    if max_seconds and clock > max_seconds:
-        speed = clock / max_seconds + 0.002
-        if speed > 1.15:
-            raise MediaError(f"La narración dura {clock:.1f} s y el máximo es {max_seconds:.1f} s")
-        log.info("Narración de %.1f s: se acelera x%.3f", clock, speed)
+    speed = _speed(clock, max_seconds)
+    if speed > 1:
         words = [Word(w.text, w.start / speed, w.end / speed) for w in words]
         ends = [e / speed for e in ends]
     audio = workdir / "narracion.wav"

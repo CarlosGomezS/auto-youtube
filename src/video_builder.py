@@ -190,7 +190,8 @@ def build_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, workd
 
     # Rutas relativas con cwd=workdir: evita escapar ':' y '\' en los filtros de FFmpeg.
     inputs: list[Any] = ["-f", "concat", "-safe", 0, "-i", "planos.txt", "-i", narration.audio.name]
-    finish = f"loudnorm=I={cfg['render']['loudness_lufs']}:TP=-1.5:LRA=11,aresample=48000,apad,atrim=0:{total:.3f}[a]"
+    # La voz ya llega a su volumen final; normalizar la mezcla subiría la música en los silencios.
+    finish = f"alimiter=limit=0.84:level=false,apad,atrim=0:{total:.3f}[a]"
     burn = "ass=subtitulos.ass:fontsdir=fonts" if cfg["subtitles"]["enabled"] else "null"
     fade = f"fade=t=out:st={max(total - 0.8, 0):.3f}:d=0.8" if tail >= 1 else "null"
     graph = f"[0:v]{GRADES[cfg['render']['grade']]},{burn},{fade},format=yuv420p[v];"
@@ -198,13 +199,13 @@ def build_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, workd
     if music:
         log.info("Música de fondo: %s", music.name)
         inputs += ["-stream_loop", -1, "-i", music.resolve()]
-        graph += (f"[1:a]aformat=channel_layouts=stereo,apad=pad_dur={tail + 1},asplit[voz][guia];"
+        graph += (f"[1:a]aformat=channel_layouts=stereo,apad=pad_dur={tail + 1},loudnorm=I={cfg['render']['loudness_lufs']}:TP=-2:LRA=11,aresample=48000,asplit[voz][guia];"
                   f"[2:a]aformat=channel_layouts=stereo,loudnorm=I={cfg['music']['loudness_lufs']}:TP=-3:LRA=15,aresample=48000,"
                   f"atrim=0:{total:.3f},afade=t=in:d=0.5,afade=t=out:st={max(total - 1.5, 0):.3f}:d=1.5[m];"
                   f"[m][guia]sidechaincompress=threshold=0.04:ratio={cfg['music']['ducking']}:attack=60:release=700[baja];"
                   f"[voz][baja]amix=inputs=2:duration=first:normalize=0,{finish}")
     else:
-        graph += f"[1:a]aformat=channel_layouts=stereo,{finish}"
+        graph += f"[1:a]aformat=channel_layouts=stereo,loudnorm=I={cfg['render']['loudness_lufs']}:TP=-2:LRA=11,aresample=48000,{finish}"
     final = output / "video.mp4"
     ffmpeg(*inputs, "-filter_complex", graph, "-map", "[v]", "-map", "[a]", "-c:v", "libx264",
            "-preset", cfg["render"]["preset"], "-crf", cfg["render"]["crf"], "-profile:v", "high", "-r", fps,
