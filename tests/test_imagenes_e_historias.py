@@ -1,0 +1,85 @@
+"""La imagen tiene que cuadrar con la frase, y los largos son historias completas."""
+import json
+
+from src import visual_match
+from src.config import apply_theme, load_config
+from src.long_script import LongScriptGenerator, validate_story
+from src.topic_selector import Idea
+from src.visuals import Asset, VisualLibrary
+
+OPTS = {"candidates": 5, "batch": 2, "rounds": 3}
+
+
+class Stock:
+    def search(self, query, portrait):
+        return [Asset(f"{query}-{i}", "u", "video", "A", "p", query, "t") for i in range(3)]
+
+
+class Eyes:
+    """Rechaza todo lo de «mala» y propone otra búsqueda."""
+
+    def look(self, system, parts, schema):
+        self.images = sum(isinstance(p, bytes) for p in parts)
+        scenes = [p for p in parts if isinstance(p, str) and p.startswith("ESCENA")]
+        return json.dumps({"scenes": [
+            {"scene": int(p.split()[1].rstrip(".")), "fits": [] if "mala" in p else [2, 9], "better_query": "buena" if "mala" in p else ""}
+            for p in scenes]})
+
+
+def library(tmp_path):
+    return VisualLibrary({"fallback_query": "f"}, (1080, 1920), tmp_path, Stock())
+
+
+def test_images_are_checked_and_searched_again(tmp_path, monkeypatch):
+    monkeypatch.setattr(visual_match, "_thumbnail", lambda asset: b"\xff\xd8")
+    monkeypatch.setattr("src.visuals.download", lambda url, target: target.write_bytes(b"x"))
+    lib = library(tmp_path)
+    eyes = Eyes()
+    assert visual_match.match_scenes(eyes, lib, [("a", "mano"), ("b", "mala"), ("c", "mar")], OPTS) == 3
+    assert eyes.images == 3 and lib.chosen[1][0].uid == "buena-1"
+    lib.get("mala", 0, 1)
+    assert "buena-1" in lib.used  # se usa el plano revisado, no el de la búsqueda original
+
+
+def test_without_vision_the_video_still_works(tmp_path):
+    lib = library(tmp_path)
+    assert visual_match.match_scenes(None, lib, [("a", "mano")], OPTS) == 0
+
+    class Blind:
+        def look(self, *args):
+            return "esto no es json"
+    assert visual_match.match_scenes(Blind(), lib, [("a", "mano")], OPTS) == 0
+
+
+def story(words=22, scenes=14):
+    text = ("Julián abrió la panadería a las cinco, como cada mañana, y dejó una barra más en el mostrador para quien llegó sin nada " * 2).split()
+    return {"scenes": [{"text": " ".join(text[:words]) + ".", "visual_query": f"bread {i}"} for i in range(scenes)]}
+
+
+def test_long_video_is_a_collection_of_stories(monkeypatch):
+    monkeypatch.setenv("VIDEO_FORMAT", "long")
+    cfg = load_config()
+    apply_theme(cfg, "historias")
+    count = cfg["sleep"]["chapters"]
+    outline = {"suitable": True, "unsuitable_reason": "", "topic": "Reencuentros", "fiction": True, "original_angle": "x",
+               "title_variants": [f"Historias emotivas de reencuentros {i}" for i in "abc"], "title": "Historias emotivas de reencuentros a",
+               "description": "Ocho historias.\n#historias", "tags": ["a", "b", "c"], "thumbnail_text": "Volver a verte",
+               "thumbnail_query": "empty station", "chapters": [{"title": f"La estación {i}", "summary": "s", "visual_queries": []}
+                                                                for i in range(count)]}
+    asked = []
+
+    class Writer:
+        def ask(self, system, messages, schema):
+            asked.append(system)
+            return json.dumps(outline if len(asked) == 1 else story())
+    script = LongScriptGenerator(cfg, Writer()).generate(Idea("t", "g", "a", "p", 9, "campo"))
+    assert len(asked) == count + 1 and "Castellano de España" in asked[0]
+    first = script["chapters"][0]
+    assert first["paragraphs"][0] == "La estación 0." and len(first["paragraphs"]) == len(first["visual_queries"]) == 15
+    assert script["footer"].startswith("Relato de ficción")
+
+
+def test_story_limits():
+    assert validate_story(story(), 200, True) == []
+    assert validate_story(story(scenes=3), 200, True)
+    assert "demasiado largas" in validate_story({"scenes": [{"text": "Él " + "camina " * 60, "visual_query": "a"}] * 4}, 100, False)[0]

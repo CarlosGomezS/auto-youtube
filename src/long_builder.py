@@ -15,7 +15,8 @@ from .long_script import add_chapters
 from .media import MediaError, duration, ffmpeg, probe
 from .music_maker import make_music
 from .thumbnail import build_night_thumbnail
-from .video_builder import FONTS, GRADES, BuiltVideo, validate_video
+from .video_builder import FONTS, GRADES, BuiltVideo, plan_shots, render_shot, validate_video
+from .visual_match import build_looker, match_scenes
 
 log = logging.getLogger("largo")
 
@@ -23,8 +24,8 @@ FADE = 0.9
 WORKERS = 4
 
 
-def narrate(chapters: list[dict[str, Any]], cfg: dict[str, Any], workdir: Path) -> tuple[Path, list[float], float]:
-    """(audio, segundo en que empieza cada capítulo, duración). Sintetiza varios párrafos a la vez."""
+def narrate(chapters: list[dict[str, Any]], cfg: dict[str, Any], workdir: Path) -> tuple[Path, list[float], list[float]]:
+    """(audio, segundo en que empieza cada capítulo, segundo en que termina cada párrafo). Sintetiza varios párrafos a la vez."""
     opts, sleep = cfg["voice"], cfg["sleep"]
     provider = tts.PROVIDERS[opts["provider"]](opts)
     jobs = [(c, p, text, p == len(chapter["paragraphs"]) - 1)
@@ -46,17 +47,18 @@ def narrate(chapters: list[dict[str, Any]], cfg: dict[str, Any], workdir: Path) 
 
     with ThreadPoolExecutor(WORKERS) as pool:
         spoken = list(pool.map(speak, jobs))
-    starts, clock = [], 0.0
+    starts, ends, clock = [], [], 0.0
     for (c, p, _, _), (_, seconds) in zip(jobs, spoken):
         if p == 0:
             starts.append(clock)
         clock += seconds
+        ends.append(clock)
     listing, audio = workdir / "voz.txt", workdir / "voz.wav"
     listing.write_text("".join(f"file '{path.name}'\n" for path, _ in spoken), encoding="utf-8")
-    ffmpeg("-f", "concat", "-safe", 0, "-i", listing, "-c", "copy", audio)
+    ffmpeg("-f", "concat", "-safe", 0, "-i", listing, "-af", opts.get("tone_filter") or "anull", audio)
     for path, _ in spoken:
         path.unlink()
-    return audio, starts, duration(audio)
+    return audio, starts, ends
 
 
 def render_clip(source: Path, kind: str, target: Path, cfg: dict[str, Any]) -> float:
@@ -146,6 +148,55 @@ def prepare_clips(chapters: list[dict[str, Any]], cover_query: str, cfg: dict[st
     return clips, library, cover
 
 
+def story_clips(chapters: list[dict[str, Any]], ends: list[float], total: float, cfg: dict[str, Any],
+                cover_query: str, workdir: Path) -> tuple[list[str], visuals.VisualLibrary, Path]:
+    """Un plano para cada frase, justo lo que dura la frase. Devuelve los planos en orden."""
+    library, size, fps = visuals.VisualLibrary(cfg["visuals"], video_size(cfg), workdir), video_size(cfg), cfg["render"]["fps"]
+    scenes = [s for c in chapters for s in zip(c["paragraphs"], c["visual_queries"])]
+    # La portada también se revisa, como una escena más.
+    match_scenes(build_looker(cfg), library, [*scenes, (chapters[0]["title"], cover_query)], cfg["visuals"]["match"])
+    cover = workdir / "portada.png"
+    source, kind = library.get(cover_query, 9999, len(scenes))
+    try:
+        ffmpeg(*(["-ss", 1.5] if kind == "video" else []), "-i", source, "-frames:v", 1, cover)
+    except MediaError:
+        cover.unlink(missing_ok=True)
+    source.unlink(missing_ok=True)
+    shots = plan_shots(ends, total, cfg["sleep"]["shot_seconds"], fps)
+    order = [f"p_{i:03d}.mp4" for i in range(len(shots))]
+
+    def look(i: int) -> str:
+        """Fundido a negro al cambiar de historia, para que se note dónde acaba una y empieza otra."""
+        first = scenes[shots[i][0]] in openings and (i == 0 or shots[i - 1][0] != shots[i][0])
+        return GRADES[cfg["render"]["grade"]] + (f",fade=t=in:d={FADE}" if first else "")
+
+    openings = [(c["paragraphs"][0], c["visual_queries"][0]) for c in chapters]
+
+    def work(i: int, source: Path, kind: str) -> None:
+        try:
+            render_shot(source, kind, shots[i][1], size, fps, workdir / order[i], i, look(i))
+        except MediaError as exc:
+            log.warning("Plano %d defectuoso: %s", i, str(exc)[-120:].strip())
+            library.generated += 1
+            plain = visuals.make_background(workdir / f"fondo_{i:03d}.png", size, str(i))
+            render_shot(plain, "image", shots[i][1], size, fps, workdir / order[i], i, look(i))
+        finally:
+            source.unlink(missing_ok=True)
+
+    with ThreadPoolExecutor(WORKERS) as pool:
+        futures = []
+        for i, (scene, _) in enumerate(shots):
+            while sum(not f.done() for f in futures) >= WORKERS + 2:  # no llenar el disco de clips en espera
+                next(f for f in futures if not f.done()).result()
+            futures.append(pool.submit(work, i, *library.get(scenes[scene][1], i, scene)))
+        for future in futures:
+            future.result()
+    if cfg["visuals"]["provider"] != "offline" and library.generated > len(shots) * 0.2:
+        raise MediaError(f"{library.generated} de {len(shots)} planos sin clip real: calidad insuficiente")
+    log.info("%d planos listos, uno por frase", len(shots))
+    return order, library, cover
+
+
 def sleep_music(seed: str, cfg: dict[str, Any], workdir: Path) -> Path:
     """Varias piezas distintas encadenadas con fundidos largos; después se repite el conjunto."""
     count = cfg["sleep"]["music_pieces"]
@@ -169,14 +220,18 @@ def sleep_music(seed: str, cfg: dict[str, Any], workdir: Path) -> Path:
 def build_long_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, workdir: Path) -> BuiltVideo:
     output.mkdir(parents=True, exist_ok=True)
     chapters, sleep = script["chapters"], cfg["sleep"]
-    voice, starts, spoken = narrate(chapters, cfg, workdir)
+    voice, starts, ends = narrate(chapters, cfg, workdir)
+    spoken = ends[-1]
     total = round(spoken + sleep["tail_seconds"], 1)
     log.info("Narración lista: %.1f min", spoken / 60)
     if spoken < sleep["min_minutes"] * 60 and cfg["voice"]["provider"] != "offline":
         raise MediaError(f"La narración solo dura {spoken / 60:.1f} minutos")
 
-    clips, library, cover = prepare_clips(chapters, script["thumbnail_query"], cfg, workdir)
-    order = sequence([*starts[1:], total], clips, total + 1)
+    if sleep.get("collection"):
+        order, library, cover = story_clips(chapters, ends, total, cfg, script["thumbnail_query"], workdir)
+    else:
+        clips, library, cover = prepare_clips(chapters, script["thumbnail_query"], cfg, workdir)
+        order = sequence([*starts[1:], total], clips, total + 1)
     (workdir / "planos.txt").write_text("".join(f"file '{name}'\n" for name in order), encoding="utf-8")
 
     music = sleep_music(script["title"], cfg, workdir)

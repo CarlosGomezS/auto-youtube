@@ -26,6 +26,9 @@ PALETTES = {
     "caja de música": (10, 50, 43),
     "piano y coro": (0, 52, 42),
     "arpa y chelo": (46, 48, 42),
+    "piano y chelo": (0, 50, 42),
+    "celesta y cuerdas": (8, 49, 42),
+    "guitarra y coro": (24, 52, 42),
 }
 # Paletas con carácter propio, solo para los tipos que las piden en config.yaml.
 SPECIAL = {

@@ -41,12 +41,25 @@ class GeminiLLM:
                                              http_options=genai.types.HttpOptions(timeout=75_000))
 
     def ask(self, system: str, messages: list[dict[str, str]], schema: dict[str, Any]) -> str:
-        import httpx2
-        from google.genai import errors, types
+        from google.genai import types
         contents = [types.Content(role="model" if m["role"] == "assistant" else "user",
                                   parts=[types.Part(text=m["content"])]) for m in messages]
         config = types.GenerateContentConfig(system_instruction=system, response_mime_type="application/json",
                                              response_json_schema=schema, max_output_tokens=self.max_tokens)
+        return self._generate(contents, config)
+
+    def look(self, system: str, parts: list[str | bytes], schema: dict[str, Any]) -> str:
+        """Igual que `ask`, con textos e imágenes JPEG intercalados."""
+        from google.genai import types
+        content = types.Content(role="user", parts=[types.Part(text=p) if isinstance(p, str) else
+                                                    types.Part.from_bytes(data=p, mime_type="image/jpeg") for p in parts])
+        return self._generate([content], types.GenerateContentConfig(
+            system_instruction=system, response_mime_type="application/json", response_json_schema=schema,
+            max_output_tokens=self.max_tokens, media_resolution=types.MediaResolution.MEDIA_RESOLUTION_LOW))
+
+    def _generate(self, contents: list[Any], config: Any) -> str:
+        import httpx2
+        from google.genai import errors
         for turn in range(self.rounds):
             for model in list(self.models):
                 try:

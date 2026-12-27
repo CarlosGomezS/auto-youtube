@@ -80,7 +80,6 @@ def test_dangerous_tricks_are_blocked(text, blocked):
 def test_every_theme_in_the_experiment_is_ready(form, monkeypatch):
     monkeypatch.setenv("VIDEO_FORMAT", form)
     themes = load_config()["experiment"]["themes"]
-    assert len(themes) == 5
     for name in themes:
         cfg = load_config()
         apply_theme(cfg, name)

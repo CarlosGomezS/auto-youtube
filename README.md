@@ -123,7 +123,7 @@ No hay que activar nada: en cuanto existe el secreto `YOUTUBE_REFRESH_TOKEN`, se
 | Workflow | Qué publica | Empieza | Repesca |
 |---|---|---|---|
 | `largos.yml` | 3 vídeos largos | 07:37, 13:37 y 18:37 | 21:37 y 22:37 |
-| `auto_youtube.yml` | 5 Shorts, uno de cada tipo | 08:17, 11:17, 14:17, 17:17 y 20:17 | 21:17, 22:17 y 23:17 |
+| `auto_youtube.yml` | 3 Shorts sentimentales | 09:17, 14:17 y 20:17 | 21:17 y 22:17 |
 | `informe.yml` | `INFORME.md` con las visitas por tipo | 19:10 | |
 
 Los largos necesitan el **teléfono verificado** en youtube.com/verify: sin eso, YouTube no admite vídeos de más de 15 minutos ni miniaturas propias.
@@ -135,7 +135,7 @@ Los largos necesitan el **teléfono verificado** en youtube.com/verify: sin eso,
 
 Para pararlo del todo: Actions > entra en cada workflow > ··· > Disable workflow.
 
-**Sobre la cantidad.** La [política de spam](https://support.google.com/youtube/answer/2801973) de YouTube prohíbe usar IA para producir en masa vídeos parecidos y puede costar la monetización o el canal. Por eso rotan el campo temático, la estructura narrativa y la voz, y no se repiten temas. Aun así, ocho al día tiene más riesgo que uno: si llega un aviso, baja `max_per_day` en `config.yaml`.
+**Sobre la cantidad.** La [política de spam](https://support.google.com/youtube/answer/2801973) de YouTube prohíbe usar IA para producir en masa vídeos parecidos y puede costar la monetización o el canal. Por eso rotan el campo temático, la estructura narrativa y la música, y no se repiten temas. Aun así, seis al día tiene más riesgo que uno: si llega un aviso, baja `max_per_day` en `config.yaml`.
 
 ### Cuándo te necesitará
 GitHub te avisa por correo si una ejecución falla. Lo más probable: que Google retire el permiso del canal (repite el paso 5) o que Google cambie los modelos gratuitos (actualiza `gemini_models` en `config.yaml`).
@@ -163,6 +163,8 @@ La media geométrica premia a los vídeos que destacan en los dos ratios a la ve
 ## Experimento: qué tipo de vídeo funciona
 El programa prueba varios tipos y acaba dedicándose al mejor (`experiment` en `config.yaml`):
 
+**Ahora mismo solo están activos los sentimentales**: `emotivo` en Shorts e `historias` en largos (ocho historias cortas seguidas, con un plano por frase). El resto queda en reserva: basta añadirlos a `experiment.themes`.
+
 | Shorts | Largos |
 |---|---|
 | `trucos`: trucos de casa | (sin largo: el material de archivo no puede enseñar los pasos) |
@@ -184,7 +186,7 @@ Los relatos inventados llevan «Relato de ficción» en la descripción y nunca 
 1. Reúne los mejores outliers, las tendencias de búsqueda (`trends.geo`) y los titulares (`trends.news_feeds`).
 2. Consulta las visitas de los vídeos ya publicados en el canal para aprender qué funciona.
 3. El modelo propone 5 ideas de campos distintos y las puntúa por interés, evitando los temas ya tratados.
-4. Se escribe el guion de la mejor, con una estructura narrativa y una voz que rotan; si no sale bien, se prueba la siguiente.
+4. Se escribe el guion de la mejor, con una estructura narrativa que rota; si no sale bien, se prueba la siguiente.
 
 De las noticias aprovecha el interés, pero explica el fenómeno que hay detrás. En accidentes y catástrofes no especula sobre causas, culpables ni víctimas: no tiene forma de verificarlo.
 

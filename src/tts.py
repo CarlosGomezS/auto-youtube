@@ -178,5 +178,5 @@ def build_narration(scenes: list[str], opts: dict[str, Any], workdir: Path, max_
         words = [Word(w.text, w.start / speed, w.end / speed) for w in words]
         ends = [e / speed for e in ends]
     audio = workdir / "narracion.wav"
-    ffmpeg("-f", "concat", "-safe", 0, "-i", listing, "-af", f"atempo={speed:.5f}", "-ar", 48000, "-ac", 1, audio)
+    ffmpeg("-f", "concat", "-safe", 0, "-i", listing, "-af", f"atempo={speed:.5f},{opts.get('tone_filter') or 'anull'}", "-ar", 48000, "-ac", 1, audio)
     return Narration(audio, words, ends, duration(audio))

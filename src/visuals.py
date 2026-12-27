@@ -27,6 +27,7 @@ class Asset:
     author: str
     page: str
     tags: str = ""
+    thumb: str = ""
 
 
 class VisualProvider(Protocol):
@@ -85,7 +86,7 @@ class Pixabay:
             best = pick_file([f for f in hit["videos"].values() if f.get("url")], portrait)  # 'large' puede venir vacío
             if best and hit["duration"] >= 3:
                 assets.append(Asset(f"pixabay-v{hit['id']}", best["url"], "video", hit["user"], hit["pageURL"],
-                                    hit.get("tags", "")))
+                                    hit.get("tags", ""), best.get("thumbnail") or ""))
                 vertical[assets[-1].uid] = best["height"] > best["width"]
         # Primero los que de verdad tratan de lo que se busca; a igualdad, los verticales si el vídeo lo es.
         assets.sort(key=lambda a: (-relevance(query, a.tags), portrait and not vertical[a.uid]))
@@ -96,7 +97,7 @@ class Pixabay:
             for hit in self._get("https://pixabay.com/api/", query, image_type="photo",
                                  orientation="vertical" if portrait else "horizontal"):
                 assets.append(Asset(f"pixabay-i{hit['id']}", hit["largeImageURL"], "image", hit["user"], hit["pageURL"],
-                                    hit.get("tags", "")))
+                                    hit.get("tags", ""), hit.get("webformatURL") or ""))
         return assets + loose[:3]  # antes una foto que encaje que un vídeo que no
 
 
@@ -128,6 +129,7 @@ class VisualLibrary:
         self.provider = provider or PROVIDERS[opts["provider"]]()
         self.cache: dict[str, list[Asset]] = {}
         self.used: set[str] = set(opts.get("avoid") or [])  # clips de vídeos anteriores
+        self.chosen: dict[int, list[Asset]] = {}  # planos ya revisados para cada escena
         self.credits: dict[str, str] = {}
         self.generated = 0
 
@@ -145,10 +147,18 @@ class VisualLibrary:
                 self.cache[query] = []
         return self.cache[query]
 
-    def get(self, query: str, index: int) -> tuple[Path, str]:
-        """(archivo, 'video' o 'image') para el plano `index`."""
+    def available(self, query: str) -> list[Asset]:
+        return [a for a in self._search(query) if a.uid not in self.used]
+
+    def _options(self, query: str, scene: int | None) -> Any:
+        yield self.chosen.get(scene, []) if scene is not None else []
         for candidate in (query, " ".join(query.split()[:2]), self.fallback_query):
-            for asset in self._search(candidate):
+            yield self._search(candidate)
+
+    def get(self, query: str, index: int, scene: int | None = None) -> tuple[Path, str]:
+        """(archivo, 'video' o 'image') para el plano `index`."""
+        for options in self._options(query, scene):
+            for asset in options:
                 if asset.uid in self.used:
                     continue
                 self.used.add(asset.uid)

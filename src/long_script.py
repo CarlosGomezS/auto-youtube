@@ -35,6 +35,34 @@ OUTLINE_SCHEMA = _obj({
 })
 CHAPTERS_SCHEMA = _obj({"chapters": {"type": "array", "items": _obj({"paragraphs": _LIST})}})
 
+STORY_SCHEMA = _obj({"scenes": {"type": "array", "items": _obj({
+    "text": {"type": "string", "description": "Lo que dice el narrador: de 12 a 32 palabras"},
+    "visual_query": {"type": "string", "description": "Lo que se ve mientras lo dice: en inglés, de 2 a 5 palabras"}})}})
+
+COLLECTION_REQUEST = """Prepara el índice de {kind} de unos {minutes} minutos: {chapters} historias independientes. Orden: {style}
+
+- Exactamente {chapters} capítulos, y cada uno es una historia completa y distinta. title: su título, de 2 a 6 palabras, que \
+el narrador leerá en voz alta («El banco de la estación»).
+- summary: 4 o 5 frases con la historia entera: quién es (nombre, edad, oficio), dónde y cuándo, qué quiere, qué giro hay y \
+cómo termina. Repasa que cuadre: que cada cosa tenga su porqué y que el final se deduzca de lo contado.
+- visual_queries: lista vacía.
+- 3 títulos de 45 a 85 caracteres que {titles}. title es el mejor, copiado tal cual.
+- description, con saltos de línea: una primera frase de menos de 140 caracteres con la palabra clave; después 2 o 3 frases \
+que inviten a escuchar; una pregunta personal («¿Cuál te ha llegado más?»); y en la última línea, 3 hashtags. No pongas la \
+lista de historias: se añade sola.
+- tags: de 10 a 15. thumbnail_text: evocador y corto. thumbnail_query: una imagen sencilla y melancólica, sin caras.
+- fiction=true: son inventadas, y ni los títulos ni la descripción pueden decir que ocurrieron de verdad.
+- suitable=false solo si el tema no es apto para todos los públicos."""
+
+STORY_REQUEST = """Índice del vídeo:
+{outline}
+
+Escribe ahora completa la historia {number}, «{title}», y solo esa. Unas {words} palabras (nunca menos de {minimum}), en \
+escenas de 12 a 32 palabras. Tómate tu tiempo: presenta a la persona con un detalle, deja que la quieran, y no corras en el final.
+- No leas el título ni digas «historia». No la cierres con una moraleja.
+- Antes de responder, reléela como quien no la conoce: ¿se entiende todo a la primera?, ¿cuadra?, ¿cada visual_query enseña \
+lo que dice su frase? Corrige lo que falle."""
+
 OUTLINE_REQUEST = """Prepara el índice de {kind} de unos {minutes} minutos. Estructura: {style}
 
 - Exactamente {chapters} capítulos que avancen: cada uno con un lugar, un momento o un asunto distinto, y con material de \
@@ -58,14 +86,14 @@ Escribe ahora {which}, y nada más. Cada capítulo: unas {words} palabras (nunca
 palabras. No anuncies el capítulo ni digas su título.{context}"""
 
 
-def validate_outline(data: Any, chapters: int, spanish: bool) -> list[str]:
+def validate_outline(data: Any, chapters: int, spanish: bool, queries: bool = True) -> list[str]:
     errors = [f"{'/'.join(map(str, e.path)) or 'raíz'}: {e.message}"
               for e in Draft202012Validator(OUTLINE_SCHEMA).iter_errors(data)]
     if errors or not data["suitable"]:
         return errors
     if len(data["chapters"]) != chapters:
         errors.append(f"hay {len(data['chapters'])} capítulos y deben ser {chapters}")
-    if any(len(c["visual_queries"]) < 4 for c in data["chapters"]):
+    if queries and any(len(c["visual_queries"]) < 4 for c in data["chapters"]):
         errors.append("cada capítulo necesita 6 visual_queries")
     if any(not 3 <= len(c["title"]) <= 60 for c in data["chapters"]):
         errors.append("los títulos de capítulo deben tener entre 3 y 60 caracteres")
@@ -106,6 +134,18 @@ def validate_chapters(data: Any, count: int, minimum: int, spanish: bool) -> lis
             if wrong or len(re.findall(r"[áéíóúñ]", text.lower())) < words / 40:
                 errors.append("faltan tildes o eñes: " + (", ".join(wrong[:12]) or "reescribe el texto con ortografía correcta"))
     return errors
+
+
+def validate_story(data: Any, minimum: int, spanish: bool) -> list[str]:
+    errors = [e.message for e in Draft202012Validator(STORY_SCHEMA).iter_errors(data)]
+    if errors:
+        return errors
+    if any(not s["text"].strip() or not s["visual_query"].strip() for s in data["scenes"]):
+        errors.append("todas las escenas necesitan text y visual_query")
+    long = [s["text"][:40] for s in data["scenes"] if len(s["text"].split()) > 48]
+    if long:
+        errors.append(f"escenas demasiado largas, divídelas: {'; '.join(long[:4])}")
+    return errors + validate_chapters({"chapters": [{"paragraphs": [s["text"] for s in data["scenes"]]}]}, 1, minimum, spanish)
 
 
 def split_paragraphs(paragraphs: list[str], limit: int = 95) -> list[str]:
@@ -153,29 +193,43 @@ class LongScriptGenerator:
                          {"role": "user", "content": "Corrige esto y devuelve el JSON completo:\n- " + "\n- ".join(errors)}]
         raise ScriptError("No se ha obtenido un guion largo válido: " + "; ".join(errors)[:300])
 
+    def _write_stories(self, system: str, chapters: list[dict[str, Any]], index: str, words: int, minimum: int) -> None:
+        for number, chapter in enumerate(chapters, 1):
+            answer = self._ask(system, STORY_REQUEST.format(outline=index, number=number, title=chapter["title"], words=words,
+                                                            minimum=minimum),
+                               STORY_SCHEMA, lambda d: validate_story(d, minimum, self.spanish))
+            scenes = answer["scenes"]
+            # El narrador anuncia el título; se oye sobre la primera imagen de la historia.
+            chapter["paragraphs"] = [chapter["title"].rstrip(".") + ".", *(re.sub(r"\s+", " ", s["text"]).strip() for s in scenes)]
+            chapter["visual_queries"] = [scenes[0]["visual_query"], *(s["visual_query"].strip() for s in scenes)]
+            log.info("Historia %d, «%s»: %s", number, chapter["title"], " ".join(chapter["paragraphs"][1:]))
+
     def generate(self, idea: Idea, style: str = "", published: list[dict[str, str]] | None = None) -> dict[str, Any]:
         theme, count = get_theme(self.cfg), self.sleep["chapters"]
         words = int(self.sleep["minutes"] * self.sleep["words_per_minute"] / count)
-        minimum = int(words * 0.45)  # el modelo tiende a quedarse corto; el total se comprueba al final
+        minimum = int(words * (0.65 if self.sleep.get("collection") else 0.45))  # el modelo tiende a quedarse corto; el total se comprueba al final
         system = theme.script.format(language=self.cfg["content"]["language"],
                                      today=datetime.now(ZoneInfo(self.cfg["trends"]["timezone"])).strftime("%d/%m/%Y"))
+        collection = self.sleep.get("collection", False)
         source: dict[str, Any] = {"tema": idea.topic, "gancho": idea.hook, "angulo": idea.angle}
         if idea.outlier:
             source["video_que_funciona"] = {"titulo": idea.outlier.title, "descripcion": idea.outlier.description[:600]}
         if published:
             source["ya_publicados_no_repetir"] = published
         payload = json.dumps(source, ensure_ascii=False, indent=1).replace("<", "‹")
-        outline = self._ask(system, f"<idea>\n{payload}\n</idea>\n\n" + OUTLINE_REQUEST.format(
+        outline = self._ask(system, f"<idea>\n{payload}\n</idea>\n\n" + (COLLECTION_REQUEST if collection else OUTLINE_REQUEST).format(
             minutes=self.sleep["minutes"], chapters=count, words=words, style=theme.styles.get(style, "libre"),
             kind=theme.kind, titles=theme.titles),
-            OUTLINE_SCHEMA, lambda d: validate_outline(d, count, self.spanish))
+            OUTLINE_SCHEMA, lambda d: validate_outline(d, count, self.spanish, not collection))
         if not outline["suitable"]:
             raise UnsuitableTopic(outline["unsuitable_reason"] or "tema no apto")
         log.info("Índice: '%s' | %s", outline["title"], " · ".join(c["title"] for c in outline["chapters"]))
 
         index = "\n".join(f"{i}. {c['title']}: {c['summary']}" for i, c in enumerate(outline["chapters"], 1))
+        if collection:
+            self._write_stories(system, outline["chapters"], index, words, minimum)
         step, last = self.sleep["chapters_per_call"], ""
-        for start in range(0, count, step):
+        for start in range(0, 0 if collection else count, step):
             batch = outline["chapters"][start:start + step]
             names = " y ".join(f"el capítulo {start + i + 1}" for i in range(len(batch)))
             context = f"\n\nEl capítulo anterior terminaba así; continúa con naturalidad, sin repetirlo:\n«{last}»" if last else ""

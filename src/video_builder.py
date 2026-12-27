@@ -17,6 +17,7 @@ from .media import MediaError, ffmpeg, probe
 from .music_maker import make_music
 from .subtitles import write_subtitles
 from .thumbnail import build_thumbnail
+from .visual_match import build_looker, match_scenes
 
 log = logging.getLogger("video")
 
@@ -58,7 +59,8 @@ def plan_shots(scene_ends: list[float], total: float, max_shot: float, fps: int)
     return shots
 
 
-def render_shot(source: Path, kind: str, frames: int, size: tuple[int, int], fps: int, target: Path, index: int) -> None:
+def render_shot(source: Path, kind: str, frames: int, size: tuple[int, int], fps: int, target: Path, index: int,
+                look: str = "null") -> None:
     w, h = size
     encode = ["-frames:v", frames, "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", 18,
               "-pix_fmt", "yuv420p", "-r", fps, "-video_track_timescale", 15360, target]
@@ -68,13 +70,13 @@ def render_shot(source: Path, kind: str, frames: int, size: tuple[int, int], fps
         zoom = f"1+0.12*{progress}" if index % 2 == 0 else f"1.12-0.12*{progress}"
         pan = "0.35+0.3*" + progress if index % 4 < 2 else "0.65-0.3*" + progress
         ffmpeg("-i", source, "-vf", fit.format(w * 2, h * 2) + f",zoompan=z='{zoom}':x='(iw-iw/zoom)*({pan})':"
-               f"y='(ih-ih/zoom)/2':d={frames}:s={w}x{h}:fps={fps},setsar=1", *encode)
+               f"y='(ih-ih/zoom)/2':d={frames}:s={w}x{h}:fps={fps},setsar=1,{look}", *encode)
         return
     info = probe(source)
     spare = float(info["format"].get("duration", 0)) - frames / fps - 0.2
     offset = round(random.uniform(0, min(spare, 5.0)), 2) if spare > 0 else 0
     ffmpeg("-stream_loop", -1, "-ss", offset, "-i", source, "-vf",
-           fit.format(w, h) + f",fps={fps},setsar=1", *encode)
+           fit.format(w, h) + f",fps={fps},setsar=1,{look}", *encode)
 
 
 def get_music(opts: dict[str, Any], seconds: float, seed: str, workdir: Path) -> Path | None:
@@ -146,6 +148,8 @@ def build_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, workd
     log.info("Voz lista: %.1f s, %d palabras", narration.seconds, len(narration.words))
 
     library = visuals.VisualLibrary(cfg["visuals"], size, workdir)
+    match_scenes(build_looker(cfg), library, [(s["narration"], s["visual_query"]) for s in script["scenes"]],
+                 cfg["visuals"]["match"])
     shots = plan_shots(narration.scene_ends, total, cfg["visuals"]["max_shot_seconds"][form], fps)
     overlap = round(float(cfg["render"]["crossfade_seconds"]) * fps)
     segments = []
@@ -154,7 +158,7 @@ def build_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, workd
         frames = planned + (overlap if i < len(shots) - 1 else 0)
         query = script["scenes"][scene]["visual_query"]
         for _ in range(3):  # si un clip está corrupto se prueba con otro
-            source, kind = library.get(query, i)
+            source, kind = library.get(query, i, scene)
             try:
                 render_shot(source, kind, frames, size, fps, segment, i)
                 break
