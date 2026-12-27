@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-27T19:36:18+00:00",
-  "buffer_fecha": "2026-12-27T18:32:21+00:00",
+  "fecha": "2026-12-27T19:39:32+00:00",
+  "buffer_fecha": "2026-12-27T19:39:32+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
     "nombre": "Un Minuto para Sentir",
@@ -11,8 +11,8 @@
     "short": {
       "youtube": {
         "videos": 9,
-        "visitas": 2828,
-        "mediana": 104,
+        "visitas": 2822,
+        "mediana": 109,
         "likes": 65,
         "comments": 0,
         "shares": 0,
@@ -22,7 +22,7 @@
     "long": {
       "youtube": {
         "videos": 4,
-        "visitas": 5,
+        "visitas": 4,
         "mediana": 1.0,
         "likes": 0,
         "comments": 0,
@@ -33,7 +33,7 @@
   },
   "dias": {
     "2026-12-27": {
-      "youtube": 685,
+      "youtube": 690,
       "tiktok": 0,
       "suscriptores": 2240
     }
@@ -42,7 +42,7 @@
     "17": 7.0,
     "18": 229.0,
     "19": 190.0,
-    "20": 257.0
+    "20": 262.0
   },
   "dias_de_curva": 1,
   "horas": {
@@ -515,7 +515,10 @@
   },
   "audiencia": {
     "horas": 0.0,
-    "visitas_shorts_90": 745
+    "visitas_shorts_90": 745,
+    "horas_dia": {
+      "2026-12-27": 0.0
+    }
   },
   "trozos": {
     "esperan": 0,
@@ -655,7 +658,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 0.27,
+          "days": 0.28,
           "views": 0,
           "likes": 0,
           "comments": 0,
@@ -681,7 +684,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 0.3,
+          "days": 0.31,
           "views": 2,
           "likes": 0,
           "comments": 0,
@@ -708,7 +711,7 @@
       "networks": {
         "youtube": {
           "days": 0.33,
-          "views": 3,
+          "views": 2,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T11:38:43Z",
@@ -784,7 +787,7 @@
       "networks": {
         "youtube": {
           "days": 0.36,
-          "views": 316,
+          "views": 314,
           "likes": 10,
           "comments": 0,
           "sent": "2026-12-27T11:04:32Z",
@@ -884,7 +887,7 @@
       "networks": {
         "youtube": {
           "days": 0.37,
-          "views": 104,
+          "views": 109,
           "likes": 3,
           "comments": 0,
           "sent": "2026-12-27T10:40:13Z",
@@ -1124,8 +1127,8 @@
       "text": "Tras las fiestas, ordenando la cómoda de mi madre, encontré un sobre olvidado. Estaba lleno de billetes usados, doblados con paciencia durante años. Me extrañó ver tanto dinero guardado en el fondo, sin motivo aparente. Ella siempre ajustaba las cuentas del mes y nunca compraba nada para sí misma. Abrí una pequeña libreta que acompañaba a los billetes. Cada fecha anotada correspondía a una urgencia de sus hijos o nietos. No era dinero para caprichos, sino su colchón para rescatarnos sin avisar. Su mayor riqueza nunca fue lo que guardó, sino lo que estuvo dispuesta a dar.",
       "networks": {
         "youtube": {
-          "days": 0.51,
-          "views": 33,
+          "days": 0.52,
+          "views": 30,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T07:15:44Z",
@@ -1175,7 +1178,7 @@
       "networks": {
         "youtube": {
           "days": 0.52,
-          "views": 397,
+          "views": 391,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-27T07:10:39Z",
