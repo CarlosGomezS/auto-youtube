@@ -11,7 +11,5 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - env:
-          ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
-          SECRETO: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
-          TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-        run: python3 permiso.py
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python3 buffer.py
