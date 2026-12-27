@@ -8,6 +8,7 @@ import base64
 import json
 import logging
 import os
+import time
 from pathlib import Path
 from typing import Any
 
@@ -53,10 +54,27 @@ def _mutation(channel: str, service: str, asset: str, text: str) -> str:
     # Instagram exige el tipo de publicación; en ambas redes se declara que hay contenido creado con IA.
     metadata = {"instagram": "metadata: { instagram: { type: reel, shouldShareToFeed: true, isAiGenerated: true } }",
                 "tiktok": "metadata: { tiktok: { isAiGenerated: true } }"}[service]
-    return ("mutation { createPost(input: { text: %s, channelId: %s, schedulingType: automatic, mode: shareNow, %s, "
+    return ("mutation { createPost(input: { text: %s, channelId: %s, schedulingType: automatic, mode: shareNow, "
+            "needsApproval: false, %s, "
             "assets: [{ video: { id: %s, metadata: { thumbnailOffset: 1500 } } }] }) "
             "{ ... on PostActionSuccess { post { id } } ... on MutationError { message } } }"
             % (json.dumps(text, ensure_ascii=False), json.dumps(channel), metadata, json.dumps(asset)))
+
+
+def _outcome(key: str, post: str, checks: int = 9) -> tuple[str, str]:
+    """(estado, enlace o error). La red tarda un rato en procesar el vídeo; si no contesta a tiempo se da por aceptado."""
+    state = ""
+    for _ in range(checks):
+        time.sleep(20)
+        try:
+            data = _query(key, "query { post(input: { id: %s }) { status externalLink error { message } } }" % json.dumps(post))["post"]
+        except (requests.RequestException, MediaError, BufferError, KeyError, ValueError) as exc:
+            log.warning("No se puede consultar el estado: %s", exc)
+            return "", ""
+        state = str(data.get("status") or "").lower()
+        if state in ("sent", "error"):
+            return state, data.get("externalLink") or (data.get("error") or {}).get("message") or ""
+    return state, ""
 
 
 def share_everywhere(video: Path, script: dict[str, Any], opts: dict[str, Any]) -> list[str]:
@@ -81,8 +99,12 @@ def share_everywhere(video: Path, script: dict[str, Any], opts: dict[str, Any]) 
             if result.get("message"):
                 log.warning("%s: %s", service, result["message"])
             else:
-                done.append(service)
-                log.info("Publicado en %s", service)
+                state, detail = _outcome(key, result["post"]["id"])
+                if state == "error":
+                    log.warning("%s no ha aceptado el vídeo: %s", service, detail)
+                else:
+                    done.append(service)
+                    log.info("%s: %s %s", service, "publicado" if state == "sent" else "aceptado por Buffer", detail)
     except (requests.RequestException, MediaError, BufferError, KeyError, IndexError, TypeError, ValueError, OSError) as exc:
         log.warning("No se ha podido publicar en otras redes: %s", exc)
     return done

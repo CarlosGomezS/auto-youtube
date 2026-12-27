@@ -21,7 +21,8 @@ class Reply:
         return self.body
 
 
-def fake_buffer(monkeypatch, services, message=None):
+def fake_buffer(monkeypatch, services, message=None, status="sent"):
+    monkeypatch.setattr(distributor.time, "sleep", lambda s: None)
     sent = []
 
     def request(method, url, **kwargs):
@@ -30,6 +31,8 @@ def fake_buffer(monkeypatch, services, message=None):
             return Reply({"id": "vid1", "status": "ready"})
         query = kwargs["json"]["query"]
         sent.append(query)
+        if "post(input" in query:
+            return Reply({"data": {"post": {"status": status, "externalLink": "https://x", "error": {"message": "formato"}}}})
         if "createPost" in query:
             return Reply({"data": {"createPost": {"message": message} if message else {"post": {"id": "p"}}}})
         if "channels" in query:
@@ -97,3 +100,10 @@ def test_waits_when_asked_to_slow_down(monkeypatch):
     monkeypatch.setattr(media.requests, "request", lambda *a, **k: replies.pop(0))
     monkeypatch.setattr(media.time, "sleep", waits.append)
     assert media.request("GET", "https://x").status_code == 200 and waits == [40, 50]
+
+
+def test_rejected_by_the_network_does_not_count(tmp_path, monkeypatch):
+    video = tmp_path / "v.mp4"
+    video.write_bytes(b"1234")
+    fake_buffer(monkeypatch, ["tiktok"], status="error")
+    assert distributor.share_everywhere(video, SCRIPT, OPTS) == []
