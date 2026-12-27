@@ -76,6 +76,12 @@ class StateStore:
         """Valores de `key` en los vídeos hechos, del más antiguo al más reciente."""
         return [e.get(key) for e in self.entries if e["status"] != "rejected"]
 
+    def recent_stories(self, limit: int = 25) -> list[dict[str, str]]:
+        """Título y giro de los últimos vídeos, para no repetir el mismo mecanismo con otro disfraz."""
+        rows = [{"titulo": e["title"], "giro": e.get("twist", "")} for e in self.entries
+                if e["status"] != "rejected" and e.get("title")]
+        return rows[-limit:]
+
     def add(self, *, video_id: str, source_title: str, topic: str, status: str, youtube_id: str | None = None,
             **details: str) -> None:
         """`details` guarda lo que da variedad: title, field, style y voice."""

@@ -67,6 +67,7 @@ def select_ideas(llm: LLM, cfg: dict[str, Any], outliers: list[Outlier], signals
     recent_fields = [f for f in state.recent("field")[-3:] if f]
     data = {
         "resultados_propios": results or [],
+        "historias_ya_contadas": state.recent_stories(),
         "campos": get_theme(cfg).fields,
         "campos_recientes": recent_fields,
         "videos_que_funcionan": [{"id": i, "titulo": o.title, "vistas": o.views, "score": o.score}

@@ -91,3 +91,13 @@ def test_learns_from_own_videos(tmp_path):
     api = SimpleNamespace(videos=lambda: SimpleNamespace(list=lambda **k: SimpleNamespace(execute=lambda num_retries: {"items": [item]})))
     rows = OutlierFinder(cfg, api, QuotaTracker(tmp_path / "q.json", cfg["quota"]), state).own_results()
     assert rows[0]["titulo"] == "Mi vídeo" and rows[0]["vistas"] == 900
+
+
+def test_previous_twists_reach_editor_and_writer(tmp_path):
+    state, seen = StateStore(tmp_path / "p.json"), []
+    state.add(video_id="a", source_title="b", topic="hucha", status="uploaded", title="La hucha", twist="Monedas con una nota")
+    llm = SimpleNamespace(ask=lambda system, messages, schema: seen.append(messages[0]["content"]) or json.dumps(
+        VALID if "scenes" in schema["properties"] else {"ideas": [row("Un tren", 9)]}))
+    idea = select_ideas(llm, load_config(), [], [], state)[0]
+    ScriptGenerator(load_config(), llm).generate(idea, "carta", state.recent_stories())
+    assert all("Monedas con una nota" in text for text in seen[:2])

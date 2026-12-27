@@ -43,7 +43,7 @@ def choose_and_write(cfg: dict[str, Any], generator: ScriptGenerator, ideas: lis
         if idea.outlier and idea.outlier.transcript is None:
             idea.outlier.transcript = fetch_transcript(idea.outlier.video_id, cfg["outliers"]["transcript_languages"])
         try:
-            script = generator.generate(idea, style)
+            script = generator.generate(idea, style, state.recent_stories())
         except UnsuitableTopic as exc:
             log.warning("Descartado '%s': %s", idea.topic, exc)
             state.add(video_id=idea.key, source_title=idea.source_title, topic=idea.topic, status="rejected")
@@ -119,7 +119,8 @@ def run(cfg: dict[str, Any], output: Path) -> int:
         lines.append(f"- Outlier: [{o.title}]({o.url}) · score **{o.score}** · {o.ratio_subs}x suscriptores · {o.ratio_median}x mediana")
     lines += [f"- Actualidad: {s.title}" for s in idea.signals]
     lines += [f"- Ángulo propio: {script['original_angle']}", f"- Duración: {built.seconds:.1f} s"]
-    details = {"title": script["title"], "field": idea.field_name, "style": style, "voice": voice}
+    details = {"title": script["title"], "field": idea.field_name, "style": style, "voice": voice,
+               "twist": script["original_angle"][:300]}
     if dry_run:
         if cfg["state"]["remember_dry_runs"]:
             state.add(video_id=idea.key, source_title=idea.source_title, topic=script["topic"],

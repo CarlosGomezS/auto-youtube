@@ -78,7 +78,8 @@
       "title": "El secreto tras las fotos borrosas del abuelo",
       "field": "abuelos",
       "style": "relato",
-      "voice": "es-ES-AlvaroNeural"
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "Al vaciar el armario aparece la cámara con una nota: el abuelo hacía fotos borrosas porque miraba a los niños, no el visor."
     },
     {
       "video_hash": "4ef8cb0338de0492b79ed128",
@@ -91,7 +92,8 @@
       "title": "Lo que mi madre guardaba en el fondo del cajón",
       "field": "madres y padres",
       "style": "objeto",
-      "voice": "es-ES-ElviraNeural"
+      "voice": "es-ES-ElviraNeural",
+      "twist": "Al ordenar la cómoda, una hija encuentra un sobre con billetes y una libreta: su madre ahorraba para rescatar a sus hijos."
     },
     {
       "video_hash": "a4ac941d087292bea0c5db40",
@@ -104,7 +106,8 @@
       "title": "Lo que mi abuelo guardaba en aquella vieja hucha",
       "field": "infancia",
       "style": "recuerdo",
-      "voice": "es-ES-XimenaNeural"
+      "voice": "es-ES-XimenaNeural",
+      "twist": "En el desván aparece una hucha con monedas y una nota: el abuelo ahorraba lo que dejaba de gastar en tabaco."
     }
   ]
 }

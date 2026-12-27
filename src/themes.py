@@ -188,7 +188,9 @@ de deporte, política, famosos o sucesos.
 - Si hoy no hay nada que ayude, elige un gran tema de siempre.
 
 Variedad: no repitas ni te acerques a los temas ya tratados. Las ideas deben ser de campos distintos entre sí y evitar los \
-de campos_recientes. Cambia también de emoción: ternura, nostalgia, orgullo, gratitud, perdón, esperanza.
+de campos_recientes. Mira historias_ya_contadas y evita repetir su mecanismo aunque cambie el personaje: si ya hay una de \
+alguien que encuentra algo guardado (dinero, una nota, una caja, un cajón) de un familiar, esa vía está agotada. Alterna \
+hallazgos con encuentros, conversaciones, costumbres, esperas, viajes, oficios y despedidas. Cambia también de emoción: ternura, nostalgia, orgullo, gratitud, perdón, esperanza.
 
 Aprende de resultados_propios: son los vídeos ya publicados en el canal con sus visitas por día. Busca qué tienen en \
 común los que mejor van y propón ideas con esa misma fuerza, sin repetirlas. Con menos de cinco vídeos emotivos, no saques \

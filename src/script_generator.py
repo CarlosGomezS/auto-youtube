@@ -221,7 +221,8 @@ class ScriptGenerator:
             messages.append({"role": "user", "content": "Corrige estos problemas y devuelve el JSON completo:\n- " + "\n- ".join(errors)})
         raise ScriptError("No se ha obtenido un guion válido: " + "; ".join(errors))
 
-    def generate(self, idea: Idea, style: str = "") -> dict[str, Any]:
+    def generate(self, idea: Idea, style: str = "",
+                 published: list[dict[str, str]] | None = None) -> dict[str, Any]:
         low, high = word_limits(self.cfg)
         theme = get_theme(self.cfg)
         system = theme.script.format(language=self.cfg["content"]["language"], min_words=low, max_words=high,
@@ -232,6 +233,8 @@ class ScriptGenerator:
             blocks.append(("idea", {"tema": idea.topic, "gancho": idea.hook, "angulo": idea.angle, "por_que_ahora": idea.why_now}))
         if idea.signals:
             blocks.append(("actualidad", [{"titular": s.title, "detalle": s.details} for s in idea.signals]))
+        if published:
+            blocks.append(("ya_publicados", published))
         if outlier:
             blocks.append(("video_original", {
                 "titulo": outlier.title, "descripcion": outlier.description[:1500], "etiquetas": outlier.tags,
@@ -243,6 +246,9 @@ class ScriptGenerator:
         content = "\n\n".join(f"<{name}>\n{json.dumps(value, ensure_ascii=False, indent=1).replace('<', '‹')}\n</{name}>"
                               for name, value in blocks)
         request = "Analízalo y escribe el guion original."
+        if published:
+            request += (" No repitas el mecanismo ni el objeto de ningún vídeo de <ya_publicados>: ni el mismo hallazgo, ni la "
+                        "misma revelación, ni el mismo final con otro personaje.")
         if style:
             request += f" Estructura narrativa de este vídeo: {theme.styles[style]}"
         messages: list[dict[str, Any]] = [{"role": "user", "content": f"{content}\n\n{request}"}]
