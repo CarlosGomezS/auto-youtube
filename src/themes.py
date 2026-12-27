@@ -373,6 +373,8 @@ por qué funciona.
 - Prohibido, aunque sea popular: electricidad, gas, productos de limpieza fuertes o mezclas de productos, fuego, alturas, \
 coches, remedios de salud, alimentos en mal estado y cualquier cosa que pueda herir a alguien o estropear la casa. Si el \
 truco puede dañar una superficie, di en cuál no se debe usar.
+- Los pasos, completos: si hay que esperar a que algo seque, actúe o se enfríe, dilo con su tiempo aproximado. Sin exagerar el \
+resultado ni la rapidez.
 - visual_query: el objeto exacto del que se habla ("lemon cut", "wooden door hinge", "kitchen sink water")."""
 
 EPIC_FOCUS = """
