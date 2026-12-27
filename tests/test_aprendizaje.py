@@ -19,7 +19,7 @@ def test_gathers_the_three_networks():
              {"network": "instagram", "title": "otro título", "url": "u", "sent": "2026-12-28T00:00:00Z", "views": 9},
              {"network": "instagram", "title": "historia a", "url": "u", "sent": "2026-12-28T00:00:00Z"}]
     rows = L.gather([entry("a"), entry("b")], [{"id": "a", "vistas": 10, "me_gusta": 1, "dias": 3}], posts, {"Otro título": "b"}, NOW)
-    assert set(rows[0]["networks"]) == {"youtube", "tiktok"} and rows[0]["networks"]["tiktok"]["watch"] == 20
+    assert rows[0]["networks"]["instagram"]["views"] is None and rows[0]["networks"]["tiktok"]["watch"] == 20
     assert rows[1]["networks"]["instagram"]["views"] == 9
 
 
@@ -46,8 +46,9 @@ def test_choice_waits_for_data_then_prefers_what_works():
 
 
 def test_lessons_reach_the_writers(tmp_path, monkeypatch):
-    for name in ("RESULTS", "LESSONS", "TRENDS"):
+    for name in ("RESULTS", "LESSONS"):
         monkeypatch.setattr(L, name, tmp_path / f"{name}.json")
+    monkeypatch.setattr(L, "TRENDS", tmp_path)
     seen = []
 
     class Analyst:

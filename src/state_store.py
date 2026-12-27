@@ -85,6 +85,9 @@ class StateStore:
                 if e["status"] != "rejected" and e.get("title")]
         return rows[-limit:]
 
+    def save(self) -> None:
+        write_json(self.path, self.data)
+
     def add(self, *, video_id: str, source_title: str, topic: str, status: str, youtube_id: str | None = None,
             **details: Any) -> None:
         """`details` guarda lo que da variedad: title, field, style y voice."""

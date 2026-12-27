@@ -36,7 +36,7 @@ def learn(rows: dict[str, list[dict]]) -> list[str]:
         videos = rows.get(form, [])
         lines += [f"## Aprendizaje: {name}", "", "| Vídeo | YouTube | TikTok | Instagram | Nota (0 = normal) |", "|---|---|---|---|---|"]
         for v in sorted(videos, key=lambda v: -(v["score"] if v["score"] is not None else -9))[:30]:
-            seen = [str(int(v["networks"][n]["views"])) if n in v["networks"] else "·" for n in ("youtube", "tiktok", "instagram")]
+            seen = [str(int(v["networks"][n]["views"])) if v["networks"].get(n, {}).get("views") is not None else "·" for n in ("youtube", "tiktok", "instagram")]
             lines.append(f"| {v['title'].replace('|', '·')} | {' | '.join(seen)} | {'pronto' if v['score'] is None else v['score']} |")
         lines.append("")
     try:

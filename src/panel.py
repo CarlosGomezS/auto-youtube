@@ -1,0 +1,174 @@
+"""Toma el pulso a las tres redes y prepara state/panel.json, los datos que muestra la app (docs/index.html)."""
+from __future__ import annotations
+
+import json
+import logging
+import os
+import statistics
+import sys
+from datetime import datetime, timedelta, timezone
+from typing import Any
+
+from . import learning, planner, settings
+from .config import ROOT, load_config, require_env
+from .logging_utils import setup_logging
+from .outlier_finder import build_youtube_reader
+from .state_store import write_json
+
+log = logging.getLogger("panel")
+
+STATE = ROOT / "state"
+BUFFER_EVERY = 110  # minutos: Buffer cuenta las consultas al mes
+
+
+def _read(name: str, default: Any) -> Any:
+    path = STATE / name
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
+
+
+def youtube_stats(youtube: Any, ids: list[str]) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """Estadísticas públicas de los vídeos y del canal. Dos o tres unidades de cuota."""
+    now, rows, channel = datetime.now(timezone.utc), [], {}
+    for start in range(0, len(ids), 50):
+        for v in youtube.videos().list(part="snippet,statistics", id=",".join(ids[start:start + 50])).execute().get("items", []):
+            stats, sent = v.get("statistics", {}), v["snippet"]["publishedAt"]
+            rows.append({"id": v["id"], "vistas": int(stats.get("viewCount", 0)), "me_gusta": int(stats.get("likeCount", 0)),
+                         "comentarios": int(stats.get("commentCount", 0)), "publicado": sent, "dias": round(learning._days(sent, now), 2)})
+            channel.setdefault("id", v["snippet"]["channelId"])
+    if channel:
+        found = youtube.channels().list(part="snippet,statistics", id=channel["id"]).execute()["items"][0]
+        channel.update(nombre=found["snippet"]["title"], suscriptores=int(found["statistics"].get("subscriberCount", 0)),
+                       visitas=int(found["statistics"].get("viewCount", 0)))
+    return rows, channel
+
+
+def take_pulse(pulse: dict[str, Any], rows: list[dict[str, Any]], channel: dict[str, Any], now: datetime) -> dict[str, Any]:
+    """Anota las visitas ganadas desde la última lectura: así se sabe a qué horas ve la gente los vídeos."""
+    local, last = now.astimezone(planner.LOCAL), pulse.get("ultimas", {})
+    before = datetime.fromisoformat(pulse["fecha"]) if pulse.get("fecha") else None
+    gained = {}
+    for row in rows:
+        for name, n in row["networks"].items():
+            if n.get("views") is None:
+                continue
+            key = f"{name}:{row['id']}"
+            # Un vídeo que se ve por primera vez no «gana» de golpe todo lo que ya tenía.
+            fresh = key not in last and n["days"] < 0.2
+            gained[name] = gained.get(name, 0) + max(0, n["views"] - last.get(key, 0 if fresh else n["views"]))
+            last[key] = n["views"]
+    day = pulse.setdefault("dias", {}).setdefault(local.date().isoformat(), {})
+    for name, value in gained.items():
+        day[name] = day.get(name, 0) + value
+    if channel:
+        day["suscriptores"] = channel["suscriptores"]
+    if before and now - before < timedelta(hours=3) and gained.get("youtube"):
+        # Si la lectura se ha retrasado, se reparte entre las horas transcurridas.
+        hours = pulse.setdefault("horas", {})
+        steps = max(1, round((now - before).total_seconds() / 3600))
+        for i in range(steps):
+            slot = (now - timedelta(hours=i)).astimezone(planner.LOCAL).strftime("%Y-%m-%dT%H")
+            hours[slot] = round(hours.get(slot, 0) + gained["youtube"] / steps, 1)
+        pulse["horas"] = dict(sorted(hours.items())[-24 * 45:])
+    pulse["dias"] = dict(sorted(pulse["dias"].items())[-365:])
+    pulse.update(ultimas=last, fecha=now.isoformat(timespec="seconds"))
+    return pulse
+
+
+def learn_hours(pulse: dict[str, Any], rows: dict[str, list[dict[str, Any]]]) -> dict[str, Any]:
+    """{formato: {red: {hora: valor}}}, lo que usa el planificador."""
+    curve: dict[int, float] = {}
+    for slot, value in pulse.get("horas", {}).items():
+        curve[int(slot[-2:])] = curve.get(int(slot[-2:]), 0) + value
+    days = len({slot[:10] for slot in pulse.get("horas", {})})
+    result: dict[str, Any] = {}
+    for form, networks in settings.NETWORKS.items():
+        result[form] = {}
+        for network in networks:
+            marks: dict[int, list[float]] = {}
+            for row in rows.get(form, []):
+                n = row["networks"].get(network) or {}
+                if n.get("mark") is not None and n.get("sent"):
+                    hour = datetime.fromisoformat(n["sent"].replace("Z", "+00:00")).astimezone(planner.LOCAL).hour
+                    marks.setdefault(hour, []).append(n["mark"])
+            result[form][network] = planner.hour_values(curve, days, marks)
+    return result
+
+
+def voice_today() -> dict[str, Any]:
+    from .narrator import _voice_day
+    used, gone = 0, False
+    for path in STATE.glob("voz_*.json"):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        if data.get("dia") == _voice_day():
+            used, gone = used + sum(data["usos"].values()), gone or data["agotada"]
+    return {"usadas": used, "tope": 20, "agotada": gone}
+
+
+def summary(rows: dict[str, list[dict[str, Any]]]) -> dict[str, Any]:
+    """Totales por red y formato, y la media de cada una."""
+    table: dict[str, Any] = {}
+    for form, videos in rows.items():
+        for row in videos:
+            for name, n in row["networks"].items():
+                if n.get("views") is not None:
+                    table.setdefault(form, {}).setdefault(name, []).append(n)
+    return {form: {name: {"videos": len(group), "visitas": sum(n["views"] for n in group),
+                          "mediana": statistics.median(n["views"] for n in group),
+                          **{k: sum(n.get(k) or 0 for n in group) for k in ("likes", "comments", "shares", "saves")}}
+                   for name, group in networks.items()} for form, networks in table.items()}
+
+
+def main() -> int:
+    setup_logging()
+    os.environ["VIDEO_FORMAT"] = "short"
+    cfg = load_config()
+    now, decided = datetime.now(timezone.utc), settings.load()
+    entries = {f: _read(p.name, {"entries": []})["entries"] for f, p in planner.STATE.items()}
+    replicas = _read("replicas.json", [])
+    ids = [e["youtube_id"] for f in entries for e in entries[f] if e.get("youtube_id")][-300:]
+    stats, channel = youtube_stats(build_youtube_reader(require_env("YOUTUBE_API_KEY")), ids)
+    pulse = _read("pulso.json", {})
+    posts, asked = pulse.get("buffer", []), pulse.get("buffer_fecha")
+    if not asked or now - datetime.fromisoformat(asked) > timedelta(minutes=BUFFER_EVERY) or os.environ.get("GITHUB_EVENT_NAME") != "schedule":
+        fresh = learning.buffer_metrics()
+        if fresh:
+            posts = pulse["buffer"] = fresh[:200]
+            pulse["buffer_fecha"] = now.isoformat(timespec="seconds")
+    aliases = {r["title"]: r["youtube_id"] for r in replicas}
+    texts = {r["youtube_id"]: " ".join(s["narration"] for s in r["scenes"]) for r in replicas}
+    alive = {r["id"] for r in stats}
+    rows = {}
+    for form in entries:
+        found = learning.gather(entries[form], stats, posts if form == "short" else [], aliases, now)
+        # Fuera los que ya no están en YouTube, salvo los que esperan su hora o viven en otra red.
+        rows[form] = learning.score([r for r in found if r["id"] in alive or r["networks"] or any(t > now.isoformat() for t in r["plan"].values())])
+        for row in rows[form]:
+            row["text"] = row["text"] or texts.get(row["id"], "")
+    pulse = take_pulse(pulse, [r for f in rows for r in rows[f]], channel, now)
+    hours = learn_hours(pulse, rows)
+    write_json(STATE / "pulso.json", pulse)
+    write_json(STATE / "horas.json", hours)
+    chosen = {form: {n: planner.hours_for(form, n, {**decided, "auto": True}, hours) for n in networks}
+              for form, networks in settings.NETWORKS.items()}
+    from .themes import EMOTIVE_FIELDS
+    curve: dict[str, float] = {}
+    for slot, value in pulse.get("horas", {}).items():
+        curve[slot[-2:]] = round(curve.get(slot[-2:], 0) + value, 1)
+    write_json(STATE / "panel.json", {
+        "fecha": now.isoformat(timespec="seconds"), "buffer_fecha": pulse.get("buffer_fecha"), "canal": channel,
+        "resumen": summary(rows), "dias": dict(list(pulse["dias"].items())[-60:]), "curva": curve,
+        "dias_de_curva": len({s[:10] for s in pulse.get("horas", {})}), "horas": hours, "horas_recomendadas": chosen,
+        "lecciones": _read("lecciones.json", {}), "voz": voice_today(), "temas": EMOTIVE_FIELDS,
+        "ventajas": {form: {f: {v: [round(a, 3), n] for v, (a, n) in learning.effects(rows[form], f).items()} for f in learning.FEATURES}
+                     for form in rows},
+        "tendencias": {form: _read(f"tendencias_{form}.json", [])[-20:] for form in rows},
+        "pendientes": [{"titulo": r["title"], "faltan": [n for n in cfg["social"]["services"] if n not in r["done"]]}
+                       for r in replicas if set(cfg["social"]["services"]) - set(r["done"])],
+        "videos": sorted([{**{k: v for k, v in r.items() if k not in ("posts", "theme")}, "form": form, "text": r["text"][:1500]}
+                          for form in rows for r in rows[form]], key=lambda r: r["date"], reverse=True)[:400]})
+    log.info("Panel al día: %d vídeos, %s suscriptores", sum(map(len, rows.values())), channel.get("suscriptores"))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

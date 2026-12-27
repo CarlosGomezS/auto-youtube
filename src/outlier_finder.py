@@ -197,6 +197,7 @@ class OutlierFinder:
             days = max((now - parse_time(video["snippet"]["publishedAt"])).total_seconds() / 86400, 0.5)
             views = int(video.get("statistics", {}).get("viewCount", 0))
             rows.append({"id": video["id"], "tipo": kinds.get(video["id"], ""), "titulo": video["snippet"]["title"], "vistas": views, "vistas_por_dia": round(views / days),
+                         "publicado": video["snippet"]["publishedAt"], "comentarios": int(video.get("statistics", {}).get("commentCount", 0)),
                          "me_gusta": int(video.get("statistics", {}).get("likeCount", 0)), "dias": round(days, 1)})
         return sorted(rows, key=lambda r: r["vistas_por_dia"], reverse=True)
 

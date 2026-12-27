@@ -2,19 +2,20 @@ name: Shorts
 
 on:
   schedule:
-    # Horas en UTC; en España, una más en invierno y dos en verano.
-    - cron: "17 8 * * *"
-    - cron: "17 13 * * *"
-    - cron: "17 19 * * *"
-    # Repesca: solo trabajan si alguno de los tres ha fallado.
-    - cron: "17 20 * * *"
-    - cron: "17 21 * * *"
+    # Mira cada hora si falta crear algún vídeo de los que pide ajustes.json; si no, termina en segundos.
+    # Empieza cuando se renueva el cupo de voz (09:00 en España) y cada vídeo queda programado para su mejor hora.
+    - cron: "17 8-20 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
         description: "Generar sin subir"
         type: boolean
         default: true
+      cuando:
+        description: "ahora | programado (a la mejor hora libre)"
+        type: choice
+        options: [ahora, programado]
+        default: ahora
 
 permissions:
   contents: write            # para guardar state/
@@ -29,4 +30,5 @@ jobs:
     with:
       format: short
       dry_run: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.dry_run) || 'true' }}
+      cuando: ${{ inputs.cuando || 'programado' }}
     secrets: inherit

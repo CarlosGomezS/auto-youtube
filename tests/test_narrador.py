@@ -18,6 +18,8 @@ def telling(monkeypatch, tmp_path):
     monkeypatch.setenv("GEMINI_API_KEY", "clave-de-prueba")
     monkeypatch.setattr(N, "ffmpeg", lambda *a: None)
     monkeypatch.setattr(N, "duration", lambda p: 2.0)
+    (tmp_path / "state").mkdir()
+    monkeypatch.setattr(N, "ROOT", tmp_path)
     monkeypatch.setattr(N.Narrator, "_listen", lambda self, audio: [("Hola", 0, 1), ("mundo", 1, 2)])
     return N.Narrator(OPTS, sleep=lambda s: None), tmp_path / "t.wav"
 

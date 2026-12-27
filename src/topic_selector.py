@@ -80,15 +80,18 @@ def ideas_from_outliers(outliers: list[Outlier]) -> list[Idea]:
 def select_ideas(llm: LLM, cfg: dict[str, Any], outliers: list[Outlier], signals: list[Signal],
                  state: StateStore, results: list[dict[str, Any]] | None = None,
                  memory: StoryMemory | None = None, learned: list[dict[str, Any]] | None = None,
-                 lessons: dict[str, Any] | None = None) -> list[Idea]:
+                 lessons: dict[str, Any] | None = None, excluded: list[str] | None = None) -> list[Idea]:
     """Ideas ordenadas por interés. Si el modelo falla, se sigue con los outliers por puntuación."""
     pool = outliers[:cfg["trends"]["max_outliers"]]
     recent_fields = [f for f in state.recent("field")[-3:] if f]
     theme = get_theme(cfg)
-    fields, stories = theme.fields, state.recent_stories()
+    # Los temas que el dueño ha apagado en el panel no se proponen, salvo que los apague casi todos.
+    fields, stories = [f for f in theme.fields if f not in (excluded or [])], state.recent_stories()
+    if len(fields) < 4:
+        fields = theme.fields
     if memory:
         stories = memory.summaries()
-        if set(FAMILY_FIELDS) <= set(fields):
+        if set(FAMILY_FIELDS) <= set(theme.fields):
             fields = memory.fields(fields, FAMILY_FIELDS, learned=learned)
             log.info("Mundos de hoy: %s", ", ".join(fields))
     family_ok = not set(FAMILY_FIELDS) <= set(theme.fields) or any(f in FAMILY_FIELDS for f in fields)

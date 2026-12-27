@@ -1,0 +1,44 @@
+name: Pulso
+# Lee las visitas de las tres redes y prepara los datos de la app. YouTube, además, se ve en directo desde la app.
+
+on:
+  schedule:
+    - cron: "*/20 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-youtube-pulso
+  cancel-in-progress: false
+
+jobs:
+  pulso:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Leer las redes
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python -m src.panel
+      - name: Guardar
+        run: |
+          git add state/panel.json state/pulso.json state/horas.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "chore: pulso [skip ci]"
+          for intento in 1 2 3 4 5; do
+            git push -q && exit 0
+            git pull -q --rebase
+            sleep 5
+          done
+          exit 1
