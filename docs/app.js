@@ -3,7 +3,7 @@
 const REPO = 'CarlosGomezS/auto-youtube', API = `https://api.github.com/repos/${REPO}`, RAW = `https://raw.githubusercontent.com/${REPO}/main`;
 const REDES = { youtube: 'YouTube', tiktok: 'TikTok', instagram: 'Instagram' }, ESPANA = 'Europe/Madrid';
 const FALTAN = { short: 'shorts', long: 'largos' };
-const E = { panel: null, ajustes: null, copia: '', sha: null, trabajos: null, vista: 'inicio', vivo: {}, canalVivo: null, base: null, vivoHora: 0,
+const E = { panel: null, ajustes: null, copia: '', sha: null, trabajos: null, vista: 'inicio', vivo: {}, canalVivo: null, base: null, vivoHora: 0, comentarios: null, respuestas: {}, ingresos: null, idea: { texto: '', forma: 'short' },
   filtro: { red: 'todas', forma: 'todos', orden: 'visitas', ver: 25 } };
 
 // ---------- Utilidades ----------
@@ -60,16 +60,16 @@ async function archivo(ruta) {                          // con llave, lo último
   const r = await fetch(`${RAW}/${ruta}?t=${Math.floor(Date.now() / 6e4)}`, { cache: 'no-store' });
   return r.ok ? r.json() : null;
 }
-const NORMAL = { pausado: false, shorts: { youtube: 3, tiktok: 3, instagram: 3 }, largos: { youtube: 2 }, horas: { modo: 'auto', shorts: {}, largos: {} }, indicaciones: '', temas_apagados: [], horas_vistas: 0 };
+const NORMAL = { pausado: false, shorts: { youtube: 3, tiktok: 3, instagram: 3 }, largos: { youtube: 2 }, horas: { modo: 'auto', shorts: {}, largos: {} }, indicaciones: '', temas_apagados: [], horas_vistas: 0, pedidos: [] };
 function completar(a) {
   a = a && typeof a === 'object' ? a : {};
   return { ...NORMAL, ...a, shorts: { ...NORMAL.shorts, ...a.shorts }, largos: { ...NORMAL.largos, ...a.largos },
-    horas: { modo: a.horas?.modo === 'manual' ? 'manual' : 'auto', shorts: { ...a.horas?.shorts }, largos: { ...a.horas?.largos } }, temas_apagados: [...(a.temas_apagados || [])] };
+    horas: { modo: a.horas?.modo === 'manual' ? 'manual' : 'auto', shorts: { ...a.horas?.shorts }, largos: { ...a.horas?.largos } }, temas_apagados: [...(a.temas_apagados || [])], pedidos: Array.isArray(a.pedidos) ? [...a.pedidos] : [] };
 }
 const cambiado = () => E.ajustes && JSON.stringify(E.ajustes) !== E.copia;
 async function cargar() {
   const [panel, ajustes] = await Promise.all([archivo('state/panel.json').catch(() => null), cambiado() ? null : archivo('ajustes.json').catch(() => null)]);
-  if (panel) E.panel = panel;
+  if (panel) { E.panel = panel; E.ingresos = await abrirIngresos(panel.audiencia?.ingresos); }
   if (ajustes || !E.ajustes) { E.ajustes = completar(ajustes); E.copia = JSON.stringify(E.ajustes); }
   pintar(); cabecera();
 }
@@ -93,10 +93,30 @@ async function directo() {
     for (const v of videos) E.vivo[v.id] = { views: +v.statistics.viewCount || 0, likes: +v.statistics.likeCount || 0, comments: +v.statistics.commentCount || 0 };
     if (canal[0]) E.canalVivo = { suscriptores: +canal[0].statistics.subscriberCount, visitas: +canal[0].statistics.viewCount };
     E.base ??= { hora: Date.now(), videos: structuredClone(E.vivo) };
-    E.vivoHora = Date.now(); E.fallo = '';
+    E.vivoHora = Date.now(); E.fallo = ''; comentarios();
     if (['inicio', 'videos'].includes(E.vista)) pintar();
   } catch (e) { E.fallo = e.message; }
   cabecera();
+}
+async function comentarios() {
+  if (E.comentariosHora > Date.now() - 3e5 || !E.panel?.canal.id) return;
+  E.comentariosHora = Date.now();
+  try {
+    const canal = E.panel.canal.id, r = await fetch(`https://www.googleapis.com/youtube/v3/commentThreads?part=snippet&order=time&maxResults=30&textFormat=plainText&allThreadsRelatedToChannelId=${canal}&key=${encodeURIComponent(guardado.leer('youtube'))}`);
+    if (!r.ok) return;
+    E.comentarios = ((await r.json()).items || []).map(x => ({ id: x.id, video: x.snippet.videoId, respuestas: x.snippet.totalReplyCount, ...x.snippet.topLevelComment.snippet })).filter(x => x.authorChannelId?.value !== canal);
+    E.respuestas = await archivo('state/respuestas.json').catch(() => null) || {};
+    if (E.vista === 'inicio') pintar();
+  } catch { /* sin red: se reintenta luego */ }
+}
+/** Los ingresos viajan cifrados porque el repositorio es público; solo se abren con tu canal de avisos. */
+async function abrirIngresos(sellado) {
+  const canal = guardado.leer('avisos'); if (!sellado || !canal) return null;
+  try {
+    const datos = Uint8Array.from(atob(sellado), c => c.charCodeAt(0)), huella = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('ingresos:' + canal));
+    const clave = await crypto.subtle.importKey('raw', huella, 'AES-GCM', false, ['decrypt']);
+    return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: datos.slice(0, 12) }, clave, datos.slice(12))));
+  } catch { return null; }
 }
 function cabecera() {
   const b = document.getElementById('directo'), on = E.vivoHora > Date.now() - 15e4;
@@ -122,6 +142,25 @@ function hoyGanadas(red) {
   if (red !== 'youtube' || !E.vivoHora) return base;
   return base + E.panel.videos.reduce((t, v) => t + Math.max(0, (E.vivo[v.youtube_id]?.views || 0) - (v.networks.youtube?.views ?? 0)), 0);
 }
+
+// ---------- Órdenes ----------
+async function lanzar(archivo, inputs, texto) {
+  if (!guardado.leer('token')) { document.getElementById('hoja').close(); llevarA('llave-token'); avisar('Primero conecta tu GitHub'); return false; }
+  try { await gh(`/actions/workflows/${archivo}/dispatches`, { method: 'POST', body: JSON.stringify({ ref: 'main', ...(inputs && { inputs }) }) }); avisar(texto); setTimeout(trabajos, 5000); setTimeout(cargar, 12e4); return true; }
+  catch (x) { avisar(x.message); return false; }
+}
+const alPulsar = f => async e => { const b = e.currentTarget; b.disabled = true; try { await f(b); } finally { b.disabled = false; } };
+async function pedir(pedido) {                           // se apunta en ajustes.json: si hoy no queda voz, se crea en cuanto vuelva
+  if (!guardado.leer('token')) { document.getElementById('hoja').close(); llevarA('llave-token'); avisar('Primero conecta tu GitHub'); return false; }
+  const id = 'ped-' + Date.now().toString(36), hay = !E.panel.voz.agotada, antes = E.ajustes.pedidos;
+  E.ajustes.pedidos = [...antes, { id, ...pedido }].slice(-40);
+  try { await persistir(); } catch (x) { E.ajustes.pedidos = antes; avisar(x.message); return false; }
+  if (hay && !E.ajustes.pausado) await lanzar(pedido.forma === 'long' ? 'largos.yml' : 'auto_youtube.yml', { dry_run: 'false', cuando: 'programado' }, '¡Apuntado! Lo estoy creando y saldrá a su mejor hora.');
+  else avisar(E.ajustes.pausado ? 'Apuntado. Se creará cuando quites la pausa.' : '¡Apuntado! Se crea en cuanto vuelva la voz, desde las 9:17.');
+  pintar.forzar = true; pintar(); return true;
+}
+const enCola = () => E.ajustes.pedidos.filter(o => (E.panel.pedidos?.[o.id]?.estado || 'espera') === 'espera');
+const textoPedido = o => o.como ? `Otro como «${mayuscula(E.panel.videos.find(v => v.id === o.como)?.title || 'uno de tus vídeos')}»` : o.idea;
 
 // ---------- Piezas ----------
 const titulo = (t, sub) => [h('h2', {}, t), sub && h('p', { clase: 'sub' }, sub)];
@@ -150,12 +189,36 @@ function ficha(v) {
     h('div', { clase: 'cab' + (v.form === 'long' ? ' largo' : ''), }, h('div', { clase: 'cartel' + (v.form === 'long' ? ' largo' : '') }, foto(v)), h('div', {}, h('h2', {}, mayuscula(v.title)), notaDe(v.score) || h('span', { clase: 'nota' }, programado(v) ? 'Aún no ha salido' : 'Muy nuevo para puntuarlo'))),
     h('table', { clase: 'tabla' }, h('thead', {}, h('tr', {}, h('th', {}), redes.map(r => h('th', { 'aria-label': REDES[r] }, sello(r))))),
       h('tbody', {}, filas.map(([t, k]) => redes.some(r => dato(r, k) != null) && h('tr', {}, h('th', {}, t), redes.map(r => { const x = dato(r, k); return h('td', {}, x == null ? '–' : k === 'watch' ? x.toFixed(0) : num(x)); }))),
-        h('tr', {}, h('th', {}, 'Salió'), redes.map(r => { const t = v.networks[r]?.sent || v.plan?.[r]; return h('td', {}, t ? [cuando(t), h('br'), horaDe(t)] : '–'); })))),
+        h('tr', {}, h('th', {}, programado(v) ? 'Sale' : 'Salió'), redes.map(r => { const t = v.networks[r]?.sent || v.plan?.[r]; return h('td', {}, t ? [cuando(t), h('br'), horaDe(t)] : '–'); })))),
     h('div', { clase: 'pila' }, redes.map(r => { const u = seguro(cifras(v, r)?.url); return u && h('a', { clase: 'boton', href: u, target: '_blank', rel: 'noopener' }, 'Ver en ' + REDES[r]); })),
+    programado(v) ? cambiarlo(v, d) : h('button', { clase: 'boton amarillo', style: 'margin-top:12px', type: 'button', onclick: alPulsar(async () => { if (await pedir({ forma: v.form, como: v.id })) d.close(); }) }, 'Haz otro como este'),
+    aguante(v),
     v.text && [h('h3', { style: 'margin:22px 0 6px' }, 'La historia'), h('p', {}, v.text)],
     (v.field || v.sound) && h('p', { clase: 'suave', style: 'margin-top:12px' }, v.field && `Tema: ${v.field}. `, v.sound && `Música: ${v.sound}.`),
     h('button', { clase: 'boton fuerte', style: 'margin-top:20px', type: 'button', onclick: () => d.close() }, 'Cerrar')));
   d.showModal(); d.scrollTop = 0;
+}
+
+/** Cambiar el título, moverlo o cancelarlo antes de que salga. */
+function cambiarlo(v, d) {
+  if (E.panel.permisos?.cambiar === false) return h('div', { clase: 'leccion probar', style: 'margin-top:18px' }, h('h3', {}, 'Cambiar este vídeo'), h('p', {}, 'Para moverlo, cancelarlo o ponerle otro título, YouTube pide un permiso más. Se da una sola vez.'), h('button', { clase: 'boton', style: 'margin-top:12px', type: 'button', onclick() { d.close(); llevarA('permisos-youtube'); } }, 'Dar el permiso'));
+  const futuras = Object.values(v.plan).filter(t => new Date(t) > Date.now()).sort(), dos = n => String(n).padStart(2, '0'), local = t => { const x = new Date(t); return `${x.getFullYear()}-${dos(x.getMonth() + 1)}-${dos(x.getDate())}T${dos(x.getHours())}:${dos(x.getMinutes())}`; };
+  const tit = h('input', { type: 'text', maxlength: 100, value: mayuscula(v.title), 'aria-label': 'Título' }), hora = h('input', { type: 'datetime-local', value: local(futuras[0]), min: local(Date.now() + 9e5), 'aria-label': 'Cuándo sale' });
+  const orden = (accion, valor, texto) => lanzar('cambios.yml', { accion, video: v.id, valor }, texto);
+  let seguroQue = false;
+  return h('div', { clase: 'cambiar' }, h('h3', {}, 'Antes de que salga'), h('p', { clase: 'suave' }, 'Para verlo, abre «Ver en YouTube» con la cuenta del canal.'),
+    h('label', {}, 'Título', tit), h('button', { clase: 'boton', type: 'button', onclick: alPulsar(async () => { const t = tit.value.trim(); if (t.length < 3 || t === mayuscula(v.title)) return avisar('Escribe un título distinto'); if (await orden('titulo', t, 'Cambiando el título. Tarda un minuto.')) { v.title = t; d.close(); pintar(); } }) }, 'Cambiar el título'),
+    h('label', {}, 'Cuándo sale', hora), h('button', { clase: 'boton', type: 'button', onclick: alPulsar(async () => { const t = new Date(hora.value); if (!(t > Date.now() + 9e5)) return avisar('Elige una hora que aún no haya pasado'); if (await orden('mover', t.toISOString(), 'Moviéndolo en todas las redes. Tarda un minuto.')) { const salto = t - new Date(futuras[0]); for (const r in v.plan) if (new Date(v.plan[r]) > Date.now()) v.plan[r] = new Date(+new Date(v.plan[r]) + salto).toISOString(); d.close(); pintar(); } }) }, 'Moverlo'),
+    h('button', { clase: 'boton peligro', type: 'button', onclick: alPulsar(async b => { if (!seguroQue) { seguroQue = true; b.textContent = 'Toca otra vez para que no salga'; return; } if (await orden('cancelar', '', 'Cancelándolo. Se queda en privado en tu canal.')) { v.plan = {}; d.close(); pintar(); } }) }, 'Que no salga'));
+}
+/** En qué momento del vídeo se va la gente. */
+function aguante(v) {
+  const x = v.retencion; if (!x) return null;
+  const c = x.curva || [], W = 600, A = 150, max = Math.max(1, ...c), pt = c.map((y, i) => [i / Math.max(1, c.length - 1) * W, A - y / max * (A - 12)]), dibujo = 'M' + pt.map(q => q.map(n => n.toFixed(1)).join(' ')).join('L');
+  return [h('h3', { style: 'margin:24px 0 8px' }, 'Cuánto aguantan'), h('div', { clase: 'aguante' }, c.length > 3 && s('svg', { viewBox: `0 0 ${W} ${A}`, role: 'img', 'aria-label': 'Gente que sigue viendo el vídeo, del principio al final' }, s('path', { d: `${dibujo}V${A}H0Z`, fill: '#9fb0f2', opacity: .45 }), s('path', { d: dibujo, fill: 'none', stroke: 'var(--indigo)', 'stroke-width': 5, 'stroke-linejoin': 'round' })),
+    h('p', {}, `De media lo ven ${num(x.media_s)} segundos, el ${num(x.porcentaje)} % del vídeo.`, x.pasan_del_arranque != null && ` ${Math.min(100, x.pasan_del_arranque)} de cada 100 pasan de los primeros segundos.`),
+    x.caida_s != null && h('p', {}, h('b', {}, `Donde más gente se va: segundo ${num(x.caida_s)}. `), x.frase && `Justo al oír «${x.frase}…».`),
+    x.suscriptores > 0 && h('p', {}, `Te ha dado ${num(x.suscriptores)} suscriptores.`))];
 }
 
 // ---------- La calle ----------
@@ -197,7 +260,7 @@ function inicio() {
   const grupos = new Map(); for (const x of futuros) grupos.set(x.v.id, [...(grupos.get(x.v.id) || []), x]);
   const dias = Object.entries(p.dias).slice(-10), sumas = dias.map(([, d]) => (d.youtube || 0) + (d.tiktok || 0) + (d.instagram || 0));
   const mejores = [...p.videos].filter(v => v.form === 'short').sort((a, b) => visitas(b, 'todas') - visitas(a, 'todas')).slice(0, 8);
-  const fallos = (E.trabajos || []).filter(r => r.conclusion === 'failure' && Date.now() - new Date(r.created_at) < 432e5).length;
+  const fallos = (E.trabajos || []).filter(r => r.conclusion === 'failure' && /^(Shorts|Vídeos largos)$/.test(r.name) && Date.now() - new Date(r.created_at) < 432e5).length;
   return [calle(),
     h('div', { clase: 'redes' }, Object.keys(REDES).map(r => h('button', { clase: 'red ' + r, type: 'button', onclick: () => { E.filtro.red = r; ir('videos'); } }, sello(r), h('span', {}, REDES[r]), h('b', { clase: 'cifra' }, r !== 'youtube' && !p.resumen.short?.[r] ? '–' : corto(total(r))),
       h('small', {}, r === 'youtube' ? `${corto(E.canalVivo?.suscriptores ?? p.canal.suscriptores)} te siguen` : !p.resumen.short?.[r] ? 'Datos en camino' : 'visitas')))),
@@ -205,10 +268,18 @@ function inicio() {
     E.ajustes.pausado && h('p', { clase: 'alerta' }, 'El canal está en pausa. Lo que ya estaba programado sale, pero no se crea nada nuevo.'),
     p.voz.agotada ? h('p', { clase: 'alerta' }, 'Por hoy se ha acabado la voz gratis. Mañana a las 9:00 vuelve y se crean los vídeos del día.') : fallos > 0 && h('p', { clase: 'alerta' }, `${fallos === 1 ? 'Un vídeo no ha salido' : `${fallos} vídeos no han salido`} hoy a la primera. Se vuelve a intentar solo.`),
     titulo('Lo próximo que sale'),
-    h('div', { clase: 'hoja' }, grupos.size ? [...grupos.values()].slice(0, 6).map(g => h('div', { clase: 'fila' }, h('div', { clase: 'hora' }, horaDe(g[0].t)), h('div', { clase: 'crece' }, h('div', { style: 'font-weight:700' }, mayuscula(g[0].v.title)), h('div', { clase: 'junto suave' }, mayuscula(cuando(g[0].t)), g.map(x => sello(x.r)))))) : h('p', {}, 'Nada por ahora. Cada mañana, desde las 9:17, se crean los vídeos del día y aparecen aquí con su hora.')),
+    h('div', { clase: 'hoja' }, grupos.size ? [...grupos.values()].slice(0, 6).map(g => h('button', { clase: 'fila tocar', type: 'button', onclick: () => ficha(g[0].v) }, h('div', { clase: 'hora' }, horaDe(g[0].t)), h('div', { clase: 'crece' }, h('div', { style: 'font-weight:700' }, mayuscula(g[0].v.title)), h('div', { clase: 'junto suave' }, mayuscula(cuando(g[0].t)), g.map(x => sello(x.r)))))) : h('p', {}, 'Nada por ahora. Cada mañana, desde las 9:17, se crean los vídeos del día y aparecen aquí con su hora.')),
+    enCola().length > 0 && h('div', { clase: 'hoja', style: 'margin-top:12px' }, h('h3', {}, 'Tus pedidos'), enCola().map(o => h('div', { clase: 'fila' }, h('div', { clase: 'crece' }, h('div', { style: 'font-weight:700' }, textoPedido(o)), h('div', { clase: 'suave' }, o.forma === 'long' ? 'Vídeo largo, en cola' : 'Corto, en cola'))))),
     titulo('Tus vídeos estrella'), h('div', { clase: 'cartelera' }, mejores.map(v => cartel(v))),
     sumas.filter(Boolean).length > 1 && [titulo('Visitas de cada día'), h('div', { clase: 'hoja grafica' }, columnas(sumas, dias.map(([d]) => +d.slice(8))))],
-    dinero()];
+    dicen(), dinero()];
+}
+function dicen() {
+  if (!guardado.leer('youtube')) return [titulo('Lo que te dicen'), h('div', { clase: 'hoja' }, h('p', {}, 'Activa el directo y verás aquí los comentarios de YouTube, con una respuesta preparada para cada uno.'), h('button', { clase: 'boton', style: 'margin-top:12px', type: 'button', onclick: () => llevarA('llave-youtube') }, 'Activar'))];
+  const c = E.comentarios; if (!c) return null;
+  return [titulo('Lo que te dicen'), h('div', { clase: 'hoja' }, c.length ? c.slice(0, 8).map(x => { const idea = E.respuestas[x.id], v = E.panel.videos.find(y => y.youtube_id === x.video);
+    return h('div', { clase: 'dicho' }, h('p', { clase: 'suave' }, `${x.authorDisplayName}, ${hace(x.publishedAt)}`, v && ` en «${mayuscula(v.title)}»`), h('p', {}, x.textDisplay), x.respuestas > 0 ? h('span', { clase: 'nota sube' }, 'Respondido') : idea && h('p', { clase: 'idea' }, idea),
+      h('div', { clase: 'junto' }, idea && !x.respuestas && h('button', { clase: 'chip', type: 'button', async onclick() { try { await navigator.clipboard.writeText(idea); avisar('Copiada. Ahora toca «Responder» y pégala.'); } catch { avisar('No se ha podido copiar'); } } }, 'Copiar respuesta'), h('a', { clase: 'chip', href: `https://www.youtube.com/watch?v=${encodeURIComponent(x.video)}&lc=${encodeURIComponent(x.id)}`, target: '_blank', rel: 'noopener' }, 'Responder'))); }) : h('p', {}, 'Todavía no hay comentarios. En cuanto alguien escriba, saldrá aquí.'))];
 }
 function columnas(datos, letras) {
   const max = Math.max(1, ...datos), w = 640 / datos.length;
@@ -222,13 +293,15 @@ function meta(texto, tengo, falta, sub) {
   return h('div', { clase: 'meta' }, h('div', {}, h('span', {}, texto), h('b', {}, p >= 100 ? '¡Hecho!' : `${corto(tengo)} de ${corto(falta)}`)), h('div', { clase: 'barra' }, h('i', { clase: p >= 100 ? 'ok' : '', style: `width:${Math.max(3, p)}%` })), sub && h('p', { clase: 'suave' }, sub));
 }
 function dinero() {
-  const p = E.panel, subs = E.canalVivo?.suscriptores ?? p.canal.suscriptores ?? 0, horasV = +E.ajustes.horas_vistas || 0, cambia = Date.now() >= Date.parse('2027-02-01');
-  const noventa = p.videos.filter(v => v.form === 'short' && Date.now() - new Date(v.date) < 90 * 864e5).reduce((t, v) => t + visitas(v, 'youtube'), 0);
+  const p = E.panel, subs = E.canalVivo?.suscriptores ?? p.canal.suscriptores ?? 0, medidas = p.audiencia?.horas, horasV = medidas ?? (+E.ajustes.horas_vistas || 0), cambia = Date.now() >= Date.parse('2027-02-01');
+  const noventa = p.audiencia?.visitas_shorts_90 ?? p.videos.filter(v => v.form === 'short' && Date.now() - new Date(v.date) < 90 * 864e5).reduce((t, v) => t + visitas(v, 'youtube'), 0);
   const ult = Object.values(p.dias).slice(-8, -1), ritmo = ult.length >= 3 ? ult.reduce((t, d) => t + (d.youtube || 0), 0) / ult.length : 0;
   const pliegue = (red, t, abierto, ...c) => h('details', { open: abierto ? '' : null }, h('summary', {}, sello(red), t), h('div', {}, c));
-  return [titulo('Lo que falta para cobrar'),
-    pliegue('youtube', 'YouTube, primer paso', true, h('p', { clase: 'suave' }, 'Desbloquea miembros, Súper gracias y tienda. Necesitas los suscriptores y una de las otras dos.'), meta('Suscriptores', subs, 500), meta('Horas vistas en largos', horasV, 3000, 'Míralas en YouTube Studio y apúntalas:'),
-      h('input', { type: 'number', min: 0, inputmode: 'numeric', 'aria-label': 'Horas vistas', value: horasV || '', placeholder: 'Escribe tus horas', style: 'margin-top:8px', onchange(e) { E.ajustes.horas_vistas = Math.max(0, Math.round(+e.target.value) || 0); barraGuardar(); } }),
+  const g = E.ingresos && Object.entries(E.ingresos.dias || {}).sort(), eur = x => x.toLocaleString('es-ES', { style: 'currency', currency: 'EUR' }), ganado = d => g.slice(-d).reduce((t, [, x]) => t + x, 0), top = E.ingresos && Object.entries(E.ingresos.videos || {}).sort((a, b) => b[1] - a[1]).slice(0, 5);
+  return [g?.length > 0 && [titulo('Lo que ganas', 'YouTube lo da con dos o tres días de retraso'), h('div', { clase: 'hoja' }, h('div', { clase: 'cifra', style: 'font-size:2.6rem;font-weight:800;color:var(--menta)' }, eur(ganado(30))), h('p', { clase: 'suave' }, `En los últimos 30 días. Esta semana, ${eur(ganado(7))}.`), h('div', { style: 'height:12px' }), top.map(([id, x]) => h('div', { clase: 'fila' }, h('div', { clase: 'crece' }, mayuscula(p.videos.find(v => v.youtube_id === id)?.title || 'Un vídeo antiguo')), h('b', {}, eur(x)))))],
+    titulo('Lo que falta para cobrar'),
+    pliegue('youtube', 'YouTube, primer paso', true, h('p', { clase: 'suave' }, 'Desbloquea miembros, Súper gracias y tienda. Necesitas los suscriptores y una de las otras dos.'), meta('Suscriptores', subs, 500), meta('Horas vistas en largos', horasV, 3000, medidas == null ? 'Míralas en YouTube Studio y apúntalas:' : 'Las lee la app sola.'),
+      medidas == null && h('input', { type: 'number', min: 0, inputmode: 'numeric', 'aria-label': 'Horas vistas', value: horasV || '', placeholder: 'Escribe tus horas', style: 'margin-top:8px', onchange(e) { E.ajustes.horas_vistas = Math.max(0, Math.round(+e.target.value) || 0); barraGuardar(); } }),
       meta('Visitas de Shorts en 90 días', noventa, 3e6, ritmo > 0 && `Al ritmo de esta semana serían ${corto(ritmo * 90)}.`)),
     pliegue('youtube', 'YouTube, cobrar por anuncios', false, h('p', { clase: 'suave' }, 'Aquí está el dinero de verdad. ' + (cambia ? '' : 'Desde el 1 de febrero de 2027 piden el doble, así que la meta ya es la nueva.')), meta('Suscriptores', subs, 1000), meta('Horas vistas en largos', horasV, 8000, !cambia && 'Hasta el 31 de enero bastan 4.000.'), meta('Visitas de Shorts en 90 días', noventa, 20e6, !cambia && 'Hasta el 31 de enero bastan 10 millones.')),
     pliegue('tiktok', 'TikTok', false, h('p', {}, 'En España no paga por visitas. Te sirve para que te conozcan, llevar gente a YouTube y atraer marcas.')),
@@ -300,7 +373,7 @@ function horas() {
 
 // ---------- Mando ----------
 const ESTADO = { success: 'Hecho', failure: 'No ha salido', cancelled: 'Cancelado', skipped: 'Sin trabajo' };
-const TRABAJO = { 'Shorts': 'Crear un corto', 'Vídeos largos': 'Crear un largo', 'Informe diario': 'Aprender de los vídeos', 'Shorts anteriores a otras redes': 'Repartir a TikTok e Instagram' };
+const TRABAJO = { 'Shorts': 'Crear un corto', 'Vídeos largos': 'Crear un largo', 'Informe diario': 'Aprender de los vídeos', 'Shorts anteriores a otras redes': 'Repartir a TikTok e Instagram', 'Cambios desde la app': 'Cambiar un vídeo' };
 const especiales = a => Object.entries(a.solo || {}).filter(([dia]) => dia >= new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' })).map(([dia, x]) => {
   const cortos = Math.max(...Object.values({ ...a.shorts, ...x.shorts })), largos = x.largos?.youtube ?? a.largos.youtube;
   return `Solo el ${new Date(dia + 'T12:00').toLocaleDateString('es-ES', { day: 'numeric', month: 'long' })}: ${cortos} cortos y ${largos} largos. Después, lo de siempre.`;
@@ -310,27 +383,30 @@ function mando() {
   const contador = (f, r, tope) => h('div', { clase: 'fila ' + r }, h('div', { clase: 'crece' }, nombre(r), h('div', { clase: 'moviles ' + f }, Array.from({ length: tope }, (_, i) => h('i', { clase: i < a[f][r] ? '' : 'no' })))), h('div', { clase: 'contador' },
     h('button', { type: 'button', 'aria-label': `Menos en ${REDES[r]}`, onclick() { a[f][r] = Math.max(0, a[f][r] - 1); pintar(); } }, '−'), h('output', {}, String(a[f][r])), h('button', { type: 'button', 'aria-label': `Más en ${REDES[r]}`, onclick() { a[f][r] = Math.min(tope, a[f][r] + 1); pintar(); } }, '+')));
   const voz = Math.max(...Object.values(a.shorts)) + a.largos.youtube * 3, mucho = voz > p.voz.tope * .8;
-  const lanzar = (archivo, inputs, texto) => async e => {
-    if (!token) { llevarA('llave-token'); return avisar('Primero conecta tu GitHub'); }
-    const b = e.currentTarget; b.disabled = true;
-    try { await gh(`/actions/workflows/${archivo}/dispatches`, { method: 'POST', body: JSON.stringify({ ref: 'main', inputs }) }); avisar(texto); setTimeout(trabajos, 5000); } catch (x) { avisar(x.message); } finally { b.disabled = false; }
-  };
   const vivos = (E.trabajos || []).slice(0, 8);
   return [h('label', { clase: 'hoja', style: 'display:flex;gap:14px;align-items:center;margin-top:10px' }, h('span', { clase: 'crece' }, h('h3', {}, a.pausado ? 'Canal en pausa' : 'Canal en marcha'), h('span', { clase: 'suave' }, a.pausado ? 'No se crea nada nuevo.' : 'Crea y publica solo cada día.')), h('input', { type: 'checkbox', clase: 'interruptor', checked: !a.pausado, onchange(e) { a.pausado = !e.target.checked; pintar(); } })),
     ...especiales(a).map(t => h('p', { clase: 'alerta' }, t)),
     titulo('Cortos al día'), h('div', { clase: 'hoja' }, Object.keys(REDES).map(r => contador('shorts', r, 6))), titulo('Largos al día'), h('div', { clase: 'hoja' }, contador('largos', 'youtube', 3)),
     h('div', { clase: 'hoja' }, h('div', { clase: 'meta', style: 'margin:0' }, h('div', {}, h('span', {}, 'Voz gratis que gasta tu plan'), h('b', {}, `${voz} de ${p.voz.tope}`)), h('div', { clase: 'barra' }, h('i', { clase: mucho ? 'mucho' : 'ok', style: `width:${Math.min(100, voz / p.voz.tope * 100)}%` })), h('p', { clase: 'suave' }, mucho ? 'Vas muy justo: algún día puede quedarse un vídeo sin hacer.' : 'Un corto gasta 1 y un largo 3. Llevarlo a las tres redes no gasta más.'))),
+    titulo('Cuéntame una idea', 'La convierto en historia y la publico. No quita sitio a los vídeos del día.'),
+    h('div', { clase: 'hoja' }, h('textarea', { rows: 3, maxlength: 500, 'aria-label': 'Tu idea', placeholder: 'Un farero jubilado y el perro que lo esperaba cada noche', value: E.idea.texto, oninput(e) { E.idea.texto = e.target.value; } }),
+      h('div', { clase: 'chips', style: 'margin:12px 0;padding:0' }, [['short', 'Corto'], ['long', 'Largo']].map(([k, t]) => h('button', { clase: 'chip', style: 'background:' + (E.idea.forma === k ? '' : 'var(--cielo)'), type: 'button', 'aria-pressed': String(E.idea.forma === k), onclick() { E.idea.forma = k; pintar.forzar = true; pintar(); } }, t))),
+      h('button', { clase: 'boton amarillo', type: 'button', onclick: alPulsar(async () => { const idea = E.idea.texto.trim(); if (idea.length < 8) return avisar('Cuéntame un poco más'); E.idea.texto = ''; if (!await pedir({ forma: E.idea.forma, idea })) E.idea.texto = idea; }) }, 'Crear esta historia'),
+      a.pedidos.slice(-5).reverse().map(o => { const x = p.pedidos?.[o.id] || { estado: 'espera' }, v = x.video && p.videos.find(y => y.id === x.video);
+        return h('div', { clase: 'fila' }, h('div', { clase: 'crece' }, h('div', { style: 'font-weight:700' }, textoPedido(o)), x.estado === 'imposible' && h('div', { clase: 'suave' }, 'No ha salido una buena historia. Prueba a contarlo de otra forma.')), v ? h('button', { clase: 'chip', style: 'background:var(--cielo)', type: 'button', onclick: () => ficha(v) }, 'Ver') : h('span', { clase: 'nota ' + (x.estado === 'imposible' ? 'baja' : x.estado === 'hecho' ? 'sube' : '') }, { espera: 'En cola', hecho: 'Hecho', imposible: 'No salió' }[x.estado]),
+          x.estado === 'espera' && h('button', { clase: 'chip', style: 'background:var(--cielo)', type: 'button', 'aria-label': 'Quitar este pedido', onclick() { a.pedidos = a.pedidos.filter(y => y.id !== o.id); pintar(); } }, 'Quitar')); })),
     titulo('Crear ahora', p.voz.agotada && 'La voz gratis de hoy se ha acabado. Vuelve a las 9:00.'),
-    h('div', { clase: 'pila' }, h('button', { clase: 'boton fuerte', type: 'button', disabled: p.voz.agotada, onclick: lanzar('auto_youtube.yml', { dry_run: 'false', cuando: 'ahora' }, 'En marcha. Tu corto sale en unos 10 minutos.') }, 'Crear un corto y publicarlo ya'),
-      h('div', { clase: 'par' }, h('button', { clase: 'boton', type: 'button', disabled: p.voz.agotada, onclick: lanzar('auto_youtube.yml', { dry_run: 'false', cuando: 'programado' }, 'En marcha. Saldrá a la mejor hora libre.') }, 'Corto a su mejor hora'), h('button', { clase: 'boton', type: 'button', disabled: p.voz.agotada, onclick: lanzar('largos.yml', { dry_run: 'false', cuando: 'ahora' }, 'En marcha. Un largo tarda más o menos una hora.') }, 'Crear un largo')),
-      h('button', { clase: 'boton', type: 'button', onclick: lanzar('pulso.yml', undefined, 'Mirando las tres redes. Listo en un minuto.') }, 'Actualizar las visitas'),
-      p.pendientes.length > 0 && h('button', { clase: 'boton', type: 'button', onclick: lanzar('replicas.yml', { cuantos: '5' }, 'Repartiendo los que faltan.') }, `Repartir los ${p.pendientes.length} que faltan en alguna red`)),
+    h('div', { clase: 'pila' }, h('button', { clase: 'boton fuerte', type: 'button', disabled: p.voz.agotada, onclick: alPulsar(() => lanzar('auto_youtube.yml', { dry_run: 'false', cuando: 'ahora' }, 'En marcha. Tu corto sale en unos 10 minutos.')) }, 'Crear un corto y publicarlo ya'),
+      h('div', { clase: 'par' }, h('button', { clase: 'boton', type: 'button', disabled: p.voz.agotada, onclick: alPulsar(() => lanzar('auto_youtube.yml', { dry_run: 'false', cuando: 'programado' }, 'En marcha. Saldrá a la mejor hora libre.')) }, 'Corto a su mejor hora'), h('button', { clase: 'boton', type: 'button', disabled: p.voz.agotada, onclick: alPulsar(() => lanzar('largos.yml', { dry_run: 'false', cuando: 'ahora' }, 'En marcha. Un largo tarda más o menos una hora.')) }, 'Crear un largo')),
+      h('button', { clase: 'boton', type: 'button', onclick: alPulsar(() => lanzar('pulso.yml', undefined, 'Mirando las tres redes. Listo en un minuto.')) }, 'Actualizar las visitas'),
+      p.pendientes.length > 0 && h('button', { clase: 'boton', type: 'button', onclick: alPulsar(() => lanzar('replicas.yml', { cuantos: '5' }, 'Repartiendo los que faltan.')) }, `Repartir los ${p.pendientes.length} que faltan en alguna red`)),
     titulo('Qué está haciendo'),
     h('div', { clase: 'hoja' }, vivos.length ? vivos.map(r => h('div', { clase: 'fila' }, h('div', { clase: 'crece' }, h('div', { style: 'font-weight:700' }, TRABAJO[r.name] || r.name), h('div', { clase: 'suave' }, mayuscula(hace(r.created_at)))), r.status !== 'completed' ? [h('span', { clase: 'nota sube' }, 'En ello'), token && h('button', { clase: 'chip', style: 'background:var(--cielo)', type: 'button', async onclick() { try { await gh(`/actions/runs/${r.id}/cancel`, { method: 'POST' }); avisar('Parado'); setTimeout(trabajos, 3000); } catch (x) { avisar(x.message); } } }, 'Parar')]
       : h('a', { href: seguro(r.html_url), target: '_blank', rel: 'noopener', style: 'text-decoration:none', clase: 'nota ' + (r.conclusion === 'failure' ? 'baja' : r.conclusion === 'success' ? 'sube' : '') }, ESTADO[r.conclusion] || r.conclusion))) : h('p', { clase: 'suave' }, 'Todo tranquilo.')),
     titulo('Conexiones', 'Se guardan solo en este móvil'),
     llave('token', 'GitHub', 'Para guardar cambios y crear vídeos', 'https://github.com/settings/personal-access-tokens/new', ['Pulsa «Conseguir la llave» y ponle un nombre.', 'En Repository access elige solo auto-youtube.', 'En Permissions pon Contents y Actions en «Read and write».', 'Créala, cópiala y pégala aquí.'], async v => { const r = await fetch(API, { headers: { Authorization: 'Bearer ' + v } }); if (!r.ok) throw new Error('GitHub no reconoce esa llave'); if (!(await r.json()).permissions?.push) throw new Error('Esa llave no puede escribir en auto-youtube'); }),
-    llave('youtube', 'YouTube en directo', 'Para ver subir las visitas al momento', 'https://console.cloud.google.com/apis/credentials', ['Pulsa «Conseguir la llave» y entra con el Gmail del proyecto.', 'Crear credenciales, Clave de API.', 'Limítala a la web carlosgomezs.github.io y a YouTube Data API v3.', 'Cópiala y pégala aquí.'], async () => { if (E.panel.canal.id) await yt('channels', [E.panel.canal.id], 'id'); })];
+    llave('youtube', 'YouTube en directo', 'Para ver subir las visitas al momento', 'https://console.cloud.google.com/apis/credentials', ['Pulsa «Conseguir la llave» y entra con el Gmail del proyecto.', 'Crear credenciales, Clave de API.', 'Limítala a la web carlosgomezs.github.io y a YouTube Data API v3.', 'Cópiala y pégala aquí.'], async () => { if (E.panel.canal.id) await yt('channels', [E.panel.canal.id], 'id'); }),
+    guiaAvisos(), guiaPermisos()];
 }
 function llave(clave, tituloL, para, enlace, pasos, probar) {
   const puesta = !!guardado.leer(clave), campo = h('input', { type: 'password', autocomplete: 'off', spellcheck: 'false', placeholder: 'Pega aquí la llave', 'aria-label': 'Llave de ' + tituloL });
@@ -339,6 +415,35 @@ function llave(clave, tituloL, para, enlace, pasos, probar) {
       const v = campo.value.trim(); if (!v) return avisar('Pega antes la llave'); guardado.poner(clave, v);
       try { await probar(v); avisar('¡Conectado!'); pintar.forzar = true; await cargar(); trabajos(); directo(); } catch (e) { guardado.poner(clave, ''); avisar(e.message); }
     } }, 'Conectar'))]));
+}
+const SECRETOS = `https://github.com/${REPO}/settings/secrets/actions`;
+const copiar = (texto, dicho) => async () => { try { await navigator.clipboard.writeText(texto); avisar(dicho); } catch { avisar('No se ha podido copiar'); } };
+const estadoDe = (x, si, no) => h('span', { clase: 'nota' + (x ? ' sube' : ''), style: 'margin:0;font-family:Figtree' }, x ? si : no);
+const pasosDe = (...li) => h('ol', { clase: 'pasos' }, li.map(x => h('li', {}, x)));
+function guiaAvisos() {
+  let canal = guardado.leer('avisos'); const hecho = E.panel.permisos?.avisos;
+  if (!canal) { canal = 'media-luz-' + [...crypto.getRandomValues(new Uint8Array(14))].map(x => (x % 36).toString(36)).join(''); if (!hecho) guardado.poner('avisos', canal); }
+  const probar = h('button', { clase: 'boton fuerte', type: 'button', onclick: alPulsar(() => lanzar('pulso.yml', { probar_aviso: 'true' }, 'Te llegará en un minuto.')) }, 'Mandar un aviso de prueba');
+  return h('details', { id: 'avisos-movil' }, h('summary', {}, 'Avisos en el móvil', estadoDe(hecho, 'Activados', 'Sin activar')), h('div', {}, h('p', { clase: 'suave' }, 'Cuando un vídeo se dispare, al acabar el día o si una red te necesita.'),
+    hecho ? h('div', { clase: 'pila', style: 'margin-top:12px' }, probar) : [pasosDe(
+      [h('span', {}, 'Instala ntfy. Es gratis y no pide cuenta.'), h('a', { clase: 'boton', href: 'https://play.google.com/store/apps/details?id=io.heckel.ntfy', target: '_blank', rel: 'noopener' }, 'Instalar ntfy')],
+      [h('span', {}, 'Copia tu canal secreto. En ntfy pulsa +, pégalo y suscríbete. No se lo enseñes a nadie.'), h('button', { clase: 'boton', type: 'button', onclick: copiar(canal, 'Canal copiado') }, 'Copiar mi canal')],
+      [h('span', {}, 'Crea el secreto en GitHub: de nombre pon NTFY_TOPIC y, abajo, pega el mismo canal.'), h('a', { clase: 'boton', href: SECRETOS + '/new', target: '_blank', rel: 'noopener' }, 'Abrir GitHub')],
+      [h('span', {}, 'Comprueba que llega.'), probar])]));
+}
+const PERMISOS = ['youtube.upload', 'youtube', 'yt-analytics.readonly', 'yt-analytics-monetary.readonly'].map(x => 'https://www.googleapis.com/auth/' + x).join(' ');
+function guiaPermisos() {
+  const x = E.panel.permisos || {}, todo = x.cambiar && x.audiencia;
+  const comprobar = h('button', { clase: 'boton fuerte', type: 'button', onclick: alPulsar(() => lanzar('pulso.yml', undefined, 'Comprobando. Mira aquí en dos minutos.')) }, 'Comprobar');
+  return h('details', { id: 'permisos-youtube' }, h('summary', {}, 'Permisos de YouTube', estadoDe(todo && !x.falta_api, 'Dados', x.falta_api ? 'Falta un paso' : 'Faltan')), h('div', {}, h('p', { clase: 'suave' }, 'Para cambiar, mover o cancelar vídeos, saber en qué segundo se va la gente y contar las horas y el dinero.'),
+    x.subir === false && h('p', { clase: 'alerta', style: 'margin-top:12px' }, 'Ahora mismo no se puede subir a YouTube: repite estos pasos.'),
+    todo && !x.falta_api ? null : pasosDe(
+      [h('span', {}, 'Activa la API de estadísticas, en el mismo proyecto de Google.'), h('a', { clase: 'boton', href: 'https://console.cloud.google.com/apis/library/youtubeanalytics.googleapis.com', target: '_blank', rel: 'noopener' }, 'Activar la API')],
+      ...(todo ? [] : [[h('span', {}, 'Copia los permisos. Luego abre OAuth Playground y, en la rueda de arriba, marca «Use your own OAuth credentials» con tu ID y tu secreto de cliente.'), h('button', { clase: 'boton', type: 'button', onclick: copiar(PERMISOS, 'Permisos copiados') }, 'Copiar los permisos'), h('a', { clase: 'boton', href: 'https://developers.google.com/oauthplayground/', target: '_blank', rel: 'noopener' }, 'Abrir OAuth Playground')],
+      [h('span', {}, 'Pégalos en «Input your own scopes» y pulsa Authorize APIs. Elige tu canal y acepta todo.')],
+      [h('span', {}, 'Pulsa «Exchange authorization code for tokens» y copia el Refresh token.')],
+      [h('span', {}, 'En GitHub, pon ese valor en YOUTUBE_REFRESH_TOKEN, con el lápiz.'), h('a', { clase: 'boton', href: SECRETOS, target: '_blank', rel: 'noopener' }, 'Abrir los secretos')]]),
+      [h('span', {}, 'Comprueba que funciona.'), comprobar])));
 }
 function llevarA(id) { ir('mando'); const d = document.getElementById(id); if (d) { d.open = true; d.scrollIntoView({ block: 'start' }); } }
 
@@ -351,13 +456,14 @@ function barraGuardar() {
 async function guardar(e) {
   if (!guardado.leer('token')) { llevarA('llave-token'); return avisar('Para guardar, conecta antes tu GitHub'); }
   const b = e.currentTarget; b.disabled = true; b.textContent = 'Guardando…';
-  try {
-    const actual = await gh('/contents/ajustes.json?ref=main').catch(x => { if (x.codigo === 404) return null; throw x; });
-    const texto = JSON.stringify(E.ajustes, null, 2) + '\n', bytes = new TextEncoder().encode(texto);
-    await gh('/contents/ajustes.json', { method: 'PUT', body: JSON.stringify({ message: 'Ajustes desde el panel', branch: 'main', content: btoa(String.fromCharCode(...bytes)), ...(actual && { sha: actual.sha }) }) });
-    E.copia = JSON.stringify(E.ajustes); avisar('¡Guardado! Se aplica desde el próximo vídeo.');
-  } catch (x) { avisar(x.message); }
+  try { await persistir(); avisar('¡Guardado! Se aplica desde el próximo vídeo.'); } catch (x) { avisar(x.message); }
   barraGuardar();
+}
+async function persistir() {
+  const actual = await gh('/contents/ajustes.json?ref=main').catch(x => { if (x.codigo === 404) return null; throw x; });
+  const texto = JSON.stringify(E.ajustes, null, 2) + '\n', bytes = new TextEncoder().encode(texto);
+  await gh('/contents/ajustes.json', { method: 'PUT', body: JSON.stringify({ message: 'Ajustes desde el panel', branch: 'main', content: btoa(String.fromCharCode(...bytes)), ...(actual && { sha: actual.sha }) }) });
+  E.copia = JSON.stringify(E.ajustes);
 }
 
 // ---------- Navegación ----------

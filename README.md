@@ -91,7 +91,7 @@ Ahora elige una vía:
 **A. Desde el navegador (sirve el móvil)**
 1. Credenciales > Crear > ID de cliente OAuth > **Aplicación web**. En *URI de redirección autorizados* pon `https://developers.google.com/oauthplayground`. Guarda los dos valores como `YOUTUBE_CLIENT_ID` y `YOUTUBE_CLIENT_SECRET`.
 2. Abre esa misma dirección. En la rueda dentada, marca **Use your own OAuth credentials**, pega ambos valores y comprueba que *Access type* sea **Offline**.
-3. En *Step 1*, escribe `https://www.googleapis.com/auth/youtube.upload` en el recuadro de scopes propios y pulsa **Authorize APIs**. Elige tu canal. Si avisa de app no verificada: Configuración avanzada > Ir a la app (es la tuya).
+3. En *Step 1*, pega estos cuatro permisos, separados por espacios, en el recuadro de scopes propios: `https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/yt-analytics-monetary.readonly` (con solo el primero se sube, pero no se pueden cambiar vídeos ni leer la audiencia) y pulsa **Authorize APIs**. Elige tu canal. Si avisa de app no verificada: Configuración avanzada > Ir a la app (es la tuya).
 4. En *Step 2*, pulsa **Exchange authorization code for tokens** y guarda el *Refresh token* como `YOUTUBE_REFRESH_TOKEN`.
 
 **B. Con Python en un ordenador**
@@ -187,6 +187,15 @@ Los relatos inventados llevan «Relato de ficción» en la descripción y nunca 
 1. Actívala en Settings > Pages > Deploy from a branch > `main` y carpeta `/docs`. Queda en `https://carlosgomezs.github.io/auto-youtube/`.
 2. Para que pueda guardar cambios y lanzar vídeos, crea una llave en github.com/settings/personal-access-tokens: solo este repositorio, con *Contents* y *Actions* en lectura y escritura. Se pega en la app (Mando > Tus llaves) y se guarda solo en ese móvil.
 3. Para ver YouTube en directo, pega también la clave de YouTube.
+
+Desde la app también se puede:
+- **Pedir vídeos** («Haz otro como este» y «Cuéntame una idea»). Quedan en `pedidos`, dentro de `ajustes.json`, y se crean en cuanto hay voz, además de los del día.
+- **Cambiar lo que aún no ha salido**: título, hora o que no salga (`cambios.yml` y `src/manage.py`). Si YouTube falla, no se toca ninguna red.
+- **Ver cuánto aguanta la gente** cada vídeo (`src/audience.py`, con la YouTube Analytics API activada). También lo usa el aprendizaje.
+- **Recibir avisos** con ntfy (secreto `NTFY_TOPIC`, `src/alerts.py`).
+- **Leer comentarios** con una respuesta sugerida (`src/replies.py`); la envías tú.
+
+El repositorio es público: los ingresos se guardan cifrados, y de los comentarios solo se guarda la respuesta sugerida.
 
 Lo que decides se guarda en `ajustes.json`: vídeos al día por red, horas, temas apagados, indicaciones y pausa. Cada hora, los workflows miran si falta algún vídeo, lo crean y lo dejan programado para su hora (YouTube con publicación programada; TikTok e Instagram, en Buffer). `pulso.yml` lee las visitas cada 20 minutos y prepara `state/panel.json`.
 
