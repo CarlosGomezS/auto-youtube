@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import logging
+import time
 from typing import Any
 
 import requests
@@ -59,6 +60,18 @@ def missing(rows: dict[str, list[dict[str, Any]]], known: dict[str, Any]) -> dic
     return result
 
 
+def _add(session: Any, playlist: str, video: str, sleep: Any = time.sleep) -> requests.Response:
+    """Una lista recién creada tarda unos segundos en admitir vídeos, y YouTube rechaza los que llegan muy seguidos."""
+    for attempt in range(5):
+        answer = session.post(API + "playlistItems", params={"part": "snippet"}, timeout=60, json={
+            "snippet": {"playlistId": playlist, "resourceId": {"kind": "youtube#video", "videoId": video}}})
+        if answer.status_code not in (409, 500, 503) and "playlistNotFound" not in answer.text:
+            break
+        sleep(4 * (attempt + 1))
+    sleep(1)
+    return answer
+
+
 def run(rows: dict[str, list[dict[str, Any]]], enabled: bool) -> dict[str, Any]:
     known = json.loads(FILE.read_text(encoding="utf-8")) if FILE.exists() else {}
     todo = missing(rows, known) if enabled else {}
@@ -74,9 +87,8 @@ def run(rows: dict[str, list[dict[str, Any]]], enabled: bool) -> dict[str, Any]:
                 known[name] = {"id": made.json()["id"], "titulo": title, "videos": []}
                 write_json(FILE, known)  # enseguida: si luego falla algo, no se crea dos veces
             for video in ids[:PER_RUN - added]:
-                answer = session.post(API + "playlistItems", params={"part": "snippet"}, timeout=60, json={
-                    "snippet": {"playlistId": known[name]["id"], "resourceId": {"kind": "youtube#video", "videoId": video}}})
-                if answer.status_code == 404:
+                answer = _add(session, known[name]["id"], video)
+                if answer.status_code == 404 and "videoNotFound" in answer.text:
                     continue  # el vídeo se ha borrado
                 answer.raise_for_status()
                 known[name]["videos"].append(video)
@@ -85,6 +97,6 @@ def run(rows: dict[str, list[dict[str, Any]]], enabled: bool) -> dict[str, Any]:
             log.info("%d vídeos añadidos a las listas", added)
     except (requests.RequestException, GoogleAuthError, KeyError, ValueError) as exc:
         detail = exc.response.text[:200] if isinstance(exc, requests.HTTPError) and exc.response is not None else str(exc)
-        log.warning("Listas a medias: %s", detail)
+        log.warning("Listas a medias: %s", " ".join(detail.split()))
     write_json(FILE, known)
     return known
