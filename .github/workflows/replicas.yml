@@ -6,6 +6,10 @@ on:
     - cron: "17 11 * * *"
     - cron: "17 17 * * *"
   workflow_dispatch:
+    inputs:
+      cuantos:
+        description: "Cuántos Shorts llevar en esta tanda"
+        default: "1"
 
 permissions:
   contents: write
@@ -17,7 +21,7 @@ concurrency:
 jobs:
   replicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 200
     steps:
       - uses: actions/checkout@v7
         with:
@@ -34,6 +38,7 @@ jobs:
       - name: Montar y publicar
         env:
           VIDEO_FORMAT: short
+          CUANTOS: ${{ inputs.cuantos || '1' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
