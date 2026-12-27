@@ -137,7 +137,9 @@ class Narrator:
                 log.warning("%s: la voz no sigue el guion (%.0f %%)", model, matched * 100)
                 failures += 1
             except _Rejected as exc:
-                log.warning("%s: error %s %s", model, exc.code, str(exc)[:160].replace(self.key, "***"))
+                found = re.findall(r'"(?:quotaId|quotaValue|retryDelay)": "([^"]+)"', str(exc))
+                limit = " · ".join(dict.fromkeys(found))
+                log.warning("%s: error %s %s", model, exc.code, (limit or str(exc)[:160]).replace(self.key, "***"))
                 if exc.code in (400, 401, 403, 404) or (exc.code == 429 and re.search(r"per\s*day", str(exc), re.I)):
                     failures = 99
                 else:
