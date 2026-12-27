@@ -294,6 +294,43 @@
         "pixabay-v152798"
       ],
       "sound": "arpa y chelo"
+    },
+    {
+      "video_hash": "6e4ba074cfae183d022b3069",
+      "topic_hash": "4ed086ea2c2af45c6d57064c",
+      "source_topic_hash": "6c58520f5a1bc8e4d9b49d66",
+      "topic": "aprendio leer madre mayor",
+      "status": "uploaded",
+      "youtube_id": "FaxDopQprBo",
+      "date": "2026-12-27T10:53:51+00:00",
+      "theme": "emotivo",
+      "title": "por qué mi madre guardaba folletos de farmacia",
+      "field": "madres e hijos",
+      "style": "reflexion",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "Los folletos de farmacia y cuadernos escolares como prueba de un aprendizaje tardío y silencioso.",
+      "clips": [
+        "pixabay-v263962",
+        "pixabay-v38084",
+        "pixabay-v12040",
+        "pixabay-v215471",
+        "pixabay-v41146",
+        "pixabay-v376408",
+        "pixabay-i5504897",
+        "pixabay-v135898",
+        "pixabay-v143683",
+        "pixabay-v4952",
+        "pixabay-v43459",
+        "pixabay-v387544",
+        "pixabay-v375102",
+        "pixabay-v211551",
+        "pixabay-v210246",
+        "pixabay-v128875",
+        "pixabay-v106885",
+        "pixabay-v208106",
+        "pixabay-v204241"
+      ],
+      "sound": "piano y chelo"
     }
   ]
 }
