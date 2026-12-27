@@ -122,8 +122,8 @@ No hay que activar nada: en cuanto existe el secreto `YOUTUBE_REFRESH_TOKEN`, se
 
 | Workflow | Qué publica | Empieza | Repesca |
 |---|---|---|---|
-| `largos.yml` | 2 vídeos largos | 09:37 y 18:37 | 21:37 y 22:37 |
-| `auto_youtube.yml` | 3 Shorts sentimentales | 09:17, 14:17 y 20:17 | 21:17 y 22:17 |
+| `largos.yml` | los largos que pida `ajustes.json` | cada dos horas, desde las 09:37 | |
+| `auto_youtube.yml` | los Shorts que pida `ajustes.json` | cada hora, de 09:17 a 21:17, hasta completar el día | |
 | `informe.yml` | `INFORME.md` con las visitas por tipo | 19:10 | |
 
 Los largos necesitan el **teléfono verificado** en youtube.com/verify: sin eso, YouTube no admite vídeos de más de 15 minutos ni miniaturas propias.
@@ -181,6 +181,14 @@ La clasificación sale en el resumen de cada ejecución. Shorts y largos se comp
 La **música** se compone para cada vídeo (`src/music_maker.py`): piano, cuerdas y chelo, sin derechos de terceros. Si pones pistas en `assets/music`, se usan esas.
 
 Los relatos inventados llevan «Relato de ficción» en la descripción y nunca se presentan como historias reales. No se usan escenas ni personajes de películas: tienen derechos de autor.
+
+## La app (panel de control)
+`docs/` es una app web para el móvil: visitas de las tres redes, todos los vídeos, lo aprendido, cuándo te ve la gente y los mandos.
+1. Actívala en Settings > Pages > Deploy from a branch > `main` y carpeta `/docs`. Queda en `https://carlosgomezs.github.io/auto-youtube/`.
+2. Para que pueda guardar cambios y lanzar vídeos, crea una llave en github.com/settings/personal-access-tokens: solo este repositorio, con *Contents* y *Actions* en lectura y escritura. Se pega en la app (Mando > Tus llaves) y se guarda solo en ese móvil.
+3. Para ver YouTube en directo, pega también la clave de YouTube.
+
+Lo que decides se guarda en `ajustes.json`: vídeos al día por red, horas, temas apagados, indicaciones y pausa. Cada hora, los workflows miran si falta algún vídeo, lo crean y lo dejan programado para su hora (YouTube con publicación programada; TikTok e Instagram, en Buffer). `pulso.yml` lee las visitas cada 20 minutos y prepara `state/panel.json`.
 
 ## Cómo aprende
 Cada día, `informe.yml` junta las visitas de YouTube, TikTok e Instagram (estas dos, a través de Buffer) y:
