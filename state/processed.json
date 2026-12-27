@@ -8,7 +8,8 @@
       "topic": "colonial leyenda misteriosa mula oaxaca",
       "status": "dry_run",
       "youtube_id": null,
-      "date": "2026-12-26T19:30:52+00:00"
+      "date": "2026-12-26T19:30:52+00:00",
+      "theme": "enigmas"
     },
     {
       "video_hash": "f9e4a2064d637f6335996df2",
@@ -17,7 +18,8 @@
       "topic": "limite observable universo",
       "status": "uploaded",
       "youtube_id": "TByLhi9rKzQ",
-      "date": "2026-12-27T05:49:53+00:00"
+      "date": "2026-12-27T05:49:53+00:00",
+      "theme": "enigmas"
     },
     {
       "video_hash": "d1d68febcce6c4fb56049391",
@@ -26,7 +28,8 @@
       "topic": "agua apaga sol",
       "status": "dry_run",
       "youtube_id": null,
-      "date": "2026-12-27T06:01:43+00:00"
+      "date": "2026-12-27T06:01:43+00:00",
+      "theme": "enigmas"
     },
     {
       "video_hash": "6a7c84d62f1c03870a58a58d",
@@ -39,7 +42,8 @@
       "title": "¿Tener memoria perfecta te hace más listo?",
       "field": "cuerpo y mente",
       "style": "pregunta",
-      "voice": "es-ES-AlvaroNeural"
+      "voice": "es-ES-AlvaroNeural",
+      "theme": "enigmas"
     },
     {
       "video_hash": "949707347ff9ac023063f897",
@@ -52,7 +56,8 @@
       "title": "¿Y si las señales del espacio son un planeta gritando?",
       "field": "universo",
       "style": "mito",
-      "voice": "es-ES-ElviraNeural"
+      "voice": "es-ES-ElviraNeural",
+      "theme": "enigmas"
     },
     {
       "video_hash": "f88b2448ae4dc4437d406430",
@@ -65,7 +70,8 @@
       "title": "Por qué sigo poniendo tu plato en Nochevieja",
       "field": "paso del tiempo",
       "style": "carta",
-      "voice": "es-ES-XimenaNeural"
+      "voice": "es-ES-XimenaNeural",
+      "theme": "emotivo"
     },
     {
       "video_hash": "0900c9956d8b5679ec6f0bef",
@@ -79,7 +85,8 @@
       "field": "abuelos",
       "style": "relato",
       "voice": "es-ES-AlvaroNeural",
-      "twist": "Al vaciar el armario aparece la cámara con una nota: el abuelo hacía fotos borrosas porque miraba a los niños, no el visor."
+      "twist": "Al vaciar el armario aparece la cámara con una nota: el abuelo hacía fotos borrosas porque miraba a los niños, no el visor.",
+      "theme": "emotivo"
     },
     {
       "video_hash": "4ef8cb0338de0492b79ed128",
@@ -93,7 +100,8 @@
       "field": "madres y padres",
       "style": "objeto",
       "voice": "es-ES-ElviraNeural",
-      "twist": "Al ordenar la cómoda, una hija encuentra un sobre con billetes y una libreta: su madre ahorraba para rescatar a sus hijos."
+      "twist": "Al ordenar la cómoda, una hija encuentra un sobre con billetes y una libreta: su madre ahorraba para rescatar a sus hijos.",
+      "theme": "emotivo"
     },
     {
       "video_hash": "a4ac941d087292bea0c5db40",
@@ -107,7 +115,8 @@
       "field": "infancia",
       "style": "recuerdo",
       "voice": "es-ES-XimenaNeural",
-      "twist": "En el desván aparece una hucha con monedas y una nota: el abuelo ahorraba lo que dejaba de gastar en tabaco."
+      "twist": "En el desván aparece una hucha con monedas y una nota: el abuelo ahorraba lo que dejaba de gastar en tabaco.",
+      "theme": "emotivo"
     },
     {
       "video_hash": "df308204554af8d351305b87",
@@ -134,7 +143,8 @@
         "pixabay-v136740",
         "pixabay-v66822"
       ],
-      "sound": "piano y cuerdas"
+      "sound": "piano y cuerdas",
+      "theme": "emotivo"
     },
     {
       "video_hash": "3f76af4cbd85ce41cf673371",
@@ -162,7 +172,8 @@
         "pixabay-v187046",
         "pixabay-v154787"
       ],
-      "sound": "guitarra y cuerdas"
+      "sound": "guitarra y cuerdas",
+      "theme": "emotivo"
     },
     {
       "video_hash": "8fb5d4c24b7ed0823be6ad3d",
@@ -192,7 +203,8 @@
         "pixabay-v3184",
         "pixabay-v88481"
       ],
-      "sound": "caja de música"
+      "sound": "caja de música",
+      "theme": "emotivo"
     }
   ]
 }

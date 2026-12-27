@@ -182,7 +182,7 @@ def build_long_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, 
     fade = min(40, sleep["tail_seconds"] * 0.6)
     graph = (f"[1:a]aformat=channel_layouts=stereo,apad=whole_dur={total},asplit[voz][guia];"
              f"[2:a]aformat=channel_layouts=stereo,loudnorm=I={cfg['music']['loudness_lufs']}:TP=-6:LRA=9,aresample=48000,"
-             f"atrim=0:{total},afade=t=in:d=4[m];"
+             f"atrim=0:{total},afade=t=in:d=2[m];"
              "[m][guia]sidechaincompress=threshold=0.04:ratio=1.8:attack=200:release=1800[baja];"
              f"anoisesrc=color=brown:sample_rate=48000:duration={total},lowpass=f=900,volume={sleep['noise_db']}dB,"
              "aformat=channel_layouts=stereo[ruido];"
@@ -200,6 +200,7 @@ def build_long_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, 
     log.info("Descripción: %s", script["description"].replace("\n", " / "))
     if not cover.exists():
         ffmpeg("-ss", 3, "-i", workdir / order[0], "-frames:v", 1, cover)
-    thumbnail = build_night_thumbnail(cover, script["thumbnail_text"], FONTS / "CrimsonText-SemiBold.ttf", output / "miniatura.jpg")
+    thumbnail = build_night_thumbnail(cover, script["thumbnail_text"], FONTS / "CrimsonText-SemiBold.ttf", output / "miniatura.jpg",
+                                      label=sleep["label"])
     return BuiltVideo(final, thumbnail, final, seconds, sorted(set(library.credits.values())),
                       list(library.credits))

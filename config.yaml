@@ -3,8 +3,16 @@
 # Modo seguro en local. En GitHub decide el workflow: publica en cuanto existe YOUTUBE_REFRESH_TOKEN.
 dry_run: true
 
+# Experimento: prueba varios tipos de vídeo y acaba dedicándose al que mejor funciona.
+experiment:
+  enabled: true            # false = usa siempre content.theme
+  themes: [emotivo, enigmas, reales, mente]
+  min_videos: 4            # vídeos con datos que necesita cada tipo antes de elegir ganador
+  min_days: 2              # días publicado para contar un vídeo
+  explore: 0.2             # con ganador, parte de los vídeos que se sigue dedicando a los demás
+
 content:
-  theme: emotivo         # emotivo (relatos que tocan la fibra) | enigmas (curiosidades) | dormir (solo en largos)
+  theme: emotivo         # Shorts: emotivo, enigmas, reales, mente. Largos: dormir, misterios, documental
   channel_name: Historias a Media Luz
   language: "español de España"
   keywords:            # cada palabra clave gasta 1 búsqueda por cada orden de search_orders
@@ -136,7 +144,10 @@ state:
 
 # Ajustes propios de cada formato: se aplican encima de todo lo anterior.
 profiles:
-  long:                    # historias para dormir
+  long:
+    experiment:
+      themes: [dormir, misterios, documental]
+      min_videos: 3
     content:
       theme: dormir
       keywords:
@@ -152,7 +163,8 @@ profiles:
     trends:
       news_feeds: []       # la actualidad no ayuda a dormir
       enabled: false
-    sleep:
+    sleep:                 # montaje de los vídeos largos
+      label: Historia para dormir   # rótulo de la miniatura
       minutes: 45
       chapters: 14
       shots_per_chapter: 5
@@ -182,3 +194,46 @@ profiles:
     state:
       processed_file: state/processed_long.json
       quota_file: state/quota_long.json
+
+# Ajustes propios de cada tipo de vídeo: se aplican al elegirlo.
+theme_settings:
+  enigmas: &agil
+    content:
+      keywords: [misterios sin resolver, curiosidades de la ciencia, curiosidades del universo, qué pasaría si, por qué pasa esto explicación]
+    script: {words_per_minute: 150}
+    voice: {edge_rate: "+2%", scene_gap_seconds: 0.2}
+    visuals: {fallback_query: night sky stars}
+    upload: {category_id: 27}
+  reales:
+    <<: *agil
+    content:
+      keywords: [historia real increíble, casos reales sorprendentes, supervivencia historia real, curiosidades de la historia, inventos por accidente]
+  mente:
+    <<: *agil
+    content:
+      keywords: [curiosidades de la mente, por qué hacemos esto, psicología curiosidades, el cerebro curiosidades, por qué soñamos]
+  misterios:
+    content:
+      keywords: [misterios para dormir, civilizaciones perdidas documental, misterios antiguos relajante, ciudades perdidas documental]
+    sleep: {label: Misterios para dormir}
+  documental:
+    content:
+      keywords: [documental historia, documental ciencia, documental curiosidades, historia explicada, cómo se construyó]
+    outliers: {source_duration: medium}
+    sleep:
+      label: ""
+      minutes: 14
+      chapters: 6
+      shots_per_chapter: 7
+      words_per_minute: 145
+      min_minutes: 8.5     # YouTube permite anuncios intermedios desde los 8 minutos
+      paragraph_pause: 0.5
+      chapter_pause: 1.4
+      tail_seconds: 6
+      shot_seconds: 9
+      slow_motion: 1.15
+      noise_db: -90
+    voice: {edge_rate: "-3%", edge_pitch: "+0Hz"}
+    visuals: {fallback_query: world landscape aerial}
+    music: {loudness_lufs: -30}
+    render: {grade: warm, loudness_lufs: -15}

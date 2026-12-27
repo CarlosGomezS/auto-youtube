@@ -8,7 +8,7 @@ Cada día, GitHub Actions cruza los vídeos de canales pequeños que rinden muy 
 .
 ├── .github/workflows/
 │   ├── auto_youtube.yml                 Shorts: horario y lanzamiento manual
-│   ├── largos.yml                       historias para dormir: horario y lanzamiento manual
+│   ├── largos.yml                       vídeos largos: horario y lanzamiento manual
 │   └── generar.yml                      pasos comunes
 ├── assets/
 │   ├── fonts/                           Anton (licencia OFL)
@@ -21,7 +21,8 @@ Cada día, GitHub Actions cruza los vídeos de canales pequeños que rinden muy 
 │   ├── outlier_finder.py                detector y Outlier Score
 │   ├── trends.py                        tendencias de Google y noticias
 │   ├── topic_selector.py                elige la mejor idea del día
-│   ├── themes.py                        línea editorial: emotivo o enigmas
+│   ├── themes.py                        tipos de vídeo: qué cuentan y cómo
+│   ├── experiment.py                    reparte los tipos y elige al ganador
 │   ├── variety.py                       rotación de estilos, voces y campos
 │   ├── music_maker.py                   compone la música de cada vídeo
 │   ├── script_generator.py              análisis y guion original
@@ -74,7 +75,7 @@ Crea un repositorio en GitHub y sube estos archivos, incluida la carpeta oculta 
 2. Credenciales > Crear > **Clave de API**, restringida a YouTube Data API v3. Guárdala como `YOUTUBE_API_KEY`.
 
 ### 4. Primera prueba
-Actions > **Shorts** (o **Historias para dormir**) > Run workflow, con *Generar sin subir* marcado. Al terminar, descarga el MP4 en *Artifacts*. Hasta aquí no hace falta el permiso de tu canal.
+Actions > **Shorts** (o **Vídeos largos**) > Run workflow, con *Generar sin subir* marcado. Al terminar, descarga el MP4 en *Artifacts*. Hasta aquí no hace falta el permiso de tu canal.
 
 ### 5. Permiso para subir a tu canal
 En el mismo proyecto de Google Cloud:
@@ -114,8 +115,8 @@ No hay que activar nada: en cuanto existe el secreto `YOUTUBE_REFRESH_TOKEN`, se
 
 | Workflow | Qué publica | Empieza | Repesca |
 |---|---|---|---|
-| `largos.yml` | 3 historias para dormir de unos 45 minutos | 07:37, 13:37 y 18:37 | 21:37 y 22:37 |
-| `auto_youtube.yml` | 3 Shorts emotivos | 09:17, 14:17 y 20:17 | 21:17 y 22:17 |
+| `largos.yml` | 3 vídeos largos | 07:37, 13:37 y 18:37 | 21:37 y 22:37 |
+| `auto_youtube.yml` | 3 Shorts | 09:17, 14:17 y 20:17 | 21:17 y 22:17 |
 
 Los largos necesitan el **teléfono verificado** en youtube.com/verify: sin eso, YouTube no admite vídeos de más de 15 minutos ni miniaturas propias.
 
@@ -151,11 +152,21 @@ score         = raíz(min(ratio_subs, 1000) × min(ratio_mediana, 1000))
 ```
 La media geométrica premia a los vídeos que destacan en los dos ratios a la vez. La mediana excluye al propio candidato y compara Shorts con Shorts si hay muestra suficiente.
 
-## Línea del canal
-`content.theme` en `config.yaml` decide qué se cuenta:
-- **`emotivo`**: relatos breves que tocan la fibra (padres, abuelos, amistad, animales fieles, segundas oportunidades), con voz pausada, fundidos, color cálido y música.
-- **`dormir`**: historias largas para dormir. Es la línea del formato largo; sus ajustes están en `profiles.long`, al final de `config.yaml`.
-- **`enigmas`**: ciencia, historia y curiosidades. Al cambiar, ajusta también `keywords`, `edge_rate` y `subtitles`.
+## Experimento: qué tipo de vídeo funciona
+El programa prueba varios tipos y acaba dedicándose al mejor (`experiment` en `config.yaml`):
+
+| Shorts | Largos |
+|---|---|
+| `emotivo`: relatos que tocan la fibra | `dormir`: historias de 45 minutos para dormir |
+| `enigmas`: ciencia y curiosidades | `misterios`: misterios antiguos contados con calma |
+| `reales`: historias reales increíbles | `documental`: documentales amenos de 14 minutos |
+| `mente`: por qué hacemos lo que hacemos | |
+
+1. Reparte las publicaciones por igual hasta que cada tipo tenga varios vídeos con al menos 2 días.
+2. Compara la **mediana** de vistas, para que un golpe de suerte no decida.
+3. El ganador se lleva alrededor del 80 % de las publicaciones; el resto sigue a prueba por si cambian las tornas.
+
+La clasificación sale en el resumen de cada ejecución. Shorts y largos se comparan por separado. No hace falta borrar los vídeos que no funcionan: hacerlo descuenta sus horas vistas.
 
 La **música** se compone para cada vídeo (`src/music_maker.py`): piano, cuerdas y chelo, sin derechos de terceros. Si pones pistas en `assets/music`, se usan esas.
 

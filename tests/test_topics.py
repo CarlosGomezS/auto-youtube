@@ -87,7 +87,7 @@ def test_learns_from_own_videos(tmp_path):
     from src.quota import QuotaTracker
     state, cfg = StateStore(tmp_path / "p.json"), load_config()
     state.add(video_id="a", source_title="b", topic="c", status="uploaded", youtube_id="yt1")
-    item = {"snippet": {"title": "Mi vídeo", "publishedAt": "2026-01-01T00:00:00Z"}, "statistics": {"viewCount": "900"}}
+    item = {"id": "yt1", "snippet": {"title": "Mi vídeo", "publishedAt": "2026-01-01T00:00:00Z"}, "statistics": {"viewCount": "900"}}
     api = SimpleNamespace(videos=lambda: SimpleNamespace(list=lambda **k: SimpleNamespace(execute=lambda num_retries: {"items": [item]})))
     rows = OutlierFinder(cfg, api, QuotaTracker(tmp_path / "q.json", cfg["quota"]), state).own_results()
     assert rows[0]["titulo"] == "Mi vídeo" and rows[0]["vistas"] == 900

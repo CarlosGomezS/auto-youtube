@@ -50,7 +50,8 @@ def build_night_thumbnail(frame: Path, text: str, font_path: Path, target: Path,
     pen.ellipse((0, 0, 189 * scale, 189 * scale), fill=255)
     pen.ellipse((62 * scale, -18 * scale, 226 * scale, 146 * scale), fill=0)
     moon = moon.resize((190, 190), Image.LANCZOS)
-    image.paste(Image.new("RGB", moon.size, "#FFE2A8"), (width - 260, 60), moon)
+    if label:  # la luna es la seña de las historias para dormir
+        image.paste(Image.new("RGB", moon.size, "#FFE2A8"), (width - 260, 60), moon)
 
     draw, words = ImageDraw.Draw(image), text.split()
     size = 170
@@ -74,7 +75,8 @@ def build_night_thumbnail(frame: Path, text: str, font_path: Path, target: Path,
         draw.text((74, y + 5), line, font=font, fill="#060818")
         draw.text((70, y), line, font=font, fill="#FFF1D6")
         y += step
-    draw.text((74, y + 34), label, font=ImageFont.truetype(str(font_path), 62), fill="#FFD48A")
+    if label:
+        draw.text((74, y + 34), label, font=ImageFont.truetype(str(font_path), 62), fill="#FFD48A")
     for quality in (92, 82, 70):
         image.save(target, "JPEG", quality=quality)
         if target.stat().st_size < 2_000_000:

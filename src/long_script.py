@@ -34,21 +34,20 @@ OUTLINE_SCHEMA = _obj({
 })
 CHAPTERS_SCHEMA = _obj({"chapters": {"type": "array", "items": _obj({"paragraphs": _LIST})}})
 
-OUTLINE_REQUEST = """Prepara el índice de una historia para dormir de unos {minutes} minutos. Estructura: {style}
+OUTLINE_REQUEST = """Prepara el índice de {kind} de unos {minutes} minutos. Estructura: {style}
 
 - Exactamente {chapters} capítulos que avancen: cada uno con un lugar, un momento o un asunto distinto, y con material de \
-sobra para {words} palabras. El primero acoge al oyente; el último se despide y deja descansar.
+sobra para {words} palabras. El primero atrapa o acoge al oyente; el último cierra la historia.
 - summary: 3 o 4 frases con los hechos y detalles concretos que se contarán, sin repetir nada entre capítulos.
 - visual_queries: 6 por capítulo, en inglés, de 2 a 4 palabras, muy distintas entre sí. Vídeos de archivo serenos que \
 existan de verdad ("candle flame dark", "misty mountains morning", "old stone street night"). Sin personas mirando a \
 cámara, sin elementos modernos si la época es antigua, sin marcas ni texto.
-- 3 títulos de 45 a 85 caracteres que combinen un lugar o promesa sugerente con lo que la gente busca («historia para \
-dormir», «relato para dormir»). Por ejemplo: «Una noche en la antigua Roma | Historia para dormir». title es el mejor, copiado tal cual.
+- 3 títulos de 45 a 85 caracteres que {titles}. title es el mejor, copiado tal cual.
 - description, con saltos de línea: una primera frase de menos de 140 caracteres con la palabra clave; después 2 o 3 frases \
 que inviten a escuchar; una pregunta amable («¿Desde dónde nos escuchas?»); y en la última línea, 3 hashtags. No pongas la \
 lista de capítulos: se añade sola.
 - tags: de 10 a 15. thumbnail_text: evocador y corto («Una noche en Roma»).
-- suitable=false solo si el tema no puede contarse con calma o exige inventar hechos."""
+- suitable=false solo si el tema no puede contarse sin inventar hechos."""
 
 CHAPTERS_REQUEST = """Índice completo de la historia:
 {outline}
@@ -165,10 +164,11 @@ class LongScriptGenerator:
             source["ya_publicados_no_repetir"] = published
         payload = json.dumps(source, ensure_ascii=False, indent=1).replace("<", "‹")
         outline = self._ask(system, f"<idea>\n{payload}\n</idea>\n\n" + OUTLINE_REQUEST.format(
-            minutes=self.sleep["minutes"], chapters=count, words=words, style=theme.styles.get(style, "libre")),
+            minutes=self.sleep["minutes"], chapters=count, words=words, style=theme.styles.get(style, "libre"),
+            kind=theme.kind, titles=theme.titles),
             OUTLINE_SCHEMA, lambda d: validate_outline(d, count, self.spanish))
         if not outline["suitable"]:
-            raise UnsuitableTopic(outline["unsuitable_reason"] or "tema no apto para dormir")
+            raise UnsuitableTopic(outline["unsuitable_reason"] or "tema no apto")
         log.info("Índice: '%s' | %s", outline["title"], " · ".join(c["title"] for c in outline["chapters"]))
 
         index = "\n".join(f"{i}. {c['title']}: {c['summary']}" for i, c in enumerate(outline["chapters"], 1))

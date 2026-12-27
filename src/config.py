@@ -19,7 +19,7 @@ ENV_OVERRIDES = {
 }
 
 CHOICES = {
-    ("content", "theme"): {"emotivo", "enigmas", "dormir"},
+    ("content", "theme"): {"emotivo", "enigmas", "reales", "mente", "dormir", "misterios", "documental"},
     ("subtitles", "animation"): {"pop", "fade"},
     ("render", "grade"): {"none", "warm", "night"},
     ("content", "format"): {"short", "long"},
@@ -65,6 +65,13 @@ def merge(base: dict[str, Any], changes: dict[str, Any]) -> None:
             merge(base[key], value)
         else:
             base[key] = value
+
+
+def apply_theme(cfg: dict[str, Any], theme: str) -> None:
+    """Fija el tipo de vídeo y sus ajustes propios (palabras clave, voz, ritmo...)."""
+    cfg["content"]["theme"] = theme
+    merge(cfg, (cfg.get("theme_settings") or {}).get(theme) or {})
+    validate(cfg)
 
 
 def validate(cfg: dict[str, Any]) -> None:

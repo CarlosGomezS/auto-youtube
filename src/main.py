@@ -11,7 +11,8 @@ import tempfile
 from pathlib import Path
 from typing import Any
 
-from .config import ROOT, ConfigError, load_config, require_env
+from .config import ROOT, ConfigError, apply_theme, load_config, require_env
+from .experiment import choose_theme, report
 from .llm import LLMUnavailable
 from .logging_utils import redact, setup_logging
 from .notifier import send_to_telegram
@@ -85,21 +86,27 @@ def run(cfg: dict[str, Any], output: Path) -> int:
         youtube_upload = build_uploader_client()
 
     finder = OutlierFinder(cfg, build_youtube_reader(require_env("YOUTUBE_API_KEY")), quota, state)
+    results = finder.own_results()
+    published_themes = [e.get("theme") or cfg["content"]["theme"] for e in state.entries if e["status"] == "uploaded"]
+    if cfg["experiment"]["enabled"]:
+        theme, reason = choose_theme(cfg["experiment"], results, published_themes)
+        apply_theme(cfg, theme)
+        log.info("Tipo de vídeo: %s (%s)", theme, reason)
     candidates = finder.find()
     signals = fetch_signals(cfg["trends"])
     if not candidates and not signals:
         summarize(["### Hoy no hay ningún tema que cumpla los filtros",
                    "Baja `min_views` o `min_subs_ratio`, o añade palabras clave en `config.yaml`."])
         return 0
-    sleep = cfg["content"]["theme"] == "dormir"
-    generator = LongScriptGenerator(cfg) if sleep else ScriptGenerator(cfg)
+    generator = LongScriptGenerator(cfg) if form == "long" else ScriptGenerator(cfg)
     style = least_recent(list(get_theme(cfg).styles), state.recent("style"))
     voice = least_recent(cfg["voice"]["edge_voices"], state.recent("voice"))
     cfg["voice"]["edge_voice"] = voice
     sound = least_recent(list(PALETTES), state.recent("sound"))
     cfg["music"]["palette"], cfg["visuals"]["avoid"] = sound, state.recent_clips()
     log.info("Estilo: %s | voz: %s | música: %s", style, voice, sound)
-    ideas = select_ideas(generator.llm, cfg, candidates, signals, state, finder.own_results())
+    ideas = select_ideas(generator.llm, cfg, candidates, signals, state,
+                         [r for r in results if r["tipo"] == cfg["content"]["theme"]][:25])
     chosen = choose_and_write(cfg, generator, ideas, state, style)
     if not chosen:
         summarize(["### Ninguna idea ha dado un guion válido. Revisa el registro."])
@@ -111,7 +118,7 @@ def run(cfg: dict[str, Any], output: Path) -> int:
                                       "interes": idea.interest, "actualidad": [s.title for s in idea.signals], "outlier": origin})
     write_json(output / "guion.json", script)
 
-    if sleep:
+    if form == "long":
         from .long_builder import build_long_video as build_video
     else:
         from .video_builder import build_video
@@ -121,13 +128,13 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     finally:
         shutil.rmtree(workdir, ignore_errors=True)
 
-    lines = [f"### {script['title']}", "", f"- Tema: {idea.topic}", f"- Por qué ahora: {idea.why_now or 'mejor puntuación'}"]
+    lines = [f"### {script['title']}", "", f"- Tipo: **{cfg['content']['theme']}** · Tema: {idea.topic}", f"- Por qué ahora: {idea.why_now or 'mejor puntuación'}"]
     if idea.outlier:
         o = idea.outlier
         lines.append(f"- Outlier: [{o.title}]({o.url}) · score **{o.score}** · {o.ratio_subs}x suscriptores · {o.ratio_median}x mediana")
     lines += [f"- Actualidad: {s.title}" for s in idea.signals]
     lines += [f"- Ángulo propio: {script['original_angle']}", f"- Duración: {built.seconds:.1f} s"]
-    details = {"title": script["title"], "field": idea.field_name, "style": style, "voice": voice,
+    details = {"theme": cfg["content"]["theme"], "title": script["title"], "field": idea.field_name, "style": style, "voice": voice,
                "twist": script["original_angle"][:300], "clips": built.clips, "sound": sound}
     if dry_run:
         if cfg["state"]["remember_dry_runs"]:
@@ -146,6 +153,8 @@ def run(cfg: dict[str, Any], output: Path) -> int:
         lines.append(f"- Subido ({opts['privacy_status']}): https://youtu.be/{video_id}")
     send_to_telegram(built.video, script, "Vídeo de prueba: no se ha subido a YouTube" if dry_run
                      else f"Subido a YouTube ({opts['privacy_status']}): https://youtu.be/{video_id}")
+    if cfg["experiment"]["enabled"]:
+        lines += report(cfg["experiment"], results)
     lines.append(f"- Cuota usada hoy: {quota.summary()}")
     summarize(lines)
     return 0

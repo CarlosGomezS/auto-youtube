@@ -1,5 +1,5 @@
 name: Generar un vídeo
-# Pasos comunes. Lo llaman "Shorts" (auto_youtube.yml) y "Historias para dormir" (largos.yml).
+# Pasos comunes. Lo llaman "Shorts" (auto_youtube.yml) y "Vídeos largos" (largos.yml).
 
 on:
   workflow_call:
