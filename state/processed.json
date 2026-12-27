@@ -135,6 +135,34 @@
         "pixabay-v66822"
       ],
       "sound": "piano y cuerdas"
+    },
+    {
+      "video_hash": "3f76af4cbd85ce41cf673371",
+      "topic_hash": "8efa6f16ff79cc5f72d8a098",
+      "source_topic_hash": "81de31125eb1ba71073b48fb",
+      "topic": "hermanos linde reconciliacion sembrar traves",
+      "status": "uploaded",
+      "youtube_id": "AUsOnP5aQng",
+      "date": "2026-12-27T08:46:33+00:00",
+      "title": "Por qué mi hermano nunca aró esa linde",
+      "field": "hermanos",
+      "style": "conversacion",
+      "voice": "es-ES-ElviraNeural",
+      "twist": "El perdón surge de un gesto cotidiano en la tierra de labor que demuestra que el hermano mayor nunca dejó de cuidar al menor.",
+      "clips": [
+        "pixabay-v153029",
+        "pixabay-v225633",
+        "pixabay-v112761",
+        "pixabay-v149605",
+        "pixabay-v217250",
+        "pixabay-v219837",
+        "pixabay-v156931",
+        "pixabay-v27539",
+        "pixabay-v158664",
+        "pixabay-v187046",
+        "pixabay-v154787"
+      ],
+      "sound": "guitarra y cuerdas"
     }
   ]
 }
