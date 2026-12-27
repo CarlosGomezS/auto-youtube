@@ -234,6 +234,33 @@
         "pixabay-v88883"
       ],
       "sound": "curiosa"
+    },
+    {
+      "video_hash": "93d76d535bdfae426ae828df",
+      "topic_hash": "a920524e4d9c0f069df493cd",
+      "source_topic_hash": "0d38698601bc6a0c746fb9dd",
+      "topic": "abrigo colgado recibidor viejo",
+      "status": "uploaded",
+      "youtube_id": "LcUBc7gMDGw",
+      "date": "2026-12-27T10:02:49+00:00",
+      "theme": "emotivo",
+      "title": "Por qué el viejo abrigo de papá sigue en el recibidor",
+      "field": "despedidas",
+      "style": "ultima_vez",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "En lugar de un secreto triste, el abrigo revela un ritual de amor silencioso de la madre para calmar la ausencia.",
+      "clips": [
+        "pixabay-i9011236",
+        "pixabay-v169000",
+        "pixabay-v207436",
+        "pixabay-v215093",
+        "pixabay-v203252",
+        "pixabay-v257927",
+        "pixabay-v229069",
+        "pixabay-v164909",
+        "pixabay-v205216"
+      ],
+      "sound": "piano y coro"
     }
   ]
 }
