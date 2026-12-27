@@ -205,6 +205,35 @@
       ],
       "sound": "caja de música",
       "theme": "emotivo"
+    },
+    {
+      "video_hash": "f716874b70b4af65e88270cf",
+      "topic_hash": "f0174df3cf9cac51859fea08",
+      "source_topic_hash": "6af6ba50be050867c493389e",
+      "topic": "arreglar madera pasado tornillo",
+      "status": "uploaded",
+      "youtube_id": "qVoxK0-q4x8",
+      "date": "2026-12-27T09:37:27+00:00",
+      "theme": "trucos",
+      "title": "¿Cómo arreglar un tornillo pasado en madera?",
+      "field": "puertas y ventanas",
+      "style": "error_comun",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "Explica la compresión mecánica de las fibras del palillo dentro del agujero para recuperar la fricción sin cambiar de tornillo.",
+      "clips": [
+        "pixabay-v20458",
+        "pixabay-v215188",
+        "pixabay-v149552",
+        "pixabay-v126926",
+        "pixabay-v4974",
+        "pixabay-v141853",
+        "pixabay-v4729",
+        "pixabay-v5352",
+        "pixabay-v4728",
+        "pixabay-v98958",
+        "pixabay-v88883"
+      ],
+      "sound": "curiosa"
     }
   ]
 }
