@@ -338,7 +338,7 @@ theme_settings:
       paragraph_pause: 0.55
       chapter_pause: 3
       tail_seconds: 10
-      shot_seconds: 9
+      shot_seconds: 5.5    # cambia de vídeo cada pocos segundos, como en los Shorts
       noise_db: -90
       calm_music: false
       music_pieces: 6
