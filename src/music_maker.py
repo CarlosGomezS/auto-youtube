@@ -70,6 +70,33 @@ def compose(seconds: float, seed: str) -> mido.MidiFile:
     for step in (0, 2, 4):
         play(end, beat * 3.6, STRINGS, _pitch(step, root), 66)
 
+    return _to_midi(notes)
+
+
+def compose_sleep(seconds: float, seed: str) -> mido.MidiFile:
+    """Música para dormir: muy lenta, sin crescendos ni golpes, con notas sueltas de piano sobre un colchón de cuerdas."""
+    rng = random.Random(seed)
+    root, beat = rng.choice([48, 50, 51, 53]), 60 / rng.uniform(44, 50)
+    progression = rng.choice([[0, 3, 5, 4], [0, 5, 3, 0], [3, 0, 5, 4], [5, 3, 0, 0]])
+    notes: list[tuple[float, float, int, int, int]] = []
+    bar, clock, previous = 0, 0.0, 9
+    while clock < seconds - 8 * beat:
+        chord = progression[bar % 4]
+        for step in (0, 4, 9):  # acorde abierto y largo, solapado con el siguiente
+            notes.append((clock, beat * 8.6, STRINGS, _pitch(chord + step, root), rng.randint(26, 32)))
+        for i, step in enumerate((-7, 4, 0, 7)):
+            notes.append((clock + i * 2 * beat + rng.uniform(0, .05), beat * 3, PIANO, _pitch(chord + step, root), rng.randint(26, 34)))
+        for offset in rng.sample([1, 3, 5, 7], rng.choice([1, 2, 2])):  # melodía escasa, con silencios
+            degree = min((chord + k for k in (7, 9, 11, 14)), key=lambda d: (abs(d - previous), rng.random()))
+            notes.append((clock + offset * beat + rng.uniform(0, .06), beat * 3.5, PIANO, _pitch(degree, root + 12), rng.randint(30, 42)))
+            previous = degree + rng.choice([-1, 0, 1, 2])
+            previous = max(6, min(14, previous))
+        clock += 8 * beat
+        bar += 1
+    return _to_midi(notes)
+
+
+def _to_midi(notes: list[tuple[float, float, int, int, int]]) -> mido.MidiFile:
     midi = mido.MidiFile(ticks_per_beat=TICKS)
     track = mido.MidiTrack()
     midi.tracks.append(track)
@@ -90,16 +117,17 @@ def compose(seconds: float, seed: str) -> mido.MidiFile:
     return midi
 
 
-def make_music(seconds: float, seed: str, workdir: Path) -> Path:
+def make_music(seconds: float, seed: str, workdir: Path, name: str = "musica", sleep: bool = False) -> Path:
     soundfont = next((s for s in SOUNDFONTS if Path(s).exists()), None)
     if not soundfont:
         raise MediaError("Falta el banco de sonidos: instala fluidsynth y fluid-soundfont-gm")
-    score, raw, final = workdir / "musica.mid", workdir / "musica_cruda.wav", workdir / "musica.wav"
-    compose(seconds, seed).save(score)
+    score, raw, final = workdir / f"{name}.mid", workdir / f"{name}_cruda.wav", workdir / f"{name}.wav"
+    (compose_sleep if sleep else compose)(seconds, seed).save(score)
     run(["fluidsynth", "-ni", "-g", "0.6", "-r", "48000", "-o", "synth.reverb.room-size=0.75", "-o", "synth.reverb.level=0.6",
          "-F", str(raw), soundfont, str(score)], timeout=300)
     # Quita aspereza digital y retumbe para que quede cálido y deje sitio a la voz.
-    ffmpeg("-i", raw, "-af", f"highpass=f=45,lowpass=f=9000,equalizer=f=2600:t=q:w=1.1:g=-3,atrim=0:{seconds:.3f}",
+    ffmpeg("-i", raw, "-af", f"highpass=f=45,lowpass=f={4500 if sleep else 9000},equalizer=f=2600:t=q:w=1.1:g=-3,atrim=0:{seconds:.3f}",
            "-ar", 48000, "-ac", 2, final)
+    raw.unlink()
     log.info("Música original compuesta: %.1f s", seconds)
     return final

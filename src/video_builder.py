@@ -25,6 +25,8 @@ GRADES = {
     "none": "null",
     # Cálido y suave: sombras levantadas, tonos dorados y bordes algo más oscuros.
     "warm": "eq=contrast=0.97:brightness=0.015:saturation=0.9,colorbalance=rs=.03:bs=-.03:rm=.05:bm=-.05:rh=.03:bh=-.04,vignette=PI/5.5",
+    # Nocturno: más oscuro y apagado, para no molestar con la luz apagada.
+    "night": "eq=brightness=-0.07:contrast=0.94:saturation=0.8,colorbalance=rm=.03:bm=.02,vignette=PI/4.5",
 }
 SHORT_LIMIT = 59.0  # margen para que YouTube nunca lea 60 s o más
 
@@ -102,7 +104,8 @@ def crossfade_graph(frames: list[int], overlap: int, fps: int) -> str:
     return ";".join(parts)
 
 
-def validate_video(path: Path, size: tuple[int, int], expected: float, limit: float | None = None) -> float:
+def validate_video(path: Path, size: tuple[int, int], expected: float, limit: float | None = None,
+                   tolerance: float = 0.5) -> float:
     """Comprueba existencia, pistas, códecs, tamaño, duración, decodificación completa y que haya sonido."""
     if not path.exists() or path.stat().st_size < 50_000:
         raise MediaError("El MP4 no existe o está vacío")
@@ -117,7 +120,7 @@ def validate_video(path: Path, size: tuple[int, int], expected: float, limit: fl
         raise MediaError(f"Resolución inesperada: {video['width']}x{video['height']}")
     seconds = float(info["format"]["duration"])
     lengths = (seconds, float(video["duration"]), float(audio["duration"]))
-    if any(abs(value - expected) > 0.5 for value in lengths):
+    if any(abs(value - expected) > tolerance for value in lengths):
         raise MediaError(f"Duraciones {lengths}; se esperaban {expected:.2f} s")
     if limit and seconds > limit + 0.5:
         raise MediaError(f"El Short dura {seconds:.1f} s")

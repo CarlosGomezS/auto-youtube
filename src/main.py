@@ -15,6 +15,7 @@ from .config import ROOT, ConfigError, load_config, require_env
 from .llm import LLMUnavailable
 from .logging_utils import redact, setup_logging
 from .notifier import send_to_telegram
+from .long_script import LongScriptGenerator
 from .outlier_finder import OutlierFinder, build_youtube_reader, fetch_transcript
 from .quota import QuotaExceeded, QuotaTracker
 from .script_generator import ScriptError, ScriptGenerator, UnsuitableTopic
@@ -36,7 +37,7 @@ def summarize(lines: list[str]) -> None:
     log.info("Resumen:\n%s", text)
 
 
-def choose_and_write(cfg: dict[str, Any], generator: ScriptGenerator, ideas: list[Idea],
+def choose_and_write(cfg: dict[str, Any], generator: ScriptGenerator | LongScriptGenerator, ideas: list[Idea],
                      state: StateStore, style: str) -> tuple[Idea, dict[str, Any]] | None:
     """Prueba las mejores ideas por orden hasta obtener un guion apto."""
     for idea in ideas[:cfg["script"]["max_candidates"]]:
@@ -89,7 +90,8 @@ def run(cfg: dict[str, Any], output: Path) -> int:
         summarize(["### Hoy no hay ningún tema que cumpla los filtros",
                    "Baja `min_views` o `min_subs_ratio`, o añade palabras clave en `config.yaml`."])
         return 0
-    generator = ScriptGenerator(cfg)
+    sleep = cfg["content"]["theme"] == "dormir"
+    generator = LongScriptGenerator(cfg) if sleep else ScriptGenerator(cfg)
     style = least_recent(list(get_theme(cfg).styles), state.recent("style"))
     voice = least_recent(cfg["voice"]["edge_voices"], state.recent("voice"))
     cfg["voice"]["edge_voice"] = voice
@@ -106,7 +108,10 @@ def run(cfg: dict[str, Any], output: Path) -> int:
                                       "interes": idea.interest, "actualidad": [s.title for s in idea.signals], "outlier": origin})
     write_json(output / "guion.json", script)
 
-    from .video_builder import build_video
+    if sleep:
+        from .long_builder import build_long_video as build_video
+    else:
+        from .video_builder import build_video
     workdir = Path(tempfile.mkdtemp(prefix="auto_youtube_"))
     try:
         built = build_video(script, cfg, output, workdir)

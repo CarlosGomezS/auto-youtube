@@ -4,8 +4,8 @@
 dry_run: true
 
 content:
-  theme: emotivo         # emotivo (relatos que tocan la fibra) | enigmas (curiosidades y ciencia)
-  channel_name: Un Minuto para Sentir
+  theme: emotivo         # emotivo (relatos que tocan la fibra) | enigmas (curiosidades) | dormir (solo en largos)
+  channel_name: Historias a Media Luz
   language: "español de España"
   keywords:            # cada palabra clave gasta 1 búsqueda por cada orden de search_orders
     - historia emotiva
@@ -34,7 +34,7 @@ outliers:
   max_hashtags_in_title: 4
   min_duration_seconds: 15
   source_duration: any     # any | short (<4 min) | medium (4-20) | long (>20)
-  search_orders: [viewCount]   # con 5 vídeos al día no hay cuota para más órdenes
+  search_orders: [viewCount]   # con varios vídeos al día no hay cuota para más órdenes
   search_language: es      # "" para cualquier idioma
   region: ES               # "" para no filtrar
   transcript_languages: [es, en]
@@ -114,7 +114,7 @@ render:
 
 upload:
   privacy_status: public   # private | unlisted | public
-  max_per_day: 5           # YouTube sanciona la producción masiva y repetitiva con IA: no conviene subirlo más
+  max_per_day: 3           # por formato. YouTube sanciona la producción masiva y repetitiva con IA
   category_id: 22          # 22 gente y blogs, 27 educación, 28 ciencia y tecnología, 24 entretenimiento
   language_code: es
   made_for_kids: false
@@ -124,12 +124,60 @@ upload:
   description_footer: "Guion y voz creados con ayuda de inteligencia artificial."
 
 quota:                     # límites diarios gratuitos por contador, con algo de margen
-  search: 90
-  upload: 90
-  general: 9000
+  search: 45               # la mitad para Shorts y la otra mitad para largos
+  upload: 45
+  general: 4500
 
 state:
   processed_file: state/processed.json
   quota_file: state/quota.json
   topic_similarity: 0.6    # parecido (0-1) a partir del cual un tema cuenta como repetido
   remember_dry_runs: true  # los temas de prueba tampoco se repiten
+
+# Ajustes propios de cada formato: se aplican encima de todo lo anterior.
+profiles:
+  long:                    # historias para dormir
+    content:
+      theme: dormir
+      keywords:
+        - historia para dormir
+        - relato para dormir adultos
+        - documental para dormir
+        - historia relajante universo
+        - vida en la edad media para dormir
+    outliers:
+      max_age_days: 45
+      min_views: 3000
+      source_duration: long
+    trends:
+      news_feeds: []       # la actualidad no ayuda a dormir
+      enabled: false
+    sleep:
+      minutes: 45
+      chapters: 10
+      chapters_per_call: 2 # más = menos cupo de Gemini, pero capítulos más cortos
+      words_per_minute: 128
+      min_minutes: 25      # si sale más corto, se descarta
+      paragraph_pause: 1.3
+      chapter_pause: 4
+      tail_seconds: 120    # música sola al final
+      shot_seconds: 28
+      slow_motion: 1.8
+      noise_db: -44        # murmullo suave de fondo, tipo lluvia lejana
+      music_pieces: 4      # piezas distintas de 4 minutos que se van alternando
+    voice:
+      edge_rate: "-16%"
+      edge_pitch: "-4Hz"
+    visuals:
+      fallback_query: night sky stars
+    music:
+      loudness_lufs: -31
+    render:
+      fps: 24
+      loudness_lufs: -19
+      grade: night
+    upload:
+      category_id: 27
+    state:
+      processed_file: state/processed_long.json
+      quota_file: state/quota_long.json

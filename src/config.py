@@ -19,9 +19,9 @@ ENV_OVERRIDES = {
 }
 
 CHOICES = {
-    ("content", "theme"): {"emotivo", "enigmas"},
+    ("content", "theme"): {"emotivo", "enigmas", "dormir"},
     ("subtitles", "animation"): {"pop", "fade"},
-    ("render", "grade"): {"none", "warm"},
+    ("render", "grade"): {"none", "warm", "night"},
     ("content", "format"): {"short", "long"},
     ("upload", "privacy_status"): {"private", "unlisted", "public"},
     ("script", "provider"): {"gemini", "claude"},
@@ -47,6 +47,8 @@ def load_config(path: str | Path | None = None) -> dict[str, Any]:
     if not isinstance(cfg, dict):
         raise ConfigError(f"{path} está vacío o no es un YAML válido")
 
+    form = os.environ.get("VIDEO_FORMAT", "").strip() or cfg.get("content", {}).get("format")
+    merge(cfg, (cfg.pop("profiles", None) or {}).get(form) or {})
     for env, (section, key) in ENV_OVERRIDES.items():
         value = os.environ.get(env, "").strip()
         if value:
@@ -54,6 +56,15 @@ def load_config(path: str | Path | None = None) -> dict[str, Any]:
     cfg["dry_run"] = parse_dry_run(os.environ.get("DRY_RUN", "").strip() or cfg.get("dry_run", True))
     validate(cfg)
     return cfg
+
+
+def merge(base: dict[str, Any], changes: dict[str, Any]) -> None:
+    """Aplica encima de `base` los ajustes propios de un formato."""
+    for key, value in changes.items():
+        if isinstance(value, dict) and isinstance(base.get(key), dict):
+            merge(base[key], value)
+        else:
+            base[key] = value
 
 
 def validate(cfg: dict[str, Any]) -> None:

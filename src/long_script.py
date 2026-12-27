@@ -1,0 +1,211 @@
+"""Guion de vídeo largo para dormir: primero el índice y después los capítulos, por partes."""
+from __future__ import annotations
+
+import json
+import logging
+import re
+from datetime import datetime
+from typing import Any
+from zoneinfo import ZoneInfo
+
+from jsonschema import Draft202012Validator
+
+from .llm import LLM, PROVIDERS, LLMError, LLMRefusal, LLMUnavailable
+from .script_generator import ScriptError, UnsuitableTopic, _obj, clean_tags, missing_accents, unescape
+from .themes import get_theme
+from .topic_selector import Idea
+
+log = logging.getLogger("guion largo")
+
+_STR = {"type": "string"}
+_LIST = {"type": "array", "items": _STR}
+OUTLINE_SCHEMA = _obj({
+    "suitable": {"type": "boolean"}, "unsuitable_reason": _STR,
+    "topic": {"type": "string", "description": "Tema en 3 a 8 palabras"},
+    "original_angle": {"type": "string", "description": "Qué recorrido hace esta historia y qué la distingue"},
+    "title_variants": _LIST, "title": _STR, "description": _STR, "tags": _LIST,
+    "thumbnail_text": {"type": "string", "description": "De 2 a 5 palabras"},
+    "thumbnail_query": {"type": "string", "description": "Imagen de portada, en inglés, de 2 a 4 palabras"},
+    "chapters": {"type": "array", "items": _obj({
+        "title": {"type": "string", "description": "De 2 a 6 palabras"},
+        "summary": {"type": "string", "description": "Qué se cuenta: hechos, escenas y detalles concretos"},
+        "visual_queries": _LIST,
+    })},
+})
+CHAPTERS_SCHEMA = _obj({"chapters": {"type": "array", "items": _obj({"paragraphs": _LIST})}})
+
+OUTLINE_REQUEST = """Prepara el índice de una historia para dormir de unos {minutes} minutos. Estructura: {style}
+
+- Exactamente {chapters} capítulos que avancen: cada uno con un lugar, un momento o un asunto distinto, y con material de \
+sobra para {words} palabras. El primero acoge al oyente; el último se despide y deja descansar.
+- summary: 3 o 4 frases con los hechos y detalles concretos que se contarán, sin repetir nada entre capítulos.
+- visual_queries: 6 por capítulo, en inglés, de 2 a 4 palabras, muy distintas entre sí. Vídeos de archivo serenos que \
+existan de verdad ("candle flame dark", "misty mountains morning", "old stone street night"). Sin personas mirando a \
+cámara, sin elementos modernos si la época es antigua, sin marcas ni texto.
+- 3 títulos de 45 a 85 caracteres que combinen un lugar o promesa sugerente con lo que la gente busca («historia para \
+dormir», «relato para dormir»). Por ejemplo: «Una noche en la antigua Roma | Historia para dormir». title es el mejor, copiado tal cual.
+- description, con saltos de línea: una primera frase de menos de 140 caracteres con la palabra clave; después 2 o 3 frases \
+que inviten a escuchar; una pregunta amable («¿Desde dónde nos escuchas?»); y en la última línea, 3 hashtags. No pongas la \
+lista de capítulos: se añade sola.
+- tags: de 10 a 15. thumbnail_text: evocador y corto («Una noche en Roma»).
+- suitable=false solo si el tema no puede contarse con calma o exige inventar hechos."""
+
+CHAPTERS_REQUEST = """Índice completo de la historia:
+{outline}
+
+Escribe ahora {which}, y nada más. Cada capítulo: unas {words} palabras (nunca menos de {minimum}), en párrafos de 45 a 80 \
+palabras. No anuncies el capítulo ni digas su título.{context}"""
+
+
+def validate_outline(data: Any, chapters: int, spanish: bool) -> list[str]:
+    errors = [f"{'/'.join(map(str, e.path)) or 'raíz'}: {e.message}"
+              for e in Draft202012Validator(OUTLINE_SCHEMA).iter_errors(data)]
+    if errors or not data["suitable"]:
+        return errors
+    if len(data["chapters"]) != chapters:
+        errors.append(f"hay {len(data['chapters'])} capítulos y deben ser {chapters}")
+    if any(len(c["visual_queries"]) < 4 for c in data["chapters"]):
+        errors.append("cada capítulo necesita 6 visual_queries")
+    if any(not 3 <= len(c["title"]) <= 60 for c in data["chapters"]):
+        errors.append("los títulos de capítulo deben tener entre 3 y 60 caracteres")
+    if len(data["title_variants"]) != 3 or data["title"] not in data["title_variants"]:
+        errors.append("hacen falta 3 title_variants y title debe ser una de ellas")
+    if any(not 20 <= len(t) <= 95 or re.search(r"[<>#]", t) for t in data["title_variants"]):
+        errors.append("los títulos deben tener entre 20 y 95 caracteres, sin <, > ni #")
+    if not 1 <= len(data["thumbnail_text"].split()) <= 6:
+        errors.append("thumbnail_text debe tener de 2 a 5 palabras")
+    if not data["description"].strip() or len(data["description"]) > 3000 or not data["topic"].strip():
+        errors.append("description (hasta 3000 caracteres) y topic son obligatorios")
+    if len(data["tags"]) < 3:
+        errors.append("faltan tags")
+    if spanish:
+        text = " ".join([*data["title_variants"], re.sub(r"#\w+", "", data["description"]), data["thumbnail_text"],
+                         *(c["title"] for c in data["chapters"])])
+        wrong = missing_accents(text)
+        if wrong:
+            errors.append("faltan tildes o eñes: " + ", ".join(wrong[:12]))
+    return errors
+
+
+def validate_chapters(data: Any, count: int, minimum: int, spanish: bool) -> list[str]:
+    errors = [e.message for e in Draft202012Validator(CHAPTERS_SCHEMA).iter_errors(data)]
+    if errors:
+        return errors
+    if len(data["chapters"]) != count:
+        return [f"has escrito {len(data['chapters'])} capítulos y se pedían {count}"]
+    for i, chapter in enumerate(data["chapters"], 1):
+        text = " ".join(chapter["paragraphs"])
+        words = len(text.split())
+        if words < minimum:
+            errors.append(f"el capítulo {i} de esta entrega tiene {words} palabras: amplíalo hasta pasar de {minimum}, con detalles nuevos")
+        if re.search(r"[*#\[\]]|https?://", text):
+            errors.append(f"el capítulo {i} de esta entrega lleva símbolos que no se pueden leer en voz alta")
+        if spanish:
+            wrong = missing_accents(text)
+            if wrong or len(re.findall(r"[áéíóúñ]", text.lower())) < words / 40:
+                errors.append("faltan tildes o eñes: " + (", ".join(wrong[:12]) or "reescribe el texto con ortografía correcta"))
+    return errors
+
+
+def split_paragraphs(paragraphs: list[str], limit: int = 95) -> list[str]:
+    """Trocea los párrafos muy largos por frases: la voz respira mejor y un fallo de red cuesta menos."""
+    result: list[str] = []
+    for paragraph in paragraphs:
+        current: list[str] = []
+        for sentence in re.split(r"(?<=[.!?…])\s+", re.sub(r"\s+", " ", paragraph).strip()):
+            if current and len(" ".join([*current, sentence]).split()) > limit:
+                result.append(" ".join(current))
+                current = []
+            current.append(sentence)
+        if " ".join(current).strip():
+            result.append(" ".join(current))
+    return result
+
+
+class LongScriptGenerator:
+    def __init__(self, cfg: dict[str, Any], llm: LLM | None = None):
+        self.cfg, self.opts, self.sleep = cfg, cfg["script"], cfg["sleep"]
+        self.llm = llm or PROVIDERS[self.opts["provider"]](self.opts)
+        self.spanish = cfg["upload"]["language_code"].startswith("es")
+
+    def _ask(self, system: str, request: str, schema: dict[str, Any], check: Any) -> dict[str, Any]:
+        messages = [{"role": "user", "content": request}]
+        errors: list[str] = []
+        for attempt in range(1, self.opts["max_attempts"] + 1):
+            try:
+                text = self.llm.ask(system, messages, schema)
+            except LLMUnavailable:
+                raise
+            except LLMRefusal as exc:
+                raise UnsuitableTopic(str(exc)) from exc
+            except LLMError as exc:
+                raise ScriptError(str(exc)) from exc
+            try:
+                data = unescape(json.loads(text))
+                errors = check(data)
+            except ValueError as exc:
+                errors = [f"JSON no válido: {exc}"]
+            if not errors:
+                return data
+            log.warning("Respuesta no válida (intento %d): %s", attempt, "; ".join(errors)[:400])
+            messages += [{"role": "assistant", "content": text},
+                         {"role": "user", "content": "Corrige esto y devuelve el JSON completo:\n- " + "\n- ".join(errors)}]
+        raise ScriptError("No se ha obtenido un guion largo válido: " + "; ".join(errors)[:300])
+
+    def generate(self, idea: Idea, style: str = "", published: list[dict[str, str]] | None = None) -> dict[str, Any]:
+        theme, count = get_theme(self.cfg), self.sleep["chapters"]
+        words = int(self.sleep["minutes"] * self.sleep["words_per_minute"] / count)
+        minimum = int(words * 0.62)
+        system = theme.script.format(language=self.cfg["content"]["language"],
+                                     today=datetime.now(ZoneInfo(self.cfg["trends"]["timezone"])).strftime("%d/%m/%Y"))
+        source: dict[str, Any] = {"tema": idea.topic, "gancho": idea.hook, "angulo": idea.angle}
+        if idea.outlier:
+            source["video_que_funciona"] = {"titulo": idea.outlier.title, "descripcion": idea.outlier.description[:600]}
+        if published:
+            source["ya_publicados_no_repetir"] = published
+        payload = json.dumps(source, ensure_ascii=False, indent=1).replace("<", "‹")
+        outline = self._ask(system, f"<idea>\n{payload}\n</idea>\n\n" + OUTLINE_REQUEST.format(
+            minutes=self.sleep["minutes"], chapters=count, words=words, style=theme.styles.get(style, "libre")),
+            OUTLINE_SCHEMA, lambda d: validate_outline(d, count, self.spanish))
+        if not outline["suitable"]:
+            raise UnsuitableTopic(outline["unsuitable_reason"] or "tema no apto para dormir")
+        log.info("Índice: '%s' | %s", outline["title"], " · ".join(c["title"] for c in outline["chapters"]))
+
+        index = "\n".join(f"{i}. {c['title']}: {c['summary']}" for i, c in enumerate(outline["chapters"], 1))
+        step, last = self.sleep["chapters_per_call"], ""
+        for start in range(0, count, step):
+            batch = outline["chapters"][start:start + step]
+            names = " y ".join(f"el capítulo {start + i + 1}" for i in range(len(batch)))
+            context = f"\n\nEl capítulo anterior terminaba así; continúa con naturalidad, sin repetirlo:\n«{last}»" if last else ""
+            answer = self._ask(system, CHAPTERS_REQUEST.format(outline=index, which=names, words=words, minimum=minimum,
+                                                               context=context),
+                               CHAPTERS_SCHEMA, lambda d, n=len(batch): validate_chapters(d, n, minimum, self.spanish))
+            for chapter, written in zip(batch, answer["chapters"]):
+                chapter["paragraphs"] = split_paragraphs(written["paragraphs"])
+            last = batch[-1]["paragraphs"][-1]
+        total = sum(len(p.split()) for c in outline["chapters"] for p in c["paragraphs"])
+        if total < self.sleep["min_minutes"] * self.sleep["words_per_minute"]:
+            raise ScriptError(f"La historia se queda corta: {total} palabras")
+        log.info("Historia lista: %d palabras en %d capítulos", total, count)
+        log.info("Comienzo: %s", " ".join(outline["chapters"][0]["paragraphs"][:2]))
+        log.info("Mitad: %s", outline["chapters"][count // 2]["paragraphs"][1])
+        log.info("Final: %s", outline["chapters"][-1]["paragraphs"][-1])
+        description = re.sub(r"[<>]", "", outline["description"].strip())
+        outline["description"] = description[:1].upper() + description[1:]
+        outline["footer"] = (self.cfg["upload"].get("description_footer") or "").strip()
+        outline["tags"] = clean_tags(outline["tags"])
+        return outline
+
+
+def timestamp(seconds: float) -> str:
+    s = int(seconds)
+    return f"{s // 3600}:{s // 60 % 60:02d}:{s % 60:02d}" if s >= 3600 else f"{s // 60:02d}:{s % 60:02d}"
+
+
+def add_chapters(description: str, titles: list[str], starts: list[float], footer: str) -> str:
+    """Los capítulos de YouTube: el primero en 00:00 y con el formato que reconoce."""
+    *body, last = description.rstrip().split("\n")
+    hashtags = last if last.lstrip().startswith("#") else ""
+    text = "\n".join(body).rstrip() if hashtags else description.rstrip()
+    lines = [f"{timestamp(s)} {t}" for s, t in zip(starts, titles)]
+    return "\n\n".join(part for part in (text, "Capítulos\n" + "\n".join(lines), footer, hashtags) if part)

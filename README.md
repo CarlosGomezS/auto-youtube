@@ -6,7 +6,10 @@ Cada día, GitHub Actions cruza los vídeos de canales pequeños que rinden muy 
 
 ```
 .
-├── .github/workflows/auto_youtube.yml   cron diario y lanzamiento manual
+├── .github/workflows/
+│   ├── auto_youtube.yml                 Shorts: horario y lanzamiento manual
+│   ├── largos.yml                       historias para dormir: horario y lanzamiento manual
+│   └── generar.yml                      pasos comunes
 ├── assets/
 │   ├── fonts/                           Anton (licencia OFL)
 │   └── music/                           pon aquí tus pistas libres de derechos (opcional)
@@ -23,6 +26,8 @@ Cada día, GitHub Actions cruza los vídeos de canales pequeños que rinden muy 
 │   ├── music_maker.py                   compone la música de cada vídeo
 │   ├── script_generator.py              análisis y guion original
 │   ├── llm.py                           Gemini (gratis) o Claude
+│   ├── long_script.py                   guion largo por capítulos
+│   ├── long_builder.py                  montaje de vídeos largos
 │   ├── video_builder.py                 montaje, render y validación
 │   ├── tts.py / visuals.py              adaptadores de voz y B-roll
 │   ├── subtitles.py / thumbnail.py      ASS, SRT y miniatura
@@ -69,7 +74,7 @@ Crea un repositorio en GitHub y sube estos archivos, incluida la carpeta oculta 
 2. Credenciales > Crear > **Clave de API**, restringida a YouTube Data API v3. Guárdala como `YOUTUBE_API_KEY`.
 
 ### 4. Primera prueba
-Actions > **Vídeo diario** > Run workflow, con *Generar sin subir* marcado. Al terminar, descarga el MP4 en *Artifacts*. Hasta aquí no hace falta el permiso de tu canal.
+Actions > **Shorts** (o **Historias para dormir**) > Run workflow, con *Generar sin subir* marcado. Al terminar, descarga el MP4 en *Artifacts*. Hasta aquí no hace falta el permiso de tu canal.
 
 ### 5. Permiso para subir a tu canal
 En el mismo proyecto de Google Cloud:
@@ -105,16 +110,23 @@ python scripts/setup_oauth.py client_secret.json
 Te llegará cada vídeo con su título, descripción y etiquetas, se suba a YouTube o no.
 
 ### 6. Automático
-No hay que activar nada: en cuanto existe el secreto `YOUTUBE_REFRESH_TOKEN`, el cron publica cinco vídeos **públicos** al día (en España, en invierno, a las 08:17, 12:17, 15:17, 18:17 y 21:17; una hora más en verano). Si alguno falla, se recupera a las 22:17 o a las 23:17.
+No hay que activar nada: en cuanto existe el secreto `YOUTUBE_REFRESH_TOKEN`, se publica solo, en **público** (horas de España en invierno; una más en verano):
+
+| Workflow | Qué publica | Empieza | Repesca |
+|---|---|---|---|
+| `largos.yml` | 3 historias para dormir de unos 45 minutos | 07:37, 13:37 y 18:37 | 21:37 y 22:37 |
+| `auto_youtube.yml` | 3 Shorts emotivos | 09:17, 14:17 y 20:17 | 21:17 y 22:17 |
+
+Los largos necesitan el **teléfono verificado** en youtube.com/verify: sin eso, YouTube no admite vídeos de más de 15 minutos ni miniaturas propias.
 
 | Variable (Settings > Secrets and variables > Actions > Variables) | Efecto |
 |---|---|
 | `DRY_RUN` = `true` | deja de subir; sigue generando los vídeos como prueba |
 | `PRIVACY_STATUS` = `private` o `unlisted` | sube sin publicar |
 
-Para pararlo del todo: Actions > Vídeo diario > ··· > Disable workflow.
+Para pararlo del todo: Actions > entra en cada workflow > ··· > Disable workflow.
 
-**Sobre la cantidad.** La [política de spam](https://support.google.com/youtube/answer/2801973) de YouTube prohíbe usar IA para producir en masa vídeos parecidos y puede costar la monetización o el canal. Por eso rotan el campo temático, la estructura narrativa y la voz, y no se repiten temas. Aun así, cinco al día tiene más riesgo que uno: si llega un aviso, baja `max_per_day` en `config.yaml`.
+**Sobre la cantidad.** La [política de spam](https://support.google.com/youtube/answer/2801973) de YouTube prohíbe usar IA para producir en masa vídeos parecidos y puede costar la monetización o el canal. Por eso rotan el campo temático, la estructura narrativa y la voz, y no se repiten temas. Aun así, seis al día tiene más riesgo que uno: si llega un aviso, baja `max_per_day` en `config.yaml`.
 
 ### Cuándo te necesitará
 GitHub te avisa por correo si una ejecución falla. Lo más probable: que Google retire el permiso del canal (repite el paso 5) o que Google cambie los modelos gratuitos (actualiza `gemini_models` en `config.yaml`).
@@ -142,6 +154,7 @@ La media geométrica premia a los vídeos que destacan en los dos ratios a la ve
 ## Línea del canal
 `content.theme` en `config.yaml` decide qué se cuenta:
 - **`emotivo`**: relatos breves que tocan la fibra (padres, abuelos, amistad, animales fieles, segundas oportunidades), con voz pausada, fundidos, color cálido y música.
+- **`dormir`**: historias largas para dormir. Es la línea del formato largo; sus ajustes están en `profiles.long`, al final de `config.yaml`.
 - **`enigmas`**: ciencia, historia y curiosidades. Al cambiar, ajusta también `keywords`, `edge_rate` y `subtitles`.
 
 La **música** se compone para cada vídeo (`src/music_maker.py`): piano, cuerdas y chelo, sin derechos de terceros. Si pones pistas en `assets/music`, se usan esas.
