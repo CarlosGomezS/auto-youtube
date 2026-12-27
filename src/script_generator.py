@@ -115,6 +115,8 @@ def validate_script(data: Any, *, min_words: int, max_words: int, source_title: 
     if spanish:
         visible = " ".join([*data["title_variants"], re.sub(r"#\w+", "", data["description"]), data["thumbnail_text"], narration])
         wrong = missing_accents(visible)
+        if len(re.findall(r"[áéíóúñ]", narration.lower())) < count / 40:
+            errors.append("la narración está escrita casi sin tildes ni eñes: reescríbela entera con ortografía correcta")
         if wrong:
             errors.append("faltan tildes o eñes; revisa la ortografía de todo el texto, por ejemplo: " + ", ".join(wrong[:12]))
     copied = copied_sequence(narration, source_text)
@@ -272,4 +274,7 @@ class ScriptGenerator:
             messages.append({"role": "user", "content": REVIEW.format(min_words=low, max_words=high)})
             data = self._valid_answer(system, messages, checks)
         log.info("Guion listo: '%s' (%d escenas)", data["title"], len(data["scenes"]))
+        log.info("Títulos: %s", " | ".join(data["title_variants"]))
+        log.info("Descripción: %s", data["description"].replace("\n", " / "))
+        log.info("Narración: %s", " ".join(s["narration"] for s in data["scenes"]))
         return finalize(data, self.cfg["upload"].get("description_footer") or "")

@@ -16,7 +16,7 @@ VALID = {
     "title_variants": ["La explosión que no dejó cráter", "El día que ardió Siberia", "Un bosque entero en el suelo"],
     "title": "La explosión que no dejó cráter", "description": "Qué pasó en 1908. #historia",
     "tags": ["historia", "ciencia", "tunguska"],
-    "scenes": [{"narration": "palabra " * 35, "visual_query": "night forest"} for _ in range(3)],
+    "scenes": [{"narration": "palabra " * 33 + "así también", "visual_query": "night forest"} for _ in range(3)],
     "thumbnail_prompt": "bosque", "thumbnail_text": "SIN CRÁTER",
 }
 LIMITS = {"min_words": 90, "max_words": 140}
@@ -104,3 +104,6 @@ def test_spanish_text_without_accents_is_rejected():
     assert validate_script(bad, **LIMITS) == []
     assert any("tildes" in e for e in validate_script(bad, **LIMITS, spanish=True))
     assert validate_script(VALID, **LIMITS, spanish=True) == []
+    assert "anos" in missing_accents("Hace millones de anos")
+    assert any("casi sin tildes" in e for e in validate_script(
+        changed(scenes=[{"narration": "palabra " * 35, "visual_query": "x"}] * 3), **LIMITS, spanish=True))

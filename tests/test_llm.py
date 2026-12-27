@@ -40,7 +40,7 @@ def test_sends_schema_and_roles():
     assert "original_angle" in json.dumps(body["generationConfig"])
 
 
-@pytest.mark.parametrize("code,calls", [(429, 3), (404, 2), (503, 3)])
+@pytest.mark.parametrize("code,calls", [(429, 5), (404, 2), (503, 5)])
 def test_falls_back_to_next_free_model(code, calls):
     llm, seen = gemini(lambda url: error(code) if "modelo-a" in url else answer())
     assert llm.ask("s", MESSAGES, SCRIPT_SCHEMA) == "{}"
