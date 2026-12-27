@@ -261,6 +261,39 @@
         "pixabay-v205216"
       ],
       "sound": "piano y coro"
+    },
+    {
+      "video_hash": "d54c325ec66b968fb3faf5e1",
+      "topic_hash": "b11cfc2a49c1ec76d96155b6",
+      "source_topic_hash": "58cb345a5bf0e08fec1ce58a",
+      "topic": "amor anos carta durante perdida treinta",
+      "status": "uploaded",
+      "youtube_id": "EAH4DHJD0tY",
+      "date": "2026-12-27T10:39:47+00:00",
+      "theme": "emotivo",
+      "title": "La carta de amor que tardó treinta años en llegar",
+      "field": "amor que llega",
+      "style": "reencuentro",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "Estructura inversa completa que empieza en el reencuentro de los dos ancianos y retrocede hasta el error de la estafeta.",
+      "clips": [
+        "pixabay-v2301",
+        "pixabay-v45697",
+        "pixabay-v107240",
+        "pixabay-v5066",
+        "pixabay-v6133",
+        "pixabay-v130878",
+        "pixabay-v136783",
+        "pixabay-v111281",
+        "pixabay-v111280",
+        "pixabay-v139997",
+        "pixabay-v94093",
+        "pixabay-v161949",
+        "pixabay-v8256",
+        "pixabay-v365401",
+        "pixabay-v152798"
+      ],
+      "sound": "arpa y chelo"
     }
   ]
 }
