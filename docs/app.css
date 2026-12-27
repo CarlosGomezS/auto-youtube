@@ -84,7 +84,7 @@ main { max-width: 720px; margin: 0 auto; padding: 0 16px 24px; outline: none; }
 .moviles { display: flex; gap: 5px; margin-top: 8px; min-height: 24px; } .moviles i { width: 15px; height: 24px; border-radius: 5px; background: var(--c); } .moviles i.no { background: var(--raya); } .moviles.largos i { width: 36px; height: 22px; }
 .interruptor { appearance: none; width: 62px; height: 36px; border-radius: 99px; background: #b9c2e2; position: relative; cursor: pointer; flex: none; transition: background .18s; }
 .interruptor::after { content: ""; position: absolute; top: 4px; left: 4px; width: 28px; height: 28px; border-radius: 50%; background: #fff; transition: transform .18s; } .interruptor:checked { background: var(--menta); } .interruptor:checked::after { transform: translateX(26px); }
-input[type=time], input[type=password], input[type=number], textarea, select { background: var(--cielo); border: 2px solid transparent; border-radius: 16px; padding: 11px 14px; width: 100%; min-height: 50px; font-weight: 600; }
+input[type=text], input[type=datetime-local], input[type=time], input[type=password], input[type=number], textarea, select { background: var(--cielo); border: 2px solid transparent; border-radius: 16px; padding: 11px 14px; width: 100%; min-height: 50px; font-weight: 600; }
 select { background: var(--blanco); } input:focus, textarea:focus, select:focus { border-color: var(--indigo); outline: 0; } ::placeholder { color: #6b73a1; }
 .horas { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; } .horas input { width: 130px; } .horas b { font: 800 1.22rem/1 Baloo, sans-serif; padding: 11px 15px 8px; border-radius: 14px; background: var(--f); color: var(--tinta); font-variant-numeric: tabular-nums; }
 
@@ -107,3 +107,16 @@ dialog .dentro { padding: 18px 18px 0; } dialog .cab { display: grid; grid-templ
 #aviso { position: fixed; left: 16px; right: 16px; bottom: calc(150px + env(safe-area-inset-bottom)); margin: auto; max-width: 460px; background: var(--tinta); color: #fff; border-radius: 18px; padding: 14px 18px; font-weight: 600; opacity: 0; transform: translateY(12px); pointer-events: none; transition: .2s; z-index: 9; } #aviso.ver { opacity: 1; transform: none; }
 @media (max-width: 370px) { .par { grid-template-columns: 1fr; } .red { padding: 11px; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* Pedidos, cambios, comentarios y guías */
+.boton.amarillo { background: var(--farol); color: var(--tinta); font-weight: 800; }
+.boton.peligro { background: var(--rojo2); color: var(--rojo); }
+.fila.tocar { width: 100%; border: 0; background: none; text-align: left; }
+.cambiar { display: grid; gap: 10px; margin-top: 22px; padding: 18px; background: var(--cielo); border-radius: 22px; }
+.cambiar label { display: grid; gap: 6px; font-weight: 700; margin-top: 8px; }
+.cambiar input { background: #fff; width: 100%; min-width: 0; font-weight: 500; }
+.cambiar .boton { background: #cddaff; } .cambiar .boton.peligro { background: var(--rojo2); } .cambiar .peligro { margin-top: 12px; }
+.aguante { display: grid; gap: 8px; } .aguante svg { width: 100%; height: auto; background: var(--cielo); border-radius: 16px; }
+.dicho { display: grid; gap: 7px; padding: 14px 0; } .dicho + .dicho { border-top: 2px solid var(--raya); } .dicho:first-child { padding-top: 0; }
+.dicho .nota { justify-self: start; margin: 0; } .dicho p { overflow-wrap: anywhere; } .dicho .idea { background: var(--menta2); border-radius: 16px 16px 16px 4px; padding: 10px 14px; } .dicho .chip { background: var(--cielo); text-decoration: none; color: var(--tinta); }
+.pasos { padding-left: 1.3em; margin: 14px 0 4px; display: grid; gap: 18px; } .pasos li::marker { font-weight: 800; color: var(--indigo); } .pasos .boton { margin-top: 9px; }
