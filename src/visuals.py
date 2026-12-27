@@ -130,6 +130,7 @@ class VisualLibrary:
         self.cache: dict[str, list[Asset]] = {}
         self.used: set[str] = set(opts.get("avoid") or [])  # clips de vídeos anteriores
         self.chosen: dict[int, list[Asset]] = {}  # planos ya revisados para cada escena
+        self.spare: dict[int, list[Asset]] = {}   # y los que se pueden tomar de la frase vecina
         self.credits: dict[str, str] = {}
         self.generated = 0
 
@@ -151,7 +152,7 @@ class VisualLibrary:
         return [a for a in self._search(query) if a.uid not in self.used]
 
     def _options(self, query: str, scene: int | None) -> Any:
-        yield self.chosen.get(scene, []) if scene is not None else []
+        yield self.chosen.get(scene, self.spare.get(scene, [])) if scene is not None else []
         for candidate in (query, " ".join(query.split()[:2]), self.fallback_query):
             yield self._search(candidate)
 

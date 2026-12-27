@@ -21,6 +21,9 @@ imágenes candidatas numeradas. Decide cuáles puede ver el público MIENTRAS oy
 
 - Una imagen encaja si muestra lo que se nombra (el objeto, el lugar, la acción o la persona) o una atmósfera que de verdad \
 corresponde a ese momento.
+- Antes de nada, deduce de la historia completa quién es cada persona: sexo, edad y época. Si la frase habla de una mujer \
+(aunque solo se note en «sentada» o «ella»), una imagen con un hombre NO vale, y al revés; un joven no vale por un anciano. En la \
+duda, elige una imagen sin personas.
 - No encaja si contradice la frase: otra edad o sexo de la persona, otro objeto, verano cuando es invierno, día cuando es \
 noche, alegría en un momento triste, un animal o un lugar que no salen, un decorado de otra época o de una cultura que no \
 pega con una historia ambientada en España, dibujos, pantallas verdes, logotipos o texto.
@@ -56,13 +59,13 @@ def _thumbnail(asset: Asset) -> bytes | None:
         return None
 
 
-def _review(looker: Looker, library: VisualLibrary, scenes: list[tuple[int, str, str]], candidates: int) -> dict[int, tuple[list[Asset], str]]:
+def _review(looker: Looker, library: VisualLibrary, scenes: list[tuple[int, str, str]], candidates: int, context: str) -> dict[int, tuple[list[Asset], str]]:
     """{escena: (planos que encajan, otra búsqueda)} de una tanda."""
     options = {i: [a for a in library.available(query) if a.thumb][:candidates] for i, _, query in scenes}
     flat = [a for group in options.values() for a in group]
     with ThreadPoolExecutor(8) as pool:
         thumbs = dict(zip([a.uid for a in flat], pool.map(_thumbnail, flat)))
-    parts: list[str | bytes] = []
+    parts: list[str | bytes] = [f"HISTORIA COMPLETA, para saber quién es quién: «{context}»"]
     for i, text, query in scenes:
         parts.append(f"ESCENA {i}. Narrador: «{text}» (se buscó: {query})")
         for n, asset in enumerate(options[i], 1):
@@ -88,8 +91,10 @@ def match_scenes(looker: Looker | None, library: VisualLibrary, scenes: list[tup
         retry = []
         for start in range(0, len(pending), opts["batch"]):
             batch = pending[start:start + opts["batch"]]
+            first, last = max(batch[0][0] - 6, 0), batch[-1][0] + 7
+            context = " ".join(text for text, _ in scenes[first:last])
             try:
-                found = _review(looker, library, batch, opts["candidates"])
+                found = _review(looker, library, batch, opts["candidates"], context)
             except (LLMError, ValueError, KeyError, TypeError) as exc:
                 log.warning("No se han podido revisar %d escenas: %s", len(batch), exc)
                 continue
@@ -103,5 +108,11 @@ def match_scenes(looker: Looker | None, library: VisualLibrary, scenes: list[tup
         pending = retry
         if not pending:
             break
-    log.info("Imágenes revisadas: %d de %d escenas con plano que encaja", len(library.chosen), len(scenes))
-    return len(library.chosen)
+    checked = len(library.chosen)
+    for i in range(len(scenes)):  # sin nada que encaje: otro plano bueno de la frase vecina antes que uno al azar
+        if i not in library.chosen:
+            near = [a for j in (i - 1, i + 1) for a in library.chosen.get(j, [])[1:]]
+            if near:
+                library.spare[i] = near
+    log.info("Imágenes revisadas: %d de %d escenas con plano que encaja", checked, len(scenes))
+    return checked

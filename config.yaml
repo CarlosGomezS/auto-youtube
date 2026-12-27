@@ -100,7 +100,7 @@ visuals:
   fallback_query: warm sunset light nature
   match:                   # Gemini mira las miniaturas y elige la que cuadra con cada frase
     enabled: true
-    models: [gemini-3.5-flash-lite, gemini-3.6-flash, gemini-3.8-flash]
+    models: [gemini-3.8-flash, gemini-3.6-flash, gemini-3.5-flash-lite]   # los largos usan otro orden
     candidates: 5          # imágenes que mira por escena
     batch: 12              # escenas por consulta
     rounds: 3              # si ninguna encaja, busca otra cosa y vuelve a mirar
@@ -206,6 +206,8 @@ profiles:
       edge_pitch: "-4Hz"
     visuals:
       fallback_query: night sky stars
+      match:
+        models: [gemini-3.5-flash-lite, gemini-3.6-flash, gemini-3.8-flash]   # muchas consultas: primero el de más cupo
     music:
       loudness_lufs: -31
     render:
