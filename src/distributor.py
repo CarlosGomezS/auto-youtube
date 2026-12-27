@@ -77,6 +77,25 @@ def _outcome(key: str, post: str, checks: int = 9) -> tuple[str, str]:
     return state, ""
 
 
+def _channels(key: str, services: list[str]) -> tuple[str, list[dict[str, str]]]:
+    """(organización, cuentas en las que se puede publicar solo)."""
+    organization = _query(key, "query { account { organizations { id } } }")["account"]["organizations"][0]["id"]
+    found = _query(key, "query { channels(input: { organizationId: %s }) { id service type } }" % json.dumps(organization))
+    ready = []
+    for channel in found["channels"]:
+        service = channel["service"].lower()
+        if service == "instagram" and channel.get("type") == "profile":
+            log.warning("Instagram está conectado como cuenta personal: cámbiala a profesional en Instagram y en Buffer")
+        elif service in services:
+            ready.append({"id": channel["id"], "service": service})
+    return organization, ready
+
+
+def ready_services(opts: dict[str, Any]) -> list[str]:
+    key = os.environ.get("BUFFER_API_KEY", "").strip()
+    return [c["service"] for c in _channels(key, opts["services"])[1]] if key and opts["enabled"] else []
+
+
 def share_everywhere(video: Path, script: dict[str, Any], opts: dict[str, Any]) -> list[str]:
     """Devuelve las redes en las que se ha publicado. Un fallo aquí nunca afecta a YouTube."""
     key = os.environ.get("BUFFER_API_KEY", "").strip()
@@ -85,15 +104,13 @@ def share_everywhere(video: Path, script: dict[str, Any], opts: dict[str, Any]) 
         return []
     done: list[str] = []
     try:
-        organization = _query(key, "query { account { organizations { id } } }")["account"]["organizations"][0]["id"]
-        channels = _query(key, "query { channels(input: { organizationId: %s }) { id service } }" % json.dumps(organization))
-        targets = [c for c in channels["channels"] if c["service"].lower() in opts["services"]]
+        organization, targets = _channels(key, opts["services"])
         if not targets:
             log.warning("En Buffer no hay ninguna cuenta de %s conectada", " ni ".join(opts["services"]))
             return []
         asset = _upload(key, organization, video)
         for channel in targets:
-            service = channel["service"].lower()
+            service = channel["service"]
             mutation = _mutation(channel["id"], service, asset, caption(script, opts["caption_limit"]))
             result = _query(key, mutation, attempts=1)["createPost"]  # sin reintentos: podría publicarse dos veces
             if result.get("message"):
