@@ -13,7 +13,8 @@ from .llm import LLM, LLMError, LLMUnavailable
 from .outlier_finder import Outlier
 from .state_store import StateStore
 from .trends import Signal
-from .themes import get_theme
+from .story_memory import FAMILY, StoryMemory
+from .themes import FAMILY_FIELDS, get_theme
 
 log = logging.getLogger("temas")
 
@@ -77,14 +78,24 @@ def ideas_from_outliers(outliers: list[Outlier]) -> list[Idea]:
 
 
 def select_ideas(llm: LLM, cfg: dict[str, Any], outliers: list[Outlier], signals: list[Signal],
-                 state: StateStore, results: list[dict[str, Any]] | None = None) -> list[Idea]:
+                 state: StateStore, results: list[dict[str, Any]] | None = None,
+                 memory: StoryMemory | None = None) -> list[Idea]:
     """Ideas ordenadas por interés. Si el modelo falla, se sigue con los outliers por puntuación."""
     pool = outliers[:cfg["trends"]["max_outliers"]]
     recent_fields = [f for f in state.recent("field")[-3:] if f]
+    theme = get_theme(cfg)
+    fields, stories = theme.fields, state.recent_stories()
+    if memory:
+        stories = memory.summaries()
+        if set(FAMILY_FIELDS) <= set(fields):
+            fields = memory.fields(fields, FAMILY_FIELDS)
+            log.info("Mundos de hoy: %s", ", ".join(fields))
+    family_ok = not set(FAMILY_FIELDS) <= set(theme.fields) or any(f in FAMILY_FIELDS for f in fields)
     data = {
         "resultados_propios": results or [],
-        "historias_ya_contadas": state.recent_stories(),
-        "campos": get_theme(cfg).fields,
+        "historias_ya_contadas": stories,
+        "campos": fields,
+        "protagonistas_familiares": "permitidos" if family_ok else "hoy NO: nada de madres, padres, hijos, hermanos ni abuelos",
         "campos_recientes": recent_fields,
         "videos_que_funcionan": [{"id": i, "titulo": o.title, "vistas": o.views, "score": o.score}
                                  for i, o in enumerate(pool)],
@@ -92,7 +103,6 @@ def select_ideas(llm: LLM, cfg: dict[str, Any], outliers: list[Outlier], signals
                        for i, s in enumerate(signals)],
         "temas_ya_tratados": [e["topic"] for e in state.entries if e["status"] != "rejected"][-60:],
     }
-    theme = get_theme(cfg)
     system = theme.selector.format(channel=cfg["content"]["channel_name"], language=cfg["content"]["language"],
                            today=datetime.now(ZoneInfo(cfg["trends"]["timezone"])).strftime("%d/%m/%Y"),
                            count=cfg["trends"]["ideas"])
@@ -111,8 +121,7 @@ def select_ideas(llm: LLM, cfg: dict[str, Any], outliers: list[Outlier], signals
         ideas = []
     ideas = [i for i in ideas if i.topic.strip() and not state.topic_seen(i.topic)]
     # Orden estable: primero las de campos que no se acaban de tocar, conservando la nota.
-    stories = state.recent_stories()
-    ideas.sort(key=lambda i: (cfg["content"]["theme"] == "emotivo" and worn_out(f"{i.topic} {i.hook} {i.angle}", stories),
+    ideas.sort(key=lambda i: (not family_ok and bool(FAMILY.search(f"{i.topic} {i.hook} {i.angle}")), cfg["content"]["theme"] == "emotivo" and worn_out(f"{i.topic} {i.hook} {i.angle}", stories),
                               i.field_name in recent_fields))
     for idea in ideas:
         log.info("Idea %d/10 | %s | %s | %s", idea.interest, idea.topic, idea.hook, idea.why_now)

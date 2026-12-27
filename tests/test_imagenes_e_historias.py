@@ -5,6 +5,9 @@ from src import visual_match
 from src.config import apply_theme, load_config
 from src.long_script import LongScriptGenerator, validate_story
 from src.script_generator import capitalize
+from src.state_store import StateStore
+from src.story_memory import StoryMemory, sketch
+from src.themes import EMOTIVE_FIELDS, FAMILY_FIELDS
 from src.topic_selector import Idea
 from src.visuals import Asset, VisualLibrary
 
@@ -73,9 +76,9 @@ def test_long_video_is_a_collection_of_stories(monkeypatch):
     class Writer:
         def ask(self, system, messages, schema):
             asked.append(system)
-            return json.dumps(outline if len(asked) == 1 else story(seed=len(asked)))
+            return json.dumps(outline if len(asked) <= 2 else story(seed=len(asked)))
     script = LongScriptGenerator(cfg, Writer()).generate(Idea("t", "g", "a", "p", 9, "campo"))
-    assert len(asked) == count + 1 and "Castellano de España" in asked[0]
+    assert len(asked) == count + 2 and "Castellano de España" in asked[0]
     first = script["chapters"][0]
     assert first["paragraphs"][0] == "La estación 0." and len(first["paragraphs"]) == len(first["visual_queries"]) == 15
     assert script["footer"].startswith("Relato de ficción")
@@ -92,3 +95,19 @@ def test_repeated_stories_and_missing_capitals():
     assert "repite otra" in validate_story(story(), 200, True, [text])[0]
     assert validate_story(story(seed=5), 200, True, [text]) == []
     assert capitalize("¿por qué? era ella. sí… quizá") == "¿Por qué? Era ella. Sí… Quizá"
+
+
+def test_memory_is_shared_and_rotates_worlds(tmp_path):
+    short, long = StateStore(tmp_path / "s.json"), StateStore(tmp_path / "l.json")
+    text = "Aurora conducía el autobús nocturno de Zamora y encendía las luces largas delante del hospital cada madrugada"
+    short.add(video_id="a", source_title="a", topic="a", status="uploaded", title="Corto", twist="Su madre esperaba", field="vecinos",
+              sketch=sketch(text))
+    long.add(video_id="b", source_title="b", topic="b", status="uploaded", title="Largo", field="gente del mar",
+             stories=[{"title": "El faro", "plot": "Un farero espera", "sketch": sketch("El farero Anselmo encendía cada noche una linterna azul mirando barcos")}])
+    memory = StoryMemory([short.path, long.path])
+    assert [s["titulo"] for s in memory.summaries()] == ["Corto", "El faro"]
+    assert memory.repeats("Cada madrugada Aurora encendía las luces largas del autobús nocturno delante del hospital de Zamora") == "Corto"
+    assert memory.repeats("El farero Anselmo encendía siempre su linterna mirando los barcos") == "El faro"
+    assert memory.repeats("Dos músicos callejeros comparten paraguas, bocadillo y escenario durante treinta otoños") == ""
+    fields = memory.fields(EMOTIVE_FIELDS, FAMILY_FIELDS)
+    assert len(fields) == 8 and not {*FAMILY_FIELDS, "vecinos", "gente del mar"} & set(fields)
