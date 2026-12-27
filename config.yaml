@@ -94,7 +94,7 @@ upload:
   made_for_kids: false
   contains_synthetic_media: true   # declara a YouTube que hay contenido generado con IA
   notify_subscribers: true
-  include_stock_credits: true
+  include_stock_credits: false     # Pixabay no lo exige y ensucia la descripción
   description_footer: "Guion y voz creados con ayuda de inteligencia artificial."
 
 quota:                     # límites diarios gratuitos por contador, con algo de margen

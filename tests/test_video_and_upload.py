@@ -62,7 +62,7 @@ def test_body_always_sets_privacy(monkeypatch):
     monkeypatch.setenv("PRIVACY_STATUS", "private")
     from src.config import load_config
     script = {"title": "Hola", "description": "Texto", "tags": ["a"]}
-    body = build_body(script, load_config()["upload"], ["Ana (https://pexels.com/1)"])
+    body = build_body(script, {**load_config()["upload"], "include_stock_credits": True}, ["Ana (https://pexels.com/1)"])
     assert body["status"]["privacyStatus"] == "private" and "Ana" in body["snippet"]["description"]
 
 

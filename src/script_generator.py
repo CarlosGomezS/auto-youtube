@@ -15,7 +15,7 @@ from .state_store import normalize_topic
 
 log = logging.getLogger("script")
 
-MAX_TITLE, MAX_DESCRIPTION, MAX_TAGS = 100, 5000, 480
+MAX_TITLE, MAX_DESCRIPTION, MAX_TAGS = 75, 5000, 480
 COPIED_WORDS = 8  # secuencia idéntica que se considera copia
 
 
@@ -76,12 +76,14 @@ def validate_script(data: Any, *, min_words: int, max_words: int, source_title: 
     if data["title"] not in data["title_variants"]:
         errors.append("title debe ser una de las title_variants")
     for title in data["title_variants"]:
-        if not 10 <= len(title) <= MAX_TITLE or re.search(r"[<>]", title):
-            errors.append(f"título no válido (10 a {MAX_TITLE} caracteres, sin < ni >): {title!r}")
+        if not 10 <= len(title) <= MAX_TITLE or re.search(r"[<>#]", title):
+            errors.append(f"título no válido (10 a {MAX_TITLE} caracteres, sin <, > ni #): {title!r}")
     if source_title and SequenceMatcher(None, normalize_topic(data["title"]), normalize_topic(source_title)).ratio() > 0.9:
         errors.append("el título es casi idéntico al del vídeo original")
     if not data["description"].strip() or len(data["description"]) > 4000:
         errors.append("description debe tener entre 1 y 4000 caracteres")
+    if not 1 <= len(re.findall(r"#\w+", data["description"])) <= 5:
+        errors.append("description debe llevar entre 1 y 5 hashtags")
     if not 3 <= len(data["tags"]) <= 25:
         errors.append("tags debe tener entre 3 y 25 elementos")
     if len(data["scenes"]) < 3:
@@ -148,15 +150,24 @@ Guion
 - {format_rules}
 - Entre {min_words} y {max_words} palabras de narración en total. Es un límite estricto.
 - La primera frase (unas 8 a 12 palabras) debe crear intriga en menos de 3 segundos. Sin saludos ni presentaciones.
-- Frases cortas y habladas. Abre una pregunta pronto y resuélvela cerca del final. Cierre natural que remate la idea, \
-sin suplicar suscripciones.
+- Frases cortas y habladas. Abre una pregunta pronto y resuélvela cerca del final. La última frase remata la idea y enlaza \
+con la primera, para que apetezca volver a verlo. Sin pedir suscripciones.
 - Se leerá con voz sintética: sin emojis, acotaciones, abreviaturas ni símbolos raros.
 - Cada escena es un cambio de plano. visual_query va en inglés y describe algo filmable y genérico \
 ("stormy forest night"), nunca marcas, personas concretas ni texto.
 
 Metadatos
-- 3 títulos distintos, de menos de 70 caracteres, atractivos y que el vídeo cumpla de verdad.
-- description: 2 a 4 frases útiles y hasta 3 hashtags al final. tags: 8 a 15.
+- Decide primero la palabra clave: las 2 a 4 palabras que alguien escribiría en el buscador para llegar a este tema.
+- 3 títulos con enfoques distintos (pregunta, contradicción, dato sorprendente), de 40 a 65 caracteres. La palabra clave \
+y lo más intrigante van en los primeros 40, porque el móvil corta el resto. Abren una duda concreta sin resolverla. \
+Lenguaje de la calle: nada de "descubre", "increíble" ni "no creerás". Sin hashtags ni emojis, sin palabras enteras en \
+mayúsculas y sin prometer nada que el vídeo no cumpla.
+- title: elige el que más ganas dé de parar el dedo a alguien que no conoce el tema.
+- description, con saltos de línea: una primera frase de menos de 140 caracteres con la palabra clave y un motivo para \
+verlo, que no repita el título; después 2 o 3 frases con nombres, lugares y sinónimos que la gente busca; después una \
+pregunta fácil y concreta que invite a comentar; y al final, en su propia línea, 3 hashtags, del más específico al más amplio.
+- tags: de 10 a 15, primero la palabra clave exacta, luego variantes, nombres propios y por último el tema general. \
+Solo términos que describan el vídeo.
 - thumbnail_text: hasta 4 palabras que complementen el título, no que lo repitan.
 
 Marca suitable=false (y explica el motivo; el resto puede ir vacío) si el tema es una tragedia o noticia reciente, \
@@ -173,7 +184,7 @@ FORMAT_RULES = {
 REVIEW = """Revisa tu guion como editor escéptico y devuelve la versión definitiva completa.
 1. Elimina o matiza cualquier dato, fecha, cifra o nombre del que no estés seguro.
 2. Refuerza la primera frase si no engancha en 3 segundos y corta el relleno.
-3. Comprueba que el título promete solo lo que el vídeo cumple.
+3. Mejora título y descripción: palabra clave al principio, más curiosidad y ninguna promesa que el vídeo no cumpla.
 4. Mantén la longitud entre {min_words} y {max_words} palabras de narración."""
 
 

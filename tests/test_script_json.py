@@ -32,7 +32,7 @@ def test_valid_script_passes():
 
 @pytest.mark.parametrize("change", [
     {"title": "Otro título que no está"}, {"title_variants": VALID["title_variants"][:2]}, {"tags": "historia"},
-    {"scenes": []}, {"scenes": [{"narration": "hola", "visual_query": "x"}] * 3}, {"description": ""},
+    {"description": "Sin hashtags"}, {"title": "Con #hashtag en el título", "title_variants": ["Con #hashtag en el título"] * 3}, {"scenes": []}, {"scenes": [{"narration": "hola", "visual_query": "x"}] * 3}, {"description": ""},
     {"scenes": [{"narration": "palabra " * 35, "visual_query": " "}] * 3}, {"campo_extra": 1},
 ])
 def test_invalid_scripts_are_rejected(change):
