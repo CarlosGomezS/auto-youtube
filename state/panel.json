@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-27T16:36:41+00:00",
-  "buffer_fecha": "2026-12-27T16:36:41+00:00",
+  "fecha": "2026-12-27T17:01:41+00:00",
+  "buffer_fecha": "2026-12-27T17:01:41+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
     "nombre": "Un Minuto para Sentir",
@@ -11,18 +11,9 @@
     "short": {
       "youtube": {
         "videos": 9,
-        "visitas": 2470,
+        "visitas": 2538,
         "mediana": 85,
-        "likes": 62,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      "tiktok": {
-        "videos": 10,
-        "visitas": 0,
-        "mediana": 0.0,
-        "likes": 0,
+        "likes": 61,
         "comments": 0,
         "shares": 0,
         "saves": 0
@@ -42,13 +33,14 @@
   },
   "dias": {
     "2026-12-27": {
-      "youtube": 9,
+      "youtube": 78,
       "tiktok": 0,
       "suscriptores": 2240
     }
   },
   "curva": {
-    "17": 7.0
+    "17": 7.0,
+    "18": 69.0
   },
   "dias_de_curva": 1,
   "horas": {
@@ -120,7 +112,7 @@
         "18": {
           "valor": 0.65,
           "partida": 0.65,
-          "audiencia": -0.0,
+          "audiencia": 0.0,
           "resultado": 0.0,
           "videos": 0
         },
@@ -227,7 +219,7 @@
         "18": {
           "valor": 0.65,
           "partida": 0.65,
-          "audiencia": -0.0,
+          "audiencia": 0.0,
           "resultado": 0.0,
           "videos": 0
         },
@@ -334,7 +326,7 @@
         "18": {
           "valor": 0.65,
           "partida": 0.65,
-          "audiencia": -0.0,
+          "audiencia": 0.0,
           "resultado": 0.0,
           "videos": 0
         },
@@ -443,7 +435,7 @@
         "18": {
           "valor": 0.65,
           "partida": 0.65,
-          "audiencia": -0.0,
+          "audiencia": 0.0,
           "resultado": 0.0,
           "videos": 0
         },
@@ -579,7 +571,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 0.12,
+          "days": 0.13,
           "views": 0,
           "likes": 0,
           "comments": 0,
@@ -602,7 +594,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 0.15,
+          "days": 0.17,
           "views": 0,
           "likes": 0,
           "comments": 0,
@@ -625,7 +617,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 0.18,
+          "days": 0.2,
           "views": 2,
           "likes": 0,
           "comments": 0,
@@ -648,7 +640,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 0.21,
+          "days": 0.22,
           "views": 2,
           "likes": 0,
           "comments": 0,
@@ -671,7 +663,7 @@
       "text": "Yo creía que aquellos guantes de lana colgados del farol eran un despiste. Cada fin de año, mientras el pueblo entero brindaba, mi quitanieves limpiaba la plaza. El frío cortaba la cara y mis manos apenas respondían al volante. Aun así, junto a la bombilla, siempre aparecía un par limpio y seco. Hasta que una medianoche vi una luz encendida en la antigua relojería. El viejo relojero me miraba tiritar desde su mesa de trabajo. Él tejía cada par pensando en mis manos durante la helada. Hay quien cuida de los demás sin hacer ningún ruido.",
       "networks": {
         "youtube": {
-          "days": 0.23,
+          "days": 0.24,
           "views": 20,
           "likes": 0,
           "comments": 0,
@@ -691,8 +683,8 @@
           "watch": 0
         },
         "tiktok": {
-          "days": 0.1,
-          "views": 0,
+          "days": 0.2,
+          "views": null,
           "sent": "2026-12-27T13:15:22.944Z",
           "updated": "2026-12-27T13:13:39.883Z",
           "url": "https://tiktok.com/@unminparasentir/video/7723971386414271777",
@@ -718,16 +710,16 @@
       "text": "Mi padre guardaba billetes de tren gastados en el fondo de la cartera. Todos estaban caducados desde hacía años. Ninguno servía ya para viajar a ninguna parte. Me extrañó ver tantos papeles inútiles. Hasta que miré la fecha exacta del último cartón. Coincidía con el día de aquella función escolar. Yo creí que él no había podido venir por trabajo. Pero allí estaba su asiento pagado, en la última fila. Viajó horas solo para verme actuar sin que yo le viera. Nunca me dijo que estuvo allí. Solo guardó el billete para recordar que nunca me dejó solo.",
       "networks": {
         "youtube": {
-          "days": 0.23,
-          "views": 261,
+          "days": 0.25,
+          "views": 295,
           "likes": 10,
           "comments": 0,
           "sent": "2026-12-27T11:04:32Z",
           "url": "https://youtu.be/I9HQuVit4zU"
         },
         "tiktok": {
-          "days": 0.0,
-          "views": 0,
+          "days": 0.1,
+          "views": null,
           "sent": "2026-12-27T15:24:49.310Z",
           "updated": "2026-12-27T15:23:06.792Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724004746834611489",
@@ -765,8 +757,8 @@
       "text": "¿Por qué mi madre guardaba cada folleto de la farmacia en una caja? Al vaciar sus cajones aparecieron cuadernos con renglones muy torcidos. Eran letras infantiles firmadas con su nombre, con pulso tembloroso. Pensé que eran tareas perdidas de cuando éramos pequeños. Pero la fecha de la última libreta era de hace unos meses. De mayor, había aprendido a juntar las vocales despacio. Lo hacía a escondidas, sentada en la cocina, con una lupa. Nunca nos leyó cuentos porque a ella nadie le enseñó a leer. Ahora entiendo por qué sonreía tanto cuando le regalábamos libros. Quería descifrar el mundo para leernos la vida en voz alta.",
       "networks": {
         "youtube": {
-          "days": 0.24,
-          "views": 36,
+          "days": 0.25,
+          "views": 47,
           "likes": 2,
           "comments": 0,
           "sent": "2026-12-27T10:55:07Z",
@@ -774,7 +766,7 @@
         },
         "tiktok": {
           "days": 0.0,
-          "views": 0,
+          "views": null,
           "sent": "2026-12-27T16:09:39.402Z",
           "updated": "2026-12-27T16:06:38.411Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724016151352708385",
@@ -812,7 +804,7 @@
       "text": "Hoy se han abrazado en la plaza tras treinta años de silencio. Entre sus dedos temblorosos sostenían una carta con un sello gastado. Ayer, al mover un estante de la estafeta, el cartero encontró ese sobre. Llevaba tres décadas escondido en una grieta del suelo. En aquellas líneas, ella le pedía que no subiera a aquel tren. Durante años, los dos creyeron que el otro prefirió callar. Una simple carta perdida guardaba la verdad que los separó. Hay miradas que no envejecen cuando el perdón llega a tiempo.",
       "networks": {
         "youtube": {
-          "days": 0.25,
+          "days": 0.26,
           "views": 85,
           "likes": 3,
           "comments": 0,
@@ -833,7 +825,7 @@
         },
         "tiktok": {
           "days": 0.1,
-          "views": 0,
+          "views": null,
           "sent": "2026-12-27T14:18:58.801Z",
           "updated": "2026-12-27T14:17:16.400Z",
           "url": "https://tiktok.com/@unminparasentir/video/7723987791956331815",
@@ -859,8 +851,8 @@
       "text": "Cada noche de invierno, Manuel desviaba el último autobús dos minutos. Entraba en una calleja a oscuras y encendía un segundo las luces largas. Ningún pasajero bajaba allí jamás, ni había parada. Para los vecinos, era solo un motor encendido a medianoche. Pero en la segunda planta, una anciana esperaba en penumbra. Con su vista cansada, ya no alcanzaba a ver el reloj. Cuando la luz amarilla cruzaba el techo, ella sonreía satisfecha. Sabía que el último viaje había pasado sin novedad y ya podía descansar. A veces, velar por alguien cabe en un destello.",
       "networks": {
         "youtube": {
-          "days": 0.32,
-          "views": 549,
+          "days": 0.34,
+          "views": 572,
           "likes": 9,
           "comments": 0,
           "sent": "2026-12-27T08:52:21Z",
@@ -880,7 +872,7 @@
         },
         "tiktok": {
           "days": 0.1,
-          "views": 0,
+          "views": null,
           "sent": "2026-12-27T14:11:37.535Z",
           "updated": "2026-12-27T14:09:55.157Z",
           "url": "https://tiktok.com/@unminparasentir/video/7723985880431578401",
@@ -906,7 +898,7 @@
       "text": "¿Por qué mi hermano mayor dejó esa franja de tierra sin sembrar? Llevábamos veinte años sin cruzarnos ni una sola palabra. Nos separamos tras repartir el viejo campo familiar. Yo creía que era puro orgullo de los dos. Hoy, al preparar la tierra antes de Nochevieja, miré mejor. Aquella linde intacta era el paso exacto hacia el abrevadero. Él la dejó libre para que mis ovejas pudieran beber. Caminé hasta su puerta con el corazón en un puño. Él solo me abrió y dijo que ya refrescaba. A veces el rencor calla, pero el cuidado permanece.",
       "networks": {
         "youtube": {
-          "days": 0.33,
+          "days": 0.34,
           "views": 1148,
           "likes": 26,
           "comments": 0,
@@ -927,7 +919,7 @@
         },
         "tiktok": {
           "days": 0.1,
-          "views": 0,
+          "views": null,
           "sent": "2026-12-27T14:24:43.310Z",
           "updated": "2026-12-27T14:23:00.600Z",
           "url": "https://tiktok.com/@unminparasentir/video/7723989269114522919",
@@ -953,16 +945,16 @@
       "text": "El viejo relojero apagó la luz dejando sus relojes cinco minutos adelantados. El barrio entero pensó que al anciano se le había ido la cabeza. Nadie entendía por qué adelantaba las manecillas antes de cerrar para siempre. En la pared aún colgaba el horario de los autobuses de la mañana. Cada día, los vecinos corrían al trabajo mirando de reojo ese escaparate. Creían que era tarde, apretaban el paso, y siempre llegaban a tiempo. Él nunca dijo nada. Solo les regalaba cinco minutos cada mañana. A veces, el mayor acto de amor es silencioso y lleva cuerda.",
       "networks": {
         "youtube": {
-          "days": 0.33,
-          "views": 38,
-          "likes": 1,
+          "days": 0.35,
+          "views": 39,
+          "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T08:40:59Z",
           "url": "https://youtu.be/RO8H-y46srs"
         },
         "tiktok": {
           "days": 0.0,
-          "views": 0,
+          "views": null,
           "sent": "2026-12-27T16:29:38.329Z",
           "updated": "2026-12-27T16:27:56.018Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724021463757458727",
@@ -1000,8 +992,8 @@
       "text": "En el fondo del desván encontré la vieja hucha de hojalata que creía perdida. Sonaba pesada, llena de aquellas monedas antiguas que ya no sirven para comprar nada. Las volqué sobre la mesa de madera con una sonrisa llena de nostalgia. Entre el metal apareció una nota doblada con la letra temblorosa de mi abuelo. Decía que cada una de esas monedas equivalía al paquete de tabaco que decidió no comprar. Durante años me regalaba dulces mientras él se negaba su propio vicio en silencio. Aquel dinero nunca fue una gran fortuna. Era el peso exacto de alguien que ya estaba pagando mi mañana.",
       "networks": {
         "tiktok": {
-          "days": 0.0,
-          "views": 0,
+          "days": 0.1,
+          "views": null,
           "sent": "2026-12-27T15:31:11.555Z",
           "updated": "2026-12-27T15:30:04.385Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724006558975266081",
@@ -1012,7 +1004,7 @@
           "watch": 0
         },
         "instagram": {
-          "days": 0.0,
+          "days": 0.1,
           "views": null,
           "sent": "2026-12-27T15:29:50.680Z",
           "updated": "2026-12-27T15:28:51.603Z",
@@ -1039,8 +1031,8 @@
       "text": "Tras las fiestas, ordenando la cómoda de mi madre, encontré un sobre olvidado. Estaba lleno de billetes usados, doblados con paciencia durante años. Me extrañó ver tanto dinero guardado en el fondo, sin motivo aparente. Ella siempre ajustaba las cuentas del mes y nunca compraba nada para sí misma. Abrí una pequeña libreta que acompañaba a los billetes. Cada fecha anotada correspondía a una urgencia de sus hijos o nietos. No era dinero para caprichos, sino su colchón para rescatarnos sin avisar. Su mayor riqueza nunca fue lo que guardó, sino lo que estuvo dispuesta a dar.",
       "networks": {
         "youtube": {
-          "days": 0.39,
-          "views": 21,
+          "days": 0.41,
+          "views": 20,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T07:15:44Z",
@@ -1048,7 +1040,7 @@
         },
         "tiktok": {
           "days": 0.0,
-          "views": 0,
+          "views": null,
           "sent": "2026-12-27T16:19:43.665Z",
           "updated": "2026-12-27T16:18:01.110Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724018913763265831",
@@ -1086,7 +1078,7 @@
       "text": "El abuelo jamás aprendió a encuadrar bien una sola foto. En cada cumpleaños, sacaba retratos movidos, torcidos y oscuros. De niños nos burlábamos al ver las copias en la mesa. En ninguna salíamos enteros; faltaba una frente o media sonrisa. Él las guardaba en una caja de latón con un cariño misterioso. Decía que eran perfectas, exactamente como las había vivido. Años después, al vaciar su armario, apareció aquella vieja cámara. Entre la funda había una pequeña nota escrita a lápiz. Jamás miraba por el visor. Disparaba apoyando el objetivo en su pecho para mirarnos fijamente a los ojos. Prefería una foto borrosa a perderse un segundo de nuestra alegría real.",
       "networks": {
         "youtube": {
-          "days": 0.39,
+          "days": 0.41,
           "views": 312,
           "likes": 11,
           "comments": 0,
@@ -1095,7 +1087,7 @@
         },
         "tiktok": {
           "days": 0.0,
-          "views": 0,
+          "views": null,
           "sent": "2026-12-27T15:58:18.297Z",
           "updated": "2026-12-27T15:56:35.668Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724013380633120033",
