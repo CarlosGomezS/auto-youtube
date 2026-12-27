@@ -155,6 +155,7 @@ def clean_tags(tags: list[str]) -> list[str]:
 def finalize(data: dict[str, Any], footer: str) -> dict[str, Any]:
     out = dict(data)
     description = re.sub(r"[<>]", "", data["description"].strip())
+    description = description[:1].upper() + description[1:]
     if data["fiction"]:
         footer = f"Relato de ficción. {footer.strip()}"
     if footer.strip():

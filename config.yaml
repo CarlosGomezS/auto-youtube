@@ -5,7 +5,7 @@ dry_run: true
 
 content:
   theme: emotivo         # emotivo (relatos que tocan la fibra) | enigmas (curiosidades y ciencia)
-  channel_name: Enigma en un Minuto
+  channel_name: Un Minuto para Sentir
   language: "español de España"
   keywords:            # cada palabra clave gasta 1 búsqueda por cada orden de search_orders
     - historia emotiva
