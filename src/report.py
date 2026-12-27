@@ -8,11 +8,14 @@ import sys
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-from .config import ROOT, load_config, require_env
+from . import learning
+from .config import ROOT, ConfigError, load_config, require_env
 from .experiment import summarize_themes
+from .llm import PROVIDERS, LLMError
 from .logging_utils import setup_logging
 from .outlier_finder import OutlierFinder, build_youtube_reader
 from .quota import QuotaTracker
+from .replicate import PENDING
 from .state_store import StateStore, write_json
 
 log = logging.getLogger("informe")
@@ -25,11 +28,42 @@ def growth(video: str, today: str, views: int, history: dict[str, dict[str, int]
     return views - history[earlier[-1]][video] if earlier else views
 
 
+def learn(rows: dict[str, list[dict]]) -> list[str]:
+    """Puntúa los vídeos, saca las lecciones del día y las cuenta en el informe."""
+    write_json(learning.RESULTS, {form: learning.score(videos) for form, videos in rows.items()})
+    lines: list[str] = []
+    for form, name in (("short", "Shorts"), ("long", "Vídeos largos")):
+        videos = rows.get(form, [])
+        lines += [f"## Aprendizaje: {name}", "", "| Vídeo | YouTube | TikTok | Instagram | Nota (0 = normal) |", "|---|---|---|---|---|"]
+        for v in sorted(videos, key=lambda v: -(v["score"] if v["score"] is not None else -9))[:30]:
+            seen = [str(int(v["networks"][n]["views"])) if n in v["networks"] else "·" for n in ("youtube", "tiktok", "instagram")]
+            lines.append(f"| {v['title'].replace('|', '·')} | {' | '.join(seen)} | {'pronto' if v['score'] is None else v['score']} |")
+        lines.append("")
+    try:
+        os.environ["VIDEO_FORMAT"] = "short"
+        opts = load_config()["script"]
+        llm = PROVIDERS[opts["provider"]](opts)
+        for form, name in (("short", "Shorts"), ("long", "Vídeos largos")):
+            found = learning.write_lessons(llm, form)
+            if found:
+                lines += [f"### Lecciones para los {name} ({found['videos']} vídeos con datos)", "", found["resumen"], ""]
+                for key, label in (("repetir", "Repetir"), ("evitar", "Evitar"), ("probar", "Probar")):
+                    lines += [f"**{label}**", "", *(f"- {x}" for x in found[key]), ""]
+    except (LLMError, ConfigError) as exc:
+        log.warning("Sin lecciones hoy: %s", exc)
+    return lines
+
+
 def main() -> int:
     setup_logging()
     today = datetime.now(ZoneInfo("Europe/Madrid")).date().isoformat()
     history = json.loads(HISTORY.read_text(encoding="utf-8")) if HISTORY.exists() else {}
     current: dict[str, int] = {}
+    history_rows: dict[str, list[dict]] = {}
+    posts = learning.buffer_metrics()
+    replicas = json.loads(PENDING.read_text(encoding="utf-8")) if PENDING.exists() else []
+    aliases = {r["title"]: r["youtube_id"] for r in replicas}
+    texts = {r["youtube_id"]: " ".join(s["narration"] for s in r["scenes"]) for r in replicas}
     lines = [f"# Informe del {today}", ""]
     for form, name in (("short", "Shorts"), ("long", "Vídeos largos")):
         os.environ["VIDEO_FORMAT"] = form
@@ -38,6 +72,9 @@ def main() -> int:
         quota = QuotaTracker(ROOT / cfg["state"]["quota_file"], cfg["quota"])
         rows = OutlierFinder(cfg, build_youtube_reader(require_env("YOUTUBE_API_KEY")), quota, state).own_results()
         current.update({r["id"]: r["vistas"] for r in rows})
+        history_rows[form] = learning.gather(state.entries, rows, posts if form == "short" else [], aliases)
+        for video in history_rows[form]:
+            video["text"] = video["text"] or texts.get(video["id"], "")
         opts = cfg["experiment"]
         kinds = list(dict.fromkeys([*opts["themes"], *(r["tipo"] for r in rows)]))
         table = summarize_themes(kinds, rows, opts["min_days"])
@@ -50,6 +87,7 @@ def main() -> int:
             lines.append(f"| [{title}](https://youtu.be/{r['id']}) | {r['tipo']} | {r['dias']} | {r['vistas']} | "
                          f"+{growth(r['id'], today, r['vistas'], history)} | {r['me_gusta']} |")
         lines.append("")
+    lines += learn(history_rows)
     history[today] = current
     write_json(HISTORY, dict(sorted(history.items())[-60:]))
     text = "\n".join(lines) + "\n"

@@ -6,6 +6,7 @@ import re
 from pathlib import Path
 from typing import Any
 
+from .learning import effects
 from .state_store import StateStore
 
 FAMILY = re.compile(r"\b(madres?|padres?|mam[aá]|pap[aá]|abuel\w*|hij[oa]s?|niet[oa]s?|herman[oa]s?)\b", re.I)
@@ -45,11 +46,17 @@ class StoryMemory:
         mine = sketch(text)
         return next((s["title"] for s in self.told() if s.get("sketch") and overlap(mine, s["sketch"]) > self.similarity), "")
 
-    def fields(self, options: list[str], family: list[str], count: int = 8) -> list[str]:
+    def fields(self, options: list[str], family: list[str], count: int = 8,
+               learned: list[dict[str, Any]] | None = None) -> list[str]:
         """Los mundos que llevan más tiempo sin salir. La familia, como mucho uno de cada cinco vídeos."""
         recent = [e.get("field") or "" for e in self.entries]
         last = {name: max((i for i, f in enumerate(recent) if f == name), default=-1) for name in options}
         rested = not any(f in family or FAMILY.search(f"{e.get('title')} {e.get('twist')}")
                          for f, e in list(zip(recent, self.entries))[-4:])
         allowed = [f for f in options if rested or f not in family]
-        return sorted(allowed, key=lambda f: (last[f], hashlib.md5(f"{f}{len(recent)}".encode()).hexdigest()))[:count]
+        rested_first = sorted(allowed, key=lambda f: (last[f], hashlib.md5(f"{f}{len(recent)}".encode()).hexdigest()))
+        # Con datos: tres mundos que gustan por encima de lo normal (si no son los de los dos últimos vídeos) y el resto, por turno.
+        liked = sorted(((a, f) for f, (a, n) in effects(learned or [], "field").items()
+                        if a > 0.15 and n >= 2 and f in allowed and f not in recent[-2:]), reverse=True)[:3]
+        best = [f for _, f in liked]
+        return (best + [f for f in rested_first if f not in best])[:count]

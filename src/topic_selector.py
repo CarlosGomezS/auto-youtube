@@ -79,7 +79,8 @@ def ideas_from_outliers(outliers: list[Outlier]) -> list[Idea]:
 
 def select_ideas(llm: LLM, cfg: dict[str, Any], outliers: list[Outlier], signals: list[Signal],
                  state: StateStore, results: list[dict[str, Any]] | None = None,
-                 memory: StoryMemory | None = None) -> list[Idea]:
+                 memory: StoryMemory | None = None, learned: list[dict[str, Any]] | None = None,
+                 lessons: dict[str, Any] | None = None) -> list[Idea]:
     """Ideas ordenadas por interés. Si el modelo falla, se sigue con los outliers por puntuación."""
     pool = outliers[:cfg["trends"]["max_outliers"]]
     recent_fields = [f for f in state.recent("field")[-3:] if f]
@@ -88,11 +89,12 @@ def select_ideas(llm: LLM, cfg: dict[str, Any], outliers: list[Outlier], signals
     if memory:
         stories = memory.summaries()
         if set(FAMILY_FIELDS) <= set(fields):
-            fields = memory.fields(fields, FAMILY_FIELDS)
+            fields = memory.fields(fields, FAMILY_FIELDS, learned=learned)
             log.info("Mundos de hoy: %s", ", ".join(fields))
     family_ok = not set(FAMILY_FIELDS) <= set(theme.fields) or any(f in FAMILY_FIELDS for f in fields)
     data = {
         "resultados_propios": results or [],
+        "lecciones": lessons or {},
         "historias_ya_contadas": stories,
         "campos": fields,
         "protagonistas_familiares": "permitidos" if family_ok else "hoy NO: nada de madres, padres, hijos, hermanos ni abuelos",
@@ -108,7 +110,8 @@ def select_ideas(llm: LLM, cfg: dict[str, Any], outliers: list[Outlier], signals
                            count=cfg["trends"]["ideas"])
     payload = json.dumps(data, ensure_ascii=False).replace("<", "‹")
     try:
-        answer = json.loads(llm.ask(system, [{"role": "user", "content": f"<datos>\n{payload}\n</datos>\n\nElige las ideas."}],
+        answer = json.loads(llm.ask(system, [{"role": "user", "content": f"<datos>\n{payload}\n</datos>\n\nElige las ideas. Aplica las lecciones (salen de medir qué gusta en YouTube, TikTok e Instagram): repite los "
+                                          "mecanismos que funcionan con historias nuevas, y que una idea de las propuestas pruebe algo de «probar»."}],
                                     IDEAS_SCHEMA))
         rows = sorted(answer["ideas"], key=lambda r: r["interest"], reverse=True)
         ideas = [Idea(topic=r["topic"], hook=r["hook"], angle=r["angle"], why_now=r["why_now"], field_name=r["field"], interest=r["interest"],

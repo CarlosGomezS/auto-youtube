@@ -11,6 +11,7 @@ import tempfile
 from pathlib import Path
 from typing import Any
 
+from . import learning
 from .config import ROOT, ConfigError, apply_theme, load_config, require_env
 from .distributor import share_everywhere
 from .experiment import choose_theme, report
@@ -112,16 +113,19 @@ def run(cfg: dict[str, Any], output: Path) -> int:
                    "Baja `min_views` o `min_subs_ratio`, o añade palabras clave en `config.yaml`."])
         return 0
     generator = LongScriptGenerator(cfg) if form == "long" else ScriptGenerator(cfg)
-    style = least_recent(list(get_theme(cfg).styles), state.recent("style"))
+    learned = learning.load(form)
+    generator.lessons = learning.lessons_for(form)
+    learning.remember_trends(form, candidates)
+    style = learning.choose(list(get_theme(cfg).styles), "style", learned, state.recent("style"), least_recent)
     voice = least_recent(cfg["voice"]["edge_voices"], state.recent("voice"))
     cfg["voice"]["edge_voice"] = voice
-    sound = least_recent(cfg["music"].get("palettes") or list(PALETTES), state.recent("sound"))
+    sound = learning.choose(cfg["music"].get("palettes") or list(PALETTES), "sound", learned, state.recent("sound"), least_recent)
     cfg["music"]["palette"], cfg["visuals"]["avoid"] = sound, state.recent_clips()
     log.info("Estilo: %s | voz: %s | música: %s", style, voice, sound)
     memory = StoryMemory([ROOT / p for p in cfg["state"]["memory_files"]])
     generator.memory = memory
     ideas = select_ideas(generator.llm, cfg, candidates, signals, state,
-                         [r for r in results if r["tipo"] == cfg["content"]["theme"]][:25], memory)
+                         [r for r in results if r["tipo"] == cfg["content"]["theme"]][:25], memory, learned, generator.lessons)
     chosen = choose_and_write(cfg, generator, ideas, state, style, memory)
     if not chosen:
         summarize(["### Ninguna idea ha dado un guion válido. Revisa el registro."])
@@ -152,10 +156,11 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     details = {"theme": cfg["content"]["theme"], "title": script["title"], "field": idea.field_name, "style": style, "voice": voice,
                "twist": script["original_angle"][:300], "clips": built.clips, "sound": sound}
     if form == "long":
+        details["text"] = " / ".join(f"{c['title']}: {c['summary']}" for c in script["chapters"])[:2500]
         details["stories"] = [{"title": c["title"], "plot": c["summary"][:300], "sketch": sketch(" ".join(c["paragraphs"]))}
                               for c in script["chapters"]]
     else:
-        details["sketch"] = sketch(script["narration_script"])
+        details["sketch"], details["text"] = sketch(script["narration_script"]), script["narration_script"]
     if dry_run:
         if cfg["state"]["remember_dry_runs"]:
             state.add(video_id=idea.key, source_title=idea.source_title, topic=script["topic"],
