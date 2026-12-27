@@ -62,6 +62,8 @@ def narrate(chapters: list[dict[str, Any]], cfg: dict[str, Any], workdir: Path) 
         try:
             return tell_stories(chapters, Narrator(opts["narrator"]), sleep, workdir)
         except NarratorUnavailable as exc:
+            if not opts["narrator"]["backup_voice"]:
+                raise
             log.warning("%s: se usa la voz de reserva en todo el vídeo", exc)
     provider = tts.PROVIDERS[opts["provider"]](opts)
     jobs = [(c, p, text, p == len(chapter["paragraphs"]) - 1)

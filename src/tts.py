@@ -166,6 +166,8 @@ def build_narration(scenes: list[str], opts: dict[str, Any], workdir: Path, max_
             return Narration(audio, [Word(w, s / speed, e / speed) for w, s, e in take.words],
                              [e / speed for e in take.ends], duration(audio))
         except NarratorUnavailable as exc:
+            if not opts["narrator"]["backup_voice"]:
+                raise
             log.warning("%s: se usa la voz de reserva", exc)
     provider = provider or PROVIDERS[opts["provider"]](opts)
     gap = float(opts["scene_gap_seconds"])
