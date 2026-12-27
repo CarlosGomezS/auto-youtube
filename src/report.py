@@ -8,7 +8,7 @@ import sys
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-from . import learning, planner
+from . import learning, observe, planner, settings
 from .config import ROOT, ConfigError, load_config, require_env
 from .experiment import summarize_themes
 from .llm import PROVIDERS, LLMError
@@ -28,7 +28,17 @@ def growth(video: str, today: str, views: int, history: dict[str, dict[str, int]
     return views - history[earlier[-1]][video] if earlier else views
 
 
-def learn(rows: dict[str, list[dict]]) -> list[str]:
+def watched(rows: dict[str, list[dict]]) -> dict:
+    """Lo que se observa además de los números."""
+    panel = ROOT / "state" / "panel.json"
+    channel = json.loads(panel.read_text(encoding="utf-8")).get("canal", {}).get("id") if panel.exists() else None
+    names = {v.get("youtube_id"): v["title"] for videos in rows.values() for v in videos}
+    said = observe.comments(build_youtube_reader(require_env("YOUTUBE_API_KEY")), channel) if channel else []
+    return {"comentarios": [{"titulo": names[c["video"]], "comentario": c["comentario"], "me_gusta": c["me_gusta"]} for c in said if c["video"] in names],
+            "titulos_cambiados": observe.retitled(), "decisiones_del_dueño": observe.owner_choices([v for videos in rows.values() for v in videos], settings.load())}
+
+
+def learn(rows: dict[str, list[dict]], extra: dict | None = None) -> list[str]:
     """Puntúa los vídeos, saca las lecciones del día y las cuenta en el informe."""
     write_json(learning.RESULTS, {form: learning.score(videos) for form, videos in rows.items()})
     lines: list[str] = []
@@ -44,7 +54,7 @@ def learn(rows: dict[str, list[dict]]) -> list[str]:
         opts = load_config()["script"]
         llm = PROVIDERS[opts["provider"]](opts)
         for form, name in (("short", "Shorts"), ("long", "Vídeos largos")):
-            found = learning.write_lessons(llm, form)
+            found = learning.write_lessons(llm, form, {**(extra or {}), "comentarios": [c for c in (extra or {}).get("comentarios", []) if c["titulo"] in {v["title"] for v in rows.get(form, [])}]})
             if found:
                 lines += [f"### Lecciones para los {name} ({found['videos']} vídeos con datos)", "", found["resumen"], ""]
                 for key, label in (("repetir", "Repetir"), ("evitar", "Evitar"), ("probar", "Probar")):
@@ -87,7 +97,7 @@ def main() -> int:
             lines.append(f"| [{title}](https://youtu.be/{r['id']}) | {r['tipo']} | {r['dias']} | {r['vistas']} | "
                          f"+{growth(r['id'], today, r['vistas'], history)} | {r['me_gusta']} |")
         lines.append("")
-    lines += learn(history_rows)
+    lines += learn(history_rows, watched(history_rows))
     history[today] = current
     write_json(HISTORY, dict(sorted(history.items())[-60:]))
     text = "\n".join(lines) + "\n"

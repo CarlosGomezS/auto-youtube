@@ -11,7 +11,7 @@ on:
         type: boolean
         default: false
   workflow_run:              # tras crear o cambiar un vídeo, la app se entera enseguida
-    workflows: ["Shorts", "Vídeos largos", "Cambios desde la app", "Trozos de los largos", "Mejoras del día"]
+    workflows: ["Shorts", "Vídeos largos", "Cambios desde la app", "Trozos de los largos", "Mejoras del día", "Informe diario"]
     types: [completed]
 
 permissions:

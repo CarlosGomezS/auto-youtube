@@ -30,6 +30,7 @@ jobs:
           git checkout -- state/quota.json state/quota_long.json
           git add INFORME.md state/visitas.json state/rendimiento.json
           [ -f state/lecciones.json ] && git add state/lecciones.json
+          [ -f state/diario.json ] && git add state/diario.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

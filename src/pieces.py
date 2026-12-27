@@ -16,7 +16,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from . import settings, vault
+from . import learning, settings, vault
 from .config import ROOT, apply_theme, load_config
 from .distributor import ready_services, share_everywhere
 from .llm import PROVIDERS, LLMError
@@ -96,7 +96,7 @@ def pick(items: list[dict[str, Any]], views: dict[str, int]) -> dict[str, Any] |
 def hook(cfg: dict[str, Any], story: dict[str, Any]) -> tuple[str, str]:
     text = " ".join(s["narration"] for s in story["scenes"])
     try:
-        answer = json.loads(PROVIDERS[cfg["script"]["provider"]](cfg["script"]).ask(HOOK, [{"role": "user", "content": text.replace("<", "‹")}], HOOK_SCHEMA))
+        answer = json.loads(PROVIDERS[cfg["script"]["provider"]](cfg["script"]).ask(HOOK, [{"role": "user", "content": json.dumps({"historia": text, "lecciones_del_canal": learning.lessons_for("short")}, ensure_ascii=False).replace("<", "‹")}], HOOK_SCHEMA))
         title, description = answer["title"].strip().strip(".")[:95], answer["description"].strip()[:700]
         if title and description:
             return title, description
