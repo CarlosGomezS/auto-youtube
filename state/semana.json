@@ -1,0 +1,14 @@
+{
+  "fecha": "2026-12-27",
+  "cifras": {
+    "visitas": 672,
+    "visitas_antes": 0,
+    "dias_medidos": 1,
+    "suscriptores": 0,
+    "videos": 14
+  },
+  "titular": "Semana con pocos datos y vídeos muy recientes.",
+  "bien": "El corto \"Por qué mi hermano nunca aró esa linde\" ha funcionado muy bien con 1241 visitas.",
+  "mal": "Hay varios vídeos con medio día o menos publicados y muy pocas visitas, pero un vídeo con menos de dos días aún no se puede juzgar.",
+  "cambio": "El sistema aún está aprendiendo y quiere comprobar qué temas conectan mejor con la audiencia."
+}
