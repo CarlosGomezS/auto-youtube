@@ -163,6 +163,36 @@
         "pixabay-v154787"
       ],
       "sound": "guitarra y cuerdas"
+    },
+    {
+      "video_hash": "8fb5d4c24b7ed0823be6ad3d",
+      "topic_hash": "a156e63c0619fed44d146e2f",
+      "source_topic_hash": "b7485af6fd33b30826620572",
+      "topic": "autobus medianoche secreto",
+      "status": "uploaded",
+      "youtube_id": "YlHgsBNRkts",
+      "date": "2026-12-27T08:51:52+00:00",
+      "title": "Por qué el autobús de medianoche cambiaba su ruta",
+      "field": "desconocidos buenos",
+      "style": "dos_vidas",
+      "voice": "es-ES-XimenaNeural",
+      "twist": "Contrapone el desinterés de los vecinos con el significado vital que ese pequeño destello de luz tiene para la mujer que lo aguarda.",
+      "clips": [
+        "pixabay-v63620",
+        "pixabay-v63621",
+        "pixabay-v6456",
+        "pixabay-v155017",
+        "pixabay-v6714",
+        "pixabay-v178526",
+        "pixabay-v161062",
+        "pixabay-v15629",
+        "pixabay-v227262",
+        "pixabay-v121914",
+        "pixabay-v200968",
+        "pixabay-v3184",
+        "pixabay-v88481"
+      ],
+      "sound": "caja de música"
     }
   ]
 }
