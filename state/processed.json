@@ -92,6 +92,19 @@
       "field": "madres y padres",
       "style": "objeto",
       "voice": "es-ES-ElviraNeural"
+    },
+    {
+      "video_hash": "a4ac941d087292bea0c5db40",
+      "topic_hash": "fa822a97953cc96f088f1895",
+      "source_topic_hash": "0b7662dcf8db02330d05d71b",
+      "topic": "abuelo sacrificio silencioso",
+      "status": "uploaded",
+      "youtube_id": "K79R4Rd5qxE",
+      "date": "2026-12-27T07:26:04+00:00",
+      "title": "Lo que mi abuelo guardaba en aquella vieja hucha",
+      "field": "infancia",
+      "style": "recuerdo",
+      "voice": "es-ES-XimenaNeural"
     }
   ]
 }
