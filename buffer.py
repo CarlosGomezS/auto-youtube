@@ -16,6 +16,3 @@ if K:
             print("ERR", str(c)[:600]); c = q('query { channels(input: { organizationId: %s }) { id name service } }' % json.dumps(o))
             for x in (c.get("data") or {}).get("channels", []): print("CANAL", x["service"], x["name"])
     except Exception as e: print("FALLO", type(e).__name__)
-    for t in ("CreatePostInput", "ShareMode", "PostType", "AssetInput", "VideoAssetInput", "TikTokPostMetadataInput", "InstagramPostMetadataInput", "PostInputMetaData", "SchedulingType"):
-        s = q('query { __type(name: "%s") { inputFields { name type { name kind ofType { name kind ofType { name } } } } enumValues { name } } }' % t)
-        print("TIPO", t, json.dumps((s.get("data") or {}).get("__type") or str(s)[:200])[:1800])
