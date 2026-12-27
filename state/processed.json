@@ -79,6 +79,19 @@
       "field": "abuelos",
       "style": "relato",
       "voice": "es-ES-AlvaroNeural"
+    },
+    {
+      "video_hash": "4ef8cb0338de0492b79ed128",
+      "topic_hash": "5d38c4a7440ea8f06fa577d5",
+      "source_topic_hash": "7d78586de37a0b3311f26986",
+      "topic": "dinero mama",
+      "status": "uploaded",
+      "youtube_id": "BDty7O2pdzw",
+      "date": "2026-12-27T07:15:20+00:00",
+      "title": "Lo que mi madre guardaba en el fondo del cajón",
+      "field": "madres y padres",
+      "style": "objeto",
+      "voice": "es-ES-ElviraNeural"
     }
   ]
 }
