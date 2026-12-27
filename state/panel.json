@@ -1,19 +1,19 @@
 {
-  "fecha": "2026-12-27T19:30:16+00:00",
+  "fecha": "2026-12-27T19:30:58+00:00",
   "buffer_fecha": "2026-12-27T18:32:21+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
     "nombre": "Un Minuto para Sentir",
     "suscriptores": 2240,
-    "visitas": 542343
+    "visitas": 542307
   },
   "resumen": {
     "short": {
       "youtube": {
         "videos": 9,
-        "visitas": 2822,
-        "mediana": 109,
-        "likes": 65,
+        "visitas": 2841,
+        "mediana": 110,
+        "likes": 63,
         "comments": 0,
         "shares": 0,
         "saves": 0
@@ -22,7 +22,7 @@
     "long": {
       "youtube": {
         "videos": 4,
-        "visitas": 4,
+        "visitas": 5,
         "mediana": 1.0,
         "likes": 0,
         "comments": 0,
@@ -33,7 +33,7 @@
   },
   "dias": {
     "2026-12-27": {
-      "youtube": 626,
+      "youtube": 659,
       "tiktok": 0,
       "suscriptores": 2240
     }
@@ -42,7 +42,7 @@
     "17": 7.0,
     "18": 229.0,
     "19": 190.0,
-    "20": 198.0
+    "20": 231.0
   },
   "dias_de_curva": 1,
   "horas": {
@@ -524,7 +524,20 @@
   "rescates": {},
   "listas": {},
   "canales": {},
-  "semana": null,
+  "semana": {
+    "fecha": "2026-12-27",
+    "cifras": {
+      "visitas": 428,
+      "visitas_antes": 0,
+      "dias_medidos": 1,
+      "suscriptores": 0,
+      "videos": 14
+    },
+    "titular": "Semana con pocos datos y diferencias claras entre formatos.",
+    "bien": "Lo que mejor ha funcionado ha sido el corto 'Por qué mi hermano nunca aró esa linde', alcanzando 1231 visitas gracias al interés por las historias familiares cercanas.",
+    "mal": "Los vídeos largos no han conectado, destacando el título 'Historias emotivas: nueve disculpas que tardaron veinte años en llegar' con cero visitas.",
+    "cambio": "Para la semana que viene vamos a centrarnos en replicar el formato corto de historias personales y dejar de lado los recopilatorios largos que no han funcionado."
+  },
   "pedidos": {},
   "voz": {
     "usadas": 36,
@@ -675,7 +688,7 @@
       "networks": {
         "youtube": {
           "days": 0.33,
-          "views": 2,
+          "views": 3,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T11:38:43Z",
@@ -701,7 +714,7 @@
       "networks": {
         "youtube": {
           "days": 0.35,
-          "views": 25,
+          "views": 27,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T11:10:39Z",
@@ -751,7 +764,7 @@
       "networks": {
         "youtube": {
           "days": 0.35,
-          "views": 314,
+          "views": 320,
           "likes": 10,
           "comments": 0,
           "sent": "2026-12-27T11:04:32Z",
@@ -801,7 +814,7 @@
       "networks": {
         "youtube": {
           "days": 0.36,
-          "views": 62,
+          "views": 63,
           "likes": 2,
           "comments": 0,
           "sent": "2026-12-27T10:55:07Z",
@@ -851,7 +864,7 @@
       "networks": {
         "youtube": {
           "days": 0.37,
-          "views": 109,
+          "views": 110,
           "likes": 3,
           "comments": 0,
           "sent": "2026-12-27T10:40:13Z",
@@ -901,7 +914,7 @@
       "networks": {
         "youtube": {
           "days": 0.44,
-          "views": 608,
+          "views": 613,
           "likes": 9,
           "comments": 0,
           "sent": "2026-12-27T08:52:21Z",
@@ -951,8 +964,8 @@
       "networks": {
         "youtube": {
           "days": 0.45,
-          "views": 1241,
-          "likes": 30,
+          "views": 1228,
+          "likes": 28,
           "comments": 0,
           "sent": "2026-12-27T08:46:51Z",
           "public": true,
@@ -1092,7 +1105,7 @@
       "networks": {
         "youtube": {
           "days": 0.51,
-          "views": 30,
+          "views": 35,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T07:15:44Z",
@@ -1142,7 +1155,7 @@
       "networks": {
         "youtube": {
           "days": 0.51,
-          "views": 391,
+          "views": 403,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-27T07:10:39Z",
