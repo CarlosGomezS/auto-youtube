@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-27T17:58:49+00:00",
-  "buffer_fecha": "2026-12-27T17:58:49+00:00",
+  "fecha": "2026-12-27T18:06:19+00:00",
+  "buffer_fecha": "2026-12-27T18:06:19+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
     "nombre": "Un Minuto para Sentir",
@@ -11,8 +11,8 @@
     "short": {
       "youtube": {
         "videos": 9,
-        "visitas": 2644,
-        "mediana": 85,
+        "visitas": 2590,
+        "mediana": 73,
         "likes": 62,
         "comments": 0,
         "shares": 0,
@@ -33,14 +33,15 @@
   },
   "dias": {
     "2026-12-27": {
-      "youtube": 238,
+      "youtube": 262,
       "tiktok": 0,
       "suscriptores": 2240
     }
   },
   "curva": {
     "17": 7.0,
-    "18": 229.0
+    "18": 229.0,
+    "19": 24.0
   },
   "dias_de_curva": 1,
   "horas": {
@@ -119,7 +120,7 @@
         "19": {
           "valor": 0.6,
           "partida": 0.6,
-          "audiencia": -0.0,
+          "audiencia": 0.0,
           "resultado": 0.0,
           "videos": 0
         },
@@ -226,7 +227,7 @@
         "19": {
           "valor": 0.6,
           "partida": 0.6,
-          "audiencia": -0.0,
+          "audiencia": 0.0,
           "resultado": 0.0,
           "videos": 0
         },
@@ -333,7 +334,7 @@
         "19": {
           "valor": 0.6,
           "partida": 0.6,
-          "audiencia": -0.0,
+          "audiencia": 0.0,
           "resultado": 0.0,
           "videos": 0
         },
@@ -442,7 +443,7 @@
         "19": {
           "valor": 0.6,
           "partida": 0.6,
-          "audiencia": -0.0,
+          "audiencia": 0.0,
           "resultado": 0.0,
           "videos": 0
         },
@@ -583,7 +584,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 0.17,
+          "days": 0.18,
           "views": 0,
           "likes": 0,
           "comments": 0,
@@ -658,7 +659,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 0.26,
+          "days": 0.27,
           "views": 2,
           "likes": 0,
           "comments": 0,
@@ -683,7 +684,7 @@
       "text": "Yo creía que aquellos guantes de lana colgados del farol eran un despiste. Cada fin de año, mientras el pueblo entero brindaba, mi quitanieves limpiaba la plaza. El frío cortaba la cara y mis manos apenas respondían al volante. Aun así, junto a la bombilla, siempre aparecía un par limpio y seco. Hasta que una medianoche vi una luz encendida en la antigua relojería. El viejo relojero me miraba tiritar desde su mesa de trabajo. Él tejía cada par pensando en mis manos durante la helada. Hay quien cuida de los demás sin hacer ningún ruido.",
       "networks": {
         "youtube": {
-          "days": 0.28,
+          "days": 0.29,
           "views": 25,
           "likes": 0,
           "comments": 0,
@@ -733,7 +734,7 @@
       "networks": {
         "youtube": {
           "days": 0.29,
-          "views": 316,
+          "views": 250,
           "likes": 10,
           "comments": 0,
           "sent": "2026-12-27T11:04:32Z",
@@ -781,8 +782,8 @@
       "text": "¿Por qué mi madre guardaba cada folleto de la farmacia en una caja? Al vaciar sus cajones aparecieron cuadernos con renglones muy torcidos. Eran letras infantiles firmadas con su nombre, con pulso tembloroso. Pensé que eran tareas perdidas de cuando éramos pequeños. Pero la fecha de la última libreta era de hace unos meses. De mayor, había aprendido a juntar las vocales despacio. Lo hacía a escondidas, sentada en la cocina, con una lupa. Nunca nos leyó cuentos porque a ella nadie le enseñó a leer. Ahora entiendo por qué sonreía tanto cuando le regalábamos libros. Quería descifrar el mundo para leernos la vida en voz alta.",
       "networks": {
         "youtube": {
-          "days": 0.29,
-          "views": 47,
+          "days": 0.3,
+          "views": 59,
           "likes": 2,
           "comments": 0,
           "sent": "2026-12-27T10:55:07Z",
@@ -830,8 +831,8 @@
       "text": "Hoy se han abrazado en la plaza tras treinta años de silencio. Entre sus dedos temblorosos sostenían una carta con un sello gastado. Ayer, al mover un estante de la estafeta, el cartero encontró ese sobre. Llevaba tres décadas escondido en una grieta del suelo. En aquellas líneas, ella le pedía que no subiera a aquel tren. Durante años, los dos creyeron que el otro prefirió callar. Una simple carta perdida guardaba la verdad que los separó. Hay miradas que no envejecen cuando el perdón llega a tiempo.",
       "networks": {
         "youtube": {
-          "days": 0.3,
-          "views": 85,
+          "days": 0.31,
+          "views": 73,
           "likes": 3,
           "comments": 0,
           "sent": "2026-12-27T10:40:13Z",
@@ -880,7 +881,7 @@
       "networks": {
         "youtube": {
           "days": 0.38,
-          "views": 569,
+          "views": 571,
           "likes": 9,
           "comments": 0,
           "sent": "2026-12-27T08:52:21Z",
@@ -928,8 +929,8 @@
       "text": "¿Por qué mi hermano mayor dejó esa franja de tierra sin sembrar? Llevábamos veinte años sin cruzarnos ni una sola palabra. Nos separamos tras repartir el viejo campo familiar. Yo creía que era puro orgullo de los dos. Hoy, al preparar la tierra antes de Nochevieja, miré mejor. Aquella linde intacta era el paso exacto hacia el abrevadero. Él la dejó libre para que mis ovejas pudieran beber. Caminé hasta su puerta con el corazón en un puño. Él solo me abrió y dijo que ya refrescaba. A veces el rencor calla, pero el cuidado permanece.",
       "networks": {
         "youtube": {
-          "days": 0.38,
-          "views": 1218,
+          "days": 0.39,
+          "views": 1225,
           "likes": 27,
           "comments": 0,
           "sent": "2026-12-27T08:46:51Z",
@@ -948,7 +949,7 @@
           "watch": 0
         },
         "tiktok": {
-          "days": 0.1,
+          "days": 0.2,
           "views": null,
           "sent": "2026-12-27T14:24:43.310Z",
           "updated": "2026-12-27T14:23:00.600Z",
@@ -978,7 +979,7 @@
       "networks": {
         "youtube": {
           "days": 0.39,
-          "views": 39,
+          "views": 42,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T08:40:59Z",
@@ -1116,7 +1117,7 @@
       "text": "El abuelo jamás aprendió a encuadrar bien una sola foto. En cada cumpleaños, sacaba retratos movidos, torcidos y oscuros. De niños nos burlábamos al ver las copias en la mesa. En ninguna salíamos enteros; faltaba una frente o media sonrisa. Él las guardaba en una caja de latón con un cariño misterioso. Decía que eran perfectas, exactamente como las había vivido. Años después, al vaciar su armario, apareció aquella vieja cámara. Entre la funda había una pequeña nota escrita a lápiz. Jamás miraba por el visor. Disparaba apoyando el objetivo en su pecho para mirarnos fijamente a los ojos. Prefería una foto borrosa a perderse un segundo de nuestra alegría real.",
       "networks": {
         "youtube": {
-          "days": 0.45,
+          "days": 0.46,
           "views": 312,
           "likes": 11,
           "comments": 0,
