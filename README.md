@@ -18,7 +18,9 @@ Cada día, GitHub Actions cruza los vídeos de canales pequeños que rinden muy 
 │   ├── outlier_finder.py                detector y Outlier Score
 │   ├── trends.py                        tendencias de Google y noticias
 │   ├── topic_selector.py                elige la mejor idea del día
+│   ├── themes.py                        línea editorial: emotivo o enigmas
 │   ├── variety.py                       rotación de estilos, voces y campos
+│   ├── music_maker.py                   compone la música de cada vídeo
 │   ├── script_generator.py              análisis y guion original
 │   ├── llm.py                           Gemini (gratis) o Claude
 │   ├── video_builder.py                 montaje, render y validación
@@ -137,6 +139,15 @@ score         = raíz(min(ratio_subs, 1000) × min(ratio_mediana, 1000))
 ```
 La media geométrica premia a los vídeos que destacan en los dos ratios a la vez. La mediana excluye al propio candidato y compara Shorts con Shorts si hay muestra suficiente.
 
+## Línea del canal
+`content.theme` en `config.yaml` decide qué se cuenta:
+- **`emotivo`**: relatos breves que tocan la fibra (padres, abuelos, amistad, animales fieles, segundas oportunidades), con voz pausada, fundidos, color cálido y música.
+- **`enigmas`**: ciencia, historia y curiosidades. Al cambiar, ajusta también `keywords`, `edge_rate` y `subtitles`.
+
+La **música** se compone para cada vídeo (`src/music_maker.py`): piano, cuerdas y chelo, sin derechos de terceros. Si pones pistas en `assets/music`, se usan esas.
+
+Los relatos inventados llevan «Relato de ficción» en la descripción y nunca se presentan como historias reales. No se usan escenas ni personajes de películas: tienen derechos de autor.
+
 ## Cómo elige el tema
 1. Reúne los mejores outliers, las tendencias de búsqueda (`trends.geo`) y los titulares (`trends.news_feeds`).
 2. Consulta las visitas de los vídeos ya publicados en el canal para aprender qué funciona.
@@ -156,7 +167,7 @@ No se usa `yt-dlp`: YouTube suele bloquear las IP de centros de datos como las d
 - **Plagio.** Se rechaza cualquier secuencia de 8 palabras idéntica al original y los títulos casi iguales. Sin transcripción, solo se puede comparar con la descripción.
 - **Transcripciones.** Suelen fallar desde GitHub Actions; en ese caso se trabaja con título, descripción y etiquetas.
 - **edge-tts** usa un servicio no oficial de Microsoft: puede dejar de funcionar y no concede una licencia comercial explícita. Para un canal monetizado, valora OpenAI o ElevenLabs.
-- **Música.** Solo suena si añades pistas a `assets/music`. Usa la Biblioteca de audio de YouTube y revisa si exigen atribución.
+- **Música.** Si añades pistas propias a `assets/music`, usa la Biblioteca de audio de YouTube y revisa si exigen atribución.
 - **Miniaturas.** En formato largo necesitas el teléfono verificado (youtube.com/verify).
 
 ## Problemas frecuentes
@@ -170,7 +181,7 @@ No se usa `yt-dlp`: YouTube suele bloquear las IP de centros de datos como las d
 
 ## Uso en local
 ```bash
-pip install -r requirements.txt        # y FFmpeg instalado en el sistema
+pip install -r requirements.txt        # y FFmpeg, fluidsynth y fluid-soundfont-gm en el sistema
 python -m pytest -q
 python scripts/demo_offline.py         # sin claves
 cp .env.example .env                   # rellénalo

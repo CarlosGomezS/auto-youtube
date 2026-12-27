@@ -14,12 +14,18 @@ from typing import Any
 from . import tts, visuals
 from .config import ROOT, video_size
 from .media import MediaError, ffmpeg, probe
+from .music_maker import make_music
 from .subtitles import write_subtitles
 from .thumbnail import build_thumbnail
 
 log = logging.getLogger("video")
 
-FONT = ROOT / "assets" / "fonts" / "Anton-Regular.ttf"
+FONTS = ROOT / "assets" / "fonts"
+GRADES = {
+    "none": "null",
+    # Cálido y suave: sombras levantadas, tonos dorados y bordes algo más oscuros.
+    "warm": "eq=contrast=0.97:brightness=0.015:saturation=0.9,colorbalance=rs=.03:bs=-.03:rm=.05:bm=-.05:rh=.03:bh=-.04,vignette=PI/5.5",
+}
 SHORT_LIMIT = 59.0  # margen para que YouTube nunca lea 60 s o más
 
 
@@ -68,11 +74,32 @@ def render_shot(source: Path, kind: str, frames: int, size: tuple[int, int], fps
            fit.format(w, h) + f",fps={fps},setsar=1", *encode)
 
 
-def pick_music(opts: dict[str, Any]) -> Path | None:
+def get_music(opts: dict[str, Any], seconds: float, seed: str, workdir: Path) -> Path | None:
+    """Tus pistas, si hay; si no, una pieza original compuesta para este vídeo."""
     if not opts["enabled"]:
         return None
     tracks = [p for p in sorted((ROOT / opts["folder"]).glob("*")) if p.suffix.lower() in {".mp3", ".m4a", ".wav", ".ogg"}]
-    return random.choice(tracks) if tracks else None
+    if tracks:
+        return random.choice(tracks)
+    if opts["compose"]:
+        try:
+            return make_music(seconds, seed, workdir)
+        except MediaError as exc:
+            log.warning("No se ha podido componer la música: %s", exc)
+    return None
+
+
+def crossfade_graph(frames: list[int], overlap: int, fps: int) -> str:
+    """Encadena los planos con fundidos. Cada plano menos el último trae `overlap` fotogramas de más."""
+    if len(frames) == 1:
+        return "[0:v]null[seq]"
+    parts, label, start = [], "[0:v]", 0
+    for i in range(1, len(frames)):
+        start += frames[i - 1]
+        out = "[seq]" if i == len(frames) - 1 else f"[x{i}]"
+        parts.append(f"{label}[{i}:v]xfade=transition=fade:duration={overlap / fps:.5f}:offset={start / fps:.5f}{out}")
+        label = out
+    return ";".join(parts)
 
 
 def validate_video(path: Path, size: tuple[int, int], expected: float, limit: float | None = None) -> float:
@@ -107,17 +134,20 @@ def build_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, workd
     size, fps = video_size(cfg), cfg["render"]["fps"]
     form = cfg["content"]["format"]
     limit = SHORT_LIMIT if form == "short" else None
+    tail = float(cfg["render"]["tail_seconds"])  # respiro final para que la música termine
 
     narration = tts.build_narration([s["narration"] for s in script["scenes"]], cfg["voice"], workdir,
-                                    max_seconds=limit - 0.6 if limit else None)
-    total = narration.seconds + 0.4
+                                    max_seconds=limit - tail - 0.2 if limit else None)
+    total = math.ceil((narration.seconds + tail) * fps) / fps
     log.info("Voz lista: %.1f s, %d palabras", narration.seconds, len(narration.words))
 
     library = visuals.VisualLibrary(cfg["visuals"], size, workdir)
     shots = plan_shots(narration.scene_ends, total, cfg["visuals"]["max_shot_seconds"][form], fps)
+    overlap = round(float(cfg["render"]["crossfade_seconds"]) * fps)
     segments = []
-    for i, (scene, frames) in enumerate(shots):
+    for i, (scene, planned) in enumerate(shots):
         segment = workdir / f"plano_{i:03d}.mp4"
+        frames = planned + (overlap if i < len(shots) - 1 else 0)
         query = script["scenes"][scene]["visual_query"]
         for _ in range(3):  # si un clip está corrupto se prueba con otro
             source, kind = library.get(query, i)
@@ -138,23 +168,32 @@ def build_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, workd
     log.info("%d planos renderizados (%d con fondo propio)", len(shots), library.generated)
 
     write_subtitles(narration.words, cfg, size, workdir)
-    (workdir / "fonts").mkdir(exist_ok=True)
-    shutil.copy(FONT, workdir / "fonts" / FONT.name)
-    (workdir / "planos.txt").write_text("".join(f"file '{s.name}'\n" for s in segments), encoding="utf-8")
+    shutil.copytree(FONTS, workdir / "fonts", dirs_exist_ok=True)
+    if overlap:
+        sequence = workdir / "secuencia.mp4"
+        sources = [arg for s in segments for arg in ("-i", s.name)]
+        ffmpeg(*sources, "-filter_complex", crossfade_graph([f for _, f in shots], overlap, fps), "-map", "[seq]", "-an",
+               "-c:v", "libx264", "-preset", "veryfast", "-crf", 17, "-pix_fmt", "yuv420p", "-r", fps,
+               "-video_track_timescale", 15360, sequence.name, cwd=workdir)
+        joined = [sequence]
+    else:
+        joined = segments
+    (workdir / "planos.txt").write_text("".join(f"file '{s.name}'\n" for s in joined), encoding="utf-8")
 
     # Rutas relativas con cwd=workdir: evita escapar ':' y '\' en los filtros de FFmpeg.
     inputs: list[Any] = ["-f", "concat", "-safe", 0, "-i", "planos.txt", "-i", narration.audio.name]
     finish = f"loudnorm=I={cfg['render']['loudness_lufs']}:TP=-1.5:LRA=11,aresample=48000,apad,atrim=0:{total:.3f}[a]"
     burn = "ass=subtitulos.ass:fontsdir=fonts" if cfg["subtitles"]["enabled"] else "null"
-    graph = f"[0:v]{burn},format=yuv420p[v];"
-    music = pick_music(cfg["music"])
+    fade = f"fade=t=out:st={max(total - 0.8, 0):.3f}:d=0.8" if tail >= 1 else "null"
+    graph = f"[0:v]{GRADES[cfg['render']['grade']]},{burn},{fade},format=yuv420p[v];"
+    music = get_music(cfg["music"], total, script.get("title", "") + script["scenes"][0]["narration"], workdir)
     if music:
         log.info("Música de fondo: %s", music.name)
         inputs += ["-stream_loop", -1, "-i", music.resolve()]
-        graph += (f"[1:a]aformat=channel_layouts=stereo,apad=pad_dur=1,asplit[voz][guia];"
-                  f"[2:a]aformat=channel_layouts=stereo,aresample=48000,volume={cfg['music']['volume_db']}dB,"
+        graph += (f"[1:a]aformat=channel_layouts=stereo,apad=pad_dur={tail + 1},asplit[voz][guia];"
+                  f"[2:a]aformat=channel_layouts=stereo,loudnorm=I={cfg['music']['loudness_lufs']}:TP=-3:LRA=15,aresample=48000,"
                   f"atrim=0:{total:.3f},afade=t=in:d=0.5,afade=t=out:st={max(total - 1.5, 0):.3f}:d=1.5[m];"
-                  f"[m][guia]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=350[baja];"
+                  f"[m][guia]sidechaincompress=threshold=0.04:ratio={cfg['music']['ducking']}:attack=60:release=700[baja];"
                   f"[voz][baja]amix=inputs=2:duration=first:normalize=0,{finish}")
     else:
         graph += f"[1:a]aformat=channel_layouts=stereo,{finish}"
@@ -168,7 +207,7 @@ def build_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, workd
     # Fotograma limpio, sin subtítulos, para la miniatura.
     frame = workdir / "fotograma.png"
     ffmpeg("-i", segments[min(1, len(segments) - 1)], "-frames:v", 1, frame)
-    thumbnail = build_thumbnail(frame, script["thumbnail_text"], FONT, output / "miniatura.jpg")
+    thumbnail = build_thumbnail(frame, script["thumbnail_text"], FONTS / "Anton-Regular.ttf", output / "miniatura.jpg")
     srt = Path(shutil.copy(workdir / "subtitulos.srt", output / "subtitulos.srt"))
     credits = sorted(set(library.credits.values()))
     (output / "creditos.json").write_text(json.dumps(credits, ensure_ascii=False, indent=2), encoding="utf-8")

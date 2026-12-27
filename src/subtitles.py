@@ -8,6 +8,9 @@ from typing import Any
 from .tts import Word
 
 
+ANIMATIONS = {"pop": "{\\fscx85\\fscy85\\t(0,90,\\fscx100\\fscy100)}", "fade": "{\\fad(160,0)}"}
+
+
 def group_words(words: list[Word], max_words: int, max_chars: int) -> list[list[Word]]:
     """Agrupa sin pasar de los límites y corta en los signos de puntuación y en las pausas."""
     groups: list[list[Word]] = []
@@ -72,7 +75,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             if end - word.start < 0.01:
                 continue
             line = " ".join(f"{{\\c{highlight}&}}{t}{{\\c{base}&}}" if i == j else t for j, t in enumerate(shown))
-            pop = "{\\fscx85\\fscy85\\t(0,90,\\fscx100\\fscy100)}" if i == 0 else ""
+            pop = ANIMATIONS[opts["animation"]] if i == 0 else ""
             ass.append(f"Dialogue: 0,{_timestamp(word.start, '.')},{_timestamp(end, '.')},Base,,0,0,0,,{pop}{line}")
         srt.append(f"{g + 1}\n{_timestamp(group[0].start, ',')} --> {_timestamp(group_end, ',')}\n{' '.join(texts)}\n")
     ass_path, srt_path = workdir / "subtitulos.ass", workdir / "subtitulos.srt"

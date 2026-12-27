@@ -19,6 +19,9 @@ ENV_OVERRIDES = {
 }
 
 CHOICES = {
+    ("content", "theme"): {"emotivo", "enigmas"},
+    ("subtitles", "animation"): {"pop", "fade"},
+    ("render", "grade"): {"none", "warm"},
     ("content", "format"): {"short", "long"},
     ("upload", "privacy_status"): {"private", "unlisted", "public"},
     ("script", "provider"): {"gemini", "claude"},

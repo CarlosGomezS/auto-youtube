@@ -66,7 +66,9 @@ def test_script_from_news_without_video():
 
 
 def test_rotation_and_field_variety(tmp_path):
-    from src.variety import STYLES, least_recent
+    from src.themes import THEMES
+    from src.variety import least_recent
+    STYLES = THEMES["emotivo"].styles
     assert least_recent(["a", "b", "c"], ["a", "b", None]) == "c"
     assert least_recent(["a", "b"], ["b", "a", "b"]) == "a"
     state, seen = StateStore(tmp_path / "p.json"), []

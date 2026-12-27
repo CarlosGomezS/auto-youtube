@@ -13,6 +13,7 @@ from src.script_generator import (ScriptGenerator, UnsuitableTopic, clean_tags, 
 VALID = {
     "suitable": True, "unsuitable_reason": "", "topic": "Explosión de Tunguska",
     "analysis": {"why_it_worked": "a", "curiosity_gap": "b", "pacing": "c", "title_structure": "d"},
+    "fiction": False,
     "original_angle": "Qué habría pasado unas horas después",
     "title_variants": ["La explosión que no dejó cráter", "El día que ardió Siberia", "Un bosque entero en el suelo"],
     "title": "La explosión que no dejó cráter", "description": "Qué pasó en 1908. #historia",
@@ -113,3 +114,11 @@ def test_spanish_text_without_accents_is_rejected():
 def test_literal_newlines_are_repaired():
     broken = {"d": r"Uno\n\n#dos", "t": [r"a\"b"], "ok": True}
     assert unescape(broken) == {"d": "Uno\n\n#dos", "t": ['a"b'], "ok": True}
+
+
+def test_fiction_is_never_presented_as_real():
+    tale = changed(fiction=True)
+    assert validate_script(tale, **LIMITS) == []
+    assert finalize(tale, "Pie")["description"].endswith("Relato de ficción. Pie")
+    title = "La historia real del abuelo y su reloj"
+    assert any("ficción" in e for e in validate_script({**tale, "title": title, "title_variants": [title] * 3}, **LIMITS))

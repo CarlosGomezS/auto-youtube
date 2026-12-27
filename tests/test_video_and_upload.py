@@ -106,3 +106,27 @@ def test_credential_errors_name_the_wrong_secret(monkeypatch):
         monkeypatch.setenv(name, "algo-mal-pegado")
     with pytest.raises(UploadError, match="googleusercontent"):
         build_uploader_client()
+
+
+def test_music_lasts_as_long_as_the_video_and_never_repeats():
+    from src.music_maker import compose
+    pieces = [compose(47.5, seed) for seed in ("uno", "dos", "uno")]
+    assert all(46 < piece.length < 50 for piece in pieces)
+
+    def notes(piece):
+        return [(m.note, m.time) for m in piece.tracks[0] if m.type == "note_on"]
+    assert notes(pieces[0]) == notes(pieces[2]) != notes(pieces[1])
+
+
+def test_crossfade_offsets():
+    from src.video_builder import crossfade_graph
+    graph = crossfade_graph([90, 60, 120], 15, 30)
+    assert "offset=3.00000[x1]" in graph and "offset=5.00000[seq]" in graph and graph.count("duration=0.50000") == 2
+
+
+@pytest.mark.parametrize("theme", ["emotivo", "enigmas"])
+def test_prompts_have_no_loose_placeholders(theme):
+    from src.themes import THEMES
+    values = dict(language="es", today="hoy", min_words=1, max_words=2, format_rules="x", channel="c", count=5)
+    for text in (THEMES[theme].script, THEMES[theme].selector):
+        assert "{" not in text.format(**values)

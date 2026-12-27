@@ -19,9 +19,10 @@ from .outlier_finder import OutlierFinder, build_youtube_reader, fetch_transcrip
 from .quota import QuotaExceeded, QuotaTracker
 from .script_generator import ScriptError, ScriptGenerator, UnsuitableTopic
 from .state_store import StateStore, write_json
+from .themes import get_theme
 from .topic_selector import Idea, select_ideas
 from .trends import fetch_signals
-from .variety import STYLES, least_recent
+from .variety import least_recent
 
 log = logging.getLogger("main")
 
@@ -89,7 +90,7 @@ def run(cfg: dict[str, Any], output: Path) -> int:
                    "Baja `min_views` o `min_subs_ratio`, o añade palabras clave en `config.yaml`."])
         return 0
     generator = ScriptGenerator(cfg)
-    style = least_recent(list(STYLES), state.recent("style"))
+    style = least_recent(list(get_theme(cfg).styles), state.recent("style"))
     voice = least_recent(cfg["voice"]["edge_voices"], state.recent("voice"))
     cfg["voice"]["edge_voice"] = voice
     log.info("Estilo: %s | voz: %s", style, voice)
