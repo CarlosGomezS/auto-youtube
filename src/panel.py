@@ -4,12 +4,13 @@ from __future__ import annotations
 import json
 import logging
 import os
+import re
 import statistics
 import sys
 from datetime import datetime, timedelta, timezone
 from typing import Any
 
-from . import learning, planner, settings
+from . import alerts, audience, changes, distributor, learning, orders, planner, replies, settings
 from .config import ROOT, load_config, require_env
 from .logging_utils import setup_logging
 from .outlier_finder import build_youtube_reader
@@ -18,6 +19,7 @@ from .state_store import write_json
 log = logging.getLogger("panel")
 
 STATE = ROOT / "state"
+AUDIENCE_EVERY = 350  # minutos: YouTube renueva estos datos una vez al día
 BUFFER_EVERY = 110  # minutos: Buffer cuenta las consultas al mes
 
 
@@ -26,14 +28,20 @@ def _read(name: str, default: Any) -> Any:
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
 
 
+def seconds(text: str) -> int:
+    """PT1M5S -> 65"""
+    found = re.fullmatch(r"P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", text or "")
+    return sum(int(n or 0) * f for n, f in zip(found.groups(), (86400, 3600, 60, 1))) if found else 0
+
+
 def youtube_stats(youtube: Any, ids: list[str]) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     """Estadísticas públicas de los vídeos y del canal. Dos o tres unidades de cuota."""
     now, rows, channel = datetime.now(timezone.utc), [], {}
     for start in range(0, len(ids), 50):
-        for v in youtube.videos().list(part="snippet,statistics", id=",".join(ids[start:start + 50])).execute().get("items", []):
+        for v in youtube.videos().list(part="snippet,statistics,contentDetails", id=",".join(ids[start:start + 50])).execute().get("items", []):
             stats, sent = v.get("statistics", {}), v["snippet"]["publishedAt"]
             rows.append({"id": v["id"], "vistas": int(stats.get("viewCount", 0)), "me_gusta": int(stats.get("likeCount", 0)),
-                         "comentarios": int(stats.get("commentCount", 0)), "publicado": sent, "dias": round(learning._days(sent, now), 2)})
+                         "comentarios": int(stats.get("commentCount", 0)), "publicado": sent, "segundos": seconds(v.get("contentDetails", {}).get("duration", "")), "dias": round(learning._days(sent, now), 2)})
             channel.setdefault("id", v["snippet"]["channelId"])
     if channel:
         found = youtube.channels().list(part="snippet,statistics", id=channel["id"]).execute()["items"][0]
@@ -123,28 +131,40 @@ def main() -> int:
     os.environ["VIDEO_FORMAT"] = "short"
     cfg = load_config()
     now, decided = datetime.now(timezone.utc), settings.load()
-    entries = {f: _read(p.name, {"entries": []})["entries"] for f, p in planner.STATE.items()}
+    entries = {f: changes.apply(_read(p.name, {"entries": []})["entries"]) for f, p in planner.STATE.items()}
     replicas = _read("replicas.json", [])
     ids = [e["youtube_id"] for f in entries for e in entries[f] if e.get("youtube_id")][-300:]
-    stats, channel = youtube_stats(build_youtube_reader(require_env("YOUTUBE_API_KEY")), ids)
+    youtube = build_youtube_reader(require_env("YOUTUBE_API_KEY"))
+    stats, channel = youtube_stats(youtube, ids)
+    manual = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
     pulse = _read("pulso.json", {})
+    if os.environ.get("PROBAR_AVISO") == "true":
+        log.info("Aviso de prueba: %s", "enviado" if alerts.send("¡Funciona!", "Aquí te avisaré cuando un vídeo se dispare o haga falta algo.") else "no se ha podido enviar; revisa el secreto NTFY_TOPIC")
     posts, asked = pulse.get("buffer", []), pulse.get("buffer_fecha")
-    if not asked or now - datetime.fromisoformat(asked) > timedelta(minutes=BUFFER_EVERY) or os.environ.get("GITHUB_EVENT_NAME") != "schedule":
+    if not asked or now - datetime.fromisoformat(asked) > timedelta(minutes=BUFFER_EVERY) or os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
         fresh = learning.buffer_metrics()
         if fresh:
             posts = pulse["buffer"] = fresh[:200]
             pulse["buffer_fecha"] = now.isoformat(timespec="seconds")
+        pulse["desconectadas"] = distributor.disconnected()
     aliases = {r["title"]: r["youtube_id"] for r in replicas}
     texts = {r["youtube_id"]: " ".join(s["narration"] for s in r["scenes"]) for r in replicas}
     alive = {r["id"] for r in stats}
     rows = {}
+    texts |= {e["youtube_id"]: e["text"] for e in entries["short"] if e.get("youtube_id") and e.get("text")}
+    heard = _read("audiencia.json", {})
+    if manual or not heard.get("fecha") or now - datetime.fromisoformat(heard["fecha"]) > timedelta(minutes=AUDIENCE_EVERY):
+        heard = audience.update([{"id": r["id"], "seconds": r["segundos"], "text": texts.get(r["id"], "")} for r in stats], now)
     for form in entries:
         found = learning.gather(entries[form], stats, posts if form == "short" else [], aliases, now)
         # Fuera los que ya no están en YouTube, salvo los que esperan su hora o viven en otra red.
-        rows[form] = learning.score([r for r in found if r["id"] in alive or r["networks"] or any(t > now.isoformat() for t in r["plan"].values())])
+        rows[form] = learning.score([r for r in found if not r.get("cancelled") and (r["id"] in alive or r["networks"] or any(t > now.isoformat() for t in r["plan"].values()))])
         for row in rows[form]:
             row["text"] = row["text"] or texts.get(row["id"], "")
     pulse = take_pulse(pulse, [r for f in rows for r in rows[f]], channel, now)
+    alerts.run(rows, now.astimezone(planner.LOCAL), heard.get("permisos", {}), pulse.get("desconectadas", []), pulse.setdefault("avisados", {}))
+    if channel.get("id") and os.environ.get("GEMINI_API_KEY", "").strip():
+        replies.update(youtube, channel["id"], cfg)
     hours = learn_hours(pulse, rows)
     write_json(STATE / "pulso.json", pulse)
     write_json(STATE / "horas.json", hours)
@@ -158,7 +178,9 @@ def main() -> int:
         "fecha": now.isoformat(timespec="seconds"), "buffer_fecha": pulse.get("buffer_fecha"), "canal": channel,
         "resumen": summary(rows), "dias": dict(list(pulse["dias"].items())[-60:]), "curva": curve,
         "dias_de_curva": len({s[:10] for s in pulse.get("horas", {})}), "horas": hours, "horas_recomendadas": chosen,
-        "lecciones": _read("lecciones.json", {}), "voz": voice_today(), "temas": EMOTIVE_FIELDS,
+        "lecciones": _read("lecciones.json", {}), "permisos": {**heard.get("permisos", {}), "falta_api": bool(heard.get("falta_api")), "avisos": bool(os.environ.get("NTFY_TOPIC", "").strip())},
+        "audiencia": {k: heard[k] for k in ("horas", "visitas_shorts_90", "ingresos") if k in heard},
+        "pedidos": {k: v for form in entries for k, v in orders.progress({**decided, "orders": [o for o in decided["orders"] if o["form"] == form]}, entries[form]).items()}, "voz": voice_today(), "temas": EMOTIVE_FIELDS,
         "ventajas": {form: {f: {v: [round(a, 3), n] for v, (a, n) in learning.effects(rows[form], f).items()} for f in learning.FEATURES}
                      for form in rows},
         "tendencias": {form: _read(f"tendencias_{form}.json", [])[-20:] for form in rows},

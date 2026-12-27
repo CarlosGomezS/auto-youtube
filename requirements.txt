@@ -1,9 +1,10 @@
+cryptography>=45
 edge-tts>=7.4,<8
 faster-whisper>=1.2.1,<2
 google-api-python-client>=2.204,<3
-google-auth>=2.63,<3
 google-auth-httplib2>=0.4,<1
 google-auth-oauthlib>=1.6,<2
+google-auth>=2.63,<3
 google-genai>=3.12,<4
 httpx2
 jsonschema>=4.26,<5

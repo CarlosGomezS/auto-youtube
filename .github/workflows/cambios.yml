@@ -1,0 +1,60 @@
+name: Cambios desde la app
+# Otro título, otra hora o que no salga. Los datos llegan como variables: nunca se ejecutan como órdenes.
+
+on:
+  workflow_dispatch:
+    inputs:
+      accion:
+        type: choice
+        options: [titulo, mover, cancelar]
+        required: true
+      video:
+        description: "Identificador del vídeo"
+        type: string
+        required: true
+      valor:
+        description: "El título nuevo, o la fecha y hora (2027-01-05T19:00:00+01:00)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  cambiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Hacer el cambio
+        env:
+          ACCION: ${{ inputs.accion }}
+          VIDEO: ${{ inputs.video }}
+          VALOR: ${{ inputs.valor }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python -m src.manage
+      - name: Guardar
+        if: always()          # si una red falla, se recuerda lo que sí se ha cambiado
+        run: |
+          [ -d state/cambios ] || exit 0
+          git add state/cambios
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "chore: cambio desde la app [skip ci]"
+          for intento in 1 2 3 4 5; do
+            git push -q && exit 0
+            git pull -q --rebase
+            sleep 5
+          done
+          exit 1

@@ -40,6 +40,12 @@ def load(path: Path = FILE, day: str | None = None) -> dict[str, Any]:
                                         "notes": raw["indicaciones"].strip()[:600] if isinstance(raw.get("indicaciones"), str) else "",
                                         "excluded": [t for t in raw.get("temas_apagados") or [] if isinstance(t, str)]
                                         if isinstance(raw.get("temas_apagados"), list) else []}
+    clean["orders"] = []
+    for o in raw.get("pedidos") if isinstance(raw.get("pedidos"), list) else []:
+        if isinstance(o, dict) and re.fullmatch(r"[\w-]{4,40}", str(o.get("id") or "")) and o.get("forma") in KINDS:
+            idea, like = (o.get(k).strip() if isinstance(o.get(k), str) else "" for k in ("idea", "como"))
+            if idea or like:
+                clean["orders"].append({"id": o["id"], "form": o["forma"], "idea": idea[:500], "like": like[:40]})
     special = part(part(raw, "solo"), day or datetime.now(ZoneInfo("Europe/Madrid")).date().isoformat())
     for form, name in KINDS.items():
         clean["count"][form] = {n: _number(part(special, name).get(n), _number(part(raw, name).get(n), DEFAULTS[form], LIMITS[form]), LIMITS[form])

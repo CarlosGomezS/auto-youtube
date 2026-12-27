@@ -21,6 +21,7 @@ from typing import Any
 
 import requests
 
+from . import audience
 from .config import ROOT
 from .distributor import BufferError, _query
 from .llm import LLM, LLMError
@@ -93,7 +94,7 @@ def gather(entries: list[dict[str, Any]], youtube: list[dict[str, Any]], posts: 
         if e.get("status") == "uploaded":
             videos[e.get("youtube_id") or e["video_hash"]] = {"id": e.get("youtube_id") or e["video_hash"], "plan": e.get("plan") or {},
                 "posts": e.get("posts") or {}, "youtube_id": e.get("youtube_id"), "title": e.get("title") or "", "theme": e.get("theme"),
-                                       "date": e["date"], "text": e.get("text", ""), "networks": {},
+                                       "cancelled": bool(e.get("cancelled")), "like": e.get("like"), "date": e["date"], "text": e.get("text", ""), "networks": {},
                                        **{f: e.get(f) for f in FEATURES}}
     by_title = {_title_key(v["title"]): i for i, v in videos.items() if v["title"]} | {_title_key(t): i for t, i in aliases.items()}
     by_post = {p: i for i, v in videos.items() for p in v["posts"].values()}
@@ -110,6 +111,7 @@ def gather(entries: list[dict[str, Any]], youtube: list[dict[str, Any]], posts: 
                 "updated": post.get("updated", ""), "url": post["url"],
                 "likes": post.get("likes", post.get("reactions", 0)), "shares": post.get("shares", 0), "saves": post.get("saves", 0),
                 "comments": post.get("comments", 0), "watch": post.get("averageTimeWatched", 0)}
+    audience.attach(list(videos.values()))
     return list(videos.values())
 
 
@@ -190,6 +192,8 @@ otros canales pequeños que han tenido mucho más éxito del normal; y tus lecci
 
 - Compara los mejores con los peores: la primera frase, qué intriga deja, el tipo de emoción, el giro, el protagonista, el título, \
 la longitud. Busca la causa, no la anécdota.
+- «aguante» dice cuántos pasan del arranque (%), en qué segundo se ha ido la mitad y en qué segundo y frase se va más gente de golpe. \
+Es el dato que más enseña: explica qué tiene esa frase y cómo escribirla para que se queden.
 - Fíjate en si un vídeo va bien en una red y mal en otra.
 - De los vídeos ajenos aprende el mecanismo (qué emoción, qué promesa del título), nunca la historia.
 - Sé honesto con la muestra: con uno o dos vídeos, es una sospecha que va en «probar», no en «repetir». Si no hay datos propios \
@@ -214,7 +218,7 @@ def write_lessons(llm: LLM, form: str) -> dict[str, Any] | None:
     data = {"formato": "Shorts de menos de un minuto" if form == "short" else "vídeos largos con varias historias",
             "videos_puntuados": len(rows),
             "videos_propios": [{"titulo": r["title"], "nota": r["score"], "redes": r["networks"], "tema": r["field"],
-                                "estructura": r["style"], "texto": r["text"][:900]} for r in shown],
+                                "estructura": r["style"], "aguante": {k: v for k, v in (r.get("retencion") or {}).items() if k != "curva"}, "texto": r["text"][:900]} for r in shown],
             "ventajas": {f: {v: {"nota": round(a, 2), "videos": n} for v, (a, n) in effects(rows, f).items()} for f in FEATURES},
             "videos_ajenos_con_exito": trends[-30:], "lecciones_anteriores": lessons.get(form, {})}
     try:

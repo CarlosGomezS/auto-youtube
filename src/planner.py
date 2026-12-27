@@ -15,7 +15,7 @@ from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
 
-from . import settings as S
+from . import changes, orders, settings as S
 
 LOCAL = ZoneInfo("Europe/Madrid")
 HOURS_FILE = S.ROOT / "state" / "horas.json"
@@ -73,32 +73,45 @@ def hours_for(form: str, network: str, settings: dict[str, Any], learned: dict[s
 
 def _entries(form: str) -> list[dict[str, Any]]:
     try:
-        return json.loads(STATE[form].read_text(encoding="utf-8"))["entries"]
+        return changes.apply(json.loads(STATE[form].read_text(encoding="utf-8"))["entries"])
     except (OSError, ValueError, KeyError):
         return []
 
 
 def made_today(entries: list[dict[str, Any]], now: datetime, statuses: tuple[str, ...] = ("uploaded",)) -> int:
+    """Los pedidos hechos desde la app son un extra: no quitan sitio a los del día."""
     today = now.astimezone(LOCAL).date()
-    return sum(e["status"] in statuses and datetime.fromisoformat(e["date"]).astimezone(LOCAL).date() == today for e in entries)
+    return sum(e["status"] in statuses and not e.get("order") and datetime.fromisoformat(e["date"]).astimezone(LOCAL).date() == today for e in entries)
 
 
 def plan(form: str, settings: dict[str, Any], entries: list[dict[str, Any]], now: datetime | None = None,
-         learned: dict[str, Any] | None = None) -> dict[str, str]:
-    """{red: momento en UTC} para el próximo vídeo. Vacío si ya está todo programado para hoy y mañana."""
+         learned: dict[str, Any] | None = None, extra: bool = False) -> dict[str, str]:
+    """{red: momento en UTC} para el próximo vídeo. Vacío si ya está todo programado para hoy y mañana.
+
+    `extra`: es un pedido de la app, que se añade a los del día."""
     now = now or datetime.now(timezone.utc)
     local, soon = now.astimezone(LOCAL), now + timedelta(minutes=20)
     wanted = {n: c for n, c in settings["count"][form].items() if c}
     if not wanted or settings["paused"]:
         return {}
-    taken = {n: [datetime.fromisoformat(e["plan"][n]) for e in entries if (e.get("plan") or {}).get(n)] for n in wanted}
+    taken = {n: [(datetime.fromisoformat(e["plan"][n]), bool(e.get("order"))) for e in entries if (e.get("plan") or {}).get(n)] for n in wanted}
 
     def free(network: str, day: datetime) -> list[datetime]:
-        slots = [day.replace(hour=int(h[:2]), minute=int(h[3:]), second=0, microsecond=0).astimezone(timezone.utc)
-                 for h in hours_for(form, network, settings, learned)]
-        used = [t for t in taken[network] if t.astimezone(LOCAL).date() == day.date()]
-        if len(used) >= wanted[network]:
+        mine = [(t, o) for t, o in taken[network] if t.astimezone(LOCAL).date() == day.date()]
+        used, extras = [t for t, _ in mine], sum(o for _, o in mine)
+        if not extra and len(used) - extras >= wanted[network]:
             return []
+
+        def at(hours: list[str]) -> list[datetime]:
+            return [day.replace(hour=int(h[:2]), minute=int(h[3:]), second=0, microsecond=0).astimezone(timezone.utc) for h in hours]
+
+        slots = at(hours_for(form, network, settings, learned))
+        if extra or extras:  # más vídeos ese día: más huecos, sin pisar las horas elegidas a mano
+            more = {**settings, "auto": True, "count": {form: {network: min(8, wanted[network] + extras + extra)}}}
+            manual = [] if settings["auto"] else slots
+            slots = [] if extra else slots
+            slots += [s for s in at(hours_for(form, network, more, learned)) if all(abs((s - m).total_seconds()) > 1800 for m in manual)]
+            slots.sort()
         return [s for s in slots if s >= soon and all(abs((s - t).total_seconds()) > 1800 for t in used)]
 
     lead = max(wanted, key=lambda n: (wanted[n], n == "youtube"))
@@ -133,7 +146,11 @@ def needed(form: str, now: datetime | None = None) -> bool:
     """¿Hace falta crear otro vídeo ahora? (turnos automáticos)"""
     now = now or datetime.now(timezone.utc)
     settings, entries = S.load(), _entries(form)
-    return voice_left(now) and made_today(entries, now) < S.per_day(settings, form) and bool(plan(form, settings, entries, now))
+    if not voice_left(now):
+        return False
+    if orders.pending(settings, entries, form) and plan(form, settings, entries, now, extra=True):
+        return True
+    return made_today(entries, now) < S.per_day(settings, form) and bool(plan(form, settings, entries, now))
 
 
 if __name__ == "__main__":  # python -m src.planner short
