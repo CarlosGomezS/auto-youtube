@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-27T17:54:50+00:00",
-  "buffer_fecha": "2026-12-27T17:54:19+00:00",
+  "fecha": "2026-12-27T17:58:49+00:00",
+  "buffer_fecha": "2026-12-27T17:58:49+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
     "nombre": "Un Minuto para Sentir",
@@ -11,8 +11,8 @@
     "short": {
       "youtube": {
         "videos": 9,
-        "visitas": 2552,
-        "mediana": 104,
+        "visitas": 2644,
+        "mediana": 85,
         "likes": 62,
         "comments": 0,
         "shares": 0,
@@ -33,14 +33,14 @@
   },
   "dias": {
     "2026-12-27": {
-      "youtube": 127,
+      "youtube": 238,
       "tiktok": 0,
       "suscriptores": 2240
     }
   },
   "curva": {
     "17": 7.0,
-    "18": 118.0
+    "18": 229.0
   },
   "dias_de_curva": 1,
   "horas": {
@@ -608,7 +608,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 0.2,
+          "days": 0.21,
           "views": 0,
           "likes": 0,
           "comments": 0,
@@ -633,7 +633,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 0.23,
+          "days": 0.24,
           "views": 2,
           "likes": 0,
           "comments": 0,
@@ -684,7 +684,7 @@
       "networks": {
         "youtube": {
           "days": 0.28,
-          "views": 20,
+          "views": 25,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T11:10:39Z",
@@ -732,8 +732,8 @@
       "text": "Mi padre guardaba billetes de tren gastados en el fondo de la cartera. Todos estaban caducados desde hacía años. Ninguno servía ya para viajar a ninguna parte. Me extrañó ver tantos papeles inútiles. Hasta que miré la fecha exacta del último cartón. Coincidía con el día de aquella función escolar. Yo creí que él no había podido venir por trabajo. Pero allí estaba su asiento pagado, en la última fila. Viajó horas solo para verme actuar sin que yo le viera. Nunca me dijo que estuvo allí. Solo guardó el billete para recordar que nunca me dejó solo.",
       "networks": {
         "youtube": {
-          "days": 0.28,
-          "views": 314,
+          "days": 0.29,
+          "views": 316,
           "likes": 10,
           "comments": 0,
           "sent": "2026-12-27T11:04:32Z",
@@ -782,7 +782,7 @@
       "networks": {
         "youtube": {
           "days": 0.29,
-          "views": 36,
+          "views": 47,
           "likes": 2,
           "comments": 0,
           "sent": "2026-12-27T10:55:07Z",
@@ -831,7 +831,7 @@
       "networks": {
         "youtube": {
           "days": 0.3,
-          "views": 104,
+          "views": 85,
           "likes": 3,
           "comments": 0,
           "sent": "2026-12-27T10:40:13Z",
@@ -850,7 +850,7 @@
           "watch": 0
         },
         "tiktok": {
-          "days": 0.1,
+          "days": 0.2,
           "views": null,
           "sent": "2026-12-27T14:18:58.801Z",
           "updated": "2026-12-27T14:17:16.400Z",
@@ -880,7 +880,7 @@
       "networks": {
         "youtube": {
           "days": 0.38,
-          "views": 549,
+          "views": 569,
           "likes": 9,
           "comments": 0,
           "sent": "2026-12-27T08:52:21Z",
@@ -929,8 +929,8 @@
       "networks": {
         "youtube": {
           "days": 0.38,
-          "views": 1148,
-          "likes": 26,
+          "views": 1218,
+          "likes": 27,
           "comments": 0,
           "sent": "2026-12-27T08:46:51Z",
           "url": "https://youtu.be/AUsOnP5aQng"
@@ -977,9 +977,9 @@
       "text": "El viejo relojero apagó la luz dejando sus relojes cinco minutos adelantados. El barrio entero pensó que al anciano se le había ido la cabeza. Nadie entendía por qué adelantaba las manecillas antes de cerrar para siempre. En la pared aún colgaba el horario de los autobuses de la mañana. Cada día, los vecinos corrían al trabajo mirando de reojo ese escaparate. Creían que era tarde, apretaban el paso, y siempre llegaban a tiempo. Él nunca dijo nada. Solo les regalaba cinco minutos cada mañana. A veces, el mayor acto de amor es silencioso y lleva cuerda.",
       "networks": {
         "youtube": {
-          "days": 0.38,
-          "views": 38,
-          "likes": 1,
+          "days": 0.39,
+          "views": 39,
+          "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T08:40:59Z",
           "url": "https://youtu.be/RO8H-y46srs"
@@ -1067,8 +1067,8 @@
       "text": "Tras las fiestas, ordenando la cómoda de mi madre, encontré un sobre olvidado. Estaba lleno de billetes usados, doblados con paciencia durante años. Me extrañó ver tanto dinero guardado en el fondo, sin motivo aparente. Ella siempre ajustaba las cuentas del mes y nunca compraba nada para sí misma. Abrí una pequeña libreta que acompañaba a los billetes. Cada fecha anotada correspondía a una urgencia de sus hijos o nietos. No era dinero para caprichos, sino su colchón para rescatarnos sin avisar. Su mayor riqueza nunca fue lo que guardó, sino lo que estuvo dispuesta a dar.",
       "networks": {
         "youtube": {
-          "days": 0.44,
-          "views": 31,
+          "days": 0.45,
+          "views": 33,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T07:15:44Z",
