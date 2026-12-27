@@ -1,0 +1,25 @@
+name: Muestras de voz
+on:
+  push:
+    branches: [muestras]
+permissions:
+  contents: write
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -q "google-genai>=3.12,<4"
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python muestras.py
+      - if: always()
+        run: |
+          git add voces
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "muestras [skip ci]" && git push
