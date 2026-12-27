@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-27T19:33:10+00:00",
+  "fecha": "2026-12-27T19:36:18+00:00",
   "buffer_fecha": "2026-12-27T18:32:21+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,7 +11,7 @@
     "short": {
       "youtube": {
         "videos": 9,
-        "visitas": 2816,
+        "visitas": 2828,
         "mediana": 104,
         "likes": 65,
         "comments": 0,
@@ -22,7 +22,7 @@
     "long": {
       "youtube": {
         "videos": 4,
-        "visitas": 4,
+        "visitas": 5,
         "mediana": 1.0,
         "likes": 0,
         "comments": 0,
@@ -33,7 +33,7 @@
   },
   "dias": {
     "2026-12-27": {
-      "youtube": 672,
+      "youtube": 685,
       "tiktok": 0,
       "suscriptores": 2240
     }
@@ -42,7 +42,7 @@
     "17": 7.0,
     "18": 229.0,
     "19": 190.0,
-    "20": 244.0
+    "20": 257.0
   },
   "dias_de_curva": 1,
   "horas": {
@@ -535,23 +535,28 @@
     "largos": {
       "id": "PLPEygqueecLw",
       "titulo": "Historias emotivas para escuchar con calma",
-      "videos": []
+      "videos": [
+        "ShD3VGZKMe4",
+        "dcN58le8ygs",
+        "_K8h8HMXaP0",
+        "ovVTsVQvaLQ"
+      ]
     }
   },
   "canales": {},
   "semana": {
     "fecha": "2026-12-27",
     "cifras": {
-      "visitas": 659,
+      "visitas": 672,
       "visitas_antes": 0,
       "dias_medidos": 1,
       "suscriptores": 0,
       "videos": 14
     },
-    "titular": "Tus cortos sobre la familia y la memoria conectan muy bien.",
-    "bien": "El corto \"Por qué mi hermano nunca aró esa linde\" ha funcionado muy bien al captar la atención rápido, llegando a 1228 visitas.",
-    "mal": "Tenemos pocos datos y los vídeos con menos de dos días aún no se pueden juzgar, así que toca esperar.",
-    "cambio": "Aún estás aprendiendo con cada historia y ahora mismo quieres comprobar qué temas enganchan más desde el primer segundo."
+    "titular": "Semana con pocos datos y vídeos muy recientes.",
+    "bien": "El corto \"Por qué mi hermano nunca aró esa linde\" ha funcionado muy bien con 1241 visitas.",
+    "mal": "Hay varios vídeos con medio día o menos publicados y muy pocas visitas, pero un vídeo con menos de dos días aún no se puede juzgar.",
+    "cambio": "El sistema aún está aprendiendo y quiere comprobar qué temas conectan mejor con la audiencia."
   },
   "pedidos": {},
   "voz": {
@@ -703,7 +708,7 @@
       "networks": {
         "youtube": {
           "days": 0.33,
-          "views": 2,
+          "views": 3,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T11:38:43Z",
@@ -778,8 +783,8 @@
       "text": "Mi padre guardaba billetes de tren gastados en el fondo de la cartera. Todos estaban caducados desde hacía años. Ninguno servía ya para viajar a ninguna parte. Me extrañó ver tantos papeles inútiles. Hasta que miré la fecha exacta del último cartón. Coincidía con el día de aquella función escolar. Yo creí que él no había podido venir por trabajo. Pero allí estaba su asiento pagado, en la última fila. Viajó horas solo para verme actuar sin que yo le viera. Nunca me dijo que estuvo allí. Solo guardó el billete para recordar que nunca me dejó solo.",
       "networks": {
         "youtube": {
-          "days": 0.35,
-          "views": 314,
+          "days": 0.36,
+          "views": 316,
           "likes": 10,
           "comments": 0,
           "sent": "2026-12-27T11:04:32Z",
@@ -829,7 +834,7 @@
       "networks": {
         "youtube": {
           "days": 0.36,
-          "views": 60,
+          "views": 62,
           "likes": 2,
           "comments": 0,
           "sent": "2026-12-27T10:55:07Z",
@@ -929,7 +934,7 @@
       "networks": {
         "youtube": {
           "days": 0.45,
-          "views": 602,
+          "views": 608,
           "likes": 9,
           "comments": 0,
           "sent": "2026-12-27T08:52:21Z",
@@ -1028,7 +1033,7 @@
       "text": "El viejo relojero apagó la luz dejando sus relojes cinco minutos adelantados. El barrio entero pensó que al anciano se le había ido la cabeza. Nadie entendía por qué adelantaba las manecillas antes de cerrar para siempre. En la pared aún colgaba el horario de los autobuses de la mañana. Cada día, los vecinos corrían al trabajo mirando de reojo ese escaparate. Creían que era tarde, apretaban el paso, y siempre llegaban a tiempo. Él nunca dijo nada. Solo les regalaba cinco minutos cada mañana. A veces, el mayor acto de amor es silencioso y lleva cuerda.",
       "networks": {
         "youtube": {
-          "days": 0.45,
+          "days": 0.46,
           "views": 42,
           "likes": 0,
           "comments": 0,
@@ -1120,7 +1125,7 @@
       "networks": {
         "youtube": {
           "days": 0.51,
-          "views": 31,
+          "views": 33,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T07:15:44Z",
@@ -1178,7 +1183,7 @@
           "url": "https://youtu.be/8W0HCTJ27X0"
         },
         "tiktok": {
-          "days": 0.1,
+          "days": 0.2,
           "views": null,
           "sent": "2026-12-27T15:58:18.297Z",
           "updated": "2026-12-27T15:56:35.668Z",
