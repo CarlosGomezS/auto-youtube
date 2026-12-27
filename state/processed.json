@@ -53,6 +53,19 @@
       "field": "universo",
       "style": "mito",
       "voice": "es-ES-ElviraNeural"
+    },
+    {
+      "video_hash": "f88b2448ae4dc4437d406430",
+      "topic_hash": "3e43c9dd2e2e2af761db4ac4",
+      "source_topic_hash": "879e63505242f9d4d297b1ee",
+      "topic": "cubierto extra nochevieja significado",
+      "status": "dry_run",
+      "youtube_id": null,
+      "date": "2026-12-27T06:58:31+00:00",
+      "title": "Por qué sigo poniendo tu plato en Nochevieja",
+      "field": "paso del tiempo",
+      "style": "carta",
+      "voice": "es-ES-XimenaNeural"
     }
   ]
 }
