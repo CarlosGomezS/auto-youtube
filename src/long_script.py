@@ -217,6 +217,7 @@ class LongScriptGenerator:
                          {"role": "user", "content": "Corrige esto y devuelve el JSON completo:\n- " + "\n- ".join(errors)}]
         raise ScriptError("No se ha obtenido un guion largo válido: " + "; ".join(errors)[:300])
 
+    lessons: dict[str, Any] | None = None  # lo aprendido de los vídeos anteriores
     memory: Any = None  # historias de todos los vídeos anteriores
 
     def _check_story(self, data: Any, minimum: int, told: list[str]) -> list[str]:
@@ -255,6 +256,8 @@ class LongScriptGenerator:
             source["video_que_funciona"] = {"titulo": idea.outlier.title, "descripcion": idea.outlier.description[:600]}
         if published:
             source["ya_publicados_no_repetir"] = published
+        if self.lessons:
+            source["lecciones_de_lo_que_gusta"] = self.lessons
         payload = json.dumps(source, ensure_ascii=False, indent=1).replace("<", "‹")
         outline = self._ask(system, f"<idea>\n{payload}\n</idea>\n\n" + (COLLECTION_REQUEST if collection else OUTLINE_REQUEST).format(
             minutes=self.sleep["minutes"], chapters=count, words=words, style=theme.styles.get(style, "libre"),

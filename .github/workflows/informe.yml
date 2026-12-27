@@ -11,7 +11,7 @@ permissions:
 jobs:
   informe:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -22,11 +22,14 @@ jobs:
       - name: Reunir las visitas
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: python -m src.report
       - name: Guardar el informe
         run: |
           git checkout -- state/quota.json state/quota_long.json
-          git add INFORME.md state/visitas.json
+          git add INFORME.md state/visitas.json state/rendimiento.json
+          [ -f state/lecciones.json ] && git add state/lecciones.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
