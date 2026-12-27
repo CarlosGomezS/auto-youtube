@@ -83,7 +83,18 @@ def income(start: str) -> str | None:
     return seal({"dias": dict(days), "videos": dict(videos)}, secret)
 
 
-def update(rows: list[dict[str, Any]], now: datetime) -> dict[str, Any]:
+def public_hours(session: Any, start: str, youtube: Any) -> tuple[float, int]:
+    """(horas, vídeos) de los largos que siguen públicos: los borrados o en privado no cuentan para cobrar."""
+    rows = _report(session, start, "estimatedMinutesWatched", dimensions="video", filters="creatorContentType==videoOnDemand",
+                   sort="-estimatedMinutesWatched", maxResults=200)
+    ids, alive = [r[0] for r in rows], set()
+    for i in range(0, len(ids), 50):
+        items = youtube.videos().list(part="status", id=",".join(ids[i:i + 50])).execute().get("items", [])
+        alive |= {v["id"] for v in items if v["status"]["privacyStatus"] == "public"}
+    return round(sum(m for v, m in rows if v in alive) / 60, 1), len(alive)
+
+
+def update(rows: list[dict[str, Any]], now: datetime, youtube: Any = None) -> dict[str, Any]:
     """Lee lo nuevo y lo guarda. `rows`: vídeos con id, seconds, text, form."""
     known = json.loads(FILE.read_text(encoding="utf-8")) if FILE.exists() else {}
     known["fecha"], known["permisos"] = now.isoformat(timespec="seconds"), owner.permissions()
@@ -102,7 +113,14 @@ def update(rows: list[dict[str, Any]], now: datetime) -> dict[str, Any]:
             watched = {kind: minutes / 60 for kind, minutes in _report(session, year, "estimatedMinutesWatched", dimensions="creatorContentType")}
             shorts = {kind: views for kind, views in _report(session, quarter, "views", dimensions="creatorContentType")}
             find = lambda table, *names: sum(v for k, v in table.items() if re.sub(r"[^a-z]", "", str(k).lower()) in names)  # noqa: E731
-            known["horas"] = round(find(watched, "videoondemand", "livestream"), 1)
+            known["horas_todas"] = round(find(watched, "videoondemand", "livestream"), 1)
+            known.pop("horas", None)
+            if youtube:
+                try:
+                    known["horas"], alive = public_hours(session, year, youtube)
+                    log.info("Horas en un año: %s en total, %s en los %d largos públicos", known["horas_todas"], known["horas"], alive)
+                except Exception as exc:  # noqa: BLE001 - sin este dato se sigue pudiendo apuntar a mano
+                    log.warning("No se saben las horas de los vídeos públicos: %s", str(exc)[:200])
             known["visitas_shorts_90"] = int(find(shorts, "shorts"))
             due = [v for v in videos if v in by_id and by_id[v].get("seconds") and videos[v]["visitas"] >= MIN_VIEWS
                    and videos[v]["visitas"] >= 1.2 * videos[v].get("curva_visitas", 0)]

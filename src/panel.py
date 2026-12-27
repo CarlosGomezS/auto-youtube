@@ -154,7 +154,7 @@ def main() -> int:
     texts |= {e["youtube_id"]: e["text"] for e in entries["short"] if e.get("youtube_id") and e.get("text")}
     heard = _read("audiencia.json", {})
     if manual or not heard.get("fecha") or now - datetime.fromisoformat(heard["fecha"]) > timedelta(minutes=AUDIENCE_EVERY):
-        heard = audience.update([{"id": r["id"], "seconds": r["segundos"], "text": texts.get(r["id"], "")} for r in stats], now)
+        heard = audience.update([{"id": r["id"], "seconds": r["segundos"], "text": texts.get(r["id"], "")} for r in stats], now, youtube)
     for form in entries:
         found = learning.gather(entries[form], stats, posts if form == "short" else [], aliases, now)
         # Fuera los que ya no están en YouTube, salvo los que esperan su hora o viven en otra red.
