@@ -19,13 +19,21 @@ SCALE = [0, 2, 4, 5, 7, 9, 11]
 ARPEGGIOS = [[0, 2, 4, 7, 4, 2, 4, 2], [0, 4, 7, 9, 7, 4, 7, 4], [0, 4, 2, 4, 7, 4, 2, 4]]
 MOTIFS = [[(0, 2), (1, 1), (2, 1)], [(2, 1), (1, 1), (0, 2)], [(0, 1), (2, 1), (1, 2)], [(4, 1.5), (2, .5), (1, 2)], [(2, 3), (1, 1)]]
 PIANO, STRINGS, CELLO = 0, 1, 2
+# (melodía, colchón, grave) en instrumentos General MIDI. Mismo carácter, distinto color en cada vídeo.
+PALETTES = {
+    "piano y cuerdas": (0, 48, 42),
+    "guitarra y cuerdas": (24, 49, 42),
+    "caja de música": (10, 50, 43),
+    "piano y coro": (0, 52, 42),
+    "arpa y chelo": (46, 48, 42),
+}
 
 
 def _pitch(degree: int, root: int) -> int:
     return root + 12 * (degree // 7) + SCALE[degree % 7]
 
 
-def compose(seconds: float, seed: str) -> mido.MidiFile:
+def compose(seconds: float, seed: str, palette: str = "piano y cuerdas") -> mido.MidiFile:
     rng = random.Random(seed)
     root = rng.choice([48, 50, 51, 53, 55, 56])  # Do, Re, Mib, Fa, Sol, Lab
     bpm = rng.uniform(62, 74)
@@ -70,7 +78,7 @@ def compose(seconds: float, seed: str) -> mido.MidiFile:
     for step in (0, 2, 4):
         play(end, beat * 3.6, STRINGS, _pitch(step, root), 66)
 
-    return _to_midi(notes)
+    return _to_midi(notes, PALETTES[palette])
 
 
 def compose_sleep(seconds: float, seed: str) -> mido.MidiFile:
@@ -96,12 +104,14 @@ def compose_sleep(seconds: float, seed: str) -> mido.MidiFile:
     return _to_midi(notes)
 
 
-def _to_midi(notes: list[tuple[float, float, int, int, int]]) -> mido.MidiFile:
+def _to_midi(notes: list[tuple[float, float, int, int, int]],
+             programs: tuple[int, int, int] = PALETTES["piano y cuerdas"]) -> mido.MidiFile:
     midi = mido.MidiFile(ticks_per_beat=TICKS)
     track = mido.MidiTrack()
     midi.tracks.append(track)
     track.append(mido.MetaMessage("set_tempo", tempo=500_000))  # 1 s = 2 * TICKS
-    for channel, program, volume, pan, reverb in ((PIANO, 0, 112, 60, 80), (STRINGS, 48, 74, 74, 100), (CELLO, 42, 78, 48, 95)):
+    for channel, program, volume, pan, reverb in (
+            (PIANO, programs[0], 112, 60, 80), (STRINGS, programs[1], 74, 74, 100), (CELLO, programs[2], 78, 48, 95)):
         track.append(mido.Message("program_change", channel=channel, program=program))
         for control, value in ((7, volume), (10, pan), (91, reverb)):
             track.append(mido.Message("control_change", channel=channel, control=control, value=value))
@@ -117,12 +127,13 @@ def _to_midi(notes: list[tuple[float, float, int, int, int]]) -> mido.MidiFile:
     return midi
 
 
-def make_music(seconds: float, seed: str, workdir: Path, name: str = "musica", sleep: bool = False) -> Path:
+def make_music(seconds: float, seed: str, workdir: Path, name: str = "musica", sleep: bool = False,
+               palette: str = "piano y cuerdas") -> Path:
     soundfont = next((s for s in SOUNDFONTS if Path(s).exists()), None)
     if not soundfont:
         raise MediaError("Falta el banco de sonidos: instala fluidsynth y fluid-soundfont-gm")
     score, raw, final = workdir / f"{name}.mid", workdir / f"{name}_cruda.wav", workdir / f"{name}.wav"
-    (compose_sleep if sleep else compose)(seconds, seed).save(score)
+    (compose_sleep(seconds, seed) if sleep else compose(seconds, seed, palette)).save(score)
     run(["fluidsynth", "-ni", "-g", "0.6", "-r", "48000", "-o", "synth.reverb.room-size=0.75", "-o", "synth.reverb.level=0.6",
          "-F", str(raw), soundfont, str(score)], timeout=300)
     # Quita aspereza digital y retumbe para que quede cálido y deje sitio a la voz.

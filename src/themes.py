@@ -176,8 +176,11 @@ Recibes tres listas de datos: vídeos que están funcionando muy por encima de l
 busca hoy en Google y titulares del día.
 
 Propón {count} ideas, de mejor a peor. Una gran idea:
-- Toca algo que casi todo el mundo ha vivido: un padre callado, la casa de los abuelos, una amistad perdida, un perro que \
-espera, una llamada que no se hizo, el primer día de algo, alguien que ayudó sin pedir nada.
+- Toca algo que casi todo el mundo ha vivido o teme vivir. Hay muchísimo más que abuelos y objetos guardados: dos hermanos \
+que no se hablan, una madre que aprende a leer a los setenta, un amor que llegó tarde, una amistad que se apagó sin pelea, la \
+maestra que creyó en alguien, quien emigró y vuelve, un padre primerizo de madrugada, el último día de una tienda de barrio, \
+la silla de un compañero, un taxista y su pasajera, una promesa rota, una disculpa a tiempo.
+- Puede ser triste de verdad. La tristeza vale si nace del cariño y al final deja algo a lo que agarrarse.
 - Parte de un detalle concreto y sorprendente (un objeto, una costumbre, una frase) y tiene un giro que cambia su sentido.
 - Emociona desde el cariño y termina dejando consuelo. No vive de la desgracia: como mucho una de cada tres trata de una pérdida.
 - Se cuenta en 45 segundos y se ilustra con imágenes de archivo sencillas: manos, casas, caminos, luz, mar.
@@ -192,7 +195,8 @@ de deporte, política, famosos o sucesos.
 Variedad: no repitas ni te acerques a los temas ya tratados. Las ideas deben ser de campos distintos entre sí y evitar los \
 de campos_recientes. Mira historias_ya_contadas y evita repetir su mecanismo aunque cambie el personaje: si ya hay una de \
 alguien que encuentra algo guardado (dinero, una nota, una caja, un cajón) de un familiar, esa vía está agotada. Alterna \
-hallazgos con encuentros, conversaciones, costumbres, esperas, viajes, oficios y despedidas. Cambia también de emoción: ternura, nostalgia, orgullo, gratitud, perdón, esperanza.
+hallazgos con encuentros, conversaciones, costumbres, esperas, viajes, oficios y despedidas. Abuelos, como mucho una de \
+cada seis. Cambia de protagonista (edad, oficio, país, época), de lugar y de relación entre los personajes. Cambia también de emoción: ternura, nostalgia, orgullo, gratitud, perdón, esperanza.
 
 Aprende de resultados_propios: son los vídeos ya publicados en el canal con sus visitas por día. Busca qué tienen en \
 común los que mejor van y propón ideas con esa misma fuerza, sin repetirlas. Con menos de cinco vídeos emotivos, no saques \
@@ -207,11 +211,16 @@ EMOTIVE_STYLES = {
     "objeto": "Todo gira en torno a un objeto cotidiano que guarda una historia; su significado cambia en el último tercio.",
     "recuerdo": "Un adulto recuerda en primera persona una escena de su infancia y comprende ahora lo que entonces no vio.",
     "gesto": "Un desconocido hace algo pequeño por otra persona, y años después se descubre lo que provocó.",
+    "conversacion": "Una conversación breve entre dos personas en un lugar corriente (un taxi, un ascensor, un banco) que lo cambia todo.",
+    "dos_vidas": "La misma escena vista primero por uno y después por el otro; solo al juntarlas se entiende.",
+    "ultima_vez": "Las últimas veces que no sabíamos que lo eran, a través de una historia concreta.",
+    "reencuentro": "Dos personas que se perdieron vuelven a encontrarse; empieza por el momento de verse y va hacia atrás.",
     "reflexion": "Una reflexión sobre el paso del tiempo construida con momentos concretos, del desayuno a la vejez, que acaba en hoy.",
     "historia": "Una historia real muy conocida y documentada de lealtad, amor o bondad, contada con hechos exactos (fiction=false).",
 }
-EMOTIVE_FIELDS = ["madres y padres", "abuelos", "infancia", "hermanos y amistad", "amor de pareja", "animales fieles",
-                  "bondad de desconocidos", "segundas oportunidades", "paso del tiempo", "trabajo y esfuerzo"]
+EMOTIVE_FIELDS = ["madres e hijos", "padres e hijos", "hermanos", "abuelos y nietos", "amor que llega", "amor que se va",
+                  "amistad", "maestros y alumnos", "animales fieles", "desconocidos buenos", "emigrar y volver",
+                  "trabajo y barrio", "infancia", "soledad y compañía", "perdón", "sueños cumplidos tarde", "despedidas"]
 
 
 SLEEP_SELECTOR = """Eres el editor jefe de «{channel}», un canal de YouTube en {language} de historias largas para dormir: \

@@ -101,3 +101,27 @@ def test_previous_twists_reach_editor_and_writer(tmp_path):
     idea = select_ideas(llm, load_config(), [], [], state)[0]
     ScriptGenerator(load_config(), llm).generate(idea, "carta", state.recent_stories())
     assert all("Monedas con una nota" in text for text in seen[:2])
+
+
+def test_worn_out_resources_go_last(tmp_path):
+    state = StateStore(tmp_path / "p.json")
+    state.add(video_id="a", source_title="b", topic="hucha vieja", status="uploaded", title="La hucha de mi abuelo", twist="x")
+    answer = {"ideas": [row("El reloj del abuelo", 10, field="amistad"), row("Dos hermanos sin hablarse", 7, field="hermanos")]}
+    ideas = select_ideas(SimpleNamespace(ask=lambda *a: json.dumps(answer)), load_config(), [], [], state)
+    assert [i.topic for i in ideas] == ["Dos hermanos sin hablarse", "El reloj del abuelo"]
+
+
+def test_clips_are_not_reused_between_videos(tmp_path):
+    from src.visuals import Asset, VisualLibrary
+    state = StateStore(tmp_path / "p.json")
+    state.add(video_id="a", source_title="b", topic="c", status="uploaded", clips=["v1"])
+    asset = [Asset(f"v{i}", "u", "video", "A", "p") for i in (1, 2)]
+    library = VisualLibrary({"fallback_query": "x", "avoid": state.recent_clips()}, (10, 20), tmp_path,
+                            SimpleNamespace(search=lambda q, p: asset))
+    import src.visuals as visuals
+    original, visuals.download = visuals.download, lambda url, target: target
+    try:
+        library.get("q", 0)
+    finally:
+        visuals.download = original
+    assert list(library.credits) == ["v2"]

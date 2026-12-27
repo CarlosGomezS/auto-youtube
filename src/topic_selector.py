@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import logging
+import re
 from dataclasses import dataclass, field
 from datetime import datetime
 from typing import Any
@@ -34,6 +35,21 @@ IDEAS_SCHEMA = {
         "required": ["field", "topic", "hook", "angle", "why_now", "outlier_id", "signal_ids", "interest"],
     }}},
 }
+
+# Recursos que cansan enseguida: si uno sale en los últimos vídeos, sus ideas pasan al final de la lista.
+MOTIFS = {
+    "abuelos": r"\babuel[oa]s?\b",
+    "objeto guardado": r"\b(caj[oó]n|caja|cajita|sobre|hucha|desv[aá]n|armario|c[oó]moda|ba[uú]l|libreta|nota|bolsillo)\b",
+    "carta": r"\bcartas?\b",
+    "perro": r"\bperr[oa]s?\b",
+    "silla o plato vacío": r"\b(silla|plato|cubierto|hueco)\b",
+}
+
+
+def worn_out(text: str, stories: list[dict[str, str]], window: int = 5) -> bool:
+    recent = " ".join(f"{s['titulo']} {s['giro']}" for s in stories[-window:])
+    return any(re.search(p, text, re.I) and re.search(p, recent, re.I) for p in MOTIFS.values())
+
 
 @dataclass
 class Idea:
@@ -95,7 +111,9 @@ def select_ideas(llm: LLM, cfg: dict[str, Any], outliers: list[Outlier], signals
         ideas = []
     ideas = [i for i in ideas if i.topic.strip() and not state.topic_seen(i.topic)]
     # Orden estable: primero las de campos que no se acaban de tocar, conservando la nota.
-    ideas.sort(key=lambda i: i.field_name in recent_fields)
+    stories = state.recent_stories()
+    ideas.sort(key=lambda i: (cfg["content"]["theme"] == "emotivo" and worn_out(f"{i.topic} {i.hook} {i.angle}", stories),
+                              i.field_name in recent_fields))
     for idea in ideas:
         log.info("Idea %d/10 | %s | %s | %s", idea.interest, idea.topic, idea.hook, idea.why_now)
     return ideas + ideas_from_outliers(outliers)

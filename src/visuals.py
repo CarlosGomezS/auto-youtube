@@ -127,7 +127,7 @@ class VisualLibrary:
         self.fallback_query = opts["fallback_query"]
         self.provider = provider or PROVIDERS[opts["provider"]]()
         self.cache: dict[str, list[Asset]] = {}
-        self.used: set[str] = set()
+        self.used: set[str] = set(opts.get("avoid") or [])  # clips de vídeos anteriores
         self.credits: dict[str, str] = {}
         self.generated = 0
 

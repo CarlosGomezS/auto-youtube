@@ -7,7 +7,7 @@ import math
 import random
 import re
 import shutil
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
@@ -38,6 +38,7 @@ class BuiltVideo:
     srt: Path
     seconds: float
     credits: list[str]
+    clips: list[str] = field(default_factory=list)
 
 
 def plan_shots(scene_ends: list[float], total: float, max_shot: float, fps: int) -> list[tuple[int, int]]:
@@ -85,7 +86,7 @@ def get_music(opts: dict[str, Any], seconds: float, seed: str, workdir: Path) ->
         return random.choice(tracks)
     if opts["compose"]:
         try:
-            return make_music(seconds, seed, workdir)
+            return make_music(seconds, seed, workdir, palette=opts.get("palette", "piano y cuerdas"))
         except MediaError as exc:
             log.warning("No se ha podido componer la música: %s", exc)
     return None
@@ -214,4 +215,4 @@ def build_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, workd
     srt = Path(shutil.copy(workdir / "subtitulos.srt", output / "subtitulos.srt"))
     credits = sorted(set(library.credits.values()))
     (output / "creditos.json").write_text(json.dumps(credits, ensure_ascii=False, indent=2), encoding="utf-8")
-    return BuiltVideo(final, thumbnail, srt, seconds, credits)
+    return BuiltVideo(final, thumbnail, srt, seconds, credits, list(library.credits))

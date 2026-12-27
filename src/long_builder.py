@@ -201,4 +201,5 @@ def build_long_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, 
     if not cover.exists():
         ffmpeg("-ss", 3, "-i", workdir / order[0], "-frames:v", 1, cover)
     thumbnail = build_night_thumbnail(cover, script["thumbnail_text"], FONTS / "CrimsonText-SemiBold.ttf", output / "miniatura.jpg")
-    return BuiltVideo(final, thumbnail, final, seconds, sorted(set(library.credits.values())))
+    return BuiltVideo(final, thumbnail, final, seconds, sorted(set(library.credits.values())),
+                      list(library.credits))

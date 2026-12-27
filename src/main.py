@@ -16,6 +16,7 @@ from .llm import LLMUnavailable
 from .logging_utils import redact, setup_logging
 from .notifier import send_to_telegram
 from .long_script import LongScriptGenerator
+from .music_maker import PALETTES
 from .outlier_finder import OutlierFinder, build_youtube_reader, fetch_transcript
 from .quota import QuotaExceeded, QuotaTracker
 from .script_generator import ScriptError, ScriptGenerator, UnsuitableTopic
@@ -95,7 +96,9 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     style = least_recent(list(get_theme(cfg).styles), state.recent("style"))
     voice = least_recent(cfg["voice"]["edge_voices"], state.recent("voice"))
     cfg["voice"]["edge_voice"] = voice
-    log.info("Estilo: %s | voz: %s", style, voice)
+    sound = least_recent(list(PALETTES), state.recent("sound"))
+    cfg["music"]["palette"], cfg["visuals"]["avoid"] = sound, state.recent_clips()
+    log.info("Estilo: %s | voz: %s | música: %s", style, voice, sound)
     ideas = select_ideas(generator.llm, cfg, candidates, signals, state, finder.own_results())
     chosen = choose_and_write(cfg, generator, ideas, state, style)
     if not chosen:
@@ -125,7 +128,7 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     lines += [f"- Actualidad: {s.title}" for s in idea.signals]
     lines += [f"- Ángulo propio: {script['original_angle']}", f"- Duración: {built.seconds:.1f} s"]
     details = {"title": script["title"], "field": idea.field_name, "style": style, "voice": voice,
-               "twist": script["original_angle"][:300]}
+               "twist": script["original_angle"][:300], "clips": built.clips, "sound": sound}
     if dry_run:
         if cfg["state"]["remember_dry_runs"]:
             state.add(video_id=idea.key, source_title=idea.source_title, topic=script["topic"],
