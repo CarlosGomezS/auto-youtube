@@ -13,7 +13,7 @@ import tempfile
 from pathlib import Path
 
 from .config import ROOT, apply_theme, load_config
-from .distributor import share_everywhere
+from .distributor import ready_services, share_everywhere
 from .logging_utils import setup_logging
 from .music_maker import PALETTES
 from .state_store import write_json
@@ -26,14 +26,17 @@ PENDING = ROOT / "state" / "replicas.json"
 def main() -> int:
     setup_logging()
     items = json.loads(PENDING.read_text(encoding="utf-8")) if PENDING.exists() else []
-    index = next((i for i, item in enumerate(items) if not item["done"]), None)
+    cfg = load_config()
+    ready = ready_services(cfg["social"])
+    index = next((i for i, item in enumerate(items) if set(ready) - set(item["done"])), None)
     if index is None:
         log.info("No queda ningún Short por llevar a otras redes")
         return 0
     item = items[index]
     log.info("Short: %s", item["title"])
-    cfg = load_config()
     apply_theme(cfg, "emotivo")
+    cfg["social"]["services"] = missing = [s for s in ready if s not in item["done"]]
+    log.info("Falta en: %s", ", ".join(missing))
     cfg["music"]["palette"] = list(PALETTES)[index % len(PALETTES)]
     script = {**item, "thumbnail_text": "", "description": f"{item['description']}\n\nRelato de ficción."}
     script["thumbnail_text"] = " ".join(item["title"].split()[:3])
@@ -42,10 +45,12 @@ def main() -> int:
         built = build_video(script, cfg, ROOT / "output", workdir)
     finally:
         shutil.rmtree(workdir, ignore_errors=True)
-    item["done"] = share_everywhere(built.video, script, cfg["social"])
+    shared = share_everywhere(built.video, script, cfg["social"])
+    item["done"] += shared
     write_json(PENDING, items)
-    log.info("Publicado en: %s. Quedan %d", ", ".join(item["done"]) or "ninguna red", sum(not i["done"] for i in items))
-    return 0 if item["done"] else 1
+    log.info("Publicado en: %s. Quedan %d", ", ".join(shared) or "ninguna red",
+             sum(bool(set(ready) - set(i["done"])) for i in items))
+    return 0 if shared else 1
 
 
 if __name__ == "__main__":

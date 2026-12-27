@@ -36,7 +36,7 @@ def fake_buffer(monkeypatch, services, message=None, status="sent"):
         if "createPost" in query:
             return Reply({"data": {"createPost": {"message": message} if message else {"post": {"id": "p"}}}})
         if "channels" in query:
-            return Reply({"data": {"channels": [{"id": s, "service": s} for s in services]}})
+            return Reply({"data": {"channels": [{"id": s, "service": s.split("-")[0], "type": s.split("-")[-1]} for s in services]}})
         return Reply({"data": {"account": {"organizations": [{"id": "org"}]}}})
 
     monkeypatch.setattr(distributor, "request", request)
@@ -107,3 +107,11 @@ def test_rejected_by_the_network_does_not_count(tmp_path, monkeypatch):
     video.write_bytes(b"1234")
     fake_buffer(monkeypatch, ["tiktok"], status="error")
     assert distributor.share_everywhere(video, SCRIPT, OPTS) == []
+
+
+def test_personal_instagram_is_skipped(tmp_path, monkeypatch):
+    video = tmp_path / "v.mp4"
+    video.write_bytes(b"1234")
+    fake_buffer(monkeypatch, ["instagram-profile", "tiktok-account"])
+    assert distributor.ready_services(OPTS) == ["tiktok"]
+    assert distributor.share_everywhere(video, SCRIPT, OPTS) == ["tiktok"]
