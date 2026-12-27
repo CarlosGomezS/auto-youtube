@@ -1,0 +1,54 @@
+name: Shorts anteriores a otras redes
+# Un Short ya publicado en YouTube cada vez, hasta acabar la lista de state/replicas.json. Después no hace nada.
+
+on:
+  schedule:
+    - cron: "17 11 * * *"
+    - cron: "17 17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-youtube-replicas
+  cancel-in-progress: false
+
+jobs:
+  replicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Instalar
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fluidsynth fluid-soundfont-gm
+          pip install -q -r requirements.txt
+      - name: Montar y publicar
+        env:
+          VIDEO_FORMAT: short
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python -m src.replicate
+      - name: Guardar lo hecho
+        if: always()
+        run: |
+          git add state/replicas.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: Short llevado a otras redes [skip ci]"
+          for intento in 1 2 3 4 5; do
+            git push && exit 0
+            git pull --rebase
+            sleep 5
+          done
+          exit 1
