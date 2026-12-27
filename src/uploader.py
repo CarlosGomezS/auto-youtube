@@ -43,16 +43,28 @@ def is_retriable(error: HttpError) -> bool:
     return error.resp.status in RETRIABLE_STATUS or error_reason(error) in {"rateLimitExceeded", "userRateLimitExceeded"}
 
 
+def explain_refresh_error(detail: str) -> str:
+    """Señala qué secreto hay que corregir."""
+    if "client was not found" in detail:
+        return "YOUTUBE_CLIENT_ID no es correcto: Google no encuentra ese cliente. Cópialo de nuevo, entero"
+    if "invalid_client" in detail:
+        return "YOUTUBE_CLIENT_SECRET no corresponde a YOUTUBE_CLIENT_ID. Cópialo de nuevo"
+    if "unauthorized_client" in detail:
+        return "YOUTUBE_REFRESH_TOKEN se creó con otro cliente: genera uno con tu ID y tu secreto puestos en OAuth Playground"
+    return ("YOUTUBE_REFRESH_TOKEN está caducado, revocado o mal copiado. Comprueba que la app OAuth esté 'En producción' "
+            "(en 'Prueba' caduca a los 7 días) y repite el paso 5 del README")
+
+
 def build_uploader_client() -> Any:
+    if not require_env("YOUTUBE_CLIENT_ID").endswith(".apps.googleusercontent.com"):
+        raise UploadError("YOUTUBE_CLIENT_ID no es correcto: debe acabar en .apps.googleusercontent.com")
     credentials = Credentials(
         token=None, refresh_token=require_env("YOUTUBE_REFRESH_TOKEN"), client_id=require_env("YOUTUBE_CLIENT_ID"),
         client_secret=require_env("YOUTUBE_CLIENT_SECRET"), token_uri="https://oauth2.googleapis.com/token", scopes=SCOPES)
     try:
         credentials.refresh(Request())
     except RefreshError as exc:
-        raise UploadError(
-            "Google rechaza el refresh_token (caducado o revocado). Comprueba que la app OAuth esté 'En producción' "
-            "(en 'Prueba' caduca a los 7 días) y repite scripts/setup_oauth.py") from exc
+        raise UploadError(explain_refresh_error(str(exc))) from exc
     return build("youtube", "v3", credentials=credentials, cache_discovery=False)
 
 

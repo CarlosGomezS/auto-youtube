@@ -7,7 +7,7 @@ from httplib2 import Response
 from src.logging_utils import RedactingFormatter
 from src.subtitles import group_words
 from src.tts import Word, estimate_words, restore_punctuation, words_from_characters
-from src.uploader import UploadError, build_body, resumable_upload
+from src.uploader import UploadError, build_body, build_uploader_client, explain_refresh_error, resumable_upload
 from src.video_builder import plan_shots
 
 
@@ -93,3 +93,14 @@ def test_only_one_video_per_day(monkeypatch, tmp_path, event, dry_run, status, s
     else:  # sigue adelante y se detiene al pedir la primera clave
         with pytest.raises(ValueError, match="YOUTUBE_API_KEY"):
             main.run(cfg, tmp_path)
+
+
+def test_credential_errors_name_the_wrong_secret(monkeypatch):
+    assert "CLIENT_ID" in explain_refresh_error("invalid_client: The OAuth client was not found.")
+    assert "CLIENT_SECRET" in explain_refresh_error("invalid_client: Unauthorized")
+    assert "REFRESH_TOKEN" in explain_refresh_error("unauthorized_client: Unauthorized")
+    assert "REFRESH_TOKEN" in explain_refresh_error("invalid_grant: Bad Request")
+    for name in ("YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET", "YOUTUBE_REFRESH_TOKEN"):
+        monkeypatch.setenv(name, "algo-mal-pegado")
+    with pytest.raises(UploadError, match="googleusercontent"):
+        build_uploader_client()

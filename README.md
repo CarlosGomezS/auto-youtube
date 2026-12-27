@@ -151,7 +151,7 @@ No se usa `yt-dlp`: YouTube suele bloquear las IP de centros de datos como las d
 ## Problemas frecuentes
 | Mensaje | Solución |
 |---|---|
-| `Google rechaza el refresh_token` | App en *Prueba* o permiso retirado: publícala y repite el paso 5 |
+| `YOUTUBE_CLIENT_ID`, `YOUTUBE_CLIENT_SECRET` o `YOUTUBE_REFRESH_TOKEN` no es correcto | Vuelve a copiar ese dato (paso 5) y edita el secreto |
 | `Hoy no hay ningún outlier` | Baja `min_views` o `min_subs_ratio`, o añade palabras clave |
 | `Ningún modelo gratuito de Gemini responde` | Se ha agotado el cupo del día: mañana vuelve a funcionar |
 | `edge-tts no responde` | Relanza el trabajo o cambia `voice.provider` |

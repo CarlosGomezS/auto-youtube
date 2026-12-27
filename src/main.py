@@ -137,7 +137,7 @@ def main() -> int:
         return 1
     except Exception as exc:
         log.exception("Fallo inesperado")
-        summarize([f"### Fallo: {type(exc).__name__}", "", "Detalle en `ejecucion.log`, dentro de Artifacts."])
+        summarize([f"### Fallo: {type(exc).__name__}", "", str(exc)[:300], "", "Detalle en `ejecucion.log`, dentro de Artifacts."])
         return 1
 
 
