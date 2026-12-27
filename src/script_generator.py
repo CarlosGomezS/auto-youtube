@@ -64,8 +64,20 @@ def copied_sequence(text: str, source: str, size: int = COPIED_WORDS) -> str | N
     return next((" ".join(a[i:i + size]) for i in range(len(a) - size + 1) if tuple(a[i:i + size]) in known), None)
 
 
+# Formas que en español llevan tilde siempre (o casi siempre): delatan un texto escrito sin acentos.
+UNACCENTED = re.compile(
+    r"\b(\w+(?:c|[^\Ws]s)ion|mas|limites?|tambien|despues|ademas|segun|asi|aqui|ahi|alla|atras|detras|jamas|quiza|quizas|dias?|"
+    r"anos?|espana|espanol|energia|teoria|fisica|quimica|matematicas?|cientificos?|cientificas?|historicos?|historicas?|"
+    r"oceanos?|atomos?|unicos?|unicas?|ultimos?|ultimas?|rapidos?|rapidas?|numeros?|facil|dificil|"
+    r"increible|todavia|habia|podria|tenia|traves|galactic[oa]s?|crater|area|arbol)\b", re.I)
+
+
+def missing_accents(text: str) -> list[str]:
+    return sorted({m.group(0).lower() for m in UNACCENTED.finditer(text)})
+
+
 def validate_script(data: Any, *, min_words: int, max_words: int, source_title: str = "",
-                    source_text: str = "") -> list[str]:
+                    source_text: str = "", spanish: bool = False) -> list[str]:
     """Lista de problemas; vacía si el guion es válido."""
     errors = [f"{'/'.join(map(str, e.path)) or 'raíz'}: {e.message}"
               for e in Draft202012Validator(SCRIPT_SCHEMA).iter_errors(data)]
@@ -100,6 +112,11 @@ def validate_script(data: Any, *, min_words: int, max_words: int, source_title: 
         errors.append(f"la narración tiene {count} palabras y debe tener entre {min_words} y {max_words}")
     if re.search(r"https?://|[*#\[\]]", narration):
         errors.append("la narración se lee en voz alta: sin enlaces, hashtags, asteriscos ni corchetes")
+    if spanish:
+        visible = " ".join([*data["title_variants"], re.sub(r"#\w+", "", data["description"]), data["thumbnail_text"], narration])
+        wrong = missing_accents(visible)
+        if wrong:
+            errors.append("faltan tildes o eñes; revisa la ortografía de todo el texto, por ejemplo: " + ", ".join(wrong[:12]))
     copied = copied_sequence(narration, source_text)
     if copied:
         errors.append(f"copia literal del original: '{copied}'")
@@ -135,6 +152,10 @@ SYSTEM = """Eres guionista jefe de un canal de YouTube divulgativo. Escribes en 
 
 Recibes los datos públicos de un vídeo que ha funcionado muy por encima de lo normal. Primero analiza por qué \
 (tema, brecha de curiosidad, ritmo, estructura del título). Después escribe un guion 100 % original sobre el mismo tema.
+
+Ortografía
+- Escribe con ortografía impecable, con todas las tildes, eñes y signos de apertura (¿ ¡), en títulos, descripción y \
+narración. Una tilde que falte se ve en pantalla y hace que la voz pronuncie mal.
 
 Originalidad
 - No copies, traduzcas ni parafrasees frases del original, ni sigas su orden de ideas. Usa solo el tema.
@@ -184,7 +205,7 @@ FORMAT_RULES = {
 REVIEW = """Revisa tu guion como editor escéptico y devuelve la versión definitiva completa.
 1. Elimina o matiza cualquier dato, fecha, cifra o nombre del que no estés seguro.
 2. Refuerza la primera frase si no engancha en 3 segundos y corta el relleno.
-3. Mejora título y descripción: palabra clave al principio, más curiosidad y ninguna promesa que el vídeo no cumpla.
+3. Corrige la ortografía (tildes, eñes, ¿ ¡). Mejora título y descripción: palabra clave al principio, más curiosidad y ninguna promesa que el vídeo no cumpla.
 4. Mantén la longitud entre {min_words} y {max_words} palabras de narración."""
 
 
@@ -244,7 +265,8 @@ class ScriptGenerator:
             f"<video_original>\n{payload}\n</video_original>\n\n"
             "Analízalo y escribe el guion original."}]
         checks = dict(min_words=low, max_words=high, source_title=outlier.title,
-                      source_text=f"{outlier.description}\n{outlier.transcript or ''}")
+                      source_text=f"{outlier.description}\n{outlier.transcript or ''}",
+                      spanish=self.cfg["upload"]["language_code"].startswith("es"))
         data = self._valid_answer(system, messages, checks)
         if self.opts["review_pass"]:
             messages.append({"role": "user", "content": REVIEW.format(min_words=low, max_words=high)})

@@ -7,7 +7,7 @@ import pytest
 from src.config import load_config, parse_dry_run
 from src.outlier_finder import Outlier
 from src.script_generator import (ScriptGenerator, UnsuitableTopic, clean_tags, copied_sequence, finalize,
-                                  validate_script)
+                                  missing_accents, validate_script)
 
 VALID = {
     "suitable": True, "unsuitable_reason": "", "topic": "Explosión de Tunguska",
@@ -94,3 +94,13 @@ def test_unsuitable_topic():
 def test_dry_run_only_disabled_explicitly():
     assert all(parse_dry_run(v) for v in ("true", "", "quizá", None, True))
     assert not any(parse_dry_run(v) for v in ("false", "False", "0", False))
+
+
+def test_spanish_text_without_accents_is_rejected():
+    title = "El limite del universo es mas grande que su edad"
+    assert missing_accents(title) == ["limite", "mas"]
+    assert missing_accents("El límite del universo es más grande que su edad. Una explosión, dos canciones y 13 años.") == []
+    bad = changed(title=title, title_variants=[title, *VALID["title_variants"][1:]])
+    assert validate_script(bad, **LIMITS) == []
+    assert any("tildes" in e for e in validate_script(bad, **LIMITS, spanish=True))
+    assert validate_script(VALID, **LIMITS, spanish=True) == []
