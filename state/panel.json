@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-27T18:31:06+00:00",
-  "buffer_fecha": "2026-12-27T18:31:06+00:00",
+  "fecha": "2026-12-27T18:32:21+00:00",
+  "buffer_fecha": "2026-12-27T18:32:21+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
     "nombre": "Un Minuto para Sentir",
@@ -513,7 +513,7 @@
     "avisos": false
   },
   "audiencia": {
-    "horas": 904.7,
+    "horas": 0.0,
     "visitas_shorts_90": 745
   },
   "pedidos": {},
@@ -695,7 +695,7 @@
           "url": "https://youtu.be/vzzoGOX0yoI"
         },
         "instagram": {
-          "days": 0.1,
+          "days": 0.2,
           "views": null,
           "sent": "2026-12-27T14:56:02.369Z",
           "updated": "2026-12-27T14:55:03.415Z",

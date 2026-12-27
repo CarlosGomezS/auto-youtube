@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-27T18:31:06+00:00",
+  "fecha": "2026-12-27T18:32:21+00:00",
   "permisos": {
     "subir": true,
     "cambiar": true,
@@ -7,6 +7,7 @@
     "dinero": true
   },
   "videos": {},
-  "horas": 904.7,
-  "visitas_shorts_90": 745
+  "visitas_shorts_90": 745,
+  "horas_todas": 904.7,
+  "horas": 0.0
 }
