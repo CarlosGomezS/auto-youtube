@@ -32,6 +32,10 @@ class UploadError(RuntimeError):
     """La subida no se ha completado."""
 
 
+class UploadLimit(UploadError):
+    """YouTube no admite más vídeos del canal por ahora: hay que esperar, no repetirlo."""
+
+
 def error_reason(error: HttpError) -> str:
     try:
         return json.loads(error.content)["error"]["errors"][0]["reason"]
@@ -103,6 +107,8 @@ def resumable_upload(request: Any, max_retries: int = 8, sleep: Any = time.sleep
             continue
         except HttpError as exc:
             if not is_retriable(exc):
+                if error_reason(exc) == "uploadLimitExceeded":
+                    raise UploadLimit("El canal ha llegado a su tope de subidas en 24 horas") from exc
                 raise UploadError(f"YouTube rechaza la subida ({exc.resp.status} {error_reason(exc)})") from exc
             cause: Exception = exc
         except RETRIABLE_ERRORS as exc:

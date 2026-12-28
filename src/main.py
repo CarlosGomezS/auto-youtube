@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from . import changes, learning, order_writer, orders, pieces, planner, settings
+from . import learning, order_writer, orders, pieces, planner, settings, upload_queue
 from .config import ROOT, ConfigError, apply_theme, load_config, require_env
 from .distributor import share_everywhere
 from .experiment import choose_theme, report
@@ -84,6 +84,49 @@ def find_video(video: str) -> dict[str, Any] | None:
     return None
 
 
+def story_details(script: dict[str, Any], form: str) -> dict[str, Any]:
+    """Lo que hay que recordar de la historia para no repetirla y para aprender de ella."""
+    if form == "long":
+        return {"text": " / ".join(f"{c['title']}: {c['summary']}" for c in script["chapters"])[:2500],
+                "stories": [{"title": c["title"], "plot": c["summary"][:300], "sketch": sketch(" ".join(c["paragraphs"]))} for c in script["chapters"]]}
+    return {"sketch": sketch(script["narration_script"]), "text": script["narration_script"]}
+
+
+def publish(cfg: dict[str, Any], state: StateStore, quota: QuotaTracker, client: Any, video: Path, thumbnail: Path, script: dict[str, Any],
+            entry: dict[str, Any], moments: dict[str, str], networks: list[str], credits: list[str], lines: list[str]) -> str:
+    """Sube a YouTube (o a la cola, si hoy no admite más) y reparte en las demás redes. Devuelve el identificador de YouTube, o ''."""
+    from .uploader import UploadLimit, build_body, upload_thumbnail, upload_video
+    form, opts, now = cfg["content"]["format"], cfg["upload"], datetime.now(timezone.utc)
+    video_id, waiting = "", False
+    if "youtube" in networks:
+        body = build_body(script, opts, credits, moments.get("youtube", ""))
+        try:
+            video_id = upload_video(client, video, body, quota, opts["notify_subscribers"] and state.made_today("uploaded") == 0)  # un solo aviso al día
+        except UploadLimit as exc:
+            log.warning("%s: el vídeo queda en la cola y se sube solo cuando haya hueco", exc)
+            waiting = True
+    posts: dict[str, str] = {}
+    plan = moments or {n: now.isoformat(timespec="seconds") for n in networks}
+    # Se guarda antes que nada más: a partir de aquí el tema no puede repetirse. `plan` y `posts` se completan después.
+    state.add(**entry, status="uploaded", youtube_id=video_id or None, plan=plan, posts=posts)
+    name = video_id or state.entries[-1]["video_hash"]
+    if waiting:
+        upload_queue.add(name, form, video, thumbnail if form == "long" else None, body, plan["youtube"])
+        lines.append("- YouTube: en la cola, porque hoy no admite más vídeos")
+    elif video_id:
+        if form == "long":
+            upload_thumbnail(client, video_id, thumbnail, quota)
+        lines.append(f"- YouTube: https://youtu.be/{video_id}" + (f" (programado: {moments['youtube']})" if moments.get("youtube") else ""))
+    others = [n for n in networks if n in cfg["social"]["services"]]
+    if form == "short" and others and opts["privacy_status"] == "public":
+        shared = share_everywhere(video, script, {**cfg["social"], "services": others}, moments, posts)
+        state.save()
+        if os.environ.get("BUFFER_API_KEY", "").strip():
+            keep_pending(video, script, name, shared, others)
+        lines.append(f"- Otras redes: {', '.join(shared) or 'ninguna'}")
+    return video_id
+
+
 def run(cfg: dict[str, Any], output: Path) -> int:
     dry_run = cfg["dry_run"]
     form, opts = cfg["content"]["format"], cfg["upload"]
@@ -116,7 +159,7 @@ def run(cfg: dict[str, Any], output: Path) -> int:
         if on_youtube and not quota.can_afford(*needed):
             raise QuotaExceeded("No queda cuota para subir; se aborta antes de gastar en guion y vídeo")
         # Se comprueba el acceso al principio: si el token ha caducado, mejor saberlo ya.
-        from .uploader import build_body, build_uploader_client, upload_thumbnail, upload_video
+        from .uploader import build_uploader_client
         youtube_upload = build_uploader_client()
 
     finder = OutlierFinder(cfg, build_youtube_reader(require_env("YOUTUBE_API_KEY")), quota, state)
@@ -193,41 +236,17 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     details = {"theme": cfg["content"]["theme"], "title": script["title"], "field": idea.field_name, "style": style, "voice": voice,
                "twist": script["original_angle"][:300], "clips": built.clips, "sound": sound,
                **({"order": order["id"]} if order else {}), **({"like": order["like"]} if source else {})}
-    if form == "long":
-        details["text"] = " / ".join(f"{c['title']}: {c['summary']}" for c in script["chapters"])[:2500]
-        details["stories"] = [{"title": c["title"], "plot": c["summary"][:300], "sketch": sketch(" ".join(c["paragraphs"]))}
-                              for c in script["chapters"]]
-    else:
-        details["sketch"], details["text"] = sketch(script["narration_script"]), script["narration_script"]
+    details |= story_details(script, form)
     if dry_run:
         if cfg["state"]["remember_dry_runs"]:
             state.add(video_id=idea.key, source_title=idea.source_title, topic=script["topic"],
                       status="dry_run", **details)
         lines.append("- **DRY_RUN**: no se ha subido; descarga el MP4 en Artifacts")
     else:
-        video_id = ""
-        if on_youtube:
-            body = build_body(script, opts, built.credits, moments.get("youtube", ""))
-            notify = opts["notify_subscribers"] and state.made_today("uploaded") == 0  # un solo aviso al día
-            video_id = upload_video(youtube_upload, built.video, body, quota, notify)
-        posts: dict[str, str] = {}
-        plan = moments or {n: now.isoformat(timespec="seconds") for n in networks_wanted}
-        # Se guarda antes que nada más: a partir de aquí el tema no puede repetirse. `plan` y `posts` se completan después.
-        state.add(video_id=idea.key, source_title=idea.source_title, topic=script["topic"],
-                  status="uploaded", youtube_id=video_id or None, plan=plan, posts=posts, **details)
-        if form == "long" and on_youtube:
-            upload_thumbnail(youtube_upload, video_id, built.thumbnail, quota)
-            if any(decided["pieces"].values()):
-                lines.append(f"- Historias guardadas para TikTok e Instagram: {pieces.keep(video_id, idea.field_name, sound, output / 'trozos.zip')}")
-        others = [n for n in networks_wanted if n in cfg["social"]["services"]]
-        if form == "short" and others and opts["privacy_status"] == "public":
-            networks = share_everywhere(built.video, script, {**cfg["social"], "services": others}, moments, posts)
-            state.save()
-            if os.environ.get("BUFFER_API_KEY", "").strip():
-                keep_pending(built.video, script, video_id or state.entries[-1]["video_hash"], networks, others)
-            lines.append(f"- Otras redes: {', '.join(networks) or 'ninguna'}")
-        if video_id:
-            lines.append(f"- YouTube: https://youtu.be/{video_id}" + (f" (programado: {moments['youtube']})" if moments.get("youtube") else ""))
+        video_id = publish(cfg, state, quota, youtube_upload, built.video, built.thumbnail, script,
+                           {"video_id": idea.key, "source_title": idea.source_title, "topic": script["topic"], **details}, moments, networks_wanted, built.credits, lines)
+        if form == "long" and any(decided["pieces"].values()):
+            lines.append(f"- Historias guardadas para TikTok e Instagram: {pieces.keep(video_id or state.entries[-1]['video_hash'], idea.field_name, sound, output / 'trozos.zip')}")
     send_to_telegram(built.video, script, "Vídeo de prueba: no se ha subido a YouTube" if dry_run
                      else f"Vídeo creado: https://youtu.be/{video_id}")
     if cfg["experiment"]["enabled"]:

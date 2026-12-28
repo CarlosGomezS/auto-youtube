@@ -1,0 +1,78 @@
+name: Cola de YouTube
+# Sube los vídeos que YouTube no admitió por su tope diario. Con un número de turno, rescata antes el vídeo de ese turno fallido.
+
+on:
+  schedule:
+    - cron: "11,41 * * * *"
+  workflow_dispatch:
+    inputs:
+      turno:
+        description: "Número de un turno fallido, para rescatar su vídeo (opcional)"
+        type: string
+        default: ""
+      formato:
+        type: choice
+        options: [short, long]
+        default: short
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: auto-youtube-cola
+  cancel-in-progress: false
+
+jobs:
+  subir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      GH_TOKEN: ${{ github.token }}
+      TURNO: ${{ inputs.turno }}
+      VIDEO_FORMAT: ${{ inputs.formato || 'short' }}
+      YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+      - name: ¿Hay algo?
+        id: hay
+        run: |
+          if [ -n "$TURNO" ] || ls state/cola/*.json >/dev/null 2>&1; then echo "algo=true" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/setup-python@v7
+        if: steps.hay.outputs.algo == 'true'
+        with:
+          python-version: "3.13"
+          cache: pip
+      - if: steps.hay.outputs.algo == 'true'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -r requirements.txt
+      - name: Rescatar
+        if: inputs.turno != ''
+        run: |
+          gh run download "$TURNO" --dir rescate
+          python -m src.recover rescate/*
+      - name: Subir lo que espera
+        if: always() && steps.hay.outputs.algo == 'true'
+        run: python -m src.upload_queue
+      - name: Guardar
+        if: always() && steps.hay.outputs.algo == 'true'
+        run: |
+          rm -rf rescate
+          git add -A state/
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "chore: cola de YouTube [skip ci]"
+          for intento in 1 2 3 4 5; do
+            git push -q && exit 0
+            git pull -q --rebase
+            sleep 5
+          done
+          exit 1
