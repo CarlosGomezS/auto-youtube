@@ -9,6 +9,7 @@ import logging
 import os
 import re
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from typing import Any
 
@@ -73,15 +74,19 @@ def delete_on_youtube(session: Any, video: str, title: str) -> None:
     found = session.get(VIDEOS, params={"part": "snippet", "id": video}, timeout=60)
     found.raise_for_status()
     items = found.json().get("items") or []
-    if len(items) != 1 or items[0]["id"] != video:
-        raise ChangeError("YouTube no encuentra ese vídeo")
+    if not items:
+        log.info("YouTube ya no tiene ese vídeo")
+        return
     if items[0]["snippet"]["title"].strip() != title.strip() or not title.strip():
         raise ChangeError("El título no coincide: no se borra nada")
     session.delete(VIDEOS, params={"id": video}, timeout=60).raise_for_status()
-    after = session.get(VIDEOS, params={"part": "id", "id": video}, timeout=60)
-    after.raise_for_status()
-    if after.json().get("items"):
-        raise ChangeError("YouTube todavía lo muestra: compruébalo en Studio")
+    for wait in (2, 10, 30, 60):  # YouTube tarda un poco en dejar de mostrarlo
+        time.sleep(wait)
+        after = session.get(VIDEOS, params={"part": "id", "id": video}, timeout=60)
+        after.raise_for_status()
+        if not after.json().get("items"):
+            return
+    raise ChangeError("YouTube todavía lo muestra: compruébalo en Studio")
 
 
 def buffer_mutation(post: str, action: str, text: str, when: str) -> str:
