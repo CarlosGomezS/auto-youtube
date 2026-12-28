@@ -1,11 +1,13 @@
 """Una sola historia de media hora: guion por capítulos, planos y miniatura fija."""
 import json
 
+import pytest
 from PIL import Image, ImageStat
 
 from src.config import ROOT, apply_theme, load_config
 from src.main import story_details
-from src.novel_script import NovelScriptGenerator
+from src.novel_script import NovelScriptGenerator, repeated
+from src.script_generator import ScriptError
 from src.thumbnail import build_story_thumbnail
 from src.topic_selector import Idea
 from src.visual_match import choose_cover
@@ -27,8 +29,12 @@ class Writer:
                                "chapters": [{"title": f"Capítulo {i}", "summary": f"Pasa algo {i}.", "visual_queries": []} for i in range(10)]})
         if "problems" in keys:
             return json.dumps({"problems": [{"chapter": 4, "fix": "Carmen no puede saber lo de la carta todavía"}]})
-        return json.dumps({"scenes": [{"text": f"Aquella mañana Carmen dejó la taza número {i} junto a la ventana y esperó a que alguien subiera por la escalera, como había hecho siempre.",
-                                       "visual_query": "old woman hands cup", "pause": "short" if i == 3 else ""} for i in range(10)]})
+        self.pages = getattr(self, "pages", 0) + 1
+        return json.dumps({"scenes": [{"text": self.line(i), "visual_query": "old woman hands cup", "pause": "short" if i == 3 else ""} for i in range(20)]})
+
+    def line(self, i):
+        word = f"p{self.pages}n{i}"
+        return " ".join(f"cañón{word}x{k}" if k % 3 else f"después{word}" for k in range(24)).capitalize() + "."
 
 
 def test_one_story_by_chapters(monkeypatch):
@@ -38,7 +44,7 @@ def test_one_story_by_chapters(monkeypatch):
     writer = Writer()
     script = NovelScriptGenerator(cfg, writer).generate(Idea(topic="La silla"), "ausencia")
     assert len(script["chapters"]) == 10 and all(len(c["paragraphs"]) == len(c["visual_queries"]) == len(c["pauses"]) == 20 for c in script["chapters"])
-    assert len(writer.asked) == 2 + 20 + 1 + 2 and "Lo ya contado" in writer.asked[3] and "la segunda mitad" in writer.asked[3] and "Carmen no puede saber" in writer.asked[-1]
+    assert len(writer.asked) == 2 + 10 + 1 + 1 and "NO lo repitas" in writer.asked[3] and "Carmen no puede saber" in writer.asked[-1]
     assert script["footer"].startswith("Relato de ficción")
     details = story_details(script, "long")
     assert len(details["stories"]) == 1 and details["stories"][0]["title"] == script["title"]
@@ -72,7 +78,7 @@ def test_the_person_always_ends_on_the_right(tmp_path):
     assert ImageStat.Stat(image.crop((880, 250, 980, 400))).mean[0] > ImageStat.Stat(image.crop((1200, 250, 1270, 400))).mean[0] + 40
 
 
-def test_a_page_a_bit_short_is_not_thrown_away(monkeypatch):
+def test_a_short_page_is_continued_not_thrown_away(monkeypatch):
     monkeypatch.setenv("VIDEO_FORMAT", "long")
     cfg = load_config()
     apply_theme(cfg, "novela")
@@ -81,7 +87,22 @@ def test_a_page_a_bit_short_is_not_thrown_away(monkeypatch):
         def ask(self, system, messages, schema):
             data = json.loads(super().ask(system, messages, schema))
             if "scenes" in data:
-                data["scenes"] = data["scenes"][:8]  # 200 palabras: algo menos de las 210 pedidas
+                data["scenes"] = data["scenes"][:8]
             return json.dumps(data)
     script = NovelScriptGenerator(cfg, Brief()).generate(Idea(topic="La silla"), "ausencia")
-    assert all(len(c["paragraphs"]) == 16 for c in script["chapters"])
+    assert all(len(c["paragraphs"]) == 24 for c in script["chapters"])
+
+
+def test_a_story_that_repeats_itself_never_gets_out(monkeypatch):
+    monkeypatch.setenv("VIDEO_FORMAT", "long")
+    cfg = load_config()
+    apply_theme(cfg, "novela")
+
+    class Parrot(Writer):
+        def line(self, i):
+            return f"Adela repasa con cera la hendidura número {i} de la mesa principal de la biblioteca municipal del pueblo viejo cada martes por la mañana."
+    with pytest.raises(ScriptError):
+        NovelScriptGenerator(cfg, Parrot()).generate(Idea(topic="La silla"), "ausencia")
+    told = ["Ningún vecino comprende por qué insiste tanto en proteger una imperfección menor de la madera vieja."]
+    assert repeated(["Ningún vecino comprende por qué insiste tanto en proteger una imperfección menor de la madera vieja y castigada."], told)
+    assert not repeated(["Tomás dejó el abrigo en la silla y preguntó si quedaba café."], told)
