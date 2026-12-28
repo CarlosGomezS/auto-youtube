@@ -532,7 +532,7 @@
       "averageTimeWatched": 3.98
     }
   ],
-  "buffer_fecha": "2026-12-28T15:59:35+00:00",
+  "buffer_fecha": "2026-12-28T16:02:59+00:00",
   "dias": {
     "2026-12-27": {
       "youtube": 863,
@@ -540,7 +540,7 @@
       "suscriptores": 2240
     },
     "2026-12-28": {
-      "youtube": 887,
+      "youtube": 899,
       "suscriptores": 2240,
       "tiktok": 4057,
       "instagram": 1
@@ -554,15 +554,15 @@
     "tiktok:K79R4Rd5qxE": 319,
     "youtube:RO8H-y46srs": 55,
     "tiktok:RO8H-y46srs": 2,
-    "youtube:AUsOnP5aQng": 1360,
+    "youtube:AUsOnP5aQng": 1370,
     "tiktok:AUsOnP5aQng": 830,
-    "youtube:YlHgsBNRkts": 745,
+    "youtube:YlHgsBNRkts": 746,
     "tiktok:YlHgsBNRkts": 735,
-    "youtube:EAH4DHJD0tY": 126,
+    "youtube:EAH4DHJD0tY": 125,
     "tiktok:EAH4DHJD0tY": 685,
     "youtube:FaxDopQprBo": 67,
     "tiktok:FaxDopQprBo": 23,
-    "youtube:I9HQuVit4zU": 349,
+    "youtube:I9HQuVit4zU": 348,
     "tiktok:I9HQuVit4zU": 731,
     "youtube:vzzoGOX0yoI": 38,
     "tiktok:vzzoGOX0yoI": 721,
@@ -588,11 +588,11 @@
     "youtube:JHY4L40oAYs": 20,
     "youtube:iGE87Eiep04": 0,
     "youtube:Xl_SV3MXMt8": 16,
-    "youtube:Q9J15kcVeIk": 2,
+    "youtube:Q9J15kcVeIk": 1,
     "youtube:flh1QsSgCUk": 12,
-    "youtube:xKTvh_CwdJs": 64
+    "youtube:xKTvh_CwdJs": 65
   },
-  "fecha": "2026-12-28T16:02:15+00:00",
+  "fecha": "2026-12-28T16:02:59+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -608,7 +608,7 @@
     "2026-12-28T14": 49.0,
     "2026-12-28T15": 109.0,
     "2026-12-28T16": 278.0,
-    "2026-12-28T17": 17.0
+    "2026-12-28T17": 29.0
   },
   "desconectadas": [],
   "avisados": {},
@@ -706,7 +706,7 @@
     "Q9J15kcVeIk": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 2,
+      "vistas": 1,
       "cerrado": false
     },
     "flh1QsSgCUk": {
@@ -718,7 +718,7 @@
     "xKTvh_CwdJs": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 64,
+      "vistas": 65,
       "cerrado": false
     },
     "ovVTsVQvaLQ": {
