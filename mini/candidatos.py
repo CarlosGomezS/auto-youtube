@@ -7,7 +7,7 @@ def get(u): return urllib.request.urlopen(urllib.request.Request(u,headers={"Use
 def stems(t): return {w.rstrip("s") for w in re.findall(r"[a-z]+",t.lower()) if len(w)>2}
 def api(kind,q):
     time.sleep(.62)
-    p={"key":K,"q":q,"per_page":50,"safesearch":"true",**({"video_type":"film"} if kind=="v" else {"image_type":"photo","orientation":"horizontal"})}
+    p={"key":K,"q":q,"per_page":50,"safesearch":"true",**({"video_type":"film"} if kind=="v" else {"image_type":"photo","min_width":800})}
     try: return json.loads(get(f"https://pixabay.com/api/{'videos/' if kind=='v' else ''}?"+urllib.parse.urlencode(p)))["hits"]
     except Exception as e: print(q,type(e).__name__); return []
 memo={}
@@ -16,7 +16,7 @@ def cands(q,n):
     out=[]
     for kind in "vi":
         hs=[h for h in api(kind,q) if not BAD.search(h["tags"]) and not h.get("isAiGenerated")]
-        if kind=="v": hs=[h for h in hs if h["duration"]>=5 and h["videos"]["tiny"]["width"]>h["videos"]["tiny"]["height"]]
+        if kind=="v": hs=[h for h in hs if h["duration"]>=5]
         hs.sort(key=lambda h:-len(stems(q)&stems(h["tags"])))
         out.append([(kind+str(h["id"]),h["videos"]["tiny"]["thumbnail"] if kind=="v" else h["webformatURL"]) for h in hs[:n]])
     v,i=out; k=min(len(v),n*3//5); memo[q]=(v[:k]+i+v[k:])[:n]
