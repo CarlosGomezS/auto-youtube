@@ -532,7 +532,7 @@
       "averageTimeWatched": 3.98
     }
   ],
-  "buffer_fecha": "2026-12-28T15:50:30+00:00",
+  "buffer_fecha": "2026-12-28T15:56:51+00:00",
   "dias": {
     "2026-12-27": {
       "youtube": 863,
@@ -540,7 +540,7 @@
       "suscriptores": 2240
     },
     "2026-12-28": {
-      "youtube": 756,
+      "youtube": 824,
       "suscriptores": 2240,
       "tiktok": 4057,
       "instagram": 1
@@ -569,9 +569,9 @@
     "youtube:ovVTsVQvaLQ": 4,
     "youtube:_K8h8HMXaP0": 0,
     "youtube:dcN58le8ygs": 1,
-    "youtube:ShD3VGZKMe4": 2,
+    "youtube:ShD3VGZKMe4": 1,
     "youtube:GQDtzd_TfWY": 0,
-    "youtube:krdZJI8Ia7Q": 214,
+    "youtube:krdZJI8Ia7Q": 218,
     "tiktok:krdZJI8Ia7Q": 0,
     "instagram:8W0HCTJ27X0": 29,
     "instagram:BDty7O2pdzw": 4,
@@ -584,15 +584,15 @@
     "instagram:I9HQuVit4zU": 6,
     "instagram:vzzoGOX0yoI": 0,
     "instagram:krdZJI8Ia7Q": 1,
-    "youtube:eKWcHKd5VR0": 20,
-    "youtube:JHY4L40oAYs": 8,
+    "youtube:eKWcHKd5VR0": 26,
+    "youtube:JHY4L40oAYs": 20,
     "youtube:iGE87Eiep04": 0,
-    "youtube:Xl_SV3MXMt8": 1,
-    "youtube:Q9J15kcVeIk": 1,
-    "youtube:flh1QsSgCUk": 2,
-    "youtube:xKTvh_CwdJs": 15
+    "youtube:Xl_SV3MXMt8": 12,
+    "youtube:Q9J15kcVeIk": 2,
+    "youtube:flh1QsSgCUk": 9,
+    "youtube:xKTvh_CwdJs": 42
   },
-  "fecha": "2026-12-28T15:50:30+00:00",
+  "fecha": "2026-12-28T15:56:51+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -607,8 +607,142 @@
     "2026-12-28T13": 23.0,
     "2026-12-28T14": 49.0,
     "2026-12-28T15": 109.0,
-    "2026-12-28T16": 164.0
+    "2026-12-28T16": 232.0
   },
   "desconectadas": [],
-  "avisados": {}
+  "avisados": {},
+  "primer_dia": {
+    "8W0HCTJ27X0": {
+      "dia": "2026-12-27",
+      "forma": "short",
+      "vistas": 533,
+      "cerrado": false
+    },
+    "BDty7O2pdzw": {
+      "dia": "2026-12-27",
+      "forma": "short",
+      "vistas": 59,
+      "cerrado": false
+    },
+    "K79R4Rd5qxE": {
+      "dia": "2026-12-27",
+      "forma": "short",
+      "vistas": 324,
+      "cerrado": false
+    },
+    "RO8H-y46srs": {
+      "dia": "2026-12-27",
+      "forma": "short",
+      "vistas": 63,
+      "cerrado": false
+    },
+    "AUsOnP5aQng": {
+      "dia": "2026-12-27",
+      "forma": "short",
+      "vistas": 2213,
+      "cerrado": false
+    },
+    "YlHgsBNRkts": {
+      "dia": "2026-12-27",
+      "forma": "short",
+      "vistas": 1483,
+      "cerrado": false
+    },
+    "EAH4DHJD0tY": {
+      "dia": "2026-12-27",
+      "forma": "short",
+      "vistas": 820,
+      "cerrado": false
+    },
+    "FaxDopQprBo": {
+      "dia": "2026-12-27",
+      "forma": "short",
+      "vistas": 102,
+      "cerrado": false
+    },
+    "I9HQuVit4zU": {
+      "dia": "2026-12-27",
+      "forma": "short",
+      "vistas": 1086,
+      "cerrado": false
+    },
+    "vzzoGOX0yoI": {
+      "dia": "2026-12-27",
+      "forma": "short",
+      "vistas": 759,
+      "cerrado": false
+    },
+    "krdZJI8Ia7Q": {
+      "dia": "2026-12-28",
+      "forma": "short",
+      "vistas": 219,
+      "cerrado": false
+    },
+    "eKWcHKd5VR0": {
+      "dia": "2026-12-28",
+      "forma": "short",
+      "vistas": 26,
+      "cerrado": false
+    },
+    "JHY4L40oAYs": {
+      "dia": "2026-12-28",
+      "forma": "short",
+      "vistas": 20,
+      "cerrado": false
+    },
+    "iGE87Eiep04": {
+      "dia": "2026-12-28",
+      "forma": "short",
+      "vistas": 0,
+      "cerrado": false
+    },
+    "Xl_SV3MXMt8": {
+      "dia": "2026-12-28",
+      "forma": "short",
+      "vistas": 12,
+      "cerrado": false
+    },
+    "Q9J15kcVeIk": {
+      "dia": "2026-12-28",
+      "forma": "short",
+      "vistas": 2,
+      "cerrado": false
+    },
+    "flh1QsSgCUk": {
+      "dia": "2026-12-28",
+      "forma": "short",
+      "vistas": 9,
+      "cerrado": false
+    },
+    "xKTvh_CwdJs": {
+      "dia": "2026-12-28",
+      "forma": "short",
+      "vistas": 42,
+      "cerrado": false
+    },
+    "ovVTsVQvaLQ": {
+      "dia": "2026-12-27",
+      "forma": "long",
+      "vistas": 4,
+      "cerrado": false
+    },
+    "_K8h8HMXaP0": {
+      "dia": "2026-12-27",
+      "forma": "long",
+      "vistas": 0,
+      "cerrado": false
+    },
+    "dcN58le8ygs": {
+      "dia": "2026-12-27",
+      "forma": "long",
+      "vistas": 1,
+      "cerrado": false
+    },
+    "ShD3VGZKMe4": {
+      "dia": "2026-12-27",
+      "forma": "long",
+      "vistas": 1,
+      "cerrado": false
+    }
+  }
 }

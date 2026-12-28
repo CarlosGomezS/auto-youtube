@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-28T15:50:30+00:00",
-  "buffer_fecha": "2026-12-28T15:50:30+00:00",
+  "fecha": "2026-12-28T15:56:51+00:00",
+  "buffer_fecha": "2026-12-28T15:56:51+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
     "nombre": "Un Minuto para Sentir",
@@ -11,10 +11,10 @@
     "short": {
       "youtube": {
         "videos": 17,
-        "visitas": 3561,
+        "visitas": 3629,
         "mediana": 53,
-        "likes": 76,
-        "comments": 0,
+        "likes": 78,
+        "comments": 1,
         "shares": 0,
         "saves": 0
       },
@@ -40,8 +40,8 @@
     "long": {
       "youtube": {
         "videos": 4,
-        "visitas": 7,
-        "mediana": 1.5,
+        "visitas": 6,
+        "mediana": 1.0,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -56,7 +56,7 @@
       "suscriptores": 2240
     },
     "2026-12-28": {
-      "youtube": 756,
+      "youtube": 824,
       "suscriptores": 2240,
       "tiktok": 4057,
       "instagram": 1
@@ -76,7 +76,7 @@
     "13": 23.0,
     "14": 49.0,
     "15": 109.0,
-    "16": 164.0
+    "16": 232.0
   },
   "dias_de_curva": 2,
   "horas": {
@@ -104,44 +104,44 @@
           "videos": 2
         },
         "12": {
-          "valor": 0.077,
+          "valor": 0.072,
           "partida": 0.2,
-          "audiencia": -0.094,
+          "audiencia": -0.099,
           "resultado": -0.029,
           "videos": 2
         },
         "13": {
-          "valor": 0.405,
+          "valor": 0.399,
           "partida": 0.45,
-          "audiencia": -0.042,
+          "audiencia": -0.048,
           "resultado": -0.003,
           "videos": 0
         },
         "14": {
-          "valor": 0.501,
+          "valor": 0.495,
           "partida": 0.45,
-          "audiencia": 0.051,
+          "audiencia": 0.045,
           "resultado": 0.0,
           "videos": 0
         },
         "15": {
-          "valor": 0.422,
+          "valor": 0.443,
           "partida": 0.3,
-          "audiencia": 0.122,
+          "audiencia": 0.143,
           "resultado": 0.0,
           "videos": 0
         },
         "16": {
-          "valor": 0.311,
+          "valor": 0.348,
           "partida": 0.25,
-          "audiencia": 0.061,
+          "audiencia": 0.098,
           "resultado": 0.0,
           "videos": 0
         },
         "17": {
-          "valor": 0.503,
+          "valor": 0.496,
           "partida": 0.4,
-          "audiencia": 0.103,
+          "audiencia": 0.096,
           "resultado": 0.0,
           "videos": 0
         },
@@ -167,23 +167,23 @@
           "videos": 0
         },
         "21": {
-          "valor": 0.628,
+          "valor": 0.622,
           "partida": 0.65,
-          "audiencia": -0.022,
+          "audiencia": -0.028,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.389,
+          "valor": 0.383,
           "partida": 0.4,
-          "audiencia": -0.011,
+          "audiencia": -0.017,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.05,
+          "valor": 0.044,
           "partida": 0.1,
-          "audiencia": -0.05,
+          "audiencia": -0.056,
           "resultado": 0.0,
           "videos": 0
         }
@@ -211,44 +211,44 @@
           "videos": 0
         },
         "12": {
-          "valor": 0.106,
+          "valor": 0.101,
           "partida": 0.2,
-          "audiencia": -0.094,
+          "audiencia": -0.099,
           "resultado": 0.0,
           "videos": 0
         },
         "13": {
-          "valor": 0.439,
+          "valor": 0.433,
           "partida": 0.45,
-          "audiencia": -0.042,
+          "audiencia": -0.048,
           "resultado": 0.032,
           "videos": 0
         },
         "14": {
-          "valor": 0.703,
+          "valor": 0.696,
           "partida": 0.45,
-          "audiencia": 0.051,
+          "audiencia": 0.045,
           "resultado": 0.202,
           "videos": 1
         },
         "15": {
-          "valor": 0.625,
+          "valor": 0.646,
           "partida": 0.3,
-          "audiencia": 0.122,
+          "audiencia": 0.143,
           "resultado": 0.203,
           "videos": 3
         },
         "16": {
-          "valor": -0.124,
+          "valor": -0.087,
           "partida": 0.25,
-          "audiencia": 0.061,
+          "audiencia": 0.098,
           "resultado": -0.435,
           "videos": 3
         },
         "17": {
-          "valor": -0.431,
+          "valor": -0.438,
           "partida": 0.4,
-          "audiencia": 0.103,
+          "audiencia": 0.096,
           "resultado": -0.934,
           "videos": 3
         },
@@ -274,23 +274,23 @@
           "videos": 0
         },
         "21": {
-          "valor": 0.628,
+          "valor": 0.622,
           "partida": 0.65,
-          "audiencia": -0.022,
+          "audiencia": -0.028,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.389,
+          "valor": 0.383,
           "partida": 0.4,
-          "audiencia": -0.011,
+          "audiencia": -0.017,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.05,
+          "valor": 0.044,
           "partida": 0.1,
-          "audiencia": -0.05,
+          "audiencia": -0.056,
           "resultado": 0.0,
           "videos": 0
         }
@@ -318,44 +318,44 @@
           "videos": 0
         },
         "12": {
-          "valor": 0.106,
+          "valor": 0.101,
           "partida": 0.2,
-          "audiencia": -0.094,
+          "audiencia": -0.099,
           "resultado": 0.0,
           "videos": 0
         },
         "13": {
-          "valor": 0.408,
+          "valor": 0.402,
           "partida": 0.45,
-          "audiencia": -0.042,
+          "audiencia": -0.048,
           "resultado": 0.0,
           "videos": 0
         },
         "14": {
-          "valor": 0.467,
+          "valor": 0.46,
           "partida": 0.45,
-          "audiencia": 0.051,
+          "audiencia": 0.045,
           "resultado": -0.034,
           "videos": 0
         },
         "15": {
-          "valor": 0.42,
+          "valor": 0.441,
           "partida": 0.3,
-          "audiencia": 0.122,
+          "audiencia": 0.143,
           "resultado": -0.002,
           "videos": 1
         },
         "16": {
-          "valor": 0.428,
+          "valor": 0.465,
           "partida": 0.25,
-          "audiencia": 0.061,
+          "audiencia": 0.098,
           "resultado": 0.117,
           "videos": 6
         },
         "17": {
-          "valor": 0.605,
+          "valor": 0.598,
           "partida": 0.4,
-          "audiencia": 0.103,
+          "audiencia": 0.096,
           "resultado": 0.102,
           "videos": 3
         },
@@ -381,23 +381,23 @@
           "videos": 0
         },
         "21": {
-          "valor": 0.628,
+          "valor": 0.622,
           "partida": 0.65,
-          "audiencia": -0.022,
+          "audiencia": -0.028,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.389,
+          "valor": 0.383,
           "partida": 0.4,
-          "audiencia": -0.011,
+          "audiencia": -0.017,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.05,
+          "valor": 0.044,
           "partida": 0.1,
-          "audiencia": -0.05,
+          "audiencia": -0.056,
           "resultado": 0.0,
           "videos": 0
         }
@@ -420,51 +420,51 @@
           "videos": 0
         },
         "11": {
-          "valor": -0.03,
+          "valor": -0.027,
           "partida": 0.1,
           "audiencia": -0.143,
-          "resultado": 0.013,
+          "resultado": 0.016,
           "videos": 0
         },
         "12": {
-          "valor": 0.13,
+          "valor": 0.134,
           "partida": 0.2,
-          "audiencia": -0.094,
-          "resultado": 0.023,
+          "audiencia": -0.099,
+          "resultado": 0.033,
           "videos": 1
         },
         "13": {
-          "valor": 0.397,
+          "valor": 0.4,
           "partida": 0.45,
-          "audiencia": -0.042,
-          "resultado": -0.01,
+          "audiencia": -0.048,
+          "resultado": -0.002,
           "videos": 1
         },
         "14": {
-          "valor": 0.494,
+          "valor": 0.49,
           "partida": 0.45,
-          "audiencia": 0.051,
-          "resultado": -0.007,
+          "audiencia": 0.045,
+          "resultado": -0.005,
           "videos": 2
         },
         "15": {
-          "valor": 0.422,
+          "valor": 0.443,
           "partida": 0.3,
-          "audiencia": 0.122,
-          "resultado": -0.0,
+          "audiencia": 0.143,
+          "resultado": 0.0,
           "videos": 0
         },
         "16": {
-          "valor": 0.311,
+          "valor": 0.348,
           "partida": 0.25,
-          "audiencia": 0.061,
+          "audiencia": 0.098,
           "resultado": 0.0,
           "videos": 0
         },
         "17": {
-          "valor": 0.503,
+          "valor": 0.496,
           "partida": 0.4,
-          "audiencia": 0.103,
+          "audiencia": 0.096,
           "resultado": 0.0,
           "videos": 0
         },
@@ -490,23 +490,23 @@
           "videos": 0
         },
         "21": {
-          "valor": 0.628,
+          "valor": 0.622,
           "partida": 0.65,
-          "audiencia": -0.022,
+          "audiencia": -0.028,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.389,
+          "valor": 0.383,
           "partida": 0.4,
-          "audiencia": -0.011,
+          "audiencia": -0.017,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.05,
+          "valor": 0.044,
           "partida": 0.1,
-          "audiencia": -0.05,
+          "audiencia": -0.056,
           "resultado": 0.0,
           "videos": 0
         }
@@ -524,9 +524,9 @@
         "22:10"
       ],
       "tiktok": [
-        "09:00",
         "12:00",
         "14:00",
+        "16:00",
         "19:00",
         "21:00",
         "23:00"
@@ -548,6 +548,33 @@
     }
   },
   "lecciones": {},
+  "progreso": {
+    "short": [
+      {
+        "dia": "2026-12-27",
+        "videos": 10,
+        "mediana": 646.0,
+        "mejor": 2213,
+        "cerrado": false
+      },
+      {
+        "dia": "2026-12-28",
+        "videos": 8,
+        "mediana": 16.0,
+        "mejor": 219,
+        "cerrado": false
+      }
+    ],
+    "long": [
+      {
+        "dia": "2026-12-27",
+        "videos": 4,
+        "mediana": 1.0,
+        "mejor": 4,
+        "cerrado": false
+      }
+    ]
+  },
   "permisos": {
     "subir": true,
     "cambiar": true,
@@ -567,9 +594,9 @@
   "diario": [],
   "observa": {
     "videos": 14,
-    "visitas": 7711,
-    "gestos": 158,
-    "comentarios": 0,
+    "visitas": 7778,
+    "gestos": 160,
+    "comentarios": 1,
     "curvas": 0,
     "horas": 14,
     "titulos": 0,
@@ -775,6 +802,20 @@
           1
         ]
       },
+      "mecanismo": {
+        "alguien hace algo raro a la vista": [
+          0.103,
+          5
+        ],
+        "un objeto guardado": [
+          -0.275,
+          4
+        ],
+        "un hallazgo": [
+          0.014,
+          1
+        ]
+      },
       "titulo": {
         "empieza por «El secreto»": [
           -0.001,
@@ -799,7 +840,28 @@
           10
         ]
       },
-      "arranque": {},
+      "arranque": {
+        "una escena": [
+          -0.176,
+          3
+        ],
+        "un hallazgo": [
+          -0.326,
+          2
+        ],
+        "una pregunta": [
+          0.159,
+          2
+        ],
+        "una costumbre extraña": [
+          0.179,
+          1
+        ],
+        "un recuerdo en primera persona": [
+          0.024,
+          2
+        ]
+      },
       "protagonista": {
         "abuelos": [
           -0.082,
@@ -810,23 +872,32 @@
           2
         ],
         "un oficio": [
-          -0.276,
-          1
+          -0.236,
+          3
         ],
         "hermanos": [
           0.396,
           1
         ],
-        "otras personas": [
-          0.068,
-          3
+        "vecinos": [
+          0.179,
+          1
         ],
         "padres": [
           0.122,
           1
         ]
       },
-      "duracion": {},
+      "duracion": {
+        "de 35 a 45 segundos": [
+          -0.092,
+          9
+        ],
+        "menos de 35 segundos": [
+          0.014,
+          1
+        ]
+      },
       "hora": {
         "por la mañana": [
           -0.076,
@@ -851,61 +922,62 @@
     "long": {
       "style": {
         "crescendo": [
-          0.049,
+          0.06,
           1
         ],
         "edades": [
-          -0.035,
+          -0.024,
           1
         ],
         "lugares": [
-          -0.011,
+          0.0,
           1
         ],
         "estaciones": [
-          0.011,
+          0.0,
           1
         ]
       },
       "field": {
         "maestros y alumnos": [
-          0.049,
+          0.06,
           1
         ],
         "taxistas, camareros y conserjes": [
-          -0.035,
+          -0.024,
           1
         ],
         "soledad y compañía": [
-          -0.011,
+          0.0,
           1
         ],
         "perdón entre dos que no se hablaban": [
-          0.011,
+          0.0,
           1
         ]
       },
       "sound": {
         "piano y cuerdas": [
-          0.049,
+          0.06,
           1
         ],
         "guitarra y cuerdas": [
-          -0.035,
+          -0.024,
           1
         ],
         "caja de música": [
-          -0.011,
+          0.0,
           1
         ],
         "piano y coro": [
-          0.011,
+          0.0,
           1
         ]
       },
+      "mecanismo": {},
       "titulo": {
         "colección de historias": [
-          0.008,
+          0.021,
           4
         ]
       },
@@ -915,27 +987,27 @@
           2
         ],
         "título de más de 10 palabras": [
-          -0.037,
+          -0.019,
           2
         ]
       },
       "arranque": {},
       "protagonista": {
         "otras personas": [
-          0.008,
+          0.021,
           4
         ]
       },
       "duracion": {},
       "hora": {
         "a mediodía": [
-          0.008,
+          0.021,
           4
         ]
       },
       "dia": {
         "en fin de semana": [
-          0.008,
+          0.021,
           4
         ]
       }
@@ -1154,8 +1226,8 @@
       "networks": {
         "youtube": {
           "days": 0.01,
-          "views": 15,
-          "likes": 0,
+          "views": 42,
+          "likes": 1,
           "comments": 0,
           "sent": "2026-12-28T15:42:56Z",
           "public": true,
@@ -1192,6 +1264,7 @@
       "rasgos": {
         "titulo": "empieza por «Por qué»",
         "titulo_largo": "título de 7 a 10 palabras",
+        "mecanismo": "alguien hace algo raro a la vista",
         "arranque": "una costumbre extraña",
         "duracion": "de 35 a 45 segundos",
         "protagonista": "padres",
@@ -1217,7 +1290,7 @@
       "networks": {
         "youtube": {
           "days": 0.01,
-          "views": 2,
+          "views": 9,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-28T15:43:00Z",
@@ -1255,6 +1328,7 @@
       "rasgos": {
         "titulo": "empieza por «Por qué»",
         "titulo_largo": "título de más de 10 palabras",
+        "mecanismo": "alguien hace algo raro a la vista",
         "arranque": "una escena",
         "duracion": "de 35 a 45 segundos",
         "protagonista": "hermanos",
@@ -1280,7 +1354,7 @@
       "networks": {
         "youtube": {
           "days": 0.01,
-          "views": 1,
+          "views": 2,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-28T15:42:46Z",
@@ -1318,6 +1392,7 @@
       "rasgos": {
         "titulo": "empieza por «Por qué»",
         "titulo_largo": "título de más de 10 palabras",
+        "mecanismo": "alguien hace algo raro a la vista",
         "arranque": "una costumbre extraña",
         "duracion": "de 35 a 45 segundos",
         "protagonista": "vecinos",
@@ -1343,8 +1418,8 @@
       "networks": {
         "youtube": {
           "days": 0.01,
-          "views": 1,
-          "likes": 0,
+          "views": 12,
+          "likes": 1,
           "comments": 0,
           "sent": "2026-12-28T15:42:41Z",
           "public": true,
@@ -1381,6 +1456,7 @@
       "rasgos": {
         "titulo": "empieza por «Por qué»",
         "titulo_largo": "título de más de 10 palabras",
+        "mecanismo": "alguien hace algo raro a la vista",
         "arranque": "una costumbre extraña",
         "duracion": "de 35 a 45 segundos",
         "protagonista": "vecinos",
@@ -1444,6 +1520,7 @@
       "rasgos": {
         "titulo": "empieza por «Por qué»",
         "titulo_largo": "título de 7 a 10 palabras",
+        "mecanismo": "alguien hace algo raro a la vista",
         "arranque": "un recuerdo en primera persona",
         "duracion": "de 35 a 45 segundos",
         "protagonista": "padres",
@@ -1469,9 +1546,9 @@
       "networks": {
         "youtube": {
           "days": 0.03,
-          "views": 8,
-          "likes": 1,
-          "comments": 0,
+          "views": 20,
+          "likes": 2,
+          "comments": 1,
           "sent": "2026-12-28T15:07:06Z",
           "public": true,
           "url": "https://youtu.be/JHY4L40oAYs"
@@ -1507,6 +1584,7 @@
       "rasgos": {
         "titulo": "empieza por «Por qué»",
         "titulo_largo": "título de más de 10 palabras",
+        "mecanismo": "alguien hace algo raro a la vista",
         "arranque": "una costumbre extraña",
         "duracion": "de 35 a 45 segundos",
         "protagonista": "animales",
@@ -1534,6 +1612,7 @@
       "rasgos": {
         "titulo": "otro comienzo",
         "titulo_largo": "título de más de 10 palabras",
+        "mecanismo": "alguien hace algo raro a la vista",
         "arranque": "una escena",
         "duracion": "más de un minuto",
         "protagonista": "hijos"
@@ -1561,6 +1640,7 @@
       "rasgos": {
         "titulo": "empieza por «Por qué»",
         "titulo_largo": "título de 7 a 10 palabras",
+        "mecanismo": "alguien hace algo raro a la vista",
         "arranque": "un recuerdo en primera persona",
         "duracion": "menos de 35 segundos",
         "protagonista": "padres"
@@ -1584,7 +1664,7 @@
       "networks": {
         "youtube": {
           "days": 0.07,
-          "views": 20,
+          "views": 26,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-28T14:10:17Z",
@@ -1622,6 +1702,7 @@
       "rasgos": {
         "titulo": "empieza por «Por qué»",
         "titulo_largo": "título de 7 a 10 palabras",
+        "mecanismo": "alguien hace algo raro a la vista",
         "arranque": "una escena",
         "duracion": "de 35 a 45 segundos",
         "protagonista": "otras personas",
@@ -1646,9 +1727,9 @@
       "text": "En la imprenta, Andrés y Julián llevaban veinte años sin hablarse. Trabajaban enfrentados, separados por el ruido tenue del taller. Todos los libros salían con un margen en blanco extrañamente ancho. El nuevo aprendiz creía que era una torpe manía de ancianos. Cuando Andrés se jubiló, el joven fue a corregir la máquina. Al mover las guías, descubrió las manchas sobre la mesa. Ese hueco libre permitía a Julián apoyar su mano zurda. Veinte años de silencio protegiendo el trabajo del otro.",
       "networks": {
         "youtube": {
-          "days": 0.15,
-          "views": 214,
-          "likes": 7,
+          "days": 0.16,
+          "views": 218,
+          "likes": 6,
           "comments": 0,
           "sent": "2026-12-28T12:10:23Z",
           "public": true,
@@ -1685,6 +1766,7 @@
       "rasgos": {
         "titulo": "nombra a una persona o un objeto",
         "titulo_largo": "título de 7 a 10 palabras",
+        "mecanismo": "un objeto guardado",
         "arranque": "una escena",
         "duracion": "menos de 35 segundos",
         "protagonista": "otras personas",
@@ -1705,14 +1787,14 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 1.08,
-          "views": 2,
+          "days": 1.09,
+          "views": 1,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T13:48:56Z",
           "public": true,
           "url": "https://youtu.be/ShD3VGZKMe4",
-          "mark": 0.043
+          "mark": 0.0
         }
       },
       "style": "estaciones",
@@ -1725,7 +1807,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": 0.043,
+      "score": 0.0,
       "form": "long"
     },
     {
@@ -1746,7 +1828,7 @@
           "sent": "2026-12-27T13:03:03Z",
           "public": true,
           "url": "https://youtu.be/dcN58le8ygs",
-          "mark": -0.044
+          "mark": 0.0
         }
       },
       "style": "lugares",
@@ -1759,7 +1841,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": -0.044,
+      "score": 0.0,
       "form": "long"
     },
     {
@@ -1780,7 +1862,7 @@
           "sent": "2026-12-27T12:17:31Z",
           "public": true,
           "url": "https://youtu.be/_K8h8HMXaP0",
-          "mark": -0.14
+          "mark": -0.095
         }
       },
       "style": "edades",
@@ -1793,7 +1875,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": -0.14,
+      "score": -0.095,
       "form": "long"
     },
     {
@@ -1807,14 +1889,14 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 1.17,
+          "days": 1.18,
           "views": 4,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T11:38:43Z",
           "public": true,
           "url": "https://youtu.be/ovVTsVQvaLQ",
-          "mark": 0.197
+          "mark": 0.241
         }
       },
       "style": "crescendo",
@@ -1827,7 +1909,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": 0.197,
+      "score": 0.241,
       "form": "long"
     },
     {
@@ -1841,7 +1923,7 @@
       "text": "Yo creía que aquellos guantes de lana colgados del farol eran un despiste. Cada fin de año, mientras el pueblo entero brindaba, mi quitanieves limpiaba la plaza. El frío cortaba la cara y mis manos apenas respondían al volante. Aun así, junto a la bombilla, siempre aparecía un par limpio y seco. Hasta que una medianoche vi una luz encendida en la antigua relojería. El viejo relojero me miraba tiritar desde su mesa de trabajo. Él tejía cada par pensando en mis manos durante la helada. Hay quien cuida de los demás sin hacer ningún ruido.",
       "networks": {
         "youtube": {
-          "days": 1.19,
+          "days": 1.2,
           "views": 38,
           "likes": 0,
           "comments": 0,
@@ -1883,7 +1965,10 @@
       "rasgos": {
         "titulo": "empieza por «Por qué»",
         "titulo_largo": "título de 7 a 10 palabras",
-        "protagonista": "otras personas",
+        "mecanismo": "alguien hace algo raro a la vista",
+        "arranque": "un recuerdo en primera persona",
+        "duracion": "de 35 a 45 segundos",
+        "protagonista": "un oficio",
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
@@ -1943,6 +2028,9 @@
       "rasgos": {
         "titulo": "empieza por «Por qué»",
         "titulo_largo": "título de 7 a 10 palabras",
+        "mecanismo": "un objeto guardado",
+        "arranque": "un recuerdo en primera persona",
+        "duracion": "de 35 a 45 segundos",
         "protagonista": "padres",
         "hora": "a mediodía",
         "dia": "en fin de semana"
@@ -2003,6 +2091,9 @@
       "rasgos": {
         "titulo": "empieza por «Por qué»",
         "titulo_largo": "título de 7 a 10 palabras",
+        "mecanismo": "un objeto guardado",
+        "arranque": "una pregunta",
+        "duracion": "de 35 a 45 segundos",
         "protagonista": "madres",
         "hora": "por la mañana",
         "dia": "en fin de semana"
@@ -2063,7 +2154,10 @@
       "rasgos": {
         "titulo": "nombra a una persona o un objeto",
         "titulo_largo": "título de 7 a 10 palabras",
-        "protagonista": "otras personas",
+        "mecanismo": "un hallazgo",
+        "arranque": "una escena",
+        "duracion": "menos de 35 segundos",
+        "protagonista": "un oficio",
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
@@ -2123,7 +2217,10 @@
       "rasgos": {
         "titulo": "empieza por «Por qué»",
         "titulo_largo": "título de 7 a 10 palabras",
-        "protagonista": "otras personas",
+        "mecanismo": "alguien hace algo raro a la vista",
+        "arranque": "una costumbre extraña",
+        "duracion": "de 35 a 45 segundos",
+        "protagonista": "vecinos",
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
@@ -2141,7 +2238,7 @@
       "text": "¿Por qué mi hermano mayor dejó esa franja de tierra sin sembrar? Llevábamos veinte años sin cruzarnos ni una sola palabra. Nos separamos tras repartir el viejo campo familiar. Yo creía que era puro orgullo de los dos. Hoy, al preparar la tierra antes de Nochevieja, miré mejor. Aquella linde intacta era el paso exacto hacia el abrevadero. Él la dejó libre para que mis ovejas pudieran beber. Caminé hasta su puerta con el corazón en un puño. Él solo me abrió y dijo que ya refrescaba. A veces el rencor calla, pero el cuidado permanece.",
       "networks": {
         "youtube": {
-          "days": 1.29,
+          "days": 1.3,
           "views": 1370,
           "likes": 29,
           "comments": 0,
@@ -2183,6 +2280,9 @@
       "rasgos": {
         "titulo": "empieza por «Por qué»",
         "titulo_largo": "título de 7 a 10 palabras",
+        "mecanismo": "alguien hace algo raro a la vista",
+        "arranque": "una pregunta",
+        "duracion": "de 35 a 45 segundos",
         "protagonista": "hermanos",
         "hora": "por la mañana",
         "dia": "en fin de semana"
@@ -2243,6 +2343,9 @@
       "rasgos": {
         "titulo": "empieza por «Por qué»",
         "titulo_largo": "título de 7 a 10 palabras",
+        "mecanismo": "alguien hace algo raro a la vista",
+        "arranque": "una escena",
+        "duracion": "de 35 a 45 segundos",
         "protagonista": "un oficio",
         "hora": "por la mañana",
         "dia": "en fin de semana"
@@ -2293,6 +2396,9 @@
       "rasgos": {
         "titulo": "empieza por «Lo que»",
         "titulo_largo": "título de 7 a 10 palabras",
+        "mecanismo": "un objeto guardado",
+        "arranque": "un hallazgo",
+        "duracion": "de 35 a 45 segundos",
         "protagonista": "abuelos",
         "hora": "por la tarde",
         "dia": "en fin de semana"
@@ -2353,6 +2459,9 @@
       "rasgos": {
         "titulo": "empieza por «Lo que»",
         "titulo_largo": "título de 7 a 10 palabras",
+        "mecanismo": "un objeto guardado",
+        "arranque": "un hallazgo",
+        "duracion": "de 35 a 45 segundos",
         "protagonista": "madres",
         "hora": "por la mañana",
         "dia": "en fin de semana"
@@ -2371,7 +2480,7 @@
       "text": "El abuelo jamás aprendió a encuadrar bien una sola foto. En cada cumpleaños, sacaba retratos movidos, torcidos y oscuros. De niños nos burlábamos al ver las copias en la mesa. En ninguna salíamos enteros; faltaba una frente o media sonrisa. Él las guardaba en una caja de latón con un cariño misterioso. Decía que eran perfectas, exactamente como las había vivido. Años después, al vaciar su armario, apareció aquella vieja cámara. Entre la funda había una pequeña nota escrita a lápiz. Jamás miraba por el visor. Disparaba apoyando el objetivo en su pecho para mirarnos fijamente a los ojos. Prefería una foto borrosa a perderse un segundo de nuestra alegría real.",
       "networks": {
         "youtube": {
-          "days": 1.36,
+          "days": 1.37,
           "views": 495,
           "likes": 11,
           "comments": 0,
@@ -2413,6 +2522,9 @@
       "rasgos": {
         "titulo": "empieza por «El secreto»",
         "titulo_largo": "título de 7 a 10 palabras",
+        "mecanismo": "alguien hace algo raro a la vista",
+        "arranque": "una escena",
+        "duracion": "de 35 a 45 segundos",
         "protagonista": "abuelos",
         "hora": "por la mañana",
         "dia": "en fin de semana"
