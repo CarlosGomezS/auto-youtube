@@ -1,0 +1,103 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "topic": "barquero que cruza sin pasajeros",
+ "fiction": true,
+ "original_angle": "Un hombre cruza el lago cada amanecer para que su hermana, que no quiere ver a nadie, le conteste con una luz",
+ "title_variants": [
+  "Por qué el barquero cruzaba el lago sin llevar a nadie",
+  "Cada amanecer remaba hasta la otra orilla y volvía",
+  "Decían que el barquero había perdido la cabeza"
+ ],
+ "title": "Por qué el barquero cruzaba el lago sin llevar a nadie",
+ "description": "Cada amanecer, un barquero cruzaba el lago con la barca vacía.\n\nUn relato sobre hermanos, soledad y la paciencia de quien no se rinde.\n\n¿A quién sigues esperando tú en la otra orilla?\n#hermanos #soledad #historiasemotivas",
+ "tags": [
+  "historia de hermanos",
+  "soledad",
+  "historias emotivas",
+  "relato corto",
+  "amor de hermanos",
+  "historias que emocionan",
+  "barquero",
+  "historia bonita",
+  "paciencia",
+  "historias para reflexionar"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "Nunca llevaba a nadie",
+ "field": "hermanos",
+ "style": "gesto",
+ "scenes": [
+  {
+   "narration": "Cada amanecer, un barquero cruzaba el lago sin llevar a nadie.",
+   "visual_query": "rowing boat lake sunrise",
+   "clips": [
+    "v49500",
+    "v6513"
+   ]
+  },
+  {
+   "narration": "Remaba hasta la otra orilla, esperaba un minuto y volvía.",
+   "visual_query": "rowing oars water",
+   "clips": [
+    "v153507"
+   ]
+  },
+  {
+   "narration": "En el pueblo decían que había perdido la cabeza.",
+   "visual_query": "village lake",
+   "clips": [
+    "v181377"
+   ]
+  },
+  {
+   "narration": "Un día me subí con él. Había niebla, y no dijo ni una palabra.",
+   "visual_query": "fog lake boat",
+   "clips": [
+    "v233610"
+   ]
+  },
+  {
+   "narration": "Al llegar, levantó un farol y lo movió tres veces.",
+   "visual_query": "lantern hand night",
+   "clips": [
+    "i2903830"
+   ]
+  },
+  {
+   "narration": "En una casa de la ladera se encendió una luz.",
+   "visual_query": "house light night",
+   "clips": [
+    "v156373"
+   ]
+  },
+  {
+   "narration": "Es mi hermana, me dijo. Desde que enviudó, no quiere ver a nadie.",
+   "visual_query": "woman window silhouette",
+   "clips": [
+    "v200249"
+   ]
+  },
+  {
+   "narration": "No me abre la puerta. Pero cada mañana me contesta.",
+   "visual_query": "old wooden door",
+   "clips": [
+    "v45470"
+   ]
+  },
+  {
+   "narration": "Y volvimos remando, despacio.",
+   "visual_query": "rowing boat sunset",
+   "clips": [
+    "v178031"
+   ]
+  },
+  {
+   "narration": "Hay personas a las que, durante un tiempo, solo se las puede querer desde la orilla.",
+   "visual_query": "man lake shore silhouette",
+   "clips": [
+    "v31368"
+   ]
+  }
+ ]
+}

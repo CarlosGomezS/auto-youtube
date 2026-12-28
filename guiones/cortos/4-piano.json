@@ -1,0 +1,104 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "topic": "vecina que toca el piano con la ventana abierta",
+ "fiction": true,
+ "original_angle": "Una mujer toca con la ventana abierta para que su marido, que ya no la reconoce, la oiga desde la plaza",
+ "title_variants": [
+  "Por qué mi vecina tocaba el piano con la ventana abierta en enero",
+  "Tocaba el piano con guantes y la ventana abierta",
+  "Cada tarde, la misma canción y la ventana abierta"
+ ],
+ "title": "Por qué mi vecina tocaba el piano con la ventana abierta en enero",
+ "description": "Nevaba, y mi vecina tocaba el piano con la ventana abierta de par en par.\n\nUn relato sobre el amor en la vejez, la memoria y una canción que nunca se olvida.\n\n¿Qué canción te recuerda siempre a alguien?\n#amor #piano #historiasemotivas",
+ "tags": [
+  "historia de amor",
+  "amor en la vejez",
+  "piano",
+  "memoria",
+  "historias emotivas",
+  "relato corto",
+  "amor verdadero",
+  "historias que emocionan",
+  "matrimonio",
+  "historia bonita"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "A las seis",
+ "field": "amor en la vejez",
+ "style": "gesto",
+ "scenes": [
+  {
+   "narration": "Cada tarde de enero, mi vecina tocaba el piano con la ventana abierta.",
+   "visual_query": "playing piano hands",
+   "clips": [
+    "v134486",
+    "i4841121"
+   ]
+  },
+  {
+   "narration": "Nevaba, y ella tocaba con los guantes puestos.",
+   "visual_query": "snow falling window",
+   "clips": [
+    "v2503",
+    "i1032312"
+   ]
+  },
+  {
+   "narration": "Siempre la misma canción, a las seis en punto.",
+   "visual_query": "sheet music piano",
+   "clips": [
+    "i1655558"
+   ]
+  },
+  {
+   "narration": "Los vecinos se quejaban del frío en la escalera.",
+   "visual_query": "staircase old building",
+   "clips": [
+    "i6023441"
+   ]
+  },
+  {
+   "narration": "Yo subí a pedirle que cerrara.",
+   "visual_query": "hand knocking door",
+   "clips": [
+    "i8029228"
+   ]
+  },
+  {
+   "narration": "Me llevó a la ventana y señaló un banco de la plaza.",
+   "visual_query": "snowy bench park",
+   "clips": [
+    "v105483"
+   ]
+  },
+  {
+   "narration": "Allí había un hombre mayor, solo, con su gorro de lana.",
+   "visual_query": "old man sitting bench",
+   "clips": [
+    "i861899"
+   ]
+  },
+  {
+   "narration": "Es mi marido, me dijo. Ya no se acuerda de mi nombre.",
+   "visual_query": "elderly hands ring",
+   "clips": [
+    "i360714"
+   ]
+  },
+  {
+   "narration": "Pero cuando oye esta canción, sonríe.",
+   "visual_query": "old man smiling",
+   "clips": [
+    "v279215"
+   ]
+  },
+  {
+   "narration": "Desde aquel día, nadie volvió a quejarse a las seis.",
+   "visual_query": "open window curtain wind",
+   "clips": [
+    "v128321"
+   ]
+  }
+ ]
+}

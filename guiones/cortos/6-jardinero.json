@@ -1,0 +1,104 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "topic": "jardinero que riega un árbol seco",
+ "fiction": true,
+ "original_angle": "Un jardinero riega un árbol muerto porque una niña lo plantó con su padre",
+ "title_variants": [
+  "Por qué el jardinero regaba cada día un árbol seco",
+  "Regaba un árbol muerto y todos se reían de él",
+  "El árbol llevaba tres años seco y él lo seguía regando"
+ ],
+ "title": "Por qué el jardinero regaba cada día un árbol seco",
+ "description": "El árbol llevaba tres años seco, y el jardinero lo regaba cada mañana.\n\nUn relato sobre un jardinero, una niña y la forma más callada de dar esperanza.\n\n¿Quién hizo algo por ti sin contártelo nunca?\n#esperanza #bondad #historiasemotivas",
+ "tags": [
+  "historia de bondad",
+  "jardinero",
+  "esperanza",
+  "historias emotivas",
+  "relato corto",
+  "historias que emocionan",
+  "padre e hija",
+  "historia bonita",
+  "gestos de bondad",
+  "historias para reflexionar"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "Estaba seco",
+ "field": "gestos de desconocidos",
+ "style": "gesto",
+ "scenes": [
+  {
+   "narration": "El jardinero del parque regaba cada día un árbol seco.",
+   "visual_query": "gardener watering",
+   "clips": [
+    "v5635"
+   ]
+  },
+  {
+   "narration": "Llevaba tres años sin una sola hoja.",
+   "visual_query": "dead tree",
+   "clips": [
+    "v217738",
+    "v31475"
+   ]
+  },
+  {
+   "narration": "La gente se reía al pasar.",
+   "visual_query": "people walking park",
+   "clips": [
+    "v39836"
+   ]
+  },
+  {
+   "narration": "Él llenaba la regadera y volvía a empezar.",
+   "visual_query": "watering can water",
+   "clips": [
+    "v10804"
+   ]
+  },
+  {
+   "narration": "Le pregunté si no veía que aquello no servía de nada.",
+   "visual_query": "gardener hands",
+   "clips": [
+    "v47978"
+   ]
+  },
+  {
+   "narration": "Me señaló a una niña que jugaba en el parque.",
+   "visual_query": "girl swing park",
+   "clips": [
+    "v36722"
+   ]
+  },
+  {
+   "narration": "Lo plantó con su padre, me dijo. Y su padre ya no está.",
+   "visual_query": "planting tree hands",
+   "clips": [
+    "v150592",
+    "i2557509"
+   ]
+  },
+  {
+   "narration": "Mientras me vea regarlo, seguirá viniendo a jugar.",
+   "visual_query": "girl running park",
+   "clips": [
+    "i2398821"
+   ]
+  },
+  {
+   "narration": "En abril, al pie del tronco, salió un brote verde.",
+   "visual_query": "green sprout soil",
+   "clips": [
+    "v12297"
+   ]
+  },
+  {
+   "narration": "Lo había plantado él, una noche, sin decírselo a nadie.",
+   "visual_query": "planting seedling hands",
+   "clips": [
+    "i5315602"
+   ]
+  }
+ ]
+}
