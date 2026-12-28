@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from . import changes, learning, order_writer, orders, pieces, planner, settings, upload_queue
+from . import changes, learning, order_writer, orders, pieces, planner, settings, upload_queue, workshop
 from .config import ROOT, ConfigError, apply_theme, load_config, require_env
 from .distributor import share_everywhere
 from .experiment import choose_theme, report
@@ -76,8 +76,16 @@ def ready_script(state: StateStore, folder: str = "guiones") -> tuple[Idea, dict
     """Una historia ya escrita y revisada en guiones/, si queda alguna sin usar. Va antes que las que se inventan solas."""
     used = {e.get("title") for e in changes.apply(state.entries) if e["status"] != "rejected" and not e.get("cancelled")}
     for path in sorted((ROOT / folder).glob("*.json")):
-        script = json.loads(path.read_text(encoding="utf-8"))
-        if script["title"] not in used:
+        try:
+            script = json.loads(path.read_text(encoding="utf-8"))
+        except ValueError as exc:
+            log.warning("%s no se puede leer: %s", path.name, exc)
+            continue
+        if script.get("title") not in used:
+            errors = workshop.check(script, "short" if "scenes" in script else "long")
+            if errors:  # mejor otra historia que un vídeo mal hecho
+                log.warning("%s no está bien y se salta: %s", path.name, "; ".join(errors[:5]))
+                continue
             log.info("Historia ya escrita: %s", path.name)
             return Idea(topic=script["topic"], angle=script["original_angle"], why_now="Historia preparada", field_name=script.pop("field", ""), interest=10), script
     return None

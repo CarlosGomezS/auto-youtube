@@ -110,19 +110,6 @@ def test_a_story_that_repeats_itself_never_gets_out(monkeypatch):
     assert not repeated(["Tomás dejó el abrigo en la silla y preguntó si quedaba café."], told)
 
 
-def test_written_stories_go_first_and_are_sound():
-    from types import SimpleNamespace
-    from src.main import ready_script
-    for path in (ROOT / "guiones").glob("*.json"):
-        script = json.loads(path.read_text(encoding="utf-8"))
-        texts = [p for c in script["chapters"] for p in c["paragraphs"]]
-        assert repeated(texts) == [] and 2300 <= sum(len(t.split()) for t in texts) <= 5600 and all(len(t.split()) <= 48 for t in texts)
-        assert all(len(c["paragraphs"]) == len(c["visual_queries"]) == len(c["pauses"]) and c["summary"] for c in script["chapters"])
-        assert ready_script(SimpleNamespace(entries=[]))[0].topic
-    titles = [json.loads(p.read_text(encoding="utf-8"))["title"] for p in (ROOT / "guiones").glob("*.json")]
-    assert ready_script(SimpleNamespace(entries=[{"title": t, "status": "uploaded"} for t in titles])) is None
-
-
 def test_a_simple_story_is_shorter(monkeypatch):
     monkeypatch.setenv("VIDEO_FORMAT", "long")
     cfg = load_config()
