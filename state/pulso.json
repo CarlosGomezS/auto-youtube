@@ -273,7 +273,7 @@
       "suscriptores": 2240
     },
     "2026-12-28": {
-      "youtube": 434,
+      "youtube": 483,
       "suscriptores": 2240,
       "tiktok": 4057
     }
@@ -303,10 +303,10 @@
     "youtube:dcN58le8ygs": 1,
     "youtube:ShD3VGZKMe4": 2,
     "youtube:GQDtzd_TfWY": 0,
-    "youtube:krdZJI8Ia7Q": 9,
+    "youtube:krdZJI8Ia7Q": 58,
     "tiktok:krdZJI8Ia7Q": 0
   },
-  "fecha": "2026-12-28T13:08:37+00:00",
+  "fecha": "2026-12-28T13:51:30+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -318,7 +318,8 @@
     "2026-12-28T09": 19.0,
     "2026-12-28T11": 3.0,
     "2026-12-28T12": 21.0,
-    "2026-12-28T13": 23.0
+    "2026-12-28T13": 23.0,
+    "2026-12-28T14": 49.0
   },
   "desconectadas": [],
   "avisados": {}
