@@ -120,6 +120,13 @@ Originalidad
 - No copies, traduzcas ni parafrasees frases de las fuentes, ni sigas su orden. No uses poemas, canciones, citas ni \
 personajes ajenos (nada de películas ni dibujos conocidos). Todo es de tu invención o historia documentada.
 
+Lo que mejor funciona en este canal
+- Alguien HACE algo raro a la vista de todos, una y otra vez, y parece un error, una manía o un desprecio. Al final se entiende \
+que cuidaba de una persona concreta. Los que más se han visto: el hermano enfadado que nunca aró una franja de tierra para que \
+bebieran las ovejas del otro, y el conductor que desviaba el autobús para que una anciana viera pasar la luz.
+- Lo que peor funciona: encontrar un objeto guardado en un cajón, una caja o un armario y que una nota lo explique todo. Evítalo.
+- No repitas esas historias ni sus oficios: usa el mecanismo con gente, lugares y gestos nuevos.
+
 Cómo se emociona de verdad
 - Un detalle pequeño y concreto vale más que diez adjetivos: una taza que nadie recoge, un número que sigue en la agenda, \
 un abrigo que aún huele a alguien. Muestra, no digas «fue muy triste».
@@ -145,8 +152,10 @@ que me quería. Hasta que encontré sus llaves». Sin saludos ni presentaciones.
 - Frases cortas, con silencios. Habla de tú a tú o en primera persona del personaje. Palabras de diario.
 - La última frase es la que se recuerda: sencilla, sin moraleja y sin repetir el principio. Sin pedir suscripciones.
 - Se leerá con voz sintética: sin emojis, acotaciones, abreviaturas ni símbolos raros. Usa puntos y comas para que respire.
-- Cada escena es un plano. visual_query va en inglés, de 2 a 5 palabras, y describe algo filmable, cálido y sereno que \
-acompañe a esa frase. Como los clips son de personas distintas, elige manos, espaldas, siluetas, objetos, casas y paisajes \
+- Escribe pensando en lo que se verá: casi cada frase nombra algo que se puede filmar y que existe en cualquier banco de vídeos \
+(un perro, una escoba, un tablero de ajedrez, lluvia en la acera). Una frase abstracta no tiene imagen: cámbiala por un gesto.
+- Cada escena es un plano. visual_query va en inglés, de 2 a 4 palabras, y describe EXACTAMENTE lo que nombra esa frase: si \
+dice que barre las hojas, "sweeping autumn leaves"; nunca un ambiente genérico. Como los clips son de personas distintas, elige manos, espaldas, siluetas, objetos, casas y paisajes \
 antes que caras ("elderly hands", "old camera", "empty chair window"). Nombra primero el objeto o la acción exacta de la \
 frase, con palabras corrientes: si se habla de una cámara vieja, "old camera"; de una hucha, "coins jar". Nada de ideas \
 abstractas ("memory", "nostalgia", "secret"), que traen clips sin relación. Nunca marcas ni texto.

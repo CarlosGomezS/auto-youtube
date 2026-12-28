@@ -1,0 +1,105 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "topic": "padre que pierde al ajedrez",
+ "fiction": true,
+ "original_angle": "Un campeón de ajedrez pierde a propósito cada domingo y apunta las sonrisas de su hijo",
+ "title_variants": [
+  "Por qué mi padre nunca me ganó al ajedrez",
+  "Mi padre perdía siempre al ajedrez, y tenía un secreto",
+  "Creía que mi padre era malísimo jugando al ajedrez"
+ ],
+ "title": "Por qué mi padre nunca me ganó al ajedrez",
+ "description": "Mi padre perdía al ajedrez todos los domingos. Hasta que abrí su armario.\n\nUn relato sobre padres e hijos, partidas de domingo y lo que se hace por ver sonreír a alguien.\n\n¿A qué te dejaban ganar a ti?\n#padres #ajedrez #historiasemotivas",
+ "tags": [
+  "historia de un padre",
+  "padre e hijo",
+  "ajedrez",
+  "historias emotivas",
+  "amor de padre",
+  "relato corto",
+  "historias para llorar",
+  "recuerdos de mi padre",
+  "historias de familia",
+  "historias que emocionan"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "Siempre perdía",
+ "field": "padres e hijos",
+ "style": "gesto",
+ "scenes": [
+  {
+   "narration": "Mi padre me enseñó a jugar al ajedrez, y no me ganó nunca.",
+   "visual_query": "father son chess",
+   "clips": [
+    "v19600",
+    "i2258681"
+   ]
+  },
+  {
+   "narration": "Perdía cada domingo, en la mesa de la cocina.",
+   "visual_query": "chess board table",
+   "clips": [
+    "v19459"
+   ]
+  },
+  {
+   "narration": "Se rascaba la cabeza, movía mal la reina y se rendía.",
+   "visual_query": "chess queen move",
+   "clips": [
+    "i1080527",
+    "i1080528"
+   ]
+  },
+  {
+   "narration": "Yo crecí convencido de que era malísimo.",
+   "visual_query": "boy playing chess",
+   "clips": [
+    "i2756201"
+   ]
+  },
+  {
+   "narration": "Cuando faltó, abrí su armario y encontré once copas.",
+   "visual_query": "trophy cup",
+   "clips": [
+    "i1444419"
+   ]
+  },
+  {
+   "narration": "Había sido campeón de ajedrez. Y no me lo dijo jamás.",
+   "visual_query": "chess king",
+   "clips": [
+    "v32386"
+   ]
+  },
+  {
+   "narration": "Al lado, una libreta con todas nuestras partidas.",
+   "visual_query": "old notebook handwriting",
+   "clips": [
+    "v41146"
+   ]
+  },
+  {
+   "narration": "Y debajo de cada derrota, la misma frase: hoy ha sonreído.",
+   "visual_query": "handwriting pen paper",
+   "clips": [
+    "v131993"
+   ]
+  },
+  {
+   "narration": "Ayer jugué con mi hijo. Lo tenía ganado en dos jugadas.",
+   "visual_query": "chess checkmate",
+   "clips": [
+    "v4848",
+    "i2429633"
+   ]
+  },
+  {
+   "narration": "Moví mal la reina, y me rendí.",
+   "visual_query": "chess king fallen",
+   "clips": [
+    "i1743311"
+   ]
+  }
+ ]
+}

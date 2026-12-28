@@ -1,0 +1,107 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "topic": "vecino que barre la acera ajena",
+ "fiction": true,
+ "original_angle": "Un vecino enemistado limpia cada mañana la acera del otro para que no vuelva a caerse",
+ "title_variants": [
+  "Por qué mi vecino barría la acera de quien no le hablaba",
+  "Llevaban nueve años sin hablarse y le barría la puerta",
+  "Barría cada mañana una acera que no era suya"
+ ],
+ "title": "Por qué mi vecino barría la acera de quien no le hablaba",
+ "description": "Llevaban nueve años sin hablarse, y aun así le barría la acera cada mañana.\n\nUn relato sobre vecinos, orgullo y esa forma de cuidar que nadie reconoce.\n\n¿Has cuidado alguna vez de alguien con quien no te hablabas?\n#vecinos #historiasemotivas #perdón",
+ "tags": [
+  "historia de vecinos",
+  "historias emotivas",
+  "perdón",
+  "reconciliación",
+  "orgullo",
+  "relato corto",
+  "historias de bondad",
+  "historias que emocionan",
+  "historia bonita",
+  "amistad"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "No era su acera",
+ "field": "vecinos enfadados",
+ "style": "gesto",
+ "scenes": [
+  {
+   "narration": "Mi vecino barría cada mañana una acera que no era suya.",
+   "visual_query": "sweeping street broom",
+   "clips": [
+    "v35054",
+    "i7506132"
+   ]
+  },
+  {
+   "narration": "Era la de Ramón, y llevaban nueve años sin hablarse.",
+   "visual_query": "old doors street",
+   "clips": [
+    "i8434099",
+    "i8029228"
+   ]
+  },
+  {
+   "narration": "En el barrio decían que lo hacía para provocarlo.",
+   "visual_query": "old men talking bench",
+   "clips": [
+    "i1019232"
+   ]
+  },
+  {
+   "narration": "En otoño quitaba las hojas. En invierno, el hielo.",
+   "visual_query": "sweeping autumn leaves",
+   "clips": [
+    "i2919183",
+    "i3237949"
+   ]
+  },
+  {
+   "narration": "Ramón lo miraba desde la ventana y corría la cortina.",
+   "visual_query": "old man window",
+   "clips": [
+    "v215081",
+    "v128321"
+   ]
+  },
+  {
+   "narration": "Un día le pregunté por qué seguía haciéndolo.",
+   "visual_query": "broom old",
+   "clips": [
+    "i3664890"
+   ]
+  },
+  {
+   "narration": "Señaló un bastón apoyado en la puerta de enfrente.",
+   "visual_query": "walking stick old man",
+   "clips": [
+    "i3666974"
+   ]
+  },
+  {
+   "narration": "Se cayó ahí una vez, me dijo. Y yo estaba enfadado, pero lo vi.",
+   "visual_query": "wet pavement",
+   "clips": [
+    "v86625",
+    "i2810809"
+   ]
+  },
+  {
+   "narration": "Esta mañana había dos cafés en el escalón.",
+   "visual_query": "two coffee cups",
+   "clips": [
+    "i2846257"
+   ]
+  },
+  {
+   "narration": "Se puede estar enfadado con alguien y no querer que se caiga.",
+   "visual_query": "two old men walking",
+   "clips": [
+    "i2582878"
+   ]
+  }
+ ]
+}

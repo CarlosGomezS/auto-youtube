@@ -17,7 +17,7 @@ from .media import MediaError, ffmpeg, probe
 from .music_maker import make_music
 from .subtitles import write_subtitles
 from .thumbnail import build_thumbnail
-from .visual_match import build_looker, match_scenes
+from .visual_match import build_looker, hand_picked, match_scenes
 
 log = logging.getLogger("video")
 
@@ -164,8 +164,10 @@ def build_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, workd
     log.info("Voz lista: %.1f s, %d palabras", narration.seconds, len(narration.words))
 
     library = visuals.VisualLibrary(cfg["visuals"], size, workdir)
-    match_scenes(build_looker(cfg), library, [(s["narration"], s["visual_query"]) for s in script["scenes"]],
-                 cfg["visuals"]["match"])
+    if cfg["visuals"]["provider"] == "pixabay" and all(s.get("clips") for s in script["scenes"]):
+        hand_picked(library, [s["clips"] for s in script["scenes"]])
+    else:
+        match_scenes(build_looker(cfg), library, [(s["narration"], s["visual_query"]) for s in script["scenes"]], cfg["visuals"]["match"])
     shots = plan_shots(narration.scene_ends, total, cfg["visuals"]["max_shot_seconds"][form], fps)
     shots = fit_shots(shots, library.chosen, round(8 * fps))
     overlap = round(float(cfg["render"]["crossfade_seconds"]) * fps)

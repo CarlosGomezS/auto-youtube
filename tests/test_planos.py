@@ -39,3 +39,20 @@ def test_hand_picked_shots(tmp_path, monkeypatch):
     lib = VisualLibrary({"fallback_query": "f", "avoid": ["v1"]}, (1920, 1080), tmp_path, SimpleNamespace(by_id=lambda n: a(n) if n != "v9" else None))
     assert hand_picked(lib, [["v1", "i2"], ["v9"], ["i2"]]) == 2
     assert [x.uid for x in lib.chosen[0]] == ["v1", "i2"] and "v1" not in lib.used
+
+
+def test_written_shorts_are_valid():
+    import json
+    from types import SimpleNamespace as N
+    from src.config import ROOT
+    from src.main import ready_script
+    from src.script_generator import finalize, validate_script
+    for path in (ROOT / "guiones" / "cortos").glob("*.json"):
+        s = json.loads(path.read_text(encoding="utf-8"))
+        assert all(x["clips"] for x in s["scenes"]) and len(s["title"]) <= 75
+        base = {k: v for k, v in s.items() if k not in ("field", "style")} | {"analysis": dict.fromkeys(("why_it_worked", "curiosity_gap", "pacing", "title_structure"), "")}
+        base["scenes"] = [{k: x[k] for k in ("narration", "visual_query")} for x in s["scenes"]]
+        assert validate_script(base, min_words=80, max_words=120, spanish=True) == []
+        done = finalize(s, "Pie.")
+        assert done["scenes"][0]["clips"] and "Relato de ficción" in done["description"]
+        assert ready_script(N(entries=[]), "guiones/cortos")

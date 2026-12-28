@@ -72,10 +72,10 @@ def choose_and_write(cfg: dict[str, Any], generator: ScriptGenerator | LongScrip
     return None
 
 
-def ready_script(state: StateStore) -> tuple[Idea, dict[str, Any]] | None:
+def ready_script(state: StateStore, folder: str = "guiones") -> tuple[Idea, dict[str, Any]] | None:
     """Una historia ya escrita y revisada en guiones/, si queda alguna sin usar. Va antes que las que se inventan solas."""
     used = {e.get("title") for e in changes.apply(state.entries) if e["status"] != "rejected" and not e.get("cancelled")}
-    for path in sorted((ROOT / "guiones").glob("*.json")):
+    for path in sorted((ROOT / folder).glob("*.json")):
         script = json.loads(path.read_text(encoding="utf-8"))
         if script["title"] not in used:
             log.info("Historia ya escrita: %s", path.name)
@@ -211,9 +211,11 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     memory = StoryMemory([ROOT / p for p in cfg["state"]["memory_files"]])
     generator.memory = memory
     source = find_video(order["like"]) if order and order["like"] else None
-    written = ready_script(state) if form == "long" and not order else None
+    written = ready_script(state, "guiones" if form == "long" else "guiones/cortos") if not order else None
     if written:
-        ideas = []
+        ideas, style = [], written[1].pop("style", style)
+        if form == "short":
+            written = written[0], finalize(written[1], cfg["upload"].get("description_footer") or "")
     elif order:
         log.info("Pedido de la app: %s", f"otro como «{source['title']}»" if source else order["idea"])
         if source and source.get("style") in get_theme(cfg).styles:

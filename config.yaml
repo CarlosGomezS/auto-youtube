@@ -101,8 +101,8 @@ visuals:
   match:                   # Gemini mira las miniaturas y elige la que cuadra con cada frase
     enabled: true
     models: [gemini-3.5-flash-lite, gemini-3.6-flash, gemini-3.8-flash]   # mirar fotos lo hace bien el sencillo: el cupo de los buenos es para escribir
-    candidates: 5          # imágenes que mira por escena
-    batch: 12              # escenas por consulta
+    candidates: 10         # imágenes que mira por escena
+    batch: 4               # escenas por consulta
     rounds: 3              # si ninguna encaja, busca otra cosa y vuelve a mirar
   max_shot_seconds:
     short: 5
@@ -343,7 +343,7 @@ theme_settings:
       calm_music: false
       music_pieces: 9
     voice: {edge_rate: "-14%", edge_pitch: "-14Hz"}
-    visuals: {fallback_query: warm sunset light nature, match: {candidates: 6}}
+    visuals: {fallback_query: warm sunset light nature, match: {candidates: 6, batch: 12}}
     music: {loudness_lufs: -34}
   historias:
     content:

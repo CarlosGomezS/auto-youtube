@@ -1,0 +1,97 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "topic": "perro que acompaña a un enfermero",
+ "fiction": true,
+ "original_angle": "Un perro acompaña cada noche a un enfermero porque su dueño, antiguo paciente, ya no puede andar",
+ "title_variants": [
+  "Por qué un perro que no era mío me acompañaba a casa",
+  "El perro que me esperaba cada noche en la puerta",
+  "Cada madrugada me seguía un perro. Un día lo seguí yo"
+ ],
+ "title": "Por qué un perro que no era mío me acompañaba a casa",
+ "description": "Un perro lo esperaba cada madrugada a la salida del hospital y lo acompañaba hasta casa.\n\nUn relato sobre perros, enfermeros y la gratitud de quien ya no puede caminar.\n\n¿Alguna vez te ha elegido a ti un perro?\n#perros #historiasemotivas #gratitud",
+ "tags": [
+  "historia de un perro",
+  "perros fieles",
+  "historias emotivas",
+  "historias de perros",
+  "gratitud",
+  "enfermeros",
+  "relato corto",
+  "historia bonita",
+  "perro y dueño",
+  "historias que emocionan"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "No era mi perro",
+ "field": "animales y gratitud",
+ "style": "gesto",
+ "scenes": [
+  {
+   "narration": "Un perro que no era mío me acompañaba a casa cada noche.",
+   "visual_query": "dog walking street night",
+   "clips": [
+    "v98824",
+    "v22946"
+   ]
+  },
+  {
+   "narration": "Yo salía del hospital de madrugada, y allí estaba, sentado en la puerta.",
+   "visual_query": "dog sitting waiting",
+   "clips": [
+    "i9474375"
+   ]
+  },
+  {
+   "narration": "Caminaba a mi lado, sin pedirme nada.",
+   "visual_query": "man walking dog",
+   "clips": [
+    "i9170093"
+   ]
+  },
+  {
+   "narration": "Al llegar a mi portal, se daba la vuelta y se iba.",
+   "visual_query": "dog walking away",
+   "clips": [
+    "v111927"
+   ]
+  },
+  {
+   "narration": "Pensé que tenía hambre. Le puse comida, y ni la tocó.",
+   "visual_query": "dog food bowl",
+   "clips": [
+    "i281978",
+    "i423398"
+   ]
+  },
+  {
+   "narration": "Así que un día lo seguí yo a él.",
+   "visual_query": "dog path walking",
+   "clips": [
+    "v111928"
+   ]
+  },
+  {
+   "narration": "Entró en casa de un anciano al que yo había cuidado en el hospital.",
+   "visual_query": "old house door",
+   "clips": [
+    "i8029228"
+   ]
+  },
+  {
+   "narration": "Me dijo: yo ya no puedo andar para darte las gracias. Por eso lo mando a él.",
+   "visual_query": "elderly man dog",
+   "clips": [
+    "v111923"
+   ]
+  },
+  {
+   "narration": "Ahora, cada noche, volvemos los dos más despacio.",
+   "visual_query": "man dog sunset",
+   "clips": [
+    "i4603355"
+   ]
+  }
+ ]
+}

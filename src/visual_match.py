@@ -20,8 +20,8 @@ log = logging.getLogger("imagenes")
 SYSTEM = """Eres el montador de un canal de relatos emotivos. De cada escena recibes la frase que dice el narrador y varias \
 imágenes candidatas numeradas. Decide cuáles puede ver el público MIENTRAS oye esa frase sin que nada chirríe.
 
-- Una imagen encaja si muestra lo que se nombra (el objeto, el lugar, la acción o la persona) o una atmósfera que de verdad \
-corresponde a ese momento.
+- Una imagen encaja si se VE lo que nombra la frase: ese objeto, ese lugar, esa acción o esa persona. Prueba a taparte los oídos: \
+¿adivinarías de qué habla la frase? Si no, no encaja. Una atmósfera solo vale cuando la frase no nombra nada que se pueda ver.
 - Antes de nada, deduce de la historia completa quién es cada persona: sexo, edad y época. Si la frase habla de una mujer \
 (aunque solo se note en «sentada» o «ella»), una imagen con un hombre NO vale, y al revés; un joven no vale por un anciano. En la \
 duda, elige una imagen sin personas.
