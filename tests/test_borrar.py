@@ -22,3 +22,10 @@ def test_only_deletes_when_the_title_matches(monkeypatch):
     assert s.deleted == []
     delete_on_youtube(s, "abc12345", "Uno")
     assert s.deleted == ["abc12345"] and list(s.videos) == ["xyz12345"]
+
+
+def test_publish_now():
+    from src.manage import youtube_body
+    now = {"id": "a", "status": {"privacyStatus": "private", "publishAt": "2026-12-29T08:10:00Z", "license": "youtube"}}
+    assert youtube_body(now, "ya", "", "x")[1]["status"] == {"privacyStatus": "public", "license": "youtube"}
+    assert youtube_body(now, "cancelar", "", "")[1]["status"]["privacyStatus"] == "private"

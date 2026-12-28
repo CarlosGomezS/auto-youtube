@@ -6,7 +6,7 @@ on:
     inputs:
       accion:
         type: choice
-        options: [titulo, mover, cancelar, borrar]
+        options: [titulo, mover, cancelar, borrar, ya]
         required: true
       video:
         description: "Identificador del vídeo"

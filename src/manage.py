@@ -56,6 +56,8 @@ def youtube_body(current: dict[str, Any], action: str, title: str, when: str) ->
     status = {k: current["status"][k] for k in WRITABLE if k in current["status"]}
     status["privacyStatus"] = "private"
     status.pop("publishAt", None)
+    if action == "ya":
+        status["privacyStatus"] = "public"
     return "status", {"id": current["id"], "status": {**status, **({"publishAt": when} if action == "mover" else {})}}
 
 
@@ -115,7 +117,7 @@ def on_buffer(key: str, post: str, action: str, title: str, when: str) -> None:
 def main() -> int:
     setup_logging()
     action, video, value = (os.environ.get(n, "").strip() for n in ("ACCION", "VIDEO", "VALOR"))
-    if action not in ("titulo", "mover", "cancelar", "borrar") or not re.fullmatch(r"[\w-]{8,40}", video):
+    if action not in ("titulo", "mover", "cancelar", "borrar", "ya") or not re.fullmatch(r"[\w-]{8,40}", video):
         log.error("Petición no válida")
         return 1
     now = datetime.now(timezone.utc)
@@ -146,7 +148,7 @@ def main() -> int:
             raise ChangeError("El título está vacío")
         if action != "titulo" and not pending:
             raise ChangeError("Ese vídeo ya ha salido")
-        new = moved(plan, pending, datetime.fromisoformat(value.replace("Z", "+00:00")), now) if action == "mover" else {}
+        new = moved(plan, pending, datetime.fromisoformat(value.replace("Z", "+00:00")), now) if action == "mover" else {n: _iso(now + timedelta(minutes=2)) for n in pending} if action == "ya" else {}
         targets = [n for n in (pending if action != "titulo" else ["youtube", *(n for n in pending if n != "youtube")])
                    if (entry.get("youtube_id") if n == "youtube" else posts.get(n))]
         # Primero YouTube: si falta el permiso, no se toca nada y todas las redes siguen iguales.
@@ -171,7 +173,7 @@ def main() -> int:
             continue
         if action == "titulo":
             known["title"] = title
-        elif action == "mover":
+        elif action in ("mover", "ya"):
             known.setdefault("plan", {})[network] = new[network]
         else:
             known["off"] = sorted({*known.get("off", []), network})
