@@ -107,7 +107,7 @@ def owner_choices(entries: list[dict[str, Any]], decided: dict[str, Any], folder
     found = {
         "ha_pedido_otro_como": [names[o["like"]] for o in decided["orders"] if o["like"] in names],
         "ideas_que_ha_pedido": [o["idea"][:200] for o in decided["orders"] if o["idea"]],
-        "ha_cancelado": [names[v] for v, c in known.items() if c.get("cancelled") and names.get(v)],
+        "ha_cancelado": [names[v] for v, c in known.items() if c.get("cancelled") and not c.get("deleted") and names.get(v)],
         "titulos_que_ha_puesto_a_mano": [c["title"] for v, c in known.items() if c.get("title") and v not in automatic],
         "temas_que_ha_apagado": decided["excluded"], "indicaciones": [decided["notes"]] if decided["notes"] else [],
     }
