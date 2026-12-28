@@ -863,6 +863,74 @@
         "instagram": "6b327d4e8529649be9c1a6a8",
         "tiktok": "6b327d4e342c77b881311524"
       }
+    },
+    {
+      "video_hash": "3a0f0b244d0e22d0c43a084f",
+      "topic_hash": "ce7fb5115480bd0f39a7303a",
+      "source_topic_hash": "ce7fb5115480bd0f39a7303a",
+      "topic": "acera ajena barre vecino",
+      "status": "uploaded",
+      "youtube_id": "Xl_SV3MXMt8",
+      "date": "2026-12-28T15:21:54+00:00",
+      "theme": "emotivo",
+      "title": "Por qué mi vecino barría la acera de quien no le hablaba",
+      "field": "vecinos enfadados",
+      "style": "gesto",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "Un vecino enemistado limpia cada mañana la acera del otro para que no vuelva a caerse",
+      "clips": [
+        "pixabay-v35054",
+        "pixabay-i8434099",
+        "pixabay-i1019232",
+        "pixabay-i2919183",
+        "pixabay-v215081",
+        "pixabay-i3664890",
+        "pixabay-i3666974",
+        "pixabay-v86625",
+        "pixabay-i2810809",
+        "pixabay-i2846257",
+        "pixabay-i2582878"
+      ],
+      "sound": "arpa y chelo",
+      "sketch": [
+        "escalón",
+        "ventana",
+        "apoyado",
+        "hablarse",
+        "decían",
+        "barría",
+        "corría",
+        "provocarlo",
+        "mañana",
+        "enfrente",
+        "cortina",
+        "pregunté",
+        "puerta",
+        "alguien",
+        "miraba",
+        "quitaba",
+        "señaló",
+        "seguía",
+        "invierno",
+        "haciéndolo",
+        "estaba",
+        "enfadado",
+        "bastón",
+        "querer",
+        "llevaban",
+        "vecino",
+        "barrio"
+      ],
+      "text": "Mi vecino barría cada mañana una acera que no era suya. Era la de Ramón, y llevaban nueve años sin hablarse. En el barrio decían que lo hacía para provocarlo. En otoño quitaba las hojas. En invierno, el hielo. Ramón lo miraba desde la ventana y corría la cortina. Un día le pregunté por qué seguía haciéndolo. Señaló un bastón apoyado en la puerta de enfrente. Se cayó ahí una vez, me dijo. Y yo estaba enfadado, pero lo vi. Esta mañana había dos cafés en el escalón. Se puede estar enfadado con alguien y no querer que se caiga.",
+      "plan": {
+        "youtube": "2026-12-28T21:10:00+00:00",
+        "tiktok": "2026-12-28T22:00:00+00:00",
+        "instagram": "2026-12-28T21:20:00+00:00"
+      },
+      "posts": {
+        "instagram": "6b327e95fc98c3714231fcd6",
+        "tiktok": "6b327e9561da62bb5d111df0"
+      }
     }
   ]
 }
