@@ -158,8 +158,18 @@ def needed(form: str, now: datetime | None = None) -> bool:
     return made_today(entries, now) < S.per_day(settings, form) and bool(plan(form, settings, entries, now))
 
 
-if __name__ == "__main__":  # python -m src.planner short
-    answer = "true" if os.environ.get("GITHUB_EVENT_NAME") != "schedule" or needed(sys.argv[1]) else "false"
+def follow(form: str, since: str, now: datetime | None = None) -> bool:
+    """¿Se encadena otro vídeo? Solo si el turno que empezó en `since` ha publicado uno: así un fallo no se repite en bucle."""
+    start = datetime.fromisoformat(since.replace("Z", "+00:00"))
+    done = any(e["status"] == "uploaded" and not e.get("piece") and datetime.fromisoformat(e["date"]) >= start for e in _entries(form))
+    return done and needed(form, now)
+
+
+if __name__ == "__main__":  # python -m src.planner short [inicio del turno anterior]
+    if len(sys.argv) > 2:
+        answer = str(follow(sys.argv[1], sys.argv[2])).lower()
+    else:
+        answer = "true" if os.environ.get("GITHUB_EVENT_NAME") != "schedule" or needed(sys.argv[1]) else "false"
     print("Hace falta un vídeo:", answer)
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
