@@ -21,8 +21,8 @@ from .narrator import Narrator, NarratorUnavailable
 from .subtitles import write_subtitles
 from .thumbnail import build_night_thumbnail, build_story_thumbnail
 from .tts import Word
-from .video_builder import FONTS, GRADES, BuiltVideo, plan_shots, render_shot, validate_video
-from .visual_match import build_looker, choose_cover, match_scenes
+from .video_builder import FONTS, GRADES, BuiltVideo, fit_shots, plan_shots, render_shot, validate_video
+from .visual_match import build_looker, choose_cover, hand_picked, match_scenes
 from .visuals import download
 
 log = logging.getLogger("largo")
@@ -201,7 +201,11 @@ def story_clips(chapters: list[dict[str, Any]], ends: list[float], total: float,
     library, size, fps = visuals.VisualLibrary(cfg["visuals"], video_size(cfg), workdir), video_size(cfg), cfg["render"]["fps"]
     scenes = [s for c in chapters for s in zip(c["paragraphs"], c["visual_queries"])]
     # La portada también se revisa, como una escena más.
-    match_scenes(build_looker(cfg), library, [*scenes, (chapters[0]["title"], cover_query)], cfg["visuals"]["match"], about)
+    names = [n for c in chapters for n in c.get("clips", [])]
+    if len(names) == len(scenes) and cfg["visuals"]["provider"] == "pixabay":
+        hand_picked(library, names)
+    else:
+        match_scenes(build_looker(cfg), library, [*scenes, (chapters[0]["title"], cover_query)], cfg["visuals"]["match"], about)
     cover = workdir / "portada.png"
     picked = choose_cover(build_looker(cfg), library, [cover_query, " ".join(cover_query.split()[:2])], phrase, about) if about else None
     if picked:
@@ -220,7 +224,7 @@ def story_clips(chapters: list[dict[str, Any]], ends: list[float], total: float,
         except MediaError:
             cover.unlink(missing_ok=True)
         source.unlink(missing_ok=True)
-    shots = plan_shots(ends, total, cfg["sleep"]["shot_seconds"], fps)
+    shots = fit_shots(plan_shots(ends, total, cfg["sleep"]["shot_seconds"], fps), library.chosen, round(12 * fps))
     order = [f"p_{i:03d}.mp4" for i in range(len(shots))]
     subtitles = ""
     if words and cfg["subtitles"]["enabled"]:

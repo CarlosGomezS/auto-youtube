@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from . import learning, order_writer, orders, pieces, planner, settings, upload_queue
+from . import changes, learning, order_writer, orders, pieces, planner, settings, upload_queue
 from .config import ROOT, ConfigError, apply_theme, load_config, require_env
 from .distributor import share_everywhere
 from .experiment import choose_theme, report
@@ -74,7 +74,7 @@ def choose_and_write(cfg: dict[str, Any], generator: ScriptGenerator | LongScrip
 
 def ready_script(state: StateStore) -> tuple[Idea, dict[str, Any]] | None:
     """Una historia ya escrita y revisada en guiones/, si queda alguna sin usar. Va antes que las que se inventan solas."""
-    used = {e.get("title") for e in state.entries if e["status"] != "rejected"}
+    used = {e.get("title") for e in changes.apply(state.entries) if e["status"] != "rejected" and not e.get("cancelled")}
     for path in sorted((ROOT / "guiones").glob("*.json")):
         script = json.loads(path.read_text(encoding="utf-8"))
         if script["title"] not in used:

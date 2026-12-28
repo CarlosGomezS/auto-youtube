@@ -65,6 +65,16 @@ class Pexels:
         return assets
 
 
+UNREAL = re.compile(r"\b(green.?screens?|chroma.?key|cartoons?|3d|animations?|animated|anime|manga|illustrations?|illustrated|renders?|rendering|cgi|"
+                    r"clip.?art|vectors?|drawings?|fantasy|robots?|emojis?|smileys?|mockups?|templates?|abstract|superhero|horror|halloween|zombies?|"
+                    r"ai.generated|digital.art|artwork|graphics?|toys?|figurines?|zodiac|astrology)\b", re.I)
+
+
+def is_real(hit: dict[str, Any]) -> bool:
+    """Solo imágenes reales: ni dibujos, ni muñecos 3D, ni pantallas verdes, ni hechas con IA."""
+    return not hit.get("isAiGenerated") and not UNREAL.search(hit.get("tags", ""))
+
+
 def relevance(query: str, tags: str) -> int:
     """Cuántas palabras de la búsqueda aparecen en las etiquetas del clip (sin contar plurales)."""
     def stems(text: str) -> set[str]:
@@ -78,7 +88,17 @@ class Pixabay:
 
     def _get(self, url: str, query: str, **extra: Any) -> list[dict[str, Any]]:
         params = {"key": self.key, "q": query[:100], "per_page": 50, "safesearch": "true", **extra}
-        return request("GET", url, params=params).json().get("hits", [])
+        params |= {} if "image_type" in extra or "id" in extra else {"video_type": "film"}
+        return [h for h in request("GET", url, params=params).json().get("hits", []) if is_real(h)]
+
+    def by_id(self, name: str) -> Asset | None:
+        """Un plano concreto, elegido a mano: v123 (vídeo) o i123 (foto)."""
+        for hit in request("GET", f"https://pixabay.com/api/{'videos/' if name[0] == 'v' else ''}", params={"key": self.key, "id": name[1:]}).json().get("hits", []):
+            if name[0] == "i":
+                return Asset(f"pixabay-{name}", hit["largeImageURL"], "image", hit["user"], hit["pageURL"], hit.get("tags", ""))
+            best = pick_file([f for f in hit["videos"].values() if f.get("url")], False)
+            return Asset(f"pixabay-{name}", best["url"], "video", hit["user"], hit["pageURL"], hit.get("tags", "")) if best else None
+        return None
 
     def search(self, query: str, portrait: bool) -> list[Asset]:
         assets, vertical = [], {}
@@ -136,6 +156,7 @@ class VisualLibrary:
         self.used: set[str] = set(opts.get("avoid") or [])  # clips de vídeos anteriores
         self.chosen: dict[int, list[Asset]] = {}  # planos ya revisados para cada escena
         self.spare: dict[int, list[Asset]] = {}   # y los que se pueden tomar de la frase vecina
+        self.recent: list[str] = []               # últimos planos puestos, para no repetirlos seguidos
         self.credits: dict[str, str] = {}
         self.generated = 0
 
@@ -158,8 +179,19 @@ class VisualLibrary:
 
     def _options(self, query: str, scene: int | None) -> Any:
         yield self.chosen.get(scene, self.spare.get(scene, [])) if scene is not None else []
+        if scene is not None and len(self.chosen) >= 5:  # antes repetir más tarde un plano ya revisado que poner uno sin mirar
+            pool = [a for i in sorted(self.chosen, key=lambda i: abs(i - scene)) for a in self.chosen[i]]
+            yield from self._again([a for a in self.chosen.get(scene, []) if a.uid in self.used], 0)
+            yield from self._again(pool, 25)
         for candidate in (query, " ".join(query.split()[:2]), self.fallback_query):
             yield self._search(candidate)
+
+    def _again(self, assets: list[Asset], gap: int) -> Any:
+        """Planos ya usados que se pueden volver a poner: ninguno de los `gap` últimos."""
+        for asset in assets:
+            if asset.uid not in self.recent[-gap:] or not gap:
+                self.used.discard(asset.uid)
+                yield [asset]
 
     def get(self, query: str, index: int, scene: int | None = None) -> tuple[Path, str]:
         """(archivo, 'video' o 'image') para el plano `index`."""
@@ -168,6 +200,7 @@ class VisualLibrary:
                 if asset.uid in self.used:
                     continue
                 self.used.add(asset.uid)
+                self.recent.append(asset.uid)
                 target = self.workdir / f"clip_{index:03d}{'.mp4' if asset.kind == 'video' else '.jpg'}"
                 try:
                     download(asset.url, target)

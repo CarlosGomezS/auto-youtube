@@ -59,6 +59,20 @@ def plan_shots(scene_ends: list[float], total: float, max_shot: float, fps: int)
     return shots
 
 
+def fit_shots(shots: list[tuple[int, int]], approved: dict[int, list[Any]], longest: int) -> list[tuple[int, int]]:
+    """No más planos por frase que imágenes que encajan: mejor un plano bueno más largo que uno cualquiera de relleno."""
+    if len(approved) < 5:
+        return shots
+    result: list[tuple[int, int]] = []
+    for scene in dict.fromkeys(s for s, _ in shots):
+        parts = [f for s, f in shots if s == scene]
+        frames = sum(parts)
+        count = min(len(parts), max(len(approved.get(scene, [])), math.ceil(frames / longest), 1))
+        edges = [round(frames * i / count) for i in range(count + 1)]
+        result += [(scene, b - a) for a, b in zip(edges, edges[1:])]
+    return result
+
+
 def render_shot(source: Path, kind: str, frames: int, size: tuple[int, int], fps: int, target: Path, index: int,
                 look: str = "null") -> None:
     w, h = size
@@ -153,6 +167,7 @@ def build_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, workd
     match_scenes(build_looker(cfg), library, [(s["narration"], s["visual_query"]) for s in script["scenes"]],
                  cfg["visuals"]["match"])
     shots = plan_shots(narration.scene_ends, total, cfg["visuals"]["max_shot_seconds"][form], fps)
+    shots = fit_shots(shots, library.chosen, round(8 * fps))
     overlap = round(float(cfg["render"]["crossfade_seconds"]) * fps)
     segments = []
     for i, (scene, planned) in enumerate(shots):

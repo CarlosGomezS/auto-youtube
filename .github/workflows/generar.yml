@@ -28,6 +28,7 @@ jobs:
       VIDEO_FORMAT: ${{ inputs.format }}
       CUANDO: ${{ inputs.cuando }}
       VOZ: ${{ inputs.format }}
+      VOZ_GUARDADA: ${{ github.workspace }}/voz_guardada
     steps:
       - uses: actions/checkout@v7
         with:
@@ -52,6 +53,14 @@ jobs:
         if: steps.turno.outputs.falta == 'true'
         run: python -m pytest -q
 
+      - name: Recuperar la voz ya grabada
+        if: steps.turno.outputs.falta == 'true'
+        uses: actions/cache/restore@v5
+        with:
+          path: voz_guardada
+          key: voz-${{ inputs.format }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: voz-${{ inputs.format }}-
+
       - name: Generar (y subir si procede)
         id: generar
         if: steps.turno.outputs.falta == 'true'
@@ -74,6 +83,17 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: python -m src.main
+
+      - name: Guardar la voz grabada    # si hay que rehacerlo, no se gasta cupo otra vez
+        if: always() && steps.turno.outputs.falta == 'true'
+        continue-on-error: true
+        run: mkdir -p voz_guardada && find voz_guardada -type f -mtime +2 -delete
+      - uses: actions/cache/save@v5
+        if: always() && steps.turno.outputs.falta == 'true'
+        continue-on-error: true
+        with:
+          path: voz_guardada
+          key: voz-${{ inputs.format }}-${{ github.run_id }}-${{ github.run_attempt }}
 
       # Se ejecuta aunque falle algo: si el vídeo ya se subió, hay que recordarlo.
       - name: Guardar historial

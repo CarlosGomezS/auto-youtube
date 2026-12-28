@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import base64
 import difflib
+import hashlib
 import json
 import logging
 import os
@@ -118,6 +119,12 @@ class Narrator:
         except (KeyError, IndexError, ValueError) as exc:
             raise _Rejected(500, f"respuesta sin audio: {response.text[:200]}") from exc
 
+    def kept(self, text: str) -> Path | None:
+        """Dónde se guarda esta narración: si hay que rehacer el vídeo, la voz no se vuelve a gastar."""
+        folder = os.environ.get("VOZ_GUARDADA")
+        name = hashlib.sha256(f"{self.opts['voice']}|{self.opts['style']}|{text}".encode()).hexdigest()[:24]
+        return Path(folder) / f"{name}.flac" if folder else None
+
     def _listen(self, audio: Path) -> list[tuple[str, float, float]]:
         if Narrator._whisper is None:
             from faster_whisper import WhisperModel
@@ -140,10 +147,15 @@ class Narrator:
             model = self.models[0]
             try:
                 raw = target.with_suffix(".crudo.wav")
-                raw.write_bytes(self._speak(model, text))
-                note_use(model)
-                ffmpeg("-i", raw, "-ar", 48000, "-ac", 1, target)
-                raw.unlink()
+                kept = self.kept(text)
+                if kept and kept.exists():
+                    log.info("Voz ya grabada: no gasta cupo")
+                    ffmpeg("-i", kept, "-ar", 48000, "-ac", 1, target)
+                else:
+                    raw.write_bytes(self._speak(model, text))
+                    note_use(model)
+                    ffmpeg("-i", raw, "-ar", 48000, "-ac", 1, target)
+                    raw.unlink()
                 try:
                     heard = self._listen(target)
                 except Exception as exc:  # sin Whisper se reparte el tiempo por igual entre las palabras
@@ -153,6 +165,9 @@ class Narrator:
                 if not heard:
                     matched = 1.0
                 if matched >= self.opts["min_match"]:
+                    if kept and not kept.exists():
+                        kept.parent.mkdir(parents=True, exist_ok=True)
+                        ffmpeg("-i", target, "-c:a", "flac", kept)
                     log.info("%s: %.1f s, %d palabras, %.0f %% reconocidas", model, duration(target), len(words), matched * 100)
                     self.sleep(self.opts["wait_seconds"])  # el plan gratuito admite 3 peticiones por minuto
                     return Take(target, words, ends)

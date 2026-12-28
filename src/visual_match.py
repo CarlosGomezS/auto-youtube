@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import logging
 import os
+import time
 from concurrent.futures import ThreadPoolExecutor
 from typing import Any, Protocol
 
@@ -26,7 +27,8 @@ corresponde a ese momento.
 duda, elige una imagen sin personas.
 - No encaja si contradice la frase: otra edad o sexo de la persona, otro objeto, verano cuando es invierno, día cuando es \
 noche, alegría en un momento triste, un animal o un lugar que no salen, un decorado de otra época o de una cultura que no \
-pega con una historia ambientada en España, dibujos, pantallas verdes, logotipos o texto.
+pega con una historia ambientada en España. NUNCA valen dibujos, muñecos 3D, animaciones, juguetes, pantallas verdes o de un solo color de fondo, \
+coches deportivos o de lujo, animales que no se nombran, logotipos ni texto.
 - Ten en cuenta las frases vecinas: es la misma historia y los personajes deben parecer los mismos. Mejor manos, espaldas, \
 siluetas, objetos y lugares que caras.
 - fits: los números de las que encajan, de mejor a peor. Sé exigente: si ninguna vale, déjalo vacío.
@@ -128,6 +130,25 @@ def choose_cover(looker: Looker | None, library: VisualLibrary, queries: list[st
         if answer["better_query"].strip():
             pending.insert(0, answer["better_query"].strip())
     return None
+
+
+def hand_picked(library: VisualLibrary, names: list[list[str]]) -> int:
+    """Planos elegidos a mano en el guion, por escena. Devuelve cuántas tienen."""
+    unique = list(dict.fromkeys(n for group in names for n in group))
+    found = {}
+    for name in unique:  # de uno en uno: Pixabay admite 100 consultas por minuto
+        try:
+            found[name] = library.provider.by_id(name)
+        except (requests.RequestException, MediaError) as exc:
+            log.warning("Plano %s no disponible: %s", name, exc)
+        time.sleep(0.65)
+    for i, group in enumerate(names):
+        good = [found[n] for n in group if found.get(n)]
+        if good:
+            library.chosen[i] = good
+    library.used -= {a.uid for a in found.values() if a}
+    log.info("Imágenes elegidas a mano: %d de %d escenas", len(library.chosen), len(names))
+    return len(library.chosen)
 
 
 def match_scenes(looker: Looker | None, library: VisualLibrary, scenes: list[tuple[str, str]], opts: dict[str, Any], about: str = "") -> int:

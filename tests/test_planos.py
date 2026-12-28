@@ -1,0 +1,41 @@
+from types import SimpleNamespace
+
+from src.video_builder import fit_shots
+from src.visual_match import hand_picked
+from src.visuals import Asset, VisualLibrary, is_real
+
+
+def a(n): return Asset(n, f"http://x/{n}", "video", "x", "p")
+
+
+def test_only_real_pictures():
+    for tags in ("green screen, door", "man, 3d, render", "anime, fox", "cartoon car", "toy, car"):
+        assert not is_real({"tags": tags})
+    assert is_real({"tags": "old man, street"}) and not is_real({"tags": "man", "isAiGenerated": True})
+
+
+def test_no_more_shots_than_approved_pictures():
+    approved = {0: [1], 1: [1, 2], 2: [1], 3: [1], 4: [1]}
+    assert fit_shots([(0, 100), (0, 100), (1, 90), (1, 91), (5, 80), (5, 80)], approved, 240) == [(0, 200), (1, 90), (1, 91), (5, 160)]
+    assert fit_shots([(0, 200), (0, 200), (0, 200)], approved, 240) == [(0, 200)] * 3
+    assert fit_shots([(0, 100), (0, 100)], {}, 240) == [(0, 100), (0, 100)]
+
+
+def test_never_uses_an_unreviewed_shot(tmp_path, monkeypatch):
+    class Stock:
+        def search(self, query, portrait): return [a("tigre")]
+    monkeypatch.setattr("src.visuals.download", lambda url, target: target.write_bytes(b"x"))
+    lib = VisualLibrary({"fallback_query": "f"}, (1920, 1080), tmp_path, Stock())
+    lib.chosen = {i: [a(f"bueno-{i}")] for i in range(40)}
+    for i in range(45):
+        lib.get("q", i, i)
+    lib.get("q", 99, 3)
+    assert lib.generated == 0 and "pixabay" not in lib.credits and "tigre" not in lib.recent
+    assert all(uid not in lib.recent[max(0, k - 25):k] for k, uid in enumerate(lib.recent[:45]))
+
+
+def test_hand_picked_shots(tmp_path, monkeypatch):
+    monkeypatch.setattr("src.visual_match.time.sleep", lambda s: None)
+    lib = VisualLibrary({"fallback_query": "f", "avoid": ["v1"]}, (1920, 1080), tmp_path, SimpleNamespace(by_id=lambda n: a(n) if n != "v9" else None))
+    assert hand_picked(lib, [["v1", "i2"], ["v9"], ["i2"]]) == 2
+    assert [x.uid for x in lib.chosen[0]] == ["v1", "i2"] and "v1" not in lib.used
