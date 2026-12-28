@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-28T15:13:11+00:00",
+  "fecha": "2026-12-28T15:17:35+00:00",
   "buffer_fecha": "2026-12-28T14:52:20+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,9 +11,9 @@
     "short": {
       "youtube": {
         "videos": 12,
-        "visitas": 3486,
-        "mediana": 95.5,
-        "likes": 74,
+        "visitas": 3491,
+        "mediana": 97.5,
+        "likes": 75,
         "comments": 0,
         "shares": 0,
         "saves": 0
@@ -56,7 +56,7 @@
       "suscriptores": 2240
     },
     "2026-12-28": {
-      "youtube": 632,
+      "youtube": 640,
       "suscriptores": 2240,
       "tiktok": 4057,
       "instagram": 1
@@ -76,72 +76,72 @@
     "13": 23.0,
     "14": 49.0,
     "15": 109.0,
-    "16": 40.0
+    "16": 48.0
   },
   "dias_de_curva": 2,
   "horas": {
     "short": {
       "youtube": {
         "9": {
-          "valor": 0.297,
+          "valor": 0.286,
           "partida": 0.05,
           "audiencia": -0.143,
-          "resultado": 0.39,
+          "resultado": 0.379,
           "videos": 3
         },
         "10": {
-          "valor": 0.052,
+          "valor": 0.048,
           "partida": 0.05,
           "audiencia": -0.143,
-          "resultado": 0.145,
+          "resultado": 0.141,
           "videos": 0
         },
         "11": {
-          "valor": -0.102,
+          "valor": -0.106,
           "partida": 0.1,
-          "audiencia": -0.138,
-          "resultado": -0.063,
+          "audiencia": -0.139,
+          "resultado": -0.068,
           "videos": 2
         },
         "12": {
-          "valor": 0.094,
+          "valor": 0.087,
           "partida": 0.2,
-          "audiencia": -0.083,
-          "resultado": -0.022,
+          "audiencia": -0.084,
+          "resultado": -0.029,
           "videos": 2
         },
         "13": {
-          "valor": 0.419,
+          "valor": 0.416,
           "partida": 0.45,
           "audiencia": -0.031,
-          "resultado": -0.0,
+          "resultado": -0.003,
           "videos": 0
         },
         "14": {
-          "valor": 0.515,
+          "valor": 0.514,
           "partida": 0.45,
-          "audiencia": 0.065,
+          "audiencia": 0.064,
           "resultado": 0.0,
           "videos": 0
         },
         "15": {
-          "valor": 0.357,
+          "valor": 0.363,
           "partida": 0.3,
-          "audiencia": 0.057,
+          "audiencia": 0.063,
           "resultado": 0.0,
           "videos": 0
         },
         "16": {
-          "valor": 0.173,
+          "valor": 0.189,
           "partida": 0.25,
-          "audiencia": -0.077,
+          "audiencia": -0.061,
           "resultado": 0.0,
           "videos": 0
         },
         "17": {
-          "valor": 0.517,
+          "valor": 0.516,
           "partida": 0.4,
-          "audiencia": 0.117,
+          "audiencia": 0.116,
           "resultado": 0.0,
           "videos": 0
         },
@@ -167,23 +167,23 @@
           "videos": 0
         },
         "21": {
-          "valor": 0.64,
+          "valor": 0.639,
           "partida": 0.65,
-          "audiencia": -0.01,
+          "audiencia": -0.011,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.402,
+          "valor": 0.401,
           "partida": 0.4,
-          "audiencia": 0.002,
+          "audiencia": 0.001,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.061,
+          "valor": 0.06,
           "partida": 0.1,
-          "audiencia": -0.039,
+          "audiencia": -0.04,
           "resultado": 0.0,
           "videos": 0
         }
@@ -204,51 +204,51 @@
           "videos": 0
         },
         "11": {
-          "valor": -0.038,
+          "valor": -0.039,
           "partida": 0.1,
-          "audiencia": -0.138,
+          "audiencia": -0.139,
           "resultado": 0.0,
           "videos": 0
         },
         "12": {
-          "valor": 0.117,
+          "valor": 0.116,
           "partida": 0.2,
-          "audiencia": -0.083,
+          "audiencia": -0.084,
           "resultado": 0.0,
           "videos": 0
         },
         "13": {
-          "valor": 0.424,
+          "valor": 0.423,
           "partida": 0.45,
           "audiencia": -0.031,
           "resultado": 0.005,
           "videos": 0
         },
         "14": {
-          "valor": 0.597,
+          "valor": 0.596,
           "partida": 0.45,
-          "audiencia": 0.065,
+          "audiencia": 0.064,
           "resultado": 0.083,
           "videos": 1
         },
         "15": {
-          "valor": 0.383,
+          "valor": 0.389,
           "partida": 0.3,
-          "audiencia": 0.057,
+          "audiencia": 0.063,
           "resultado": 0.026,
           "videos": 3
         },
         "16": {
-          "valor": -0.316,
+          "valor": -0.3,
           "partida": 0.25,
-          "audiencia": -0.077,
+          "audiencia": -0.061,
           "resultado": -0.489,
           "videos": 3
         },
         "17": {
-          "valor": -0.258,
+          "valor": -0.259,
           "partida": 0.4,
-          "audiencia": 0.117,
+          "audiencia": 0.116,
           "resultado": -0.775,
           "videos": 2
         },
@@ -274,23 +274,23 @@
           "videos": 0
         },
         "21": {
-          "valor": 0.64,
+          "valor": 0.639,
           "partida": 0.65,
-          "audiencia": -0.01,
+          "audiencia": -0.011,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.402,
+          "valor": 0.401,
           "partida": 0.4,
-          "audiencia": 0.002,
+          "audiencia": 0.001,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.061,
+          "valor": 0.06,
           "partida": 0.1,
-          "audiencia": -0.039,
+          "audiencia": -0.04,
           "resultado": 0.0,
           "videos": 0
         }
@@ -311,16 +311,16 @@
           "videos": 0
         },
         "11": {
-          "valor": -0.038,
+          "valor": -0.039,
           "partida": 0.1,
-          "audiencia": -0.138,
+          "audiencia": -0.139,
           "resultado": 0.0,
           "videos": 0
         },
         "12": {
-          "valor": 0.117,
+          "valor": 0.116,
           "partida": 0.2,
-          "audiencia": -0.083,
+          "audiencia": -0.084,
           "resultado": 0.0,
           "videos": 0
         },
@@ -332,32 +332,32 @@
           "videos": 0
         },
         "14": {
-          "valor": 0.478,
+          "valor": 0.479,
           "partida": 0.45,
-          "audiencia": 0.065,
-          "resultado": -0.036,
+          "audiencia": 0.064,
+          "resultado": -0.034,
           "videos": 0
         },
         "15": {
-          "valor": 0.343,
+          "valor": 0.361,
           "partida": 0.3,
-          "audiencia": 0.057,
-          "resultado": -0.014,
+          "audiencia": 0.063,
+          "resultado": -0.002,
           "videos": 1
         },
         "16": {
-          "valor": 0.276,
+          "valor": 0.306,
           "partida": 0.25,
-          "audiencia": -0.077,
-          "resultado": 0.103,
+          "audiencia": -0.061,
+          "resultado": 0.117,
           "videos": 6
         },
         "17": {
-          "valor": 0.62,
+          "valor": 0.618,
           "partida": 0.4,
-          "audiencia": 0.117,
-          "resultado": 0.103,
-          "videos": 2
+          "audiencia": 0.116,
+          "resultado": 0.102,
+          "videos": 3
         },
         "18": {
           "valor": 0.823,
@@ -381,23 +381,23 @@
           "videos": 0
         },
         "21": {
-          "valor": 0.64,
+          "valor": 0.639,
           "partida": 0.65,
-          "audiencia": -0.01,
+          "audiencia": -0.011,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.402,
+          "valor": 0.401,
           "partida": 0.4,
-          "audiencia": 0.002,
+          "audiencia": 0.001,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.061,
+          "valor": 0.06,
           "partida": 0.1,
-          "audiencia": -0.039,
+          "audiencia": -0.04,
           "resultado": 0.0,
           "videos": 0
         }
@@ -420,51 +420,51 @@
           "videos": 0
         },
         "11": {
-          "valor": -0.028,
+          "valor": -0.029,
           "partida": 0.1,
-          "audiencia": -0.138,
+          "audiencia": -0.139,
           "resultado": 0.01,
           "videos": 0
         },
         "12": {
-          "valor": 0.141,
+          "valor": 0.14,
           "partida": 0.2,
-          "audiencia": -0.083,
+          "audiencia": -0.084,
           "resultado": 0.024,
           "videos": 1
         },
         "13": {
-          "valor": 0.423,
+          "valor": 0.422,
           "partida": 0.45,
           "audiencia": -0.031,
           "resultado": 0.003,
           "videos": 1
         },
         "14": {
-          "valor": 0.503,
+          "valor": 0.502,
           "partida": 0.45,
-          "audiencia": 0.065,
+          "audiencia": 0.064,
           "resultado": -0.012,
           "videos": 2
         },
         "15": {
-          "valor": 0.352,
+          "valor": 0.357,
           "partida": 0.3,
-          "audiencia": 0.057,
+          "audiencia": 0.063,
           "resultado": -0.005,
           "videos": 0
         },
         "16": {
-          "valor": 0.173,
+          "valor": 0.189,
           "partida": 0.25,
-          "audiencia": -0.077,
+          "audiencia": -0.061,
           "resultado": 0.0,
           "videos": 0
         },
         "17": {
-          "valor": 0.517,
+          "valor": 0.516,
           "partida": 0.4,
-          "audiencia": 0.117,
+          "audiencia": 0.116,
           "resultado": 0.0,
           "videos": 0
         },
@@ -490,23 +490,23 @@
           "videos": 0
         },
         "21": {
-          "valor": 0.64,
+          "valor": 0.639,
           "partida": 0.65,
-          "audiencia": -0.01,
+          "audiencia": -0.011,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.402,
+          "valor": 0.401,
           "partida": 0.4,
-          "audiencia": 0.002,
+          "audiencia": 0.001,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.061,
+          "valor": 0.06,
           "partida": 0.1,
-          "audiencia": -0.039,
+          "audiencia": -0.04,
           "resultado": 0.0,
           "videos": 0
         }
@@ -567,8 +567,8 @@
   "diario": [],
   "observa": {
     "videos": 14,
-    "visitas": 7638,
-    "gestos": 156,
+    "visitas": 7643,
+    "gestos": 157,
     "comentarios": 0,
     "curvas": 0,
     "horas": 14,
@@ -619,7 +619,7 @@
   },
   "pedidos": {},
   "voz": {
-    "usadas": 24,
+    "usadas": 25,
     "tope": 20,
     "agotada": false
   },
@@ -663,146 +663,146 @@
     "short": {
       "style": {
         "relato": [
-          -0.002,
+          -0.001,
           1
         ],
         "objeto": [
-          -0.304,
+          -0.306,
           1
         ],
         "recuerdo": [
-          -0.157,
+          -0.153,
           1
         ],
         "gesto": [
-          -0.177,
+          -0.096,
           1
         ],
         "conversacion": [
-          0.361,
+          0.362,
           1
         ],
         "dos_vidas": [
-          0.144,
+          0.145,
           1
         ],
         "reencuentro": [
-          -0.023,
+          -0.021,
           1
         ],
         "reflexion": [
-          -0.199,
+          -0.197,
           1
         ],
         "historia": [
-          0.087,
+          0.088,
           1
         ],
         "carta": [
-          -0.127,
+          -0.126,
           1
         ]
       },
       "field": {
         "abuelos": [
-          -0.002,
+          -0.001,
           1
         ],
         "madres y padres": [
-          -0.304,
+          -0.306,
           1
         ],
         "infancia": [
-          -0.157,
+          -0.153,
           1
         ],
         "trabajo y barrio": [
-          -0.177,
+          -0.096,
           1
         ],
         "hermanos": [
-          0.361,
+          0.362,
           1
         ],
         "desconocidos buenos": [
-          0.144,
+          0.145,
           1
         ],
         "amor que llega": [
-          -0.023,
+          -0.021,
           1
         ],
         "madres e hijos": [
-          -0.199,
+          -0.197,
           1
         ],
         "padres e hijos": [
-          0.087,
+          0.088,
           1
         ],
         "invierno y Navidad": [
-          -0.127,
+          -0.126,
           1
         ]
       },
       "sound": {
         "piano y cuerdas": [
-          -0.177,
+          -0.096,
           1
         ],
         "guitarra y cuerdas": [
-          0.361,
+          0.362,
           1
         ],
         "caja de música": [
-          0.144,
+          0.145,
           1
         ],
         "arpa y chelo": [
-          -0.023,
+          -0.021,
           1
         ],
         "piano y chelo": [
-          -0.199,
+          -0.197,
           1
         ],
         "celesta y cuerdas": [
-          0.087,
+          0.088,
           1
         ],
         "guitarra y coro": [
-          -0.127,
+          -0.126,
           1
         ]
       },
       "titulo": {
         "empieza por «El secreto»": [
-          -0.002,
+          -0.001,
           1
         ],
         "empieza por «Lo que»": [
-          -0.369,
+          -0.367,
           2
         ],
         "empieza por «Por qué»": [
-          0.04,
+          0.078,
           6
         ],
         "nombra a una persona o un objeto": [
-          -0.023,
+          -0.021,
           1
         ]
       },
       "titulo_largo": {
         "título de 7 a 10 palabras": [
-          -0.122,
+          -0.093,
           10
         ]
       },
       "arranque": {},
       "protagonista": {
         "abuelos": [
-          -0.127,
+          -0.123,
           2
         ],
         "madres": [
@@ -810,40 +810,40 @@
           2
         ],
         "un oficio": [
-          -0.177,
+          -0.096,
           1
         ],
         "hermanos": [
-          0.361,
+          0.362,
           1
         ],
         "otras personas": [
-          -0.003,
+          -0.001,
           3
         ],
         "padres": [
-          0.087,
+          0.088,
           1
         ]
       },
       "duracion": {},
       "hora": {
         "por la mañana": [
-          -0.08,
+          -0.045,
           7
         ],
         "por la tarde": [
-          -0.157,
+          -0.153,
           1
         ],
         "a mediodía": [
-          -0.032,
+          -0.03,
           2
         ]
       },
       "dia": {
         "en fin de semana": [
-          -0.122,
+          -0.093,
           10
         ]
       }
@@ -1139,6 +1139,33 @@
   "pendientes": [],
   "videos": [
     {
+      "id": "iGE87Eiep04",
+      "plan": {
+        "youtube": "2026-12-28T19:10:00+00:00",
+        "tiktok": "2026-12-28T20:00:00+00:00",
+        "instagram": "2026-12-28T19:20:00+00:00"
+      },
+      "youtube_id": "iGE87Eiep04",
+      "title": "Por qué mi padre nunca me ganó al ajedrez",
+      "cancelled": false,
+      "like": null,
+      "date": "2026-12-28T15:16:27+00:00",
+      "text": "Mi padre me enseñó a jugar al ajedrez, y no me ganó nunca. Perdía cada domingo, en la mesa de la cocina. Se rascaba la cabeza, movía mal la reina y se rendía. Yo crecí convencido de que era malísimo. Cuando faltó, abrí su armario y encontré once copas. Había sido campeón de ajedrez. Y no me lo dijo jamás. Al lado, una libreta con todas nuestras partidas. Y debajo de cada derrota, la misma frase: hoy ha sonreído. Ayer jugué con mi hijo. Lo tenía ganado en dos jugadas. Moví mal la reina, y me rendí.",
+      "networks": {},
+      "style": "gesto",
+      "field": "padres e hijos",
+      "sound": "piano y coro",
+      "rasgos": {
+        "titulo": "empieza por «Por qué»",
+        "titulo_largo": "título de 7 a 10 palabras",
+        "arranque": "un recuerdo en primera persona",
+        "duracion": "de 35 a 45 segundos",
+        "protagonista": "padres"
+      },
+      "score": null,
+      "form": "short"
+    },
+    {
       "id": "JHY4L40oAYs",
       "plan": {
         "youtube": "2026-12-28T15:06:40+00:00",
@@ -1155,7 +1182,7 @@
         "youtube": {
           "days": 0.01,
           "views": 0,
-          "likes": 0,
+          "likes": 1,
           "comments": 0,
           "sent": "2026-12-28T15:07:06Z",
           "public": true,
@@ -1244,8 +1271,8 @@
       "text": "Guardo dos billetes sin nombre para el último tren de la costa. Los pasajeros creen que es una manía de jubilado nostálgico. Cada viernes dejo dos camelias frescas en la ventanilla. El vagón avanza despacio entre los campos helados. En la tercera parada sube ella con su abrigo gris. Perdió la voz hace años, pero su mirada aún me busca. Se sienta a mi lado y roza las flores con los dedos. Las camelias le dicen en silencio que volvemos a viajar juntos. El verdadero cariño nunca necesita palabras para hacerse entender.",
       "networks": {
         "youtube": {
-          "days": 0.04,
-          "views": 1,
+          "days": 0.05,
+          "views": 2,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-28T14:10:17Z",
@@ -1253,7 +1280,7 @@
           "url": "https://youtu.be/eKWcHKd5VR0"
         },
         "tiktok": {
-          "days": 0.0,
+          "days": 0.1,
           "views": null,
           "sent": "2026-12-28T14:03:16.517Z",
           "updated": "2026-12-28T08:28:25.274Z",
@@ -1308,7 +1335,7 @@
       "networks": {
         "youtube": {
           "days": 0.13,
-          "views": 182,
+          "views": 185,
           "likes": 7,
           "comments": 0,
           "sent": "2026-12-28T12:10:23Z",
@@ -1434,7 +1461,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 1.12,
+          "days": 1.13,
           "views": 2,
           "likes": 0,
           "comments": 0,
@@ -1509,7 +1536,7 @@
           "sent": "2026-12-27T11:10:39Z",
           "public": true,
           "url": "https://youtu.be/vzzoGOX0yoI",
-          "mark": -1.034
+          "mark": -1.056
         },
         "instagram": {
           "days": 1.0,
@@ -1522,7 +1549,7 @@
           "saves": 0,
           "comments": 0,
           "watch": 4.81,
-          "mark": -0.556
+          "mark": -0.524
         },
         "tiktok": {
           "days": 1.1,
@@ -1548,7 +1575,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": -0.506,
+      "score": -0.503,
       "form": "short"
     },
     {
@@ -1562,14 +1589,14 @@
       "text": "Mi padre guardaba billetes de tren gastados en el fondo de la cartera. Todos estaban caducados desde hacía años. Ninguno servía ya para viajar a ninguna parte. Me extrañó ver tantos papeles inútiles. Hasta que miré la fecha exacta del último cartón. Coincidía con el día de aquella función escolar. Yo creí que él no había podido venir por trabajo. Pero allí estaba su asiento pagado, en la última fila. Viajó horas solo para verme actuar sin que yo le viera. Nunca me dijo que estuvo allí. Solo guardó el billete para recordar que nunca me dejó solo.",
       "networks": {
         "youtube": {
-          "days": 1.17,
+          "days": 1.18,
           "views": 349,
           "likes": 10,
           "comments": 0,
           "sent": "2026-12-27T11:04:32Z",
           "public": true,
           "url": "https://youtu.be/I9HQuVit4zU",
-          "mark": 1.032
+          "mark": 1.01
         },
         "tiktok": {
           "days": 1.0,
@@ -1595,7 +1622,7 @@
           "saves": 0,
           "comments": 0,
           "watch": 5.91,
-          "mark": 0.017
+          "mark": 0.049
         }
       },
       "style": "historia",
@@ -1608,7 +1635,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": 0.348,
+      "score": 0.351,
       "form": "short"
     },
     {
@@ -1623,13 +1650,13 @@
       "networks": {
         "youtube": {
           "days": 1.18,
-          "views": 66,
+          "views": 67,
           "likes": 2,
           "comments": 0,
           "sent": "2026-12-27T10:55:07Z",
           "public": true,
           "url": "https://youtu.be/FaxDopQprBo",
-          "mark": -0.51
+          "mark": -0.522
         },
         "tiktok": {
           "days": 1.0,
@@ -1655,7 +1682,7 @@
           "saves": 0,
           "comments": 0,
           "watch": 10.63,
-          "mark": 0.629
+          "mark": 0.661
         }
       },
       "style": "reflexion",
@@ -1668,7 +1695,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -0.794,
+      "score": -0.787,
       "form": "short"
     },
     {
@@ -1683,13 +1710,13 @@
       "networks": {
         "youtube": {
           "days": 1.19,
-          "views": 125,
+          "views": 128,
           "likes": 3,
           "comments": 0,
           "sent": "2026-12-27T10:40:13Z",
           "public": true,
           "url": "https://youtu.be/EAH4DHJD0tY",
-          "mark": 0.022
+          "mark": 0.018
         },
         "instagram": {
           "days": 1.0,
@@ -1702,7 +1729,7 @@
           "saves": 0,
           "comments": 0,
           "watch": 2.49,
-          "mark": -0.354
+          "mark": -0.323
         },
         "tiktok": {
           "days": 1.0,
@@ -1728,7 +1755,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -0.091,
+      "score": -0.082,
       "form": "short"
     },
     {
@@ -1742,14 +1769,14 @@
       "text": "Cada noche de invierno, Manuel desviaba el último autobús dos minutos. Entraba en una calleja a oscuras y encendía un segundo las luces largas. Ningún pasajero bajaba allí jamás, ni había parada. Para los vecinos, era solo un motor encendido a medianoche. Pero en la segunda planta, una anciana esperaba en penumbra. Con su vista cansada, ya no alcanzaba a ver el reloj. Cuando la luz amarilla cruzaba el techo, ella sonreía satisfecha. Sabía que el último viaje había pasado sin novedad y ya podía descansar. A veces, velar por alguien cabe en un destello.",
       "networks": {
         "youtube": {
-          "days": 1.26,
-          "views": 746,
+          "days": 1.27,
+          "views": 745,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-27T08:52:21Z",
           "public": true,
           "url": "https://youtu.be/YlHgsBNRkts",
-          "mark": 1.665
+          "mark": 1.642
         },
         "instagram": {
           "days": 1.0,
@@ -1762,7 +1789,7 @@
           "saves": 0,
           "comments": 0,
           "watch": 3.77,
-          "mark": -0.415
+          "mark": -0.384
         },
         "tiktok": {
           "days": 1.0,
@@ -1788,7 +1815,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": 0.577,
+      "score": 0.58,
       "form": "short"
     },
     {
@@ -1809,7 +1836,7 @@
           "sent": "2026-12-27T08:46:51Z",
           "public": true,
           "url": "https://youtu.be/AUsOnP5aQng",
-          "mark": 2.325
+          "mark": 2.303
         },
         "instagram": {
           "days": 1.0,
@@ -1822,7 +1849,7 @@
           "saves": 0,
           "comments": 0,
           "watch": 24.42,
-          "mark": 1.089
+          "mark": 1.121
         },
         "tiktok": {
           "days": 1.0,
@@ -1848,7 +1875,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": 1.444,
+      "score": 1.447,
       "form": "short"
     },
     {
@@ -1862,14 +1889,14 @@
       "text": "El viejo relojero apagó la luz dejando sus relojes cinco minutos adelantados. El barrio entero pensó que al anciano se le había ido la cabeza. Nadie entendía por qué adelantaba las manecillas antes de cerrar para siempre. En la pared aún colgaba el horario de los autobuses de la mañana. Cada día, los vecinos corrían al trabajo mirando de reojo ese escaparate. Creían que era tarde, apretaban el paso, y siempre llegaban a tiempo. Él nunca dijo nada. Solo les regalaba cinco minutos cada mañana. A veces, el mayor acto de amor es silencioso y lleva cuerda.",
       "networks": {
         "youtube": {
-          "days": 1.27,
+          "days": 1.28,
           "views": 59,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-27T08:40:59Z",
           "public": true,
           "url": "https://youtu.be/RO8H-y46srs",
-          "mark": -0.708
+          "mark": -0.73
         },
         "tiktok": {
           "days": 0.9,
@@ -1884,7 +1911,7 @@
           "watch": 2.08
         },
         "instagram": {
-          "days": 0.9,
+          "days": 1.0,
           "views": 6,
           "sent": "2026-12-27T16:27:23.718Z",
           "updated": "2026-12-28T13:50:09.901Z",
@@ -1893,7 +1920,8 @@
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 5.01
+          "watch": 5.01,
+          "mark": -0.034
         }
       },
       "style": "gesto",
@@ -1906,7 +1934,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -0.708,
+      "score": -0.382,
       "form": "short"
     },
     {
@@ -1943,7 +1971,7 @@
           "saves": 0,
           "comments": 0,
           "watch": 4.12,
-          "mark": -0.228
+          "mark": -0.196
         }
       },
       "style": "recuerdo",
@@ -1956,7 +1984,7 @@
         "hora": "por la tarde",
         "dia": "en fin de semana"
       },
-      "score": -0.627,
+      "score": -0.611,
       "form": "short"
     },
     {
@@ -1971,13 +1999,13 @@
       "networks": {
         "youtube": {
           "days": 1.33,
-          "views": 55,
+          "views": 53,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T07:15:44Z",
           "public": true,
           "url": "https://youtu.be/BDty7O2pdzw",
-          "mark": -1.015
+          "mark": -1.068
         },
         "tiktok": {
           "days": 1.0,
@@ -2003,7 +2031,7 @@
           "saves": 0,
           "comments": 0,
           "watch": 5.71,
-          "mark": -0.134
+          "mark": -0.102
         }
       },
       "style": "objeto",
@@ -2016,7 +2044,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -1.216,
+      "score": -1.223,
       "form": "short"
     },
     {
@@ -2037,7 +2065,7 @@
           "sent": "2026-12-27T07:10:39Z",
           "public": true,
           "url": "https://youtu.be/8W0HCTJ27X0",
-          "mark": 1.328
+          "mark": 1.306
         },
         "tiktok": {
           "days": 1.0,
@@ -2063,7 +2091,7 @@
           "saves": 0,
           "comments": 0,
           "watch": 9.6,
-          "mark": 1.151
+          "mark": 1.182
         }
       },
       "style": "relato",
@@ -2076,7 +2104,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -0.007,
+      "score": -0.004,
       "form": "short"
     }
   ]
