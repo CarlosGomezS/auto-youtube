@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-28T15:56:51+00:00",
+  "fecha": "2026-12-28T15:58:59+00:00",
   "buffer_fecha": "2026-12-28T15:56:51+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,8 +11,8 @@
     "short": {
       "youtube": {
         "videos": 17,
-        "visitas": 3629,
-        "mediana": 53,
+        "visitas": 3643,
+        "mediana": 54,
         "likes": 78,
         "comments": 1,
         "shares": 0,
@@ -40,8 +40,8 @@
     "long": {
       "youtube": {
         "videos": 4,
-        "visitas": 6,
-        "mediana": 1.0,
+        "visitas": 9,
+        "mediana": 2.0,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -56,7 +56,7 @@
       "suscriptores": 2240
     },
     "2026-12-28": {
-      "youtube": 824,
+      "youtube": 851,
       "suscriptores": 2240,
       "tiktok": 4057,
       "instagram": 1
@@ -76,51 +76,51 @@
     "13": 23.0,
     "14": 49.0,
     "15": 109.0,
-    "16": 232.0
+    "16": 259.0
   },
   "dias_de_curva": 2,
   "horas": {
     "short": {
       "youtube": {
         "9": {
-          "valor": 0.281,
+          "valor": 0.286,
           "partida": 0.05,
           "audiencia": -0.143,
-          "resultado": 0.374,
+          "resultado": 0.379,
           "videos": 3
         },
         "10": {
-          "valor": 0.045,
+          "valor": 0.048,
           "partida": 0.05,
           "audiencia": -0.143,
-          "resultado": 0.138,
+          "resultado": 0.141,
           "videos": 0
         },
         "11": {
-          "valor": -0.11,
+          "valor": -0.111,
           "partida": 0.1,
           "audiencia": -0.143,
           "resultado": -0.068,
           "videos": 2
         },
         "12": {
-          "valor": 0.072,
+          "valor": 0.071,
           "partida": 0.2,
-          "audiencia": -0.099,
+          "audiencia": -0.101,
           "resultado": -0.029,
           "videos": 2
         },
         "13": {
-          "valor": 0.399,
+          "valor": 0.397,
           "partida": 0.45,
-          "audiencia": -0.048,
+          "audiencia": -0.05,
           "resultado": -0.003,
           "videos": 0
         },
         "14": {
-          "valor": 0.495,
+          "valor": 0.492,
           "partida": 0.45,
-          "audiencia": 0.045,
+          "audiencia": 0.042,
           "resultado": 0.0,
           "videos": 0
         },
@@ -132,16 +132,16 @@
           "videos": 0
         },
         "16": {
-          "valor": 0.348,
+          "valor": 0.359,
           "partida": 0.25,
-          "audiencia": 0.098,
+          "audiencia": 0.109,
           "resultado": 0.0,
           "videos": 0
         },
         "17": {
-          "valor": 0.496,
+          "valor": 0.493,
           "partida": 0.4,
-          "audiencia": 0.096,
+          "audiencia": 0.093,
           "resultado": 0.0,
           "videos": 0
         },
@@ -160,30 +160,30 @@
           "videos": 0
         },
         "20": {
-          "valor": 0.743,
+          "valor": 0.742,
           "partida": 0.6,
-          "audiencia": 0.143,
+          "audiencia": 0.142,
           "resultado": 0.0,
           "videos": 0
         },
         "21": {
-          "valor": 0.622,
+          "valor": 0.619,
           "partida": 0.65,
-          "audiencia": -0.028,
+          "audiencia": -0.031,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.383,
+          "valor": 0.381,
           "partida": 0.4,
-          "audiencia": -0.017,
+          "audiencia": -0.019,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.044,
+          "valor": 0.042,
           "partida": 0.1,
-          "audiencia": -0.056,
+          "audiencia": -0.058,
           "resultado": 0.0,
           "videos": 0
         }
@@ -211,23 +211,23 @@
           "videos": 0
         },
         "12": {
-          "valor": 0.101,
+          "valor": 0.099,
           "partida": 0.2,
-          "audiencia": -0.099,
+          "audiencia": -0.101,
           "resultado": 0.0,
           "videos": 0
         },
         "13": {
-          "valor": 0.433,
+          "valor": 0.431,
           "partida": 0.45,
-          "audiencia": -0.048,
+          "audiencia": -0.05,
           "resultado": 0.032,
           "videos": 0
         },
         "14": {
-          "valor": 0.696,
+          "valor": 0.694,
           "partida": 0.45,
-          "audiencia": 0.045,
+          "audiencia": 0.042,
           "resultado": 0.202,
           "videos": 1
         },
@@ -239,16 +239,16 @@
           "videos": 3
         },
         "16": {
-          "valor": -0.087,
+          "valor": -0.076,
           "partida": 0.25,
-          "audiencia": 0.098,
+          "audiencia": 0.109,
           "resultado": -0.435,
           "videos": 3
         },
         "17": {
-          "valor": -0.438,
+          "valor": -0.44,
           "partida": 0.4,
-          "audiencia": 0.096,
+          "audiencia": 0.093,
           "resultado": -0.934,
           "videos": 3
         },
@@ -267,30 +267,30 @@
           "videos": 0
         },
         "20": {
-          "valor": 0.743,
+          "valor": 0.742,
           "partida": 0.6,
-          "audiencia": 0.143,
+          "audiencia": 0.142,
           "resultado": 0.0,
           "videos": 0
         },
         "21": {
-          "valor": 0.622,
+          "valor": 0.619,
           "partida": 0.65,
-          "audiencia": -0.028,
+          "audiencia": -0.031,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.383,
+          "valor": 0.381,
           "partida": 0.4,
-          "audiencia": -0.017,
+          "audiencia": -0.019,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.044,
+          "valor": 0.042,
           "partida": 0.1,
-          "audiencia": -0.056,
+          "audiencia": -0.058,
           "resultado": 0.0,
           "videos": 0
         }
@@ -318,23 +318,23 @@
           "videos": 0
         },
         "12": {
-          "valor": 0.101,
+          "valor": 0.099,
           "partida": 0.2,
-          "audiencia": -0.099,
+          "audiencia": -0.101,
           "resultado": 0.0,
           "videos": 0
         },
         "13": {
-          "valor": 0.402,
+          "valor": 0.4,
           "partida": 0.45,
-          "audiencia": -0.048,
+          "audiencia": -0.05,
           "resultado": 0.0,
           "videos": 0
         },
         "14": {
-          "valor": 0.46,
+          "valor": 0.458,
           "partida": 0.45,
-          "audiencia": 0.045,
+          "audiencia": 0.042,
           "resultado": -0.034,
           "videos": 0
         },
@@ -346,16 +346,16 @@
           "videos": 1
         },
         "16": {
-          "valor": 0.465,
+          "valor": 0.476,
           "partida": 0.25,
-          "audiencia": 0.098,
+          "audiencia": 0.109,
           "resultado": 0.117,
           "videos": 6
         },
         "17": {
-          "valor": 0.598,
+          "valor": 0.596,
           "partida": 0.4,
-          "audiencia": 0.096,
+          "audiencia": 0.093,
           "resultado": 0.102,
           "videos": 3
         },
@@ -374,30 +374,30 @@
           "videos": 0
         },
         "20": {
-          "valor": 0.743,
+          "valor": 0.742,
           "partida": 0.6,
-          "audiencia": 0.143,
+          "audiencia": 0.142,
           "resultado": 0.0,
           "videos": 0
         },
         "21": {
-          "valor": 0.622,
+          "valor": 0.619,
           "partida": 0.65,
-          "audiencia": -0.028,
+          "audiencia": -0.031,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.383,
+          "valor": 0.381,
           "partida": 0.4,
-          "audiencia": -0.017,
+          "audiencia": -0.019,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.044,
+          "valor": 0.042,
           "partida": 0.1,
-          "audiencia": -0.056,
+          "audiencia": -0.058,
           "resultado": 0.0,
           "videos": 0
         }
@@ -420,51 +420,51 @@
           "videos": 0
         },
         "11": {
-          "valor": -0.027,
+          "valor": -0.033,
           "partida": 0.1,
           "audiencia": -0.143,
-          "resultado": 0.016,
+          "resultado": 0.01,
           "videos": 0
         },
         "12": {
-          "valor": 0.134,
+          "valor": 0.124,
           "partida": 0.2,
-          "audiencia": -0.099,
-          "resultado": 0.033,
+          "audiencia": -0.101,
+          "resultado": 0.024,
           "videos": 1
         },
         "13": {
-          "valor": 0.4,
+          "valor": 0.403,
           "partida": 0.45,
-          "audiencia": -0.048,
-          "resultado": -0.002,
+          "audiencia": -0.05,
+          "resultado": 0.003,
           "videos": 1
         },
         "14": {
-          "valor": 0.49,
+          "valor": 0.48,
           "partida": 0.45,
-          "audiencia": 0.045,
-          "resultado": -0.005,
+          "audiencia": 0.042,
+          "resultado": -0.012,
           "videos": 2
         },
         "15": {
-          "valor": 0.443,
+          "valor": 0.438,
           "partida": 0.3,
           "audiencia": 0.143,
-          "resultado": 0.0,
+          "resultado": -0.005,
           "videos": 0
         },
         "16": {
-          "valor": 0.348,
+          "valor": 0.359,
           "partida": 0.25,
-          "audiencia": 0.098,
+          "audiencia": 0.109,
           "resultado": 0.0,
           "videos": 0
         },
         "17": {
-          "valor": 0.496,
+          "valor": 0.493,
           "partida": 0.4,
-          "audiencia": 0.096,
+          "audiencia": 0.093,
           "resultado": 0.0,
           "videos": 0
         },
@@ -483,30 +483,30 @@
           "videos": 0
         },
         "20": {
-          "valor": 0.743,
+          "valor": 0.742,
           "partida": 0.6,
-          "audiencia": 0.143,
+          "audiencia": 0.142,
           "resultado": 0.0,
           "videos": 0
         },
         "21": {
-          "valor": 0.622,
+          "valor": 0.619,
           "partida": 0.65,
-          "audiencia": -0.028,
+          "audiencia": -0.031,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.383,
+          "valor": 0.381,
           "partida": 0.4,
-          "audiencia": -0.017,
+          "audiencia": -0.019,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.044,
+          "valor": 0.042,
           "partida": 0.1,
-          "audiencia": -0.056,
+          "audiencia": -0.058,
           "resultado": 0.0,
           "videos": 0
         }
@@ -547,7 +547,67 @@
       ]
     }
   },
-  "lecciones": {},
+  "lecciones": {
+    "short": {
+      "resumen": "Con 10 vídeos propios analizados, los contenidos que mejor funcionan son los que plantean una costumbre o acción extraña visible ('alguien hace algo raro a la vista') y títulos con 'Por qué', especialmente sobre hermanos o desconocidos benevolentes. Por el contrario, la premisa de encontrar un objeto guardado en un cajón u hucha muestra un rendimiento bajo en casi todas las redes. Dado el tamaño reducido de la muestra, varias observaciones se marcan como hipótesis a probar.",
+      "repetir": [
+        "Abrir el vídeo con una pregunta intrigante o una costumbre extraña observada en el presente (+0,18 de ventaja) porque genera curiosidad inmediata.",
+        "Usar el patrón de título que empieza por 'Por qué' (+0,07) porque plantea un misterio sobre la conducta de un personaje.",
+        "Enfocar el conflicto sentimental en tramas de hermanos o actos de desconocidos benevolentes (+0,40 y +0,18) por su mayor carga emotiva.",
+        "Estructurar la historia mediante 'conversación' o 'dos vidas' (+0,40 y +0,18) en lugar de una narración descriptiva estática.",
+        "Acompañar el relato con música de guitarra y cuerdas (+0,40) por su excelente encaje en historias de reconciliación."
+      ],
+      "evitar": [
+        "Titular comenzando por 'Lo que' (-0,32 de ventaja) porque resta intriga al revelar el enfoque del objeto desde el inicio.",
+        "Centrar la trama en el hallazgo de un objeto en un cajón o hucha (-0,27) por resultar repetitivo y poco dinámico.",
+        "Arrancar con la descripción de un hallazgo o una escena pasiva (-0,32 y -0,17) ya que desengancha en los primeros segundos.",
+        "Abordar temas de trabajo de barrio u oficios antiguos (-0,27) porque despiertan menos interés sentimental.",
+        "Construir el relato sobre la estructura de 'objeto' o 'gesto' (-0,30 y -0,27) sin una acción previa incomprensible."
+      ],
+      "probar": [
+        "Probar historias cortas sobre lealtad animal o reencuentros emotivos breves, observando el alto éxito en canales ajenos.",
+        "Explorar relatos de menos de 35 segundos de duración (+0,01) para evaluar si mejora el aguante completo del espectador.",
+        "Probar la publicación a mediodía (+0,03) frente al horario habitual de mañana (-0,07).",
+        "Introducir dilemas de ayuda anónima entre extraños en espacio público, mecanismo muy viral en el nicho.",
+        "Iniciar con la acción física incomprensible de una persona mayor hacia un familiar con el que no se habla."
+      ],
+      "nuevo": [
+        "Las historias sobre comportamientos extraños visibles funcionan mucho mejor que las de objetos guardados en cajones.",
+        "Los títulos que empiezan por 'Por qué' superan ampliamente a los que arrancan con 'Lo que'.",
+        "Los temas sobre hermanos y reconciliaciones silenciosas son los de mayor nota en el canal."
+      ],
+      "confirmado": [],
+      "descartado": [],
+      "videos": 10,
+      "date": "2026-12-28"
+    },
+    "long": {
+      "resumen": "Los datos actuales son muy escasos para establecer patrones definitivos en los vídeos propios, pero los éxitos de canales ajenos muestran un claro interés por títulos en primera persona basados en conflictos familiares íntimos y objetos cotidianos con secretos.",
+      "repetir": [
+        "Usar temas centrados en la relación entre maestros y alumnos basándose en el rendimiento positivo actual.",
+        "Mantener títulos descriptivos de longitud moderada entre 7 y 10 palabras.",
+        "Acompañar los vídeos con arreglos musicales de piano y cuerdas."
+      ],
+      "evitar": [
+        "Extender los títulos más allá de las 10 palabras para no penalizar el interés.",
+        "Abusar de temas sobre taxistas, camareros y conserjes según los datos de esta muestra.",
+        "Emplear combinaciones de guitarra y cuerdas en el fondo musical."
+      ],
+      "probar": [
+        "Experimentar con narraciones en primera persona enfocadas en conflictos de herencias, suegras o malentendidos familiares como hacen los vídeos virales ajenos.",
+        "Crear ganchos iniciales basados en un objeto físico cotidiano que esconde un secreto prolongado en el tiempo.",
+        "Probar estructuras de progresión en crescendo para la tensión emocional de las historias."
+      ],
+      "nuevo": [
+        "Los títulos largos de más de 10 palabras muestran una ligera penalización en las pocas visualizaciones registradas.",
+        "Los temas de maestros y alumnos superan levemente en nota al resto de categorías probadas."
+      ],
+      "confirmado": [],
+      "descartado": [],
+      "videos": 4,
+      "date": "2026-12-28"
+    }
+  },
   "progreso": {
     "short": [
       {
@@ -555,12 +615,12 @@
         "videos": 10,
         "mediana": 646.0,
         "mejor": 2213,
-        "cerrado": false
+        "cerrado": true
       },
       {
         "dia": "2026-12-28",
         "videos": 8,
-        "mediana": 16.0,
+        "mediana": 17.0,
         "mejor": 219,
         "cerrado": false
       }
@@ -571,7 +631,7 @@
         "videos": 4,
         "mediana": 1.0,
         "mejor": 4,
-        "cerrado": false
+        "cerrado": true
       }
     ]
   },
@@ -591,10 +651,34 @@
       "2026-12-28": 0.0
     }
   },
-  "diario": [],
+  "diario": [
+    {
+      "fecha": "2026-12-28",
+      "formato": "short",
+      "videos": 10,
+      "nuevo": [
+        "Las historias sobre comportamientos extraños visibles funcionan mucho mejor que las de objetos guardados en cajones.",
+        "Los títulos que empiezan por 'Por qué' superan ampliamente a los que arrancan con 'Lo que'.",
+        "Los temas sobre hermanos y reconciliaciones silenciosas son los de mayor nota en el canal."
+      ],
+      "confirmado": [],
+      "descartado": []
+    },
+    {
+      "fecha": "2026-12-28",
+      "formato": "long",
+      "videos": 4,
+      "nuevo": [
+        "Los títulos largos de más de 10 palabras muestran una ligera penalización en las pocas visualizaciones registradas.",
+        "Los temas de maestros y alumnos superan levemente en nota al resto de categorías probadas."
+      ],
+      "confirmado": [],
+      "descartado": []
+    }
+  ],
   "observa": {
     "videos": 14,
-    "visitas": 7778,
+    "visitas": 7795,
     "gestos": 160,
     "comentarios": 1,
     "curvas": 0,
@@ -702,11 +786,11 @@
           1
         ],
         "gesto": [
-          -0.276,
+          -0.271,
           1
         ],
         "conversacion": [
-          0.396,
+          0.395,
           1
         ],
         "dos_vidas": [
@@ -714,7 +798,7 @@
           1
         ],
         "reencuentro": [
-          0.014,
+          0.013,
           1
         ],
         "reflexion": [
@@ -744,11 +828,11 @@
           1
         ],
         "trabajo y barrio": [
-          -0.276,
+          -0.271,
           1
         ],
         "hermanos": [
-          0.396,
+          0.395,
           1
         ],
         "desconocidos buenos": [
@@ -756,7 +840,7 @@
           1
         ],
         "amor que llega": [
-          0.014,
+          0.013,
           1
         ],
         "madres e hijos": [
@@ -774,11 +858,11 @@
       },
       "sound": {
         "piano y cuerdas": [
-          -0.276,
+          -0.271,
           1
         ],
         "guitarra y cuerdas": [
-          0.396,
+          0.395,
           1
         ],
         "caja de música": [
@@ -786,7 +870,7 @@
           1
         ],
         "arpa y chelo": [
-          0.014,
+          0.013,
           1
         ],
         "piano y chelo": [
@@ -804,7 +888,7 @@
       },
       "mecanismo": {
         "alguien hace algo raro a la vista": [
-          0.103,
+          0.105,
           5
         ],
         "un objeto guardado": [
@@ -812,7 +896,7 @@
           4
         ],
         "un hallazgo": [
-          0.014,
+          0.013,
           1
         ]
       },
@@ -826,23 +910,23 @@
           2
         ],
         "empieza por «Por qué»": [
-          0.059,
+          0.061,
           6
         ],
         "nombra a una persona o un objeto": [
-          0.014,
+          0.013,
           1
         ]
       },
       "titulo_largo": {
         "título de 7 a 10 palabras": [
-          -0.08,
+          -0.079,
           10
         ]
       },
       "arranque": {
         "una escena": [
-          -0.176,
+          -0.173,
           3
         ],
         "un hallazgo": [
@@ -858,7 +942,7 @@
           1
         ],
         "un recuerdo en primera persona": [
-          0.024,
+          0.025,
           2
         ]
       },
@@ -872,11 +956,11 @@
           2
         ],
         "un oficio": [
-          -0.236,
+          -0.233,
           3
         ],
         "hermanos": [
-          0.396,
+          0.395,
           1
         ],
         "vecinos": [
@@ -890,17 +974,17 @@
       },
       "duracion": {
         "de 35 a 45 segundos": [
-          -0.092,
+          -0.09,
           9
         ],
         "menos de 35 segundos": [
-          0.014,
+          0.013,
           1
         ]
       },
       "hora": {
         "por la mañana": [
-          -0.076,
+          -0.075,
           7
         ],
         "por la tarde": [
@@ -908,13 +992,13 @@
           1
         ],
         "a mediodía": [
-          0.024,
+          0.025,
           2
         ]
       },
       "dia": {
         "en fin de semana": [
-          -0.08,
+          -0.079,
           10
         ]
       }
@@ -922,15 +1006,15 @@
     "long": {
       "style": {
         "crescendo": [
-          0.06,
+          0.038,
           1
         ],
         "edades": [
-          -0.024,
+          0.0,
           1
         ],
         "lugares": [
-          0.0,
+          -0.022,
           1
         ],
         "estaciones": [
@@ -940,15 +1024,15 @@
       },
       "field": {
         "maestros y alumnos": [
-          0.06,
+          0.038,
           1
         ],
         "taxistas, camareros y conserjes": [
-          -0.024,
+          0.0,
           1
         ],
         "soledad y compañía": [
-          0.0,
+          -0.022,
           1
         ],
         "perdón entre dos que no se hablaban": [
@@ -958,15 +1042,15 @@
       },
       "sound": {
         "piano y cuerdas": [
-          0.06,
+          0.038,
           1
         ],
         "guitarra y cuerdas": [
-          -0.024,
+          0.0,
           1
         ],
         "caja de música": [
-          0.0,
+          -0.022,
           1
         ],
         "piano y coro": [
@@ -977,37 +1061,37 @@
       "mecanismo": {},
       "titulo": {
         "colección de historias": [
-          0.021,
+          0.01,
           4
         ]
       },
       "titulo_largo": {
         "título de 7 a 10 palabras": [
-          0.048,
+          0.031,
           2
         ],
         "título de más de 10 palabras": [
-          -0.019,
+          -0.017,
           2
         ]
       },
       "arranque": {},
       "protagonista": {
         "otras personas": [
-          0.021,
+          0.01,
           4
         ]
       },
       "duracion": {},
       "hora": {
         "a mediodía": [
-          0.021,
+          0.01,
           4
         ]
       },
       "dia": {
         "en fin de semana": [
-          0.021,
+          0.01,
           4
         ]
       }
@@ -1226,7 +1310,7 @@
       "networks": {
         "youtube": {
           "days": 0.01,
-          "views": 42,
+          "views": 54,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-28T15:42:56Z",
@@ -1290,7 +1374,7 @@
       "networks": {
         "youtube": {
           "days": 0.01,
-          "views": 9,
+          "views": 10,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-28T15:43:00Z",
@@ -1418,7 +1502,7 @@
       "networks": {
         "youtube": {
           "days": 0.01,
-          "views": 12,
+          "views": 14,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-28T15:42:41Z",
@@ -1545,7 +1629,7 @@
       "text": "Un perro que no era mío me acompañaba a casa cada noche. Yo salía del hospital de madrugada, y allí estaba, sentado en la puerta. Caminaba a mi lado, sin pedirme nada. Al llegar a mi portal, se daba la vuelta y se iba. Pensé que tenía hambre. Le puse comida, y ni la tocó. Así que un día lo seguí yo a él. Entró en casa de un anciano al que yo había cuidado en el hospital. Me dijo: yo ya no puedo andar para darte las gracias. Por eso lo mando a él. Ahora, cada noche, volvemos los dos más despacio.",
       "networks": {
         "youtube": {
-          "days": 0.03,
+          "days": 0.04,
           "views": 20,
           "likes": 2,
           "comments": 1,
@@ -1663,8 +1747,8 @@
       "text": "Guardo dos billetes sin nombre para el último tren de la costa. Los pasajeros creen que es una manía de jubilado nostálgico. Cada viernes dejo dos camelias frescas en la ventanilla. El vagón avanza despacio entre los campos helados. En la tercera parada sube ella con su abrigo gris. Perdió la voz hace años, pero su mirada aún me busca. Se sienta a mi lado y roza las flores con los dedos. Las camelias le dicen en silencio que volvemos a viajar juntos. El verdadero cariño nunca necesita palabras para hacerse entender.",
       "networks": {
         "youtube": {
-          "days": 0.07,
-          "views": 26,
+          "days": 0.08,
+          "views": 27,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-28T14:10:17Z",
@@ -1748,7 +1832,7 @@
           "watch": 0
         },
         "instagram": {
-          "days": 0.1,
+          "days": 0.2,
           "views": 1,
           "sent": "2026-12-28T12:21:01.357Z",
           "updated": "2026-12-28T13:50:09.900Z",
@@ -1788,7 +1872,7 @@
       "networks": {
         "youtube": {
           "days": 1.09,
-          "views": 1,
+          "views": 2,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T13:48:56Z",
@@ -1828,7 +1912,7 @@
           "sent": "2026-12-27T13:03:03Z",
           "public": true,
           "url": "https://youtu.be/dcN58le8ygs",
-          "mark": 0.0
+          "mark": -0.087
         }
       },
       "style": "lugares",
@@ -1841,7 +1925,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": 0.0,
+      "score": -0.087,
       "form": "long"
     },
     {
@@ -1856,13 +1940,13 @@
       "networks": {
         "youtube": {
           "days": 1.15,
-          "views": 0,
+          "views": 2,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T12:17:31Z",
           "public": true,
           "url": "https://youtu.be/_K8h8HMXaP0",
-          "mark": -0.095
+          "mark": 0.0
         }
       },
       "style": "edades",
@@ -1875,7 +1959,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": -0.095,
+      "score": 0.0,
       "form": "long"
     },
     {
@@ -1896,7 +1980,7 @@
           "sent": "2026-12-27T11:38:43Z",
           "public": true,
           "url": "https://youtu.be/ovVTsVQvaLQ",
-          "mark": 0.241
+          "mark": 0.154
         }
       },
       "style": "crescendo",
@@ -1909,7 +1993,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": 0.241,
+      "score": 0.154,
       "form": "long"
     },
     {
@@ -1987,13 +2071,13 @@
       "networks": {
         "youtube": {
           "days": 1.2,
-          "views": 349,
+          "views": 351,
           "likes": 10,
           "comments": 0,
           "sent": "2026-12-27T11:04:32Z",
           "public": true,
           "url": "https://youtu.be/I9HQuVit4zU",
-          "mark": 1.01
+          "mark": 1.013
         },
         "tiktok": {
           "days": 1.0,
@@ -2035,7 +2119,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": 0.488,
+      "score": 0.489,
       "form": "short"
     },
     {
@@ -2056,7 +2140,7 @@
           "sent": "2026-12-27T10:55:07Z",
           "public": true,
           "url": "https://youtu.be/FaxDopQprBo",
-          "mark": -0.522
+          "mark": -0.523
         },
         "tiktok": {
           "days": 1.0,
@@ -2119,7 +2203,7 @@
           "sent": "2026-12-27T10:40:13Z",
           "public": true,
           "url": "https://youtu.be/EAH4DHJD0tY",
-          "mark": 0.018
+          "mark": 0.016
         },
         "instagram": {
           "days": 1.0,
@@ -2161,7 +2245,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": 0.055,
+      "score": 0.054,
       "form": "short"
     },
     {
@@ -2175,8 +2259,8 @@
       "text": "Cada noche de invierno, Manuel desviaba el último autobús dos minutos. Entraba en una calleja a oscuras y encendía un segundo las luces largas. Ningún pasajero bajaba allí jamás, ni había parada. Para los vecinos, era solo un motor encendido a medianoche. Pero en la segunda planta, una anciana esperaba en penumbra. Con su vista cansada, ya no alcanzaba a ver el reloj. Cuando la luz amarilla cruzaba el techo, ella sonreía satisfecha. Sabía que el último viaje había pasado sin novedad y ya podía descansar. A veces, velar por alguien cabe en un destello.",
       "networks": {
         "youtube": {
-          "days": 1.29,
-          "views": 745,
+          "days": 1.3,
+          "views": 746,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-27T08:52:21Z",
@@ -2239,13 +2323,13 @@
       "networks": {
         "youtube": {
           "days": 1.3,
-          "views": 1370,
+          "views": 1360,
           "likes": 29,
           "comments": 0,
           "sent": "2026-12-27T08:46:51Z",
           "public": true,
           "url": "https://youtu.be/AUsOnP5aQng",
-          "mark": 2.303
+          "mark": 2.295
         },
         "instagram": {
           "days": 1.0,
@@ -2287,7 +2371,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": 1.584,
+      "score": 1.581,
       "form": "short"
     },
     {
@@ -2302,13 +2386,13 @@
       "networks": {
         "youtube": {
           "days": 1.3,
-          "views": 55,
+          "views": 60,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-27T08:40:59Z",
           "public": true,
           "url": "https://youtu.be/RO8H-y46srs",
-          "mark": -0.778
+          "mark": -0.719
         },
         "tiktok": {
           "days": 1.0,
@@ -2350,7 +2434,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -1.104,
+      "score": -1.084,
       "form": "short"
     },
     {
@@ -2424,7 +2508,7 @@
           "sent": "2026-12-27T07:15:44Z",
           "public": true,
           "url": "https://youtu.be/BDty7O2pdzw",
-          "mark": -1.068
+          "mark": -1.07
         },
         "tiktok": {
           "days": 1.0,
@@ -2466,7 +2550,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -1.223,
+      "score": -1.224,
       "form": "short"
     },
     {
@@ -2487,7 +2571,7 @@
           "sent": "2026-12-27T07:10:39Z",
           "public": true,
           "url": "https://youtu.be/8W0HCTJ27X0",
-          "mark": 1.306
+          "mark": 1.304
         },
         "tiktok": {
           "days": 1.0,
@@ -2529,7 +2613,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -0.004,
+      "score": -0.005,
       "form": "short"
     }
   ]
