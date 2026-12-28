@@ -1,15 +1,17 @@
-name: Comprobar Buffer
+name: Pruebas de miniatura
 on:
   push:
     branches: [muestras]
 permissions:
   contents: read
 jobs:
-  buffer:
+  probar:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
-      - env:
-          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-        run: python3 buffer.py
+      - run: pip install -q pillow && python3 mini/prueba.py
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      - uses: actions/upload-artifact@v7
+        with: {name: fotos, path: fotos/, retention-days: 1}
