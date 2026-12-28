@@ -536,6 +536,79 @@
         "helada",
         "volante"
       ]
+    },
+    {
+      "video_hash": "a3bc2adc377737d051dd8b54",
+      "topic_hash": "4c54a8a631a9be85e52f1c99",
+      "source_topic_hash": "62f427239c822488dfa0ecc6",
+      "topic": "imprenta invisible margen",
+      "status": "uploaded",
+      "youtube_id": "krdZJI8Ia7Q",
+      "date": "2026-12-28T08:17:34+00:00",
+      "plan": {
+        "youtube": "2026-12-28T12:10:00+00:00",
+        "tiktok": "2026-12-28T12:00:00+00:00",
+        "instagram": "2026-12-28T12:20:00+00:00"
+      },
+      "posts": {
+        "instagram": "6b321b1fdb0813d082b80664",
+        "tiktok": "6b321b20f9cc51f51ec19ae6"
+      },
+      "theme": "emotivo",
+      "title": "El margen que dos impresores guardaban sin hablar",
+      "field": "compañeros de trabajo",
+      "style": "relato",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "Narra el compañerismo en un taller artesanal de imprenta, mostrando cómo el afecto se demuestra con acciones concretas sin necesidad de hablar.",
+      "clips": [
+        "pixabay-i414941",
+        "pixabay-i1852958",
+        "pixabay-i408364",
+        "pixabay-v174030",
+        "pixabay-v130655",
+        "pixabay-v171044",
+        "pixabay-v156965",
+        "pixabay-v34594",
+        "pixabay-v1335",
+        "pixabay-v91069",
+        "pixabay-v22908",
+        "pixabay-v84006",
+        "pixabay-v21941",
+        "pixabay-v188710",
+        "pixabay-v5266"
+      ],
+      "sound": "piano y cuerdas",
+      "sketch": [
+        "apoyar",
+        "hablarse",
+        "corregir",
+        "separados",
+        "protegiendo",
+        "máquina",
+        "enfrentados",
+        "veinte",
+        "julián",
+        "blanco",
+        "trabajaban",
+        "extrañamente",
+        "andrés",
+        "libros",
+        "permitía",
+        "imprenta",
+        "jubiló",
+        "cuando",
+        "taller",
+        "aprendiz",
+        "margen",
+        "silencio",
+        "llevaban",
+        "salían",
+        "descubrió",
+        "trabajo",
+        "ancianos",
+        "manchas"
+      ],
+      "text": "En la imprenta, Andrés y Julián llevaban veinte años sin hablarse. Trabajaban enfrentados, separados por el ruido tenue del taller. Todos los libros salían con un margen en blanco extrañamente ancho. El nuevo aprendiz creía que era una torpe manía de ancianos. Cuando Andrés se jubiló, el joven fue a corregir la máquina. Al mover las guías, descubrió las manchas sobre la mesa. Ese hueco libre permitía a Julián apoyar su mano zurda. Veinte años de silencio protegiendo el trabajo del otro."
     }
   ]
 }
