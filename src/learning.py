@@ -263,11 +263,34 @@ def lessons_for(form: str) -> dict[str, Any]:
     """Lo que leen el editor y el guionista."""
     found = _read(LESSONS, {}).get(form)
     result = {k: found[k] for k in ("repetir", "evitar", "probar") if found.get(k)} if found else {}
-    measured = proven(load(form))
-    return {**result, **({"medido_en_el_canal": measured} if measured else {})}
+    rows = load(form)
+    measured = proven(rows)
+    return {**result, **({"medido_en_el_canal": measured} if measured else {}), **examples(form, rows)}
 
 
-NAMES = {"style": "estructura", "field": "tema", "titulo": "el título", "titulo_largo": "", "arranque": "la historia empieza con", "protagonista": "protagonizan", "duracion": "dura"}
+def examples(form: str, rows: list[dict[str, Any]]) -> dict[str, Any]:
+    """Los que más y menos han gustado, con su texto: el guionista aprende leyéndolos aunque la IA no haya podido escribir lecciones."""
+    def pick(group: list[dict[str, Any]]) -> list[dict[str, Any]]:
+        return [{"titulo": r["title"], "visitas": sum(n.get("views") or 0 for n in r["networks"].values()), "texto": r["text"][:700]} for r in group]
+
+    ranked = sorted((r for r in rows if r.get("score") is not None and r.get("text")), key=lambda r: -r["score"])
+    found: dict[str, Any] = {}
+    if len(ranked) >= 6:
+        found = {"los_que_mas_han_gustado": pick(ranked[:3]), "los_que_menos": pick(ranked[-3:])}
+    if form == "long":  # una idea que ya ha gustado en corto es la apuesta más segura para media hora
+        best = sorted((r for r in load("short") if (r.get("score") or 0) > .1 and r.get("text")), key=lambda r: -r["score"])[:3]
+        found |= {"cortos_que_mas_han_gustado": pick(best)} if best else {}
+    return found
+
+
+def role(made_today: int) -> str:
+    """Dos de cada tres van a lo seguro y el tercero prueba algo: sin probar no se aprende nada nuevo."""
+    if made_today % 3 == 2:
+        return "PRUEBA: hoy toca experimentar. Usa una de «probar», o cambia UNA cosa importante respecto a lo que ya gusta (el tipo de protagonista, la emoción o el arranque)."
+    return "A LO SEGURO: usa el mismo mecanismo que los que más han gustado, con gente, lugar y gesto completamente distintos."
+
+
+NAMES = {"mecanismo": "la historia va de", "style": "estructura", "field": "tema", "titulo": "el título", "titulo_largo": "", "arranque": "la historia empieza con", "protagonista": "protagonizan", "duracion": "dura"}
 
 
 def proven(rows: list[dict[str, Any]]) -> list[str]:

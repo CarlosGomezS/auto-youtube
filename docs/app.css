@@ -128,3 +128,5 @@ dialog .dentro { padding: 18px 18px 0; } dialog .cab { display: grid; grid-templ
 
 .mirando { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; } .mirando > div { background: var(--blanco); border-radius: 20px; padding: 14px 12px; display: grid; align-content: start; gap: 3px; } .mirando .cifra { font-size: 1.55rem; font-weight: 800; color: var(--indigo); } .mirando span { font-size: .84rem; line-height: 1.25; color: var(--tinta2); } .mirando .vacio .cifra { color: #9aa5cf; }
 .marca { font-weight: 800; font-size: .84rem; border-radius: 99px; padding: 2px 10px; white-space: nowrap; } .marca.probar { background: var(--miel2); } .marca.repetir { background: var(--menta2); } .marca.evitar { background: var(--rojo2); }
+
+.mejora + .mejora { margin-top: 22px; }

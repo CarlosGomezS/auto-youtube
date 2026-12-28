@@ -12,7 +12,8 @@ def video(i, score_views, title, text="Mi madre dejaba dos tazas cada noche. " +
 def test_traits():
     seen = O.traits(video(1, 10, "Por qué mi madre ponía dos tazas"))
     assert seen == {"titulo": "empieza por «Por qué»", "titulo_largo": "título de 7 a 10 palabras", "arranque": "una costumbre extraña", "duracion": "de 35 a 45 segundos",
-                    "protagonista": "madres", "hora": "por la tarde", "dia": "entre semana"}
+                    "protagonista": "madres", "hora": "por la tarde", "dia": "entre semana", "mecanismo": "alguien hace algo raro a la vista"}
+    assert O.mechanism("Lo que mi madre guardaba en el cajón", "x") == "un objeto guardado"
     assert O.opening("¿Quién encendía el farol? Nadie.") == "una pregunta" and O.opening("Encontré un sobre sin abrir. Era suyo.") == "un hallazgo"
     assert O.title_kind("Lo que mi padre callaba") == "empieza por «Lo que»" and O.title_kind("¿Quién llamaba?") == "es una pregunta"
     long = O.traits({"title": "Historias emotivas: nueve", "text": "a: b / c: d", "form": "long", "networks": {}})
@@ -68,3 +69,23 @@ def test_owner_choices(tmp_path, monkeypatch):
     entries = [{"youtube_id": i, "title": f"T{i}"} for i in "abcd"]
     decided = {"orders": [{"like": "d", "idea": ""}, {"like": "", "idea": "un farero"}], "excluded": [], "notes": ""}
     assert O.owner_choices(entries, decided, folder) == {"ha_pedido_otro_como": ["Td"], "ideas_que_ha_pedido": ["un farero"], "ha_cancelado": ["Ta"], "titulos_que_ha_puesto_a_mano": ["a mano"]}
+
+
+def test_best_and_worst_texts_and_role_reach_the_writer(tmp_path, monkeypatch):
+    monkeypatch.setattr(L, "LESSONS", tmp_path / "no.json")
+    rows = L.score([video(i, 10 ** (i % 4 + 1), f"Título {i}") for i in range(8)])
+    monkeypatch.setattr(L, "load", lambda form: rows if form == "short" else [])
+    said = L.lessons_for("short")
+    assert said["los_que_mas_han_gustado"][0]["visitas"] == 10000 and said["los_que_menos"][-1]["visitas"] == 10
+    assert L.lessons_for("long")["cortos_que_mas_han_gustado"]
+    assert [L.role(n)[:3] for n in range(4)] == ["A L", "A L", "PRU", "A L"]
+
+
+def test_first_day_is_frozen_and_compared():
+    from datetime import datetime, timezone
+    from src.panel import first_day, progress
+    rows = lambda views: {"short": [{"id": "a", "networks": {"youtube": {"sent": "2027-01-04T10:00:00Z", "views": views}, "tiktok": {"sent": "2027-01-04T10:00:00Z", "views": None}}}]}
+    at = lambda d, h: datetime(2027, 1, d, h, tzinfo=timezone.utc)
+    known = first_day({}, rows(50), at(4, 20))
+    known = first_day(first_day(known, rows(200), at(5, 9)), rows(900), at(6, 9))
+    assert known["a"]["vistas"] == 200 and progress(known)["short"] == [{"dia": "2027-01-04", "videos": 1, "mediana": 200, "mejor": 200, "cerrado": True}]

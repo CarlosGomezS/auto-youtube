@@ -126,6 +126,36 @@ def summary(rows: dict[str, list[dict[str, Any]]]) -> dict[str, Any]:
                    for name, group in networks.items()} for form, networks in table.items()}
 
 
+def first_day(known: dict[str, Any], rows: dict[str, list[dict[str, Any]]], now: datetime) -> dict[str, Any]:
+    """Visitas de cada vídeo en su primer día, sumando redes. Es lo único comparable entre uno de hoy y otro de hace un mes."""
+    for form, videos in rows.items():
+        for v in videos:
+            sent = [n["sent"] for n in v["networks"].values() if n.get("sent")]
+            seen = [n["views"] for n in v["networks"].values() if n.get("views") is not None]
+            if not sent or not seen:
+                continue
+            start = min(datetime.fromisoformat(s.replace("Z", "+00:00")) for s in sent)
+            age = (now - start).total_seconds() / 86400
+            if age <= 1 or (v["id"] not in known and age <= 2):
+                known[v["id"]] = {"dia": start.astimezone(planner.LOCAL).date().isoformat(), "forma": form, "vistas": sum(seen), "cerrado": False}
+            elif v["id"] in known:
+                known[v["id"]]["cerrado"] = True
+    return dict(list(known.items())[-600:])
+
+
+def progress(known: dict[str, Any]) -> dict[str, list[dict[str, Any]]]:
+    """Por día de publicación: lo que consigue en su primer día un vídeo normal. Si sube, es que se está aprendiendo."""
+    result: dict[str, list[dict[str, Any]]] = {}
+    for form in settings.NETWORKS:
+        days: dict[str, list[dict[str, Any]]] = {}
+        for k in known.values():
+            if k["forma"] == form:
+                days.setdefault(k["dia"], []).append(k)
+        result[form] = [{"dia": d, "videos": len(g), "mediana": statistics.median(k["vistas"] for k in g), "mejor": max(k["vistas"] for k in g),
+                         "cerrado": all(k["cerrado"] for k in g)} for d, g in sorted(days.items())][-30:]
+    return result
+
+
 def observed(rows: dict[str, list[dict[str, Any]]], pulse: dict[str, Any], decided: dict[str, Any], entries: dict[str, list[dict[str, Any]]]) -> dict[str, int]:
     """Cuánto lleva visto de cada cosa."""
     videos = [v for group in rows.values() for v in group]
@@ -168,10 +198,11 @@ def main() -> int:
     for form in entries:
         found = learning.gather(entries[form], stats, posts if form == "short" else [], aliases, now)
         # Fuera los que ya no están en YouTube, salvo los que esperan su hora o viven en otra red.
-        rows[form] = learning.score([r for r in found if not r.get("cancelled") and (r["id"] in alive or r["networks"] or any(t > now.isoformat() for t in r["plan"].values()))])
-        for row in rows[form]:
+        for row in found:
             row["text"] = row["text"] or texts.get(row["id"], "")
+        rows[form] = learning.score([r for r in found if not r.get("cancelled") and (r["id"] in alive or r["networks"] or any(t > now.isoformat() for t in r["plan"].values()))])
     pulse = take_pulse(pulse, [r for f in rows for r in rows[f]], channel, now)
+    pulse["primer_dia"] = first_day(pulse.get("primer_dia", {}), rows, now)
     alerts.run(rows, now.astimezone(planner.LOCAL), heard.get("permisos", {}), pulse.get("desconectadas", []), pulse.setdefault("avisados", {}))
     if channel.get("id") and os.environ.get("GEMINI_API_KEY", "").strip():
         replies.update(youtube, channel["id"], cfg)
@@ -188,7 +219,7 @@ def main() -> int:
         "fecha": now.isoformat(timespec="seconds"), "buffer_fecha": pulse.get("buffer_fecha"), "canal": channel,
         "resumen": summary(rows), "dias": dict(list(pulse["dias"].items())[-60:]), "curva": curve,
         "dias_de_curva": len({s[:10] for s in pulse.get("horas", {})}), "horas": hours, "horas_recomendadas": chosen,
-        "lecciones": _read("lecciones.json", {}), "permisos": {**heard.get("permisos", {}), "falta_api": bool(heard.get("falta_api")), "avisos": bool(os.environ.get("NTFY_TOPIC", "").strip())},
+        "lecciones": _read("lecciones.json", {}), "progreso": progress(pulse["primer_dia"]), "permisos": {**heard.get("permisos", {}), "falta_api": bool(heard.get("falta_api")), "avisos": bool(os.environ.get("NTFY_TOPIC", "").strip())},
         "audiencia": {k: heard[k] for k in ("horas", "visitas_shorts_90", "ingresos", "horas_dia") if k in heard},
         "diario": _read("diario.json", [])[-20:], "observa": observed(rows, pulse, decided, entries),
         "trozos": {"esperan": sum(i["status"] == "pending" for i in piece_plan.load()), "hechos": sum(i["status"] == "uploaded" for i in piece_plan.load())},

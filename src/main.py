@@ -199,6 +199,8 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     generator = ScriptGenerator(cfg) if form == "short" else NovelScriptGenerator(cfg) if cfg["sleep"].get("novel") else LongScriptGenerator(cfg)
     learned = learning.load(form)
     generator.lessons = learning.lessons_for(form)
+    if generator.lessons:
+        generator.lessons = {**generator.lessons, "papel_de_este_video": learning.role(planner.made_today(state.entries, now))}
     if decided["notes"]:
         generator.lessons = {**generator.lessons, "indicaciones_del_dueño_del_canal": decided["notes"]}
     learning.remember_trends(form, candidates)

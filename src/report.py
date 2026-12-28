@@ -67,6 +67,11 @@ def learn(rows: dict[str, list[dict]], extra: dict | None = None) -> list[str]:
 def main() -> int:
     setup_logging()
     today = datetime.now(ZoneInfo("Europe/Madrid")).date().isoformat()
+    if "--antes-de-crear" in sys.argv:  # el primer corto del día aprende antes de escribir, con el cupo de la IA recién renovado
+        done = json.loads(learning.LESSONS.read_text(encoding="utf-8")) if learning.LESSONS.exists() else {}
+        if (done.get("short") or {}).get("date") == today:
+            log.info("Las lecciones de hoy ya están")
+            return 0
     history = json.loads(HISTORY.read_text(encoding="utf-8")) if HISTORY.exists() else {}
     current: dict[str, int] = {}
     history_rows: dict[str, list[dict]] = {}

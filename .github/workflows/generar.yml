@@ -53,6 +53,18 @@ jobs:
         if: steps.turno.outputs.falta == 'true'
         run: python -m pytest -q
 
+      - name: Aprender de las visitas antes de escribir
+        if: steps.turno.outputs.falta == 'true' && inputs.format == 'short'
+        continue-on-error: true
+        timeout-minutes: 8
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          python -m src.report --antes-de-crear
+          git checkout -- INFORME.md
+
       - name: Recuperar la voz ya grabada
         if: steps.turno.outputs.falta == 'true'
         uses: actions/cache/restore@v5

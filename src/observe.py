@@ -21,7 +21,7 @@ from .config import ROOT
 log = logging.getLogger("observar")
 
 STATE = ROOT / "state"
-TRAITS = ("titulo", "titulo_largo", "arranque", "protagonista", "duracion", "hora", "dia")
+TRAITS = ("mecanismo", "titulo", "titulo_largo", "arranque", "protagonista", "duracion", "hora", "dia")
 WHO = (("madres", r"\bmadres?\b|\bmam[aá]\b"), ("padres", r"\bpadres?\b|\bpap[aá]\b"), ("abuelos", r"\babuel[oa]s?\b"), ("hermanos", r"\bherman[oa]s?\b"),
        ("hijos", r"\bhij[oa]s?\b"), ("parejas", r"\bmarido\b|\bmujer\b|\bespos[oa]\b|\bnovi[oa]\b|\benamorad"), ("vecinos", r"\bvecin[oa]s?\b"),
        ("animales", r"\bperr[oa]s?\b|\bgat[oa]s?\b|\bcaballo\b"), ("un oficio", r"\brelojero|\bpanader|\bfarero|\bmaestr|\btaxista|\benfermer|\bconductor|\bcarter|\bzapater|\bcostur|\bpescador|\bmarin"))
@@ -62,9 +62,23 @@ def opening(text: str) -> str:
     return "una frase muy corta" if len(first.split()) <= 7 else "una escena"
 
 
+def mechanism(title: str, text: str) -> str:
+    """De qué va por dentro: lo que más distingue a los que triunfan de los que no."""
+    name, start = title.lower(), f"{title}. {' '.join(re.split(r'(?<=[.!?…]) ', text)[:3])}".lower()
+    if re.search(r"\bguarda(ba|ban|do|ndo)?\b|\bcaj[oó]n|\bcajas?\b|\bdesv[aá]n|\barmario|\bhucha|\bescond", name):
+        return "un objeto guardado"
+    if re.search(r"\bnunca\b|\bsiempre\b|\bcada\b|\bsin\b", start) or re.search(r"^por qué (el|la|un|una|mi|aquel)\b.*\w+(aba|ía)\b", name):
+        return "alguien hace algo raro a la vista"
+    if re.search(r"\bcarta|\bencontr|\bapareci", start):
+        return "un hallazgo"
+    return "otra cosa"
+
+
 def traits(row: dict[str, Any]) -> dict[str, str]:
     title, text, long = row.get("title") or "", row.get("text") or "", row.get("form") == "long"
     found: dict[str, str] = {"titulo": title_kind(title), "titulo_largo": "título de hasta 6 palabras" if len(title.split()) <= 6 else "título de 7 a 10 palabras" if len(title.split()) <= 10 else "título de más de 10 palabras"}
+    if text and not long:
+        found["mecanismo"] = mechanism(title, text)
     if text and " / " not in text:  # los largos guardan solo el resumen de cada historia
         words = len(text.split())
         found["arranque"] = opening(text)

@@ -343,17 +343,24 @@ function tirantes(datos) {
   return filas.slice(0, 10).map(([n, [a, c]]) => { const w = Math.abs(a) / max * 50, p = Math.round((Math.exp(a) - 1) * 100);
     return h('div', { clase: 'tira' }, h('span', {}, h('span', {}, mayuscula(n.replaceAll('_', ' '))), h('span', {}, `${p > 0 ? '+' : ''}${p} %`)), h('div', { clase: 'eje' }, h('i', { style: `width:${w}%;left:${a < 0 ? 50 - w : 50}%;background:var(--${a < 0 ? 'coral' : 'menta'})` })), h('p', { clase: 'suave', style: 'margin-top:3px' }, c === 1 ? 'Con 1 vídeo' : `Con ${c} vídeos`)); });
 }
+function mejora() {
+  const lista = [['short', 'Cortos'], ['long', 'Largos']].map(([f, n]) => [n, (E.panel.progreso?.[f] || []).slice(-10)]).filter(([, d]) => d.length);
+  if (!lista.length) return null;
+  return [titulo('¿Vamos a mejor?', 'Visitas de un vídeo normal en su primer día'), h('div', { clase: 'hoja' }, lista.map(([n, dias]) => { const max = Math.max(1, ...dias.map(d => d.mediana)), hechos = dias.filter(d => d.cerrado), a = hechos.at(-2), b = hechos.at(-1);
+    return h('div', { clase: 'mejora' }, h('h3', {}, n), dias.map(d => h('div', { clase: 'tira' }, h('span', {}, h('span', {}, `${mayuscula(new Date(d.dia + 'T12:00').toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric' }))}, ${d.videos === 1 ? '1 vídeo' : d.videos + ' vídeos'}`), h('b', {}, num(Math.round(d.mediana)))), h('div', { clase: 'barra' }, h('i', { style: `width:${d.mediana / max * 100}%` })), h('p', { clase: 'suave', style: 'margin-top:3px' }, d.cerrado ? `El mejor, ${num(d.mejor)}` : 'Todavía sumando'))),
+      h('p', { clase: 'suave', style: 'margin-top:10px' }, a && b ? (b.mediana > a.mediana * 1.1 ? 'El último día completo fue mejor que el anterior.' : b.mediana < a.mediana * .9 ? 'El último día completo fue peor que el anterior: toca corregir.' : 'El último día completo fue parecido al anterior.') : 'Con dos días completos ya se podrá comparar.')); }))];
+}
 function cerebro() {
   const p = E.panel, apagados = new Set(E.ajustes.temas_apagados);
   const lecciones = [['short', 'los cortos'], ['long', 'los largos']].map(([f, n]) => { const l = p.lecciones[f];
     return l && [titulo(`Lo que funciona en ${n}`, `Sacado de ${l.videos} vídeos`), h('p', { clase: 'hoja' }, l.resumen), [['repetir', 'Más de esto'], ['evitar', 'Menos de esto'], ['probar', 'Vamos a probar']].map(([k, t]) => l[k]?.length > 0 && h('div', { clase: 'leccion ' + k }, h('h3', {}, t), h('ul', {}, l[k].map(x => h('li', {}, x)))))]; });
-  return [semana(), lecciones.some(Boolean) ? lecciones : [h('h2', { style: 'margin-top:10px' }, 'Está aprendiendo'), h('p', { clase: 'hoja' }, 'Cada tarde compara los vídeos que más gustan con los que menos, en las tres redes, y saca lecciones para los siguientes. Las primeras salen cuando cuatro vídeos cumplan un día.')],
+  return [semana(), mejora(), lecciones.some(Boolean) ? lecciones : [h('h2', { style: 'margin-top:10px' }, 'Está aprendiendo'), h('p', { clase: 'hoja' }, 'Cada mañana, antes de escribir, compara los vídeos que más gustan con los que menos, en las tres redes, y saca lecciones para los de ese día.')],
     diario(), observa(), rescates(),
     titulo('Dile algo al guionista', 'Lo tiene en cuenta en cada historia nueva'),
     h('textarea', { rows: 4, maxlength: 600, style: 'background:#fff', 'aria-label': 'Indicaciones para el guionista', placeholder: 'Más historias de amor entre gente mayor, con finales que sorprendan', value: E.ajustes.indicaciones, oninput(e) { E.ajustes.indicaciones = e.target.value; barraGuardar(); } }),
     titulo('Temas de tus historias'), h('details', {}, h('summary', {}, `${p.temas.length - apagados.size} de ${p.temas.length} encendidos`), h('div', {}, h('p', { clase: 'suave', style: 'margin-bottom:12px' }, 'Toca los que no quieras y dejarán de salir.'), h('div', { clase: 'temas' }, p.temas.map(t => chip(mayuscula(t), !apagados.has(t), () => { apagados.has(t) ? apagados.delete(t) : apagados.add(t); E.ajustes.temas_apagados = p.temas.filter(x => apagados.has(x)); pintar(); }))))),
     titulo('Qué gusta más', 'Comparado con lo normal en tu canal'),
-    [['field', 'Temas', true], ['titulo', 'Títulos'], ['arranque', 'Cómo empieza la historia'], ['protagonista', 'Quién protagoniza'], ['duracion', 'Cuánto dura'], ['style', 'Formas de contarlo'], ['sound', 'Músicas'], ['hora', 'A qué hora sale'], ['dia', 'Qué día sale']].map(([k, t, a]) => h('details', { open: a ? '' : null }, h('summary', {}, t), h('div', {}, tirantes(p.ventajas.short?.[k])))),
+    [['mecanismo', 'De qué va la historia', true], ['field', 'Temas'], ['titulo', 'Títulos'], ['arranque', 'Cómo empieza la historia'], ['protagonista', 'Quién protagoniza'], ['duracion', 'Cuánto dura'], ['style', 'Formas de contarlo'], ['sound', 'Músicas'], ['hora', 'A qué hora sale'], ['dia', 'Qué día sale']].map(([k, t, a]) => h('details', { open: a ? '' : null }, h('summary', {}, t), h('div', {}, tirantes(p.ventajas.short?.[k])))),
     canales(),
     p.tendencias.short?.length > 0 && [titulo('Triunfan en otros canales', 'Canales pequeños que han pegado un salto'), h('div', { clase: 'hoja' }, [...p.tendencias.short].sort((a, b) => b.vistas - a.vistas).slice(0, 8).map(t => h('div', { clase: 'fila' }, h('div', { clase: 'crece' }, t.titulo), h('b', {}, corto(t.vistas)))))]];
 }
