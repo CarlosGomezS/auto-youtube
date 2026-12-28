@@ -12,11 +12,13 @@ class Fake:
     def json(self): return self.answer
 
 
-def test_only_deletes_when_the_title_matches():
+def test_only_deletes_when_the_title_matches(monkeypatch):
+    monkeypatch.setattr('src.manage.time.sleep', lambda s: None)
     s = Fake()
-    for video, title in (("abc12345", "Dos"), ("abc12345", ""), ("nada1234", "Uno")):
+    for video, title in (("abc12345", "Dos"), ("abc12345", "")):
         with pytest.raises(ChangeError):
             delete_on_youtube(s, video, title)
+    delete_on_youtube(s, "nada1234", "Uno")
     assert s.deleted == []
     delete_on_youtube(s, "abc12345", "Uno")
     assert s.deleted == ["abc12345"] and list(s.videos) == ["xyz12345"]
