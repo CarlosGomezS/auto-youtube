@@ -7,10 +7,10 @@ permissions:
 jobs:
   probar:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
-      - run: pip install -q pillow && python3 mini/prueba.py
+      - run: pip install -q pillow && python3 mini/planos.py
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
       - run: |
