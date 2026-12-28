@@ -3,7 +3,12 @@ from concurrent.futures import ThreadPoolExecutor
 from PIL import Image,ImageDraw
 K=os.environ["PIXABAY_API_KEY"]; Q=json.load(open("mini/busquedas.json"))
 BAD=re.compile(r"green.?screen|chroma|cartoon|3d|animation|animated|anime|illustration|render|cgi|clip.?art|vector|drawing|fantasy|robot|emoji|mockup|template|background|abstract|dragon|horror|halloween|zombie|naruto|ai.generated|digital art|graphic",re.I)
-def get(u): return urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0"}),timeout=30).read()
+def get(u):
+    for t in range(3):
+        try: return urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0"}),timeout=30).read()
+        except Exception:
+            if t==2: raise
+            time.sleep(6)
 def stems(t): return {w.rstrip("s") for w in re.findall(r"[a-z]+",t.lower()) if len(w)>2}
 def api(kind,q):
     time.sleep(.62)
@@ -18,7 +23,7 @@ def cands(q,n):
         hs=[h for h in api(kind,q) if not BAD.search(h["tags"]) and not h.get("isAiGenerated")]
         if kind=="v": hs=[h for h in hs if h["duration"]>=5]
         hs.sort(key=lambda h:-len(stems(q)&stems(h["tags"])))
-        out.append([(kind+str(h["id"]),h["videos"]["tiny"]["thumbnail"] if kind=="v" else h["webformatURL"]) for h in hs[:n]])
+        out.append([(kind+str(h["id"]),h["videos"]["tiny"]["thumbnail"] if kind=="v" else h["previewURL"].replace("_150.","_640.")) for h in hs[:n]])
     v,i=out; k=min(len(v),n*3//5); memo[q]=(v[:k]+i+v[k:])[:n]
     return memo[q]
 def thumb(u):
