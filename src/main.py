@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from . import changes, learning, order_writer, orders, pieces, planner, settings, upload_queue
+from . import changes, learning, order_writer, orders, pieces, planner, settings, teaser, upload_queue
 from .config import ROOT, ConfigError, apply_theme, load_config, require_env
 from .distributor import share_everywhere
 from .experiment import choose_theme, report
@@ -213,11 +213,27 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     memory = StoryMemory([ROOT / p for p in cfg["state"]["memory_files"]])
     generator.memory = memory
     source = find_video(order["like"]) if order and order["like"] else None
-    written = ready_script(state, "guiones" if form == "long" else "guiones/cortos") if not order else None
+    hooked = None  # el largo al que manda este corto, si toca corto gancho
+    if form == "short" and not order and not dry_run:
+        longs = StateStore(planner.STATE["long"], cfg["state"]["topic_similarity"]).entries
+        hooked = teaser.choose(changes.apply(longs), state.entries, moments)
+    written = None
+    if hooked:
+        log.info("Corto gancho de «%s»", hooked["title"])
+        try:
+            written = teaser.prepared(hooked) or teaser.write(generator, hooked)
+        except ScriptError as exc:  # sin gancho hoy: sale un corto normal
+            log.warning("Sin corto gancho: %s", exc)
+            hooked = None
+    if not written:
+        written = ready_script(state, "guiones" if form == "long" else "guiones/cortos") if not order else None
     if written:
         ideas, style = [], written[1].pop("style", style)
         if form == "short":
-            written = written[0], finalize(written[1], cfg["upload"].get("description_footer") or "")
+            if "narration_script" not in written[1]:
+                written = written[0], finalize(written[1], cfg["upload"].get("description_footer") or "")
+            if hooked:
+                written = written[0], teaser.point_to(written[1], hooked)
     elif order:
         log.info("Pedido de la app: %s", f"otro como «{source['title']}»" if source else order["idea"])
         if source and source.get("style") in get_theme(cfg).styles:
@@ -257,7 +273,7 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     lines += [f"- Ángulo propio: {script['original_angle']}", f"- Duración: {built.seconds:.1f} s"]
     details = {"theme": cfg["content"]["theme"], "title": script["title"], "field": idea.field_name, "style": style, "voice": voice,
                "twist": script["original_angle"][:300], "clips": built.clips, "sound": sound,
-               **({"order": order["id"]} if order else {}), **({"like": order["like"]} if source else {})}
+               **({"order": order["id"]} if order else {}), **({"like": order["like"]} if source else {}), **({"teaser_of": hooked["youtube_id"]} if hooked else {})}
     details |= story_details(script, form)
     if form == "long":  # si no arranca, se prueban los otros dos sin que nadie tenga que hacer nada
         details["titulos"] = script["title_variants"][:3]

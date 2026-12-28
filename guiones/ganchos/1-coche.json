@@ -1,0 +1,118 @@
+{
+ "de": "Cada sábado lavaba un coche que no arrancaba, y su hija no sabía por qué",
+ "suitable": true,
+ "unsuitable_reason": "",
+ "topic": "coche parado que alguien lava cada sábado",
+ "fiction": true,
+ "original_angle": "Arranque de la historia larga del coche blanco, hasta que aparece un papel que lo cambia todo",
+ "title_variants": [
+  "Cada sábado, mi vecino lavaba un coche que no arrancaba",
+  "Mi vecino llevaba seis años lavando un coche parado",
+  "El coche de mi vecino guardaba un papel de aquella noche"
+ ],
+ "title": "Cada sábado, mi vecino lavaba un coche que no arrancaba",
+ "description": "Mi vecino llevaba seis años lavando un coche que no se movía de la acera.\n\nEl principio de una historia sobre un padre, una hija y una mentira dicha por amor.\n\n¿Qué crees que pasó aquella noche?\n#historias #padres #familia",
+ "tags": [
+  "historia de un padre",
+  "padres e hijos",
+  "coche viejo",
+  "vecinos",
+  "historias emotivas",
+  "relato corto",
+  "historias que emocionan",
+  "historia de familia",
+  "historias para reflexionar",
+  "relatos narrados"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "No se quedó dormido",
+ "field": "padres e hijos",
+ "style": "gesto",
+ "scenes": [
+  {
+   "narration": "Cada sábado, mi vecino Julián lavaba un coche que no arrancaba.",
+   "visual_query": "washing white car",
+   "clips": [
+    "i1290951",
+    "v216951"
+   ]
+  },
+  {
+   "narration": "Llevaba seis años sin moverse de la acera.",
+   "visual_query": "old parked car",
+   "clips": [
+    "v19955"
+   ]
+  },
+  {
+   "narration": "Luego se sentaba dentro, con las manos en el volante.",
+   "visual_query": "hands steering wheel",
+   "clips": [
+    "i1184126"
+   ]
+  },
+  {
+   "narration": "Giraba la llave. Un chasquido, y nada más.",
+   "visual_query": "car key ignition",
+   "clips": [
+    "i949094"
+   ]
+  },
+  {
+   "narration": "Seis años atrás, su mujer murió en un hospital, y él no estaba.",
+   "visual_query": "empty hospital corridor",
+   "clips": [
+    "i207691"
+   ]
+  },
+  {
+   "narration": "Me quedé dormido, le dijo a su hija.",
+   "visual_query": "old man alone",
+   "clips": [
+    "i3092029"
+   ]
+  },
+  {
+   "narration": "Ella no volvió a pisar aquella casa.",
+   "visual_query": "old house door",
+   "clips": [
+    "i8029228"
+   ]
+  },
+  {
+   "narration": "Hasta que una tarde, su nieto levantó el capó.",
+   "visual_query": "opening car hood",
+   "clips": [
+    "v177443"
+   ]
+  },
+  {
+   "narration": "En la guantera había un parte de grúa, con la fecha de aquella noche.",
+   "visual_query": "tow truck night",
+   "clips": [
+    "i1582002"
+   ]
+  },
+  {
+   "narration": "Una carretera vieja. Cinco minutos antes de las doce.",
+   "visual_query": "night road headlights",
+   "clips": [
+    "i1168159"
+   ]
+  },
+  {
+   "narration": "Julián no se había quedado dormido.",
+   "visual_query": "rainy road night car",
+   "clips": [
+    "v11722"
+   ]
+  },
+  {
+   "narration": "La historia completa está en YouTube, en Un Minuto para Sentir.",
+   "visual_query": "white car street",
+   "clips": [
+    "i166261"
+   ]
+  }
+ ]
+}

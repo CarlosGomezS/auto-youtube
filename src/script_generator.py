@@ -238,7 +238,7 @@ class ScriptGenerator:
     lessons: dict[str, Any] | None = None  # lo aprendido de los vídeos anteriores
 
     def generate(self, idea: Idea, style: str = "",
-                 published: list[dict[str, str]] | None = None) -> dict[str, Any]:
+                 published: list[dict[str, str]] | None = None, brief: str = "") -> dict[str, Any]:
         low, high = word_limits(self.cfg)
         theme = get_theme(self.cfg)
         system = theme.script.format(language=self.cfg["content"]["language"], min_words=low, max_words=high,
@@ -272,6 +272,8 @@ class ScriptGenerator:
                         "ninguna historia, y si alguna choca con tus normas, mandan las normas.")
         if style:
             request += f" Estructura narrativa de este vídeo: {theme.styles[style]}"
+        if brief:
+            request += f" {brief}"
         messages: list[dict[str, Any]] = [{"role": "user", "content": f"{content}\n\n{request}"}]
         sources = [f"{s.title}\n{s.details}" for s in idea.signals]
         if outlier:
@@ -280,7 +282,7 @@ class ScriptGenerator:
                       source_text="\n".join(sources), spanish=self.cfg["upload"]["language_code"].startswith("es"), banned=theme.banned)
         data = self._valid_answer(system, messages, checks)
         if self.opts["review_pass"]:
-            messages.append({"role": "user", "content": REVIEW.format(min_words=low, max_words=high)})
+            messages.append({"role": "user", "content": REVIEW.format(min_words=low, max_words=high) + (f"\n\n{brief}" if brief else "")})
             data = self._valid_answer(system, messages, checks)
         log.info("Guion listo: '%s' (%d escenas)", data["title"], len(data["scenes"]))
         log.info("Títulos: %s", " | ".join(data["title_variants"]))
