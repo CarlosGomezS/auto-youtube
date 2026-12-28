@@ -1067,6 +1067,68 @@
         "instagram": "6b32814c9efd29bb471bea32",
         "tiktok": "6b32814dbea3262700e5a277"
       }
+    },
+    {
+      "video_hash": "87c8b6124054db2f173b78d5",
+      "topic_hash": "20b2a89c87e69fc04da7087d",
+      "source_topic_hash": "20b2a89c87e69fc04da7087d",
+      "topic": "arbol jardinero riega seco",
+      "status": "uploaded",
+      "youtube_id": "xKTvh_CwdJs",
+      "date": "2026-12-28T15:38:27+00:00",
+      "theme": "emotivo",
+      "title": "Por qué el jardinero regaba cada día un árbol seco",
+      "field": "gestos de desconocidos",
+      "style": "gesto",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "Un jardinero riega un árbol muerto porque una niña lo plantó con su padre",
+      "clips": [
+        "pixabay-v5635",
+        "pixabay-v217738",
+        "pixabay-v39836",
+        "pixabay-v10804",
+        "pixabay-v47978",
+        "pixabay-v36722",
+        "pixabay-v150592",
+        "pixabay-i2557509",
+        "pixabay-i2398821",
+        "pixabay-v12297",
+        "pixabay-i5315602"
+      ],
+      "sound": "guitarra y coro",
+      "sketch": [
+        "tronco",
+        "parque",
+        "regadera",
+        "aquello",
+        "regaba",
+        "regarlo",
+        "jardinero",
+        "llenaba",
+        "volvía",
+        "pregunté",
+        "plantó",
+        "seguirá",
+        "llevaba",
+        "viniendo",
+        "señaló",
+        "servía",
+        "mientras",
+        "empezar",
+        "plantado",
+        "decírselo",
+        "jugaba"
+      ],
+      "text": "El jardinero del parque regaba cada día un árbol seco. Llevaba tres años sin una sola hoja. La gente se reía al pasar. Él llenaba la regadera y volvía a empezar. Le pregunté si no veía que aquello no servía de nada. Me señaló a una niña que jugaba en el parque. Lo plantó con su padre, me dijo. Y su padre ya no está. Mientras me vea regarlo, seguirá viniendo a jugar. En abril, al pie del tronco, salió un brote verde. Lo había plantado él, una noche, sin decírselo a nadie.",
+      "plan": {
+        "youtube": "2026-12-29T15:10:00+00:00",
+        "tiktok": "2026-12-29T18:00:00+00:00",
+        "instagram": "2026-12-29T15:20:00+00:00"
+      },
+      "posts": {
+        "instagram": "6b328276fc98c3714233a729",
+        "tiktok": "6b328276bea3262700e62c6e"
+      }
     }
   ]
 }
