@@ -10,7 +10,7 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v7
-      - run: pip install -q pillow && python3 mini/planos.py
+      - run: pip install -q pillow && python3 mini/$(cat mini/modo).py
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
       - run: |
