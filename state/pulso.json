@@ -580,7 +580,7 @@
       "averageTimeWatched": 3.98
     }
   ],
-  "buffer_fecha": "2026-12-28T21:04:21+00:00",
+  "buffer_fecha": "2026-12-28T23:02:37+00:00",
   "dias": {
     "2026-12-27": {
       "youtube": 863,
@@ -592,25 +592,31 @@
       "suscriptores": 2260,
       "tiktok": 4057,
       "instagram": 1
+    },
+    "2026-12-29": {
+      "youtube": 1248,
+      "tiktok": 0,
+      "instagram": 0,
+      "suscriptores": 2260
     }
   },
   "ultimas": {
-    "youtube:8W0HCTJ27X0": 496,
+    "youtube:8W0HCTJ27X0": 503,
     "tiktok:8W0HCTJ27X0": 9,
     "youtube:BDty7O2pdzw": 55,
     "tiktok:BDty7O2pdzw": 2,
     "tiktok:K79R4Rd5qxE": 319,
-    "youtube:RO8H-y46srs": 56,
+    "youtube:RO8H-y46srs": 61,
     "tiktok:RO8H-y46srs": 2,
-    "youtube:AUsOnP5aQng": 1362,
+    "youtube:AUsOnP5aQng": 1371,
     "tiktok:AUsOnP5aQng": 830,
-    "youtube:YlHgsBNRkts": 754,
+    "youtube:YlHgsBNRkts": 780,
     "tiktok:YlHgsBNRkts": 735,
-    "youtube:EAH4DHJD0tY": 126,
+    "youtube:EAH4DHJD0tY": 127,
     "tiktok:EAH4DHJD0tY": 685,
     "youtube:FaxDopQprBo": 67,
     "tiktok:FaxDopQprBo": 23,
-    "youtube:I9HQuVit4zU": 351,
+    "youtube:I9HQuVit4zU": 353,
     "tiktok:I9HQuVit4zU": 731,
     "youtube:vzzoGOX0yoI": 37,
     "tiktok:vzzoGOX0yoI": 721,
@@ -619,7 +625,7 @@
     "youtube:dcN58le8ygs": 0,
     "youtube:ShD3VGZKMe4": 4,
     "youtube:GQDtzd_TfWY": 0,
-    "youtube:krdZJI8Ia7Q": 284,
+    "youtube:krdZJI8Ia7Q": 299,
     "tiktok:krdZJI8Ia7Q": 0,
     "instagram:8W0HCTJ27X0": 29,
     "instagram:BDty7O2pdzw": 4,
@@ -632,17 +638,17 @@
     "instagram:I9HQuVit4zU": 6,
     "instagram:vzzoGOX0yoI": 0,
     "instagram:krdZJI8Ia7Q": 1,
-    "youtube:eKWcHKd5VR0": 80,
-    "youtube:JHY4L40oAYs": 428,
-    "youtube:iGE87Eiep04": 681,
-    "youtube:Xl_SV3MXMt8": 1548,
-    "youtube:Q9J15kcVeIk": 23,
-    "youtube:flh1QsSgCUk": 413,
-    "youtube:xKTvh_CwdJs": 1101,
-    "youtube:bLvpAyKhOZQ": 45,
+    "youtube:eKWcHKd5VR0": 103,
+    "youtube:JHY4L40oAYs": 558,
+    "youtube:iGE87Eiep04": 860,
+    "youtube:Xl_SV3MXMt8": 2145,
+    "youtube:Q9J15kcVeIk": 38,
+    "youtube:flh1QsSgCUk": 543,
+    "youtube:xKTvh_CwdJs": 1178,
+    "youtube:bLvpAyKhOZQ": 77,
     "youtube:P3O39IgY0fs": 1
   },
-  "fecha": "2026-12-28T21:04:21+00:00",
+  "fecha": "2026-12-28T23:02:37+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -663,7 +669,9 @@
     "2026-12-28T19": 1836.0,
     "2026-12-28T20": 765.0,
     "2026-12-28T21": 627.0,
-    "2026-12-28T22": 146.0
+    "2026-12-28T22": 146.0,
+    "2026-12-28T23": 624.0,
+    "2026-12-29T00": 624.0
   },
   "desconectadas": [],
   "avisados": {},
@@ -731,49 +739,49 @@
     "krdZJI8Ia7Q": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 285,
+      "vistas": 300,
       "cerrado": false
     },
     "eKWcHKd5VR0": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 80,
+      "vistas": 103,
       "cerrado": false
     },
     "JHY4L40oAYs": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 428,
+      "vistas": 558,
       "cerrado": false
     },
     "iGE87Eiep04": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 681,
+      "vistas": 860,
       "cerrado": false
     },
     "Xl_SV3MXMt8": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 1548,
+      "vistas": 2145,
       "cerrado": false
     },
     "Q9J15kcVeIk": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 23,
+      "vistas": 38,
       "cerrado": false
     },
     "flh1QsSgCUk": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 413,
+      "vistas": 543,
       "cerrado": false
     },
     "xKTvh_CwdJs": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 1101,
+      "vistas": 1178,
       "cerrado": false
     },
     "ovVTsVQvaLQ": {
@@ -803,7 +811,7 @@
     "bLvpAyKhOZQ": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 45,
+      "vistas": 77,
       "cerrado": false
     },
     "P3O39IgY0fs": {
