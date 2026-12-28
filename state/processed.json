@@ -931,6 +931,70 @@
         "instagram": "6b327e95fc98c3714231fcd6",
         "tiktok": "6b327e9561da62bb5d111df0"
       }
+    },
+    {
+      "video_hash": "14dc382226eb1314551daaf7",
+      "topic_hash": "fa9dd7150939062b62f412e1",
+      "source_topic_hash": "fa9dd7150939062b62f412e1",
+      "topic": "abierta piano toca vecina ventana",
+      "status": "uploaded",
+      "youtube_id": "Q9J15kcVeIk",
+      "date": "2026-12-28T15:28:10+00:00",
+      "theme": "emotivo",
+      "title": "Por qué mi vecina tocaba el piano con la ventana abierta en enero",
+      "field": "amor en la vejez",
+      "style": "gesto",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "Una mujer toca con la ventana abierta para que su marido, que ya no la reconoce, la oiga desde la plaza",
+      "clips": [
+        "pixabay-v134486",
+        "pixabay-i4841121",
+        "pixabay-v2503",
+        "pixabay-i1655558",
+        "pixabay-i6023441",
+        "pixabay-i8029228",
+        "pixabay-v105483",
+        "pixabay-i861899",
+        "pixabay-i360714",
+        "pixabay-v279215",
+        "pixabay-v128321"
+      ],
+      "sound": "piano y chelo",
+      "sketch": [
+        "marido",
+        "puestos",
+        "abierta",
+        "quejaban",
+        "ventana",
+        "canción",
+        "nevaba",
+        "quejarse",
+        "cerrara",
+        "nombre",
+        "vecinos",
+        "tocaba",
+        "señaló",
+        "siempre",
+        "sonríe",
+        "guantes",
+        "cuando",
+        "vecina",
+        "volvió",
+        "hombre",
+        "pedirle",
+        "acuerda",
+        "escalera"
+      ],
+      "text": "Cada tarde de enero, mi vecina tocaba el piano con la ventana abierta. Nevaba, y ella tocaba con los guantes puestos. Siempre la misma canción, a las seis en punto. Los vecinos se quejaban del frío en la escalera. Yo subí a pedirle que cerrara. Me llevó a la ventana y señaló un banco de la plaza. Allí había un hombre mayor, solo, con su gorro de lana. Es mi marido, me dijo. Ya no se acuerda de mi nombre. Pero cuando oye esta canción, sonríe. Desde aquel día, nadie volvió a quejarse a las seis.",
+      "plan": {
+        "youtube": "2026-12-29T08:10:00+00:00",
+        "tiktok": "2026-12-29T08:00:00+00:00",
+        "instagram": "2026-12-29T11:20:00+00:00"
+      },
+      "posts": {
+        "instagram": "6b32800d308dc3a0c626c99c",
+        "tiktok": "6b32800eb3ada33986670f2a"
+      }
     }
   ]
 }
