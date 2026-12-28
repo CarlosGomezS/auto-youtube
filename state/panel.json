@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-28T15:43:20+00:00",
+  "fecha": "2026-12-28T15:43:57+00:00",
   "buffer_fecha": "2026-12-28T15:39:57+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -40,8 +40,8 @@
     "long": {
       "youtube": {
         "videos": 4,
-        "visitas": 9,
-        "mediana": 2.0,
+        "visitas": 8,
+        "mediana": 1.5,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -420,31 +420,31 @@
           "videos": 0
         },
         "11": {
-          "valor": -0.033,
+          "valor": -0.03,
           "partida": 0.1,
           "audiencia": -0.143,
-          "resultado": 0.01,
+          "resultado": 0.013,
           "videos": 0
         },
         "12": {
-          "valor": 0.134,
+          "valor": 0.143,
           "partida": 0.2,
           "audiencia": -0.09,
-          "resultado": 0.024,
+          "resultado": 0.033,
           "videos": 1
         },
         "13": {
-          "valor": 0.415,
+          "valor": 0.423,
           "partida": 0.45,
           "audiencia": -0.038,
-          "resultado": 0.003,
+          "resultado": 0.012,
           "videos": 1
         },
         "14": {
-          "valor": 0.494,
+          "valor": 0.496,
           "partida": 0.45,
           "audiencia": 0.056,
-          "resultado": -0.012,
+          "resultado": -0.01,
           "videos": 2
         },
         "15": {
@@ -567,7 +567,7 @@
   "diario": [],
   "observa": {
     "videos": 14,
-    "visitas": 7687,
+    "visitas": 7686,
     "gestos": 158,
     "comentarios": 0,
     "curvas": 0,
@@ -851,61 +851,61 @@
     "long": {
       "style": {
         "crescendo": [
-          0.038,
+          0.049,
           1
         ],
         "edades": [
-          0.0,
+          0.011,
           1
         ],
         "lugares": [
-          -0.022,
+          -0.011,
           1
         ],
         "estaciones": [
-          0.0,
+          -0.011,
           1
         ]
       },
       "field": {
         "maestros y alumnos": [
-          0.038,
+          0.049,
           1
         ],
         "taxistas, camareros y conserjes": [
-          0.0,
+          0.011,
           1
         ],
         "soledad y compañía": [
-          -0.022,
+          -0.011,
           1
         ],
         "perdón entre dos que no se hablaban": [
-          0.0,
+          -0.011,
           1
         ]
       },
       "sound": {
         "piano y cuerdas": [
-          0.038,
+          0.049,
           1
         ],
         "guitarra y cuerdas": [
-          0.0,
+          0.011,
           1
         ],
         "caja de música": [
-          -0.022,
+          -0.011,
           1
         ],
         "piano y coro": [
-          0.0,
+          -0.011,
           1
         ]
       },
       "titulo": {
         "colección de historias": [
-          0.01,
+          0.022,
           4
         ]
       },
@@ -915,27 +915,27 @@
           2
         ],
         "título de más de 10 palabras": [
-          -0.017,
+          -0.0,
           2
         ]
       },
       "arranque": {},
       "protagonista": {
         "otras personas": [
-          0.01,
+          0.022,
           4
         ]
       },
       "duracion": {},
       "hora": {
         "a mediodía": [
-          0.01,
+          0.022,
           4
         ]
       },
       "dia": {
         "en fin de semana": [
-          0.01,
+          0.022,
           4
         ]
       }
@@ -1141,9 +1141,9 @@
     {
       "id": "xKTvh_CwdJs",
       "plan": {
-        "youtube": "2026-12-29T15:10:00+00:00",
-        "tiktok": "2026-12-29T18:00:00+00:00",
-        "instagram": "2026-12-29T15:20:00+00:00"
+        "youtube": "2026-12-28T15:44:55+00:00",
+        "tiktok": "2026-12-28T15:44:55+00:00",
+        "instagram": "2026-12-28T15:44:55+00:00"
       },
       "youtube_id": "xKTvh_CwdJs",
       "title": "Por qué el jardinero regaba cada día un árbol seco",
@@ -1180,9 +1180,9 @@
     {
       "id": "flh1QsSgCUk",
       "plan": {
-        "youtube": "2026-12-29T13:10:00+00:00",
-        "tiktok": "2026-12-29T13:00:00+00:00",
-        "instagram": "2026-12-29T13:20:00+00:00"
+        "youtube": "2026-12-28T15:44:59+00:00",
+        "tiktok": "2026-12-28T15:44:59+00:00",
+        "instagram": "2026-12-28T15:44:59+00:00"
       },
       "youtube_id": "flh1QsSgCUk",
       "title": "Por qué el barquero cruzaba el lago sin llevar a nadie",
@@ -1219,9 +1219,9 @@
     {
       "id": "Q9J15kcVeIk",
       "plan": {
-        "youtube": "2026-12-29T08:10:00+00:00",
-        "tiktok": "2026-12-29T08:00:00+00:00",
-        "instagram": "2026-12-29T11:20:00+00:00"
+        "youtube": "2026-12-28T15:44:45+00:00",
+        "tiktok": "2026-12-28T15:44:45+00:00",
+        "instagram": "2026-12-28T15:44:45+00:00"
       },
       "youtube_id": "Q9J15kcVeIk",
       "title": "Por qué mi vecina tocaba el piano con la ventana abierta en enero",
@@ -1463,7 +1463,7 @@
       "text": "Guardo dos billetes sin nombre para el último tren de la costa. Los pasajeros creen que es una manía de jubilado nostálgico. Cada viernes dejo dos camelias frescas en la ventanilla. El vagón avanza despacio entre los campos helados. En la tercera parada sube ella con su abrigo gris. Perdió la voz hace años, pero su mirada aún me busca. Se sienta a mi lado y roza las flores con los dedos. Las camelias le dicen en silencio que volvemos a viajar juntos. El verdadero cariño nunca necesita palabras para hacerse entender.",
       "networks": {
         "youtube": {
-          "days": 0.06,
+          "days": 0.07,
           "views": 17,
           "likes": 1,
           "comments": 0,
@@ -1586,13 +1586,13 @@
       "networks": {
         "youtube": {
           "days": 1.08,
-          "views": 2,
+          "views": 1,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T13:48:56Z",
           "public": true,
           "url": "https://youtu.be/ShD3VGZKMe4",
-          "mark": 0.0
+          "mark": -0.044
         }
       },
       "style": "estaciones",
@@ -1605,7 +1605,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": 0.0,
+      "score": -0.044,
       "form": "long"
     },
     {
@@ -1626,7 +1626,7 @@
           "sent": "2026-12-27T13:03:03Z",
           "public": true,
           "url": "https://youtu.be/dcN58le8ygs",
-          "mark": -0.087
+          "mark": -0.044
         }
       },
       "style": "lugares",
@@ -1639,7 +1639,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": -0.087,
+      "score": -0.044,
       "form": "long"
     },
     {
@@ -1660,7 +1660,7 @@
           "sent": "2026-12-27T12:17:31Z",
           "public": true,
           "url": "https://youtu.be/_K8h8HMXaP0",
-          "mark": 0.0
+          "mark": 0.043
         }
       },
       "style": "edades",
@@ -1673,7 +1673,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": 0.0,
+      "score": 0.043,
       "form": "long"
     },
     {
@@ -1694,7 +1694,7 @@
           "sent": "2026-12-27T11:38:43Z",
           "public": true,
           "url": "https://youtu.be/ovVTsVQvaLQ",
-          "mark": 0.154
+          "mark": 0.197
         }
       },
       "style": "crescendo",
@@ -1707,7 +1707,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": 0.154,
+      "score": 0.197,
       "form": "long"
     },
     {
