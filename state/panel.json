@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-28T19:56:02+00:00",
+  "fecha": "2026-12-28T19:59:06+00:00",
   "buffer_fecha": "2026-12-28T19:03:00+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,9 +11,9 @@
     "short": {
       "youtube": {
         "videos": 18,
-        "visitas": 7094,
-        "mediana": 310.0,
-        "likes": 201,
+        "visitas": 7141,
+        "mediana": 314.0,
+        "likes": 203,
         "comments": 7,
         "shares": 0,
         "saves": 0
@@ -56,7 +56,7 @@
       "suscriptores": 2240
     },
     "2026-12-28": {
-      "youtube": 4386,
+      "youtube": 4442,
       "suscriptores": 2250,
       "tiktok": 4057,
       "instagram": 1
@@ -66,7 +66,7 @@
     "17": 193.0,
     "18": 1014.0,
     "19": 2026.0,
-    "20": 991.0,
+    "20": 1047.0,
     "21": 58.0,
     "22": 28.0,
     "23": 67.0,
@@ -83,65 +83,65 @@
     "short": {
       "youtube": {
         "9": {
-          "valor": 0.29,
+          "valor": 0.291,
           "partida": 0.05,
           "audiencia": -0.143,
-          "resultado": 0.383,
+          "resultado": 0.384,
           "videos": 3
         },
         "10": {
-          "valor": 0.049,
+          "valor": 0.05,
           "partida": 0.05,
           "audiencia": -0.143,
-          "resultado": 0.142,
+          "resultado": 0.143,
           "videos": 0
         },
         "11": {
           "valor": -0.108,
           "partida": 0.1,
           "audiencia": -0.143,
-          "resultado": -0.065,
+          "resultado": -0.066,
           "videos": 2
         },
         "12": {
-          "valor": 0.03,
+          "valor": 0.029,
           "partida": 0.2,
           "audiencia": -0.143,
-          "resultado": -0.027,
+          "resultado": -0.028,
           "videos": 2
         },
         "13": {
           "valor": 0.305,
           "partida": 0.45,
           "audiencia": -0.143,
-          "resultado": -0.002,
+          "resultado": -0.003,
           "videos": 0
         },
         "14": {
-          "valor": 0.348,
+          "valor": 0.347,
           "partida": 0.45,
-          "audiencia": -0.102,
+          "audiencia": -0.103,
           "resultado": 0.0,
           "videos": 0
         },
         "15": {
-          "valor": 0.294,
+          "valor": 0.293,
           "partida": 0.3,
-          "audiencia": -0.006,
+          "audiencia": -0.007,
           "resultado": 0.0,
           "videos": 0
         },
         "16": {
-          "valor": 0.268,
+          "valor": 0.266,
           "partida": 0.25,
-          "audiencia": 0.018,
+          "audiencia": 0.016,
           "resultado": 0.0,
           "videos": 0
         },
         "17": {
-          "valor": 0.539,
+          "valor": 0.537,
           "partida": 0.4,
-          "audiencia": 0.139,
+          "audiencia": 0.137,
           "resultado": 0.0,
           "videos": 0
         },
@@ -160,9 +160,9 @@
           "videos": 0
         },
         "20": {
-          "valor": 0.72,
+          "valor": 0.725,
           "partida": 0.6,
-          "audiencia": 0.12,
+          "audiencia": 0.125,
           "resultado": 0.0,
           "videos": 0
         },
@@ -225,30 +225,30 @@
           "videos": 0
         },
         "14": {
-          "valor": 0.55,
+          "valor": 0.549,
           "partida": 0.45,
-          "audiencia": -0.102,
+          "audiencia": -0.103,
           "resultado": 0.202,
           "videos": 1
         },
         "15": {
-          "valor": 0.497,
+          "valor": 0.496,
           "partida": 0.3,
-          "audiencia": -0.006,
+          "audiencia": -0.007,
           "resultado": 0.203,
           "videos": 3
         },
         "16": {
-          "valor": -0.167,
+          "valor": -0.169,
           "partida": 0.25,
-          "audiencia": 0.018,
+          "audiencia": 0.016,
           "resultado": -0.435,
           "videos": 3
         },
         "17": {
-          "valor": -0.395,
+          "valor": -0.396,
           "partida": 0.4,
-          "audiencia": 0.139,
+          "audiencia": 0.137,
           "resultado": -0.934,
           "videos": 3
         },
@@ -267,9 +267,9 @@
           "videos": 0
         },
         "20": {
-          "valor": 0.72,
+          "valor": 0.725,
           "partida": 0.6,
-          "audiencia": 0.12,
+          "audiencia": 0.125,
           "resultado": 0.0,
           "videos": 0
         },
@@ -332,30 +332,30 @@
           "videos": 0
         },
         "14": {
-          "valor": 0.314,
+          "valor": 0.313,
           "partida": 0.45,
-          "audiencia": -0.102,
+          "audiencia": -0.103,
           "resultado": -0.034,
           "videos": 0
         },
         "15": {
-          "valor": 0.292,
+          "valor": 0.291,
           "partida": 0.3,
-          "audiencia": -0.006,
+          "audiencia": -0.007,
           "resultado": -0.002,
           "videos": 1
         },
         "16": {
-          "valor": 0.385,
+          "valor": 0.383,
           "partida": 0.25,
-          "audiencia": 0.018,
+          "audiencia": 0.016,
           "resultado": 0.117,
           "videos": 6
         },
         "17": {
-          "valor": 0.641,
+          "valor": 0.639,
           "partida": 0.4,
-          "audiencia": 0.139,
+          "audiencia": 0.137,
           "resultado": 0.102,
           "videos": 3
         },
@@ -374,9 +374,9 @@
           "videos": 0
         },
         "20": {
-          "valor": 0.72,
+          "valor": 0.725,
           "partida": 0.6,
-          "audiencia": 0.12,
+          "audiencia": 0.125,
           "resultado": 0.0,
           "videos": 0
         },
@@ -441,30 +441,30 @@
           "videos": 1
         },
         "14": {
-          "valor": 0.311,
+          "valor": 0.309,
           "partida": 0.45,
-          "audiencia": -0.102,
+          "audiencia": -0.103,
           "resultado": -0.038,
           "videos": 2
         },
         "15": {
-          "valor": 0.278,
+          "valor": 0.277,
           "partida": 0.3,
-          "audiencia": -0.006,
+          "audiencia": -0.007,
           "resultado": -0.016,
           "videos": 0
         },
         "16": {
-          "valor": 0.268,
+          "valor": 0.266,
           "partida": 0.25,
-          "audiencia": 0.018,
+          "audiencia": 0.016,
           "resultado": 0.0,
           "videos": 0
         },
         "17": {
-          "valor": 0.539,
+          "valor": 0.537,
           "partida": 0.4,
-          "audiencia": 0.139,
+          "audiencia": 0.137,
           "resultado": 0.0,
           "videos": 0
         },
@@ -483,9 +483,9 @@
           "videos": 0
         },
         "20": {
-          "valor": 0.72,
+          "valor": 0.725,
           "partida": 0.6,
-          "audiencia": 0.12,
+          "audiencia": 0.125,
           "resultado": 0.0,
           "videos": 0
         },
@@ -604,7 +604,7 @@
       {
         "dia": "2026-12-28",
         "videos": 9,
-        "mediana": 336,
+        "mediana": 344,
         "mejor": 1337,
         "cerrado": false
       }
@@ -659,8 +659,8 @@
   ],
   "observa": {
     "videos": 14,
-    "visitas": 11249,
-    "gestos": 283,
+    "visitas": 11296,
+    "gestos": 285,
     "comentarios": 7,
     "curvas": 0,
     "horas": 18,
@@ -759,7 +759,7 @@
           1
         ],
         "objeto": [
-          -0.302,
+          -0.305,
           1
         ],
         "recuerdo": [
@@ -767,7 +767,7 @@
           1
         ],
         "gesto": [
-          -0.274,
+          -0.272,
           1
         ],
         "conversacion": [
@@ -801,7 +801,7 @@
           1
         ],
         "madres y padres": [
-          -0.302,
+          -0.305,
           1
         ],
         "infancia": [
@@ -809,7 +809,7 @@
           1
         ],
         "trabajo y barrio": [
-          -0.274,
+          -0.272,
           1
         ],
         "hermanos": [
@@ -839,7 +839,7 @@
       },
       "sound": {
         "piano y cuerdas": [
-          -0.274,
+          -0.272,
           1
         ],
         "guitarra y cuerdas": [
@@ -869,11 +869,11 @@
       },
       "mecanismo": {
         "alguien hace algo raro a la vista": [
-          0.106,
+          0.107,
           5
         ],
         "un objeto guardado": [
-          -0.272,
+          -0.274,
           4
         ],
         "un hallazgo": [
@@ -887,11 +887,11 @@
           1
         ],
         "empieza por «Lo que»": [
-          -0.323,
+          -0.325,
           2
         ],
         "empieza por «Por qué»": [
-          0.062,
+          0.063,
           6
         ],
         "nombra a una persona o un objeto": [
@@ -907,11 +907,11 @@
       },
       "arranque": {
         "una escena": [
-          -0.173,
+          -0.172,
           3
         ],
         "un hallazgo": [
-          -0.323,
+          -0.325,
           2
         ],
         "una pregunta": [
@@ -933,11 +933,11 @@
           2
         ],
         "madres": [
-          -0.398,
+          -0.4,
           2
         ],
         "un oficio": [
-          -0.235,
+          -0.233,
           3
         ],
         "hermanos": [
@@ -1346,7 +1346,7 @@
       "networks": {
         "youtube": {
           "days": 0.18,
-          "views": 819,
+          "views": 848,
           "likes": 23,
           "comments": 0,
           "sent": "2026-12-28T15:42:56Z",
@@ -1410,7 +1410,7 @@
       "networks": {
         "youtube": {
           "days": 0.18,
-          "views": 336,
+          "views": 344,
           "likes": 7,
           "comments": 0,
           "sent": "2026-12-28T15:43:00Z",
@@ -1474,7 +1474,7 @@
       "networks": {
         "youtube": {
           "days": 0.18,
-          "views": 23,
+          "views": 28,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-28T15:42:46Z",
@@ -1539,7 +1539,7 @@
         "youtube": {
           "days": 0.18,
           "views": 1337,
-          "likes": 43,
+          "likes": 45,
           "comments": 4,
           "sent": "2026-12-28T15:42:41Z",
           "public": true,
@@ -1602,7 +1602,7 @@
       "networks": {
         "youtube": {
           "days": 0.18,
-          "views": 563,
+          "views": 567,
           "likes": 23,
           "comments": 1,
           "sent": "2026-12-28T15:42:41Z",
@@ -1666,7 +1666,7 @@
       "networks": {
         "youtube": {
           "days": 0.2,
-          "views": 346,
+          "views": 354,
           "likes": 30,
           "comments": 2,
           "sent": "2026-12-28T15:07:06Z",
@@ -1900,7 +1900,7 @@
       "text": "En la imprenta, Andrés y Julián llevaban veinte años sin hablarse. Trabajaban enfrentados, separados por el ruido tenue del taller. Todos los libros salían con un margen en blanco extrañamente ancho. El nuevo aprendiz creía que era una torpe manía de ancianos. Cuando Andrés se jubiló, el joven fue a corregir la máquina. Al mover las guías, descubrió las manchas sobre la mesa. Ese hueco libre permitía a Julián apoyar su mano zurda. Veinte años de silencio protegiendo el trabajo del otro.",
       "networks": {
         "youtube": {
-          "days": 0.32,
+          "days": 0.33,
           "views": 284,
           "likes": 4,
           "comments": 0,
@@ -1960,7 +1960,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 1.25,
+          "days": 1.26,
           "views": 4,
           "likes": 0,
           "comments": 0,
@@ -2096,7 +2096,7 @@
       "text": "Yo creía que aquellos guantes de lana colgados del farol eran un despiste. Cada fin de año, mientras el pueblo entero brindaba, mi quitanieves limpiaba la plaza. El frío cortaba la cara y mis manos apenas respondían al volante. Aun así, junto a la bombilla, siempre aparecía un par limpio y seco. Hasta que una medianoche vi una luz encendida en la antigua relojería. El viejo relojero me miraba tiritar desde su mesa de trabajo. Él tejía cada par pensando en mis manos durante la helada. Hay quien cuida de los demás sin hacer ningún ruido.",
       "networks": {
         "youtube": {
-          "days": 1.36,
+          "days": 1.37,
           "views": 37,
           "likes": 0,
           "comments": 0,
@@ -2160,13 +2160,13 @@
       "networks": {
         "youtube": {
           "days": 1.37,
-          "views": 351,
+          "views": 348,
           "likes": 10,
           "comments": 0,
           "sent": "2026-12-27T11:04:32Z",
           "public": true,
           "url": "https://youtu.be/I9HQuVit4zU",
-          "mark": 1.028
+          "mark": 1.021
         },
         "tiktok": {
           "days": 1.2,
@@ -2208,7 +2208,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": 0.494,
+      "score": 0.492,
       "form": "short"
     },
     {
@@ -2229,7 +2229,7 @@
           "sent": "2026-12-27T10:55:07Z",
           "public": true,
           "url": "https://youtu.be/FaxDopQprBo",
-          "mark": -0.508
+          "mark": -0.509
         },
         "tiktok": {
           "days": 1.2,
@@ -2271,7 +2271,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -0.782,
+      "score": -0.783,
       "form": "short"
     },
     {
@@ -2349,13 +2349,13 @@
       "networks": {
         "youtube": {
           "days": 1.46,
-          "views": 754,
+          "views": 752,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-27T08:52:21Z",
           "public": true,
           "url": "https://youtu.be/YlHgsBNRkts",
-          "mark": 1.666
+          "mark": 1.663
         },
         "instagram": {
           "days": 1.2,
@@ -2397,7 +2397,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": 0.725,
+      "score": 0.724,
       "form": "short"
     },
     {
@@ -2411,8 +2411,8 @@
       "text": "¿Por qué mi hermano mayor dejó esa franja de tierra sin sembrar? Llevábamos veinte años sin cruzarnos ni una sola palabra. Nos separamos tras repartir el viejo campo familiar. Yo creía que era puro orgullo de los dos. Hoy, al preparar la tierra antes de Nochevieja, miré mejor. Aquella linde intacta era el paso exacto hacia el abrevadero. Él la dejó libre para que mis ovejas pudieran beber. Caminé hasta su puerta con el corazón en un puño. Él solo me abrió y dijo que ya refrescaba. A veces el rencor calla, pero el cuidado permanece.",
       "networks": {
         "youtube": {
-          "days": 1.46,
-          "views": 1362,
+          "days": 1.47,
+          "views": 1361,
           "likes": 29,
           "comments": 0,
           "sent": "2026-12-27T08:46:51Z",
@@ -2475,13 +2475,13 @@
       "networks": {
         "youtube": {
           "days": 1.47,
-          "views": 56,
+          "views": 58,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-27T08:40:59Z",
           "public": true,
           "url": "https://youtu.be/RO8H-y46srs",
-          "mark": -0.752
+          "mark": -0.728
         },
         "tiktok": {
           "days": 1.1,
@@ -2523,7 +2523,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -1.095,
+      "score": -1.087,
       "form": "short"
     },
     {
@@ -2591,13 +2591,13 @@
       "networks": {
         "youtube": {
           "days": 1.53,
-          "views": 55,
+          "views": 53,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T07:15:44Z",
           "public": true,
           "url": "https://youtu.be/BDty7O2pdzw",
-          "mark": -1.023
+          "mark": -1.055
         },
         "tiktok": {
           "days": 1.2,
@@ -2639,7 +2639,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -1.208,
+      "score": -1.219,
       "form": "short"
     },
     {
@@ -2654,13 +2654,13 @@
       "networks": {
         "youtube": {
           "days": 1.53,
-          "views": 496,
+          "views": 495,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-27T07:10:39Z",
           "public": true,
           "url": "https://youtu.be/8W0HCTJ27X0",
-          "mark": 1.321
+          "mark": 1.319
         },
         "tiktok": {
           "days": 1.2,
@@ -2702,7 +2702,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": 0.001,
+      "score": 0.0,
       "form": "short"
     }
   ]
