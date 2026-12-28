@@ -29,9 +29,11 @@ def apply(entries: list[dict[str, Any]], known: dict[str, dict[str, Any]] | None
         return entries
     result = []
     for e in entries:
-        change = known.get(e.get("youtube_id") or "") or known.get(e.get("video_hash") or "")
-        if change:
-            e = {**e, **{k: change[k] for k in ("title", "cancelled") if k in change}, "plan": {**(e.get("plan") or {}), **change.get("plan", {})}}
+        first = known.get(e.get("video_hash") or "") or {}
+        name = e.get("youtube_id") or first.get("youtube_id") or ""  # los que esperaron en la cola reciben su identificador después
+        change = {**first, **(known.get(name) or {}), "plan": {**first.get("plan", {}), **(known.get(name) or {}).get("plan", {})}}
+        if len(change) > 1 or change["plan"]:
+            e = {**e, **{k: change[k] for k in ("title", "cancelled", "youtube_id") if k in change}, "plan": {**(e.get("plan") or {}), **change.get("plan", {})}}
             e["plan"] = {n: t for n, t in e["plan"].items() if n not in change.get("off", [])}
         result.append(e)
     return result
