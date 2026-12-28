@@ -1,0 +1,103 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "topic": "abuela que tiende una camisa los lunes",
+ "fiction": true,
+ "original_angle": "Una camisa tendida es la señal acordada entre dos vecinos mayores que viven solos",
+ "title_variants": [
+  "Por qué mi abuela tendía cada lunes una camisa que no era de nadie",
+  "Cada lunes tendía la misma camisa blanca hasta las doce",
+  "La camisa de los lunes no era de nadie"
+ ],
+ "title": "Por qué mi abuela tendía cada lunes una camisa que no era de nadie",
+ "description": "Todos los lunes, mi abuela tendía una camisa blanca que no era de nadie.\n\nUn relato sobre dos vecinos, una señal secreta y la forma más sencilla de no estar solo.\n\n¿Quién se daría cuenta si un día no abrieras la persiana?\n#abuelas #vecinos #historiasemotivas",
+ "tags": [
+  "historia de mi abuela",
+  "abuelas",
+  "vecinos",
+  "soledad",
+  "historias emotivas",
+  "relato corto",
+  "historias que emocionan",
+  "amistad",
+  "historia bonita",
+  "personas mayores"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "Hasta las doce",
+ "field": "vecinos",
+ "style": "gesto",
+ "scenes": [
+  {
+   "narration": "Cada lunes, mi abuela tendía una camisa que no era de nadie.",
+   "visual_query": "shirt clothesline",
+   "clips": [
+    "i405878"
+   ]
+  },
+  {
+   "narration": "Blanca, de hombre, siempre limpia.",
+   "visual_query": "white shirt hanging",
+   "clips": [
+    "i5961193"
+   ]
+  },
+  {
+   "narration": "La lavaba, la tendía y la volvía a guardar.",
+   "visual_query": "hand washing clothes",
+   "clips": [
+    "v34818",
+    "v36846"
+   ]
+  },
+  {
+   "narration": "Las vecinas decían que estaba perdiendo la cabeza.",
+   "visual_query": "old women talking",
+   "clips": [
+    "v48686"
+   ]
+  },
+  {
+   "narration": "Un lunes la recogí yo antes de tiempo, y me riñó.",
+   "visual_query": "clothespins clothesline",
+   "clips": [
+    "v137603"
+   ]
+  },
+  {
+   "narration": "Déjala hasta las doce, me dijo. A las doce la mira.",
+   "visual_query": "church clock tower",
+   "clips": [
+    "v178664"
+   ]
+  },
+  {
+   "narration": "A las doce, un anciano salió al balcón de enfrente y levantó la mano.",
+   "visual_query": "old man balcony",
+   "clips": [
+    "i3189350"
+   ]
+  },
+  {
+   "narration": "Los dos vivimos solos, me explicó. Es nuestra manera de decir: sigo aquí.",
+   "visual_query": "elderly woman window",
+   "clips": [
+    "i3974502"
+   ]
+  },
+  {
+   "narration": "El lunes que ella faltó, tendí yo la camisa.",
+   "visual_query": "clothes line sun",
+   "clips": [
+    "i963150"
+   ]
+  },
+  {
+   "narration": "Y a las doce, él levantó la mano.",
+   "visual_query": "hand waving",
+   "clips": [
+    "v183449"
+   ]
+  }
+ ]
+}

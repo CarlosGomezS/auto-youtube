@@ -1,0 +1,103 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "topic": "caballo que espera ante una verja",
+ "fiction": true,
+ "original_angle": "Un caballo se detiene cada día ante la casa de quien le daba una manzana, y su dueño ocupa su lugar",
+ "title_variants": [
+  "Por qué el caballo de mi abuelo se paraba siempre en la misma verja",
+  "El caballo se paraba cada día donde ya no vivía nadie",
+  "Mi abuelo nunca obligó a su caballo a seguir"
+ ],
+ "title": "Por qué el caballo de mi abuelo se paraba siempre en la misma verja",
+ "description": "Cada mañana, el caballo de mi abuelo se paraba en seco delante de una casa vacía.\n\nUn relato sobre un caballo, un abuelo y las esperas que no se corrigen.\n\n¿Qué animal te ha enseñado algo a ti?\n#caballos #abuelos #historiasemotivas",
+ "tags": [
+  "historia de un caballo",
+  "caballos",
+  "abuelos",
+  "animales fieles",
+  "historias emotivas",
+  "relato corto",
+  "amor a los animales",
+  "historias que emocionan",
+  "historia bonita",
+  "lealtad"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "Siempre se paraba",
+ "field": "animales fieles",
+ "style": "gesto",
+ "scenes": [
+  {
+   "narration": "Cada mañana, el caballo de mi abuelo se paraba en seco ante la misma verja.",
+   "visual_query": "horse gate fence",
+   "clips": [
+    "i1006579"
+   ]
+  },
+  {
+   "narration": "Mi abuelo no tiraba de las riendas. Esperaba.",
+   "visual_query": "horse reins hand",
+   "clips": [
+    "v6574"
+   ]
+  },
+  {
+   "narration": "Un minuto entero, con sol o con lluvia.",
+   "visual_query": "horse rain",
+   "clips": [
+    "v17013",
+    "v273299"
+   ]
+  },
+  {
+   "narration": "Allí no había nadie. Solo una casa cerrada.",
+   "visual_query": "abandoned house countryside",
+   "clips": [
+    "v42057"
+   ]
+  },
+  {
+   "narration": "Le pregunté por qué no lo obligaba a seguir.",
+   "visual_query": "farmer old man field",
+   "clips": [
+    "i7113177"
+   ]
+  },
+  {
+   "narration": "Ahí vivía Rosa, me dijo. Le dio de comer cada día, durante veinte años.",
+   "visual_query": "feeding horse hand",
+   "clips": [
+    "i7482417"
+   ]
+  },
+  {
+   "narration": "Rosa ya no estaba, pero nadie había podido explicárselo al caballo.",
+   "visual_query": "horse eye closeup",
+   "clips": [
+    "v146644"
+   ]
+  },
+  {
+   "narration": "Así que mi abuelo empezó a llevar una manzana en el bolsillo.",
+   "visual_query": "hand holding apple",
+   "clips": [
+    "i2788662"
+   ]
+  },
+  {
+   "narration": "Se bajaba, abría la verja, y se la daba él.",
+   "visual_query": "horse eating apple",
+   "clips": [
+    "v273298"
+   ]
+  },
+  {
+   "narration": "Hay esperas que no se corrigen. Se acompañan.",
+   "visual_query": "horse sunset silhouette",
+   "clips": [
+    "i3372907"
+   ]
+  }
+ ]
+}

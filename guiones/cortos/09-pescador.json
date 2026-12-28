@@ -1,0 +1,105 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "topic": "pescador que devuelve los peces",
+ "fiction": true,
+ "original_angle": "Un hombre pesca y suelta los peces solo para tener algo que contarle a su hijo, que vive lejos",
+ "title_variants": [
+  "Por qué el pescador devolvía al mar todo lo que pescaba",
+  "Pescaba durante horas y volvía con el cubo vacío",
+  "El pescador que siempre volvía sin nada"
+ ],
+ "title": "Por qué el pescador devolvía al mar todo lo que pescaba",
+ "description": "Pescaba durante horas y devolvía al mar hasta el último pez.\n\nUn relato sobre un padre, un hijo que vive lejos y una llamada a la misma hora.\n\n¿A quién llamas tú solo para contarle el día?\n#padres #mar #historiasemotivas",
+ "tags": [
+  "historia de un pescador",
+  "padre e hijo",
+  "mar",
+  "historias emotivas",
+  "relato corto",
+  "amor de padre",
+  "emigrar",
+  "historias que emocionan",
+  "historia bonita",
+  "familia lejos"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "El cubo vacío",
+ "field": "padres e hijos",
+ "style": "gesto",
+ "scenes": [
+  {
+   "narration": "Un pescador devolvía al mar cada pez que sacaba.",
+   "visual_query": "fisherman fishing sea",
+   "clips": [
+    "v125025",
+    "i3071970"
+   ]
+  },
+  {
+   "narration": "Todos, uno a uno, durante horas.",
+   "visual_query": "releasing fish water",
+   "clips": [
+    "i1164953",
+    "i6688750"
+   ]
+  },
+  {
+   "narration": "En el puerto se reían de él.",
+   "visual_query": "fishing harbor boats",
+   "clips": [
+    "v137316"
+   ]
+  },
+  {
+   "narration": "Llegaba al amanecer y se iba con el cubo vacío.",
+   "visual_query": "pier sunrise fisherman",
+   "clips": [
+    "v179625"
+   ]
+  },
+  {
+   "narration": "Un día le pregunté qué sentido tenía.",
+   "visual_query": "old fisherman",
+   "clips": [
+    "i9105399"
+   ]
+  },
+  {
+   "narration": "Me señaló una silla plegable, vacía, al lado de la suya.",
+   "visual_query": "empty chair beach",
+   "clips": [
+    "v209629"
+   ]
+  },
+  {
+   "narration": "Ahí pescaba mi hijo, me dijo. Ahora vive muy lejos.",
+   "visual_query": "father son fishing",
+   "clips": [
+    "i1868513",
+    "v6522"
+   ]
+  },
+  {
+   "narration": "A las nueve me llama, y le cuento lo que ha picado.",
+   "visual_query": "phone sea hand",
+   "clips": [
+    "v9490"
+   ]
+  },
+  {
+   "narration": "En ese momento sonó el teléfono.",
+   "visual_query": "old man phone",
+   "clips": [
+    "v36705"
+   ]
+  },
+  {
+   "narration": "Hoy uno enorme, le dijo sonriendo. Y soltó el pez, muy despacio.",
+   "visual_query": "fishing sunset silhouette",
+   "clips": [
+    "v302098"
+   ]
+  }
+ ]
+}

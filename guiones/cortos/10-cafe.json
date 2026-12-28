@@ -1,0 +1,103 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "topic": "café pagado por un desconocido",
+ "fiction": true,
+ "original_angle": "El desconocido que pagaba el café era el propio camarero, que inventó la historia para que no diera vergüenza volver",
+ "title_variants": [
+  "Un desconocido me pagaba el café cada mañana",
+  "Me quedé sin trabajo y alguien me pagaba el café",
+  "El café de cada mañana ya estaba pagado"
+ ],
+ "title": "Un desconocido me pagaba el café cada mañana",
+ "description": "Me quedé sin trabajo, y cada mañana alguien me dejaba el café pagado.\n\nUn relato sobre un bar de barrio, un mal año y la ayuda que no se nota.\n\n¿Te ha ayudado alguien sin querer que lo supieras?\n#bondad #café #historiasemotivas",
+ "tags": [
+  "historia de bondad",
+  "café",
+  "desconocidos buenos",
+  "historias emotivas",
+  "relato corto",
+  "gestos de bondad",
+  "historias que emocionan",
+  "bar de barrio",
+  "historia bonita",
+  "segundas oportunidades"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "Ya está pagado",
+ "field": "desconocidos buenos",
+ "style": "gesto",
+ "scenes": [
+  {
+   "narration": "¿Qué harías si un desconocido te pagara el café cada mañana?",
+   "visual_query": "coffee cup cafe table",
+   "clips": [
+    "v32246"
+   ]
+  },
+  {
+   "narration": "A mí me pasó durante un año entero.",
+   "visual_query": "cafe interior morning",
+   "clips": [
+    "i2592467"
+   ]
+  },
+  {
+   "narration": "El camarero solo me decía: ya está pagado.",
+   "visual_query": "barista coffee",
+   "clips": [
+    "v69546"
+   ]
+  },
+  {
+   "narration": "Yo me había quedado sin trabajo, y era lo único caliente del día.",
+   "visual_query": "hands holding cup",
+   "clips": [
+    "i2603515",
+    "v8340"
+   ]
+  },
+  {
+   "narration": "Cuando por fin encontré empleo, quise darle las gracias.",
+   "visual_query": "man walking city morning",
+   "clips": [
+    "i1943586"
+   ]
+  },
+  {
+   "narration": "Pregunté quién era. El camarero siguió secando un vaso.",
+   "visual_query": "bartender cleaning glass",
+   "clips": [
+    "v227113"
+   ]
+  },
+  {
+   "narration": "No era nadie, me dijo. Te invitaba yo.",
+   "visual_query": "pouring coffee cup",
+   "clips": [
+    "v51326"
+   ]
+  },
+  {
+   "narration": "Si te lo llego a decir, no habrías vuelto.",
+   "visual_query": "barista hands",
+   "clips": [
+    "i6878196"
+   ]
+  },
+  {
+   "narration": "Ahora, cada mañana, dejo pagado un café de más.",
+   "visual_query": "coins table coffee",
+   "clips": [
+    "i2608479"
+   ]
+  },
+  {
+   "narration": "Y cuando alguien pregunta, él contesta: un desconocido.",
+   "visual_query": "cafe window person",
+   "clips": [
+    "v216597"
+   ]
+  }
+ ]
+}
