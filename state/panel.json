@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-28T11:49:38+00:00",
+  "fecha": "2026-12-28T11:51:28+00:00",
   "buffer_fecha": "2026-12-28T10:17:10+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,7 +11,7 @@
     "short": {
       "youtube": {
         "videos": 9,
-        "visitas": 3288,
+        "visitas": 3291,
         "mediana": 127,
         "likes": 66,
         "comments": 0,
@@ -38,7 +38,7 @@
       "suscriptores": 2240
     },
     "2026-12-28": {
-      "youtube": 408,
+      "youtube": 411,
       "suscriptores": 2240
     }
   },
@@ -52,7 +52,7 @@
     "23": 67.0,
     "09": 19.0,
     "11": 3.0,
-    "12": 18.0
+    "12": 21.0
   },
   "dias_de_curva": 2,
   "horas": {
@@ -73,16 +73,16 @@
           "videos": 0
         },
         "11": {
-          "valor": -0.1,
+          "valor": -0.088,
           "partida": 0.1,
-          "audiencia": -0.131,
+          "audiencia": -0.12,
           "resultado": -0.069,
           "videos": 2
         },
         "12": {
-          "valor": 0.026,
+          "valor": 0.038,
           "partida": 0.2,
-          "audiencia": -0.143,
+          "audiencia": -0.131,
           "resultado": -0.031,
           "videos": 2
         },
@@ -150,16 +150,16 @@
           "videos": 0
         },
         "22": {
-          "valor": 0.429,
+          "valor": 0.428,
           "partida": 0.4,
-          "audiencia": 0.029,
+          "audiencia": 0.028,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.087,
+          "valor": 0.086,
           "partida": 0.1,
-          "audiencia": -0.013,
+          "audiencia": -0.014,
           "resultado": 0.0,
           "videos": 0
         }
@@ -180,16 +180,16 @@
           "videos": 0
         },
         "11": {
-          "valor": -0.031,
+          "valor": -0.02,
           "partida": 0.1,
-          "audiencia": -0.131,
+          "audiencia": -0.12,
           "resultado": 0.0,
           "videos": 0
         },
         "12": {
-          "valor": 0.057,
+          "valor": 0.069,
           "partida": 0.2,
-          "audiencia": -0.143,
+          "audiencia": -0.131,
           "resultado": 0.0,
           "videos": 0
         },
@@ -257,16 +257,16 @@
           "videos": 0
         },
         "22": {
-          "valor": 0.429,
+          "valor": 0.428,
           "partida": 0.4,
-          "audiencia": 0.029,
+          "audiencia": 0.028,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.087,
+          "valor": 0.086,
           "partida": 0.1,
-          "audiencia": -0.013,
+          "audiencia": -0.014,
           "resultado": 0.0,
           "videos": 0
         }
@@ -287,16 +287,16 @@
           "videos": 0
         },
         "11": {
-          "valor": -0.031,
+          "valor": -0.02,
           "partida": 0.1,
-          "audiencia": -0.131,
+          "audiencia": -0.12,
           "resultado": 0.0,
           "videos": 0
         },
         "12": {
-          "valor": 0.057,
+          "valor": 0.069,
           "partida": 0.2,
-          "audiencia": -0.143,
+          "audiencia": -0.131,
           "resultado": 0.0,
           "videos": 0
         },
@@ -364,16 +364,16 @@
           "videos": 0
         },
         "22": {
-          "valor": 0.429,
+          "valor": 0.428,
           "partida": 0.4,
-          "audiencia": 0.029,
+          "audiencia": 0.028,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.087,
+          "valor": 0.086,
           "partida": 0.1,
-          "audiencia": -0.013,
+          "audiencia": -0.014,
           "resultado": 0.0,
           "videos": 0
         }
@@ -396,16 +396,16 @@
           "videos": 0
         },
         "11": {
-          "valor": -0.031,
+          "valor": -0.02,
           "partida": 0.1,
-          "audiencia": -0.131,
+          "audiencia": -0.12,
           "resultado": 0.0,
           "videos": 0
         },
         "12": {
-          "valor": 0.057,
+          "valor": 0.069,
           "partida": 0.2,
-          "audiencia": -0.143,
+          "audiencia": -0.131,
           "resultado": 0.0,
           "videos": 1
         },
@@ -473,16 +473,16 @@
           "videos": 0
         },
         "22": {
-          "valor": 0.429,
+          "valor": 0.428,
           "partida": 0.4,
-          "audiencia": 0.029,
+          "audiencia": 0.028,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.087,
+          "valor": 0.086,
           "partida": 0.1,
-          "audiencia": -0.013,
+          "audiencia": -0.014,
           "resultado": 0.0,
           "videos": 0
         }
@@ -534,7 +534,7 @@
   "diario": [],
   "observa": {
     "videos": 10,
-    "visitas": 3297,
+    "visitas": 3300,
     "gestos": 66,
     "comentarios": 0,
     "curvas": 0,
@@ -630,7 +630,7 @@
     "short": {
       "style": {
         "relato": [
-          0.33,
+          0.331,
           1
         ],
         "objeto": [
@@ -668,7 +668,7 @@
       },
       "field": {
         "abuelos": [
-          0.33,
+          0.331,
           1
         ],
         "madres y padres": [
@@ -736,7 +736,7 @@
       },
       "titulo": {
         "empieza por «El secreto»": [
-          0.33,
+          0.331,
           1
         ],
         "empieza por «Lo que»": [
@@ -761,7 +761,7 @@
       "arranque": {},
       "protagonista": {
         "abuelos": [
-          0.33,
+          0.331,
           1
         ],
         "madres": [
@@ -1776,14 +1776,14 @@
       "text": "El abuelo jamás aprendió a encuadrar bien una sola foto. En cada cumpleaños, sacaba retratos movidos, torcidos y oscuros. De niños nos burlábamos al ver las copias en la mesa. En ninguna salíamos enteros; faltaba una frente o media sonrisa. Él las guardaba en una caja de latón con un cariño misterioso. Decía que eran perfectas, exactamente como las había vivido. Años después, al vaciar su armario, apareció aquella vieja cámara. Entre la funda había una pequeña nota escrita a lápiz. Jamás miraba por el visor. Disparaba apoyando el objetivo en su pecho para mirarnos fijamente a los ojos. Prefería una foto borrosa a perderse un segundo de nuestra alegría real.",
       "networks": {
         "youtube": {
-          "days": 1.19,
-          "views": 498,
+          "days": 1.2,
+          "views": 501,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-27T07:10:39Z",
           "public": true,
           "url": "https://youtu.be/8W0HCTJ27X0",
-          "mark": 1.318
+          "mark": 1.322
         },
         "tiktok": {
           "days": 0.8,
@@ -1820,7 +1820,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": 1.318,
+      "score": 1.322,
       "form": "short"
     }
   ]
