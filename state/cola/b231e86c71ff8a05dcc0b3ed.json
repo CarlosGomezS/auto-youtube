@@ -1,0 +1,33 @@
+{
+  "name": "b231e86c71ff8a05dcc0b3ed",
+  "form": "short",
+  "file": "https://api.github.com/repos/CarlosGomezS/auto-youtube/releases/assets/960133496",
+  "thumb": "",
+  "body": {
+    "snippet": {
+      "title": "Por qué el caballo de mi abuelo se paraba siempre en la misma verja",
+      "description": "Cada mañana, el caballo de mi abuelo se paraba en seco delante de una casa vacía.\n\nUn relato sobre un caballo, un abuelo y las esperas que no se corrigen.\n\n¿Qué animal te ha enseñado algo a ti?\n#caballos #abuelos #historiasemotivas\n\nRelato de ficción. Guion y voz creados con ayuda de inteligencia artificial.",
+      "tags": [
+        "historia de un caballo",
+        "caballos",
+        "abuelos",
+        "animales fieles",
+        "historias emotivas",
+        "relato corto",
+        "amor a los animales",
+        "historias que emocionan",
+        "historia bonita",
+        "lealtad"
+      ],
+      "categoryId": "22",
+      "defaultLanguage": "es",
+      "defaultAudioLanguage": "es"
+    },
+    "status": {
+      "privacyStatus": "public",
+      "selfDeclaredMadeForKids": false,
+      "containsSyntheticMedia": true
+    }
+  },
+  "when": "2026-12-28T18:24:01+00:00"
+}

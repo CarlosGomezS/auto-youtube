@@ -1129,6 +1129,74 @@
         "instagram": "6b328276fc98c3714233a729",
         "tiktok": "6b328276bea3262700e62c6e"
       }
+    },
+    {
+      "video_hash": "b231e86c71ff8a05dcc0b3ed",
+      "topic_hash": "00da23a0fca01f6eb1803d1e",
+      "source_topic_hash": "00da23a0fca01f6eb1803d1e",
+      "topic": "caballo espera verja",
+      "status": "uploaded",
+      "youtube_id": null,
+      "date": "2026-12-28T18:24:02+00:00",
+      "theme": "emotivo",
+      "title": "Por qué el caballo de mi abuelo se paraba siempre en la misma verja",
+      "field": "animales fieles",
+      "style": "gesto",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "Un caballo se detiene cada día ante la casa de quien le daba una manzana, y su dueño ocupa su lugar",
+      "clips": [
+        "pixabay-i1006579",
+        "pixabay-v6574",
+        "pixabay-v17013",
+        "pixabay-v273299",
+        "pixabay-v42057",
+        "pixabay-i7113177",
+        "pixabay-i7482417",
+        "pixabay-v146644",
+        "pixabay-i2788662",
+        "pixabay-v273298",
+        "pixabay-i3372907"
+      ],
+      "sound": "piano y coro",
+      "sketch": [
+        "bolsillo",
+        "riendas",
+        "entero",
+        "cerrada",
+        "paraba",
+        "podido",
+        "explicárselo",
+        "abuelo",
+        "mañana",
+        "seguir",
+        "esperaba",
+        "pregunté",
+        "bajaba",
+        "veinte",
+        "acompañan",
+        "esperas",
+        "manzana",
+        "obligaba",
+        "lluvia",
+        "durante",
+        "estaba",
+        "corrigen",
+        "minuto",
+        "caballo",
+        "llevar",
+        "tiraba",
+        "empezó"
+      ],
+      "text": "Cada mañana, el caballo de mi abuelo se paraba en seco ante la misma verja. Mi abuelo no tiraba de las riendas. Esperaba. Un minuto entero, con sol o con lluvia. Allí no había nadie. Solo una casa cerrada. Le pregunté por qué no lo obligaba a seguir. Ahí vivía Rosa, me dijo. Le dio de comer cada día, durante veinte años. Rosa ya no estaba, pero nadie había podido explicárselo al caballo. Así que mi abuelo empezó a llevar una manzana en el bolsillo. Se bajaba, abría la verja, y se la daba él. Hay esperas que no se corrigen. Se acompañan.",
+      "plan": {
+        "youtube": "2026-12-28T18:24:01+00:00",
+        "tiktok": "2026-12-28T18:24:01+00:00",
+        "instagram": "2026-12-28T18:24:01+00:00"
+      },
+      "posts": {
+        "instagram": "6b32a946bea3262700f67d02",
+        "tiktok": "6b32a9a1b3ada339867863fe"
+      }
     }
   ]
 }
