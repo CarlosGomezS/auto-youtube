@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "fecha": "2026-12-28",
+    "formato": "short",
+    "videos": 10,
+    "nuevo": [
+      "El mecanismo de alguien haciendo algo raro a la vista aporta una ventaja clara de rendimiento frente a los objetos guardados.",
+      "Los títulos que comienzan por Por qué superan ligeramente la media general de visualizaciones del canal."
+    ],
+    "confirmado": [
+      "Las historias de temática familiar cercana conectan mejor con los espectadores en todas las plataformas."
+    ],
+    "descartado": []
+  }
+]

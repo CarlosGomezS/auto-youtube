@@ -739,7 +739,7 @@
       "networks": {
         "youtube": {
           "days": 0.5,
-          "views": 218,
+          "views": 221,
           "likes": 6,
           "comments": 0,
           "sent": "2026-12-28T12:10:23Z",
@@ -759,7 +759,7 @@
           "watch": 0
         },
         "instagram": {
-          "days": 0.1,
+          "days": 0.2,
           "views": 1,
           "sent": "2026-12-28T12:21:01.357Z",
           "updated": "2026-12-28T13:50:09.900Z",
@@ -807,7 +807,7 @@
       "networks": {
         "youtube": {
           "days": 0.5,
-          "views": 25,
+          "views": 28,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-28T14:10:17Z",
@@ -1043,7 +1043,7 @@
       "networks": {
         "youtube": {
           "days": 0.5,
-          "views": 12,
+          "views": 16,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-28T15:42:41Z",
@@ -1179,7 +1179,7 @@
       "networks": {
         "youtube": {
           "days": 0.5,
-          "views": 9,
+          "views": 12,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-28T15:43:00Z",
@@ -1247,7 +1247,7 @@
       "networks": {
         "youtube": {
           "days": 0.5,
-          "views": 42,
+          "views": 62,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-28T15:42:56Z",
@@ -1338,7 +1338,7 @@
           "sent": "2026-12-27T11:38:43Z",
           "public": true,
           "url": "https://youtu.be/ovVTsVQvaLQ",
-          "mark": 0.197
+          "mark": 0.154
         }
       },
       "style": "crescendo",
@@ -1351,7 +1351,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": 0.197
+      "score": 0.154
     },
     {
       "id": "_K8h8HMXaP0",
@@ -1367,13 +1367,13 @@
       "networks": {
         "youtube": {
           "days": 1.2,
-          "views": 0,
+          "views": 2,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T12:17:31Z",
           "public": true,
           "url": "https://youtu.be/_K8h8HMXaP0",
-          "mark": -0.14
+          "mark": 0.0
         }
       },
       "style": "edades",
@@ -1386,7 +1386,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": -0.14
+      "score": 0.0
     },
     {
       "id": "dcN58le8ygs",
@@ -1408,7 +1408,7 @@
           "sent": "2026-12-27T13:03:03Z",
           "public": true,
           "url": "https://youtu.be/dcN58le8ygs",
-          "mark": -0.044
+          "mark": -0.087
         }
       },
       "style": "lugares",
@@ -1421,7 +1421,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": -0.044
+      "score": -0.087
     },
     {
       "id": "ShD3VGZKMe4",
@@ -1443,7 +1443,7 @@
           "sent": "2026-12-27T13:48:56Z",
           "public": true,
           "url": "https://youtu.be/ShD3VGZKMe4",
-          "mark": 0.043
+          "mark": 0.0
         }
       },
       "style": "estaciones",
@@ -1456,7 +1456,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": 0.043
+      "score": 0.0
     },
     {
       "id": "GQDtzd_TfWY",

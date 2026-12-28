@@ -1,1 +1,45 @@
-{}
+{
+  "short": {
+    "resumen": "El análisis muestra que los vídeos con mejor rendimiento utilizan un mecanismo basado en alguien que hace algo extraño a la vista y títulos que empiezan por Por qué, destacando especialmente las historias con conflicto familiar cercano. Las muestras con objetos guardados o tramas sobre oficios específicos obtienen peores resultados. Se debe potenciar el misterio visual inicial y la resolución emocional directa.",
+    "repetir": [
+      "Iniciar los vídeos con la pregunta Por qué en el título para despertar la curiosidad inmediata del espectador.",
+      "Basar la trama en una acción física extraña o inusual realizada por un personaje cotidiano.",
+      "Centrar los temas en conflictos o vínculos familiares no resueltos para conectar con la emoción del público."
+    ],
+    "evitar": [
+      "Evitar centrar toda la narrativa principal en la revelación tardía de un objeto guardado.",
+      "Utilizar oficios concretos como eje principal del protagonista, ya que reducen el gancho emocional.",
+      "Mantener la estructura basada en la descripción simple de recuerdos sin un giro de acción previo."
+    ],
+    "probar": [
+      "Experimentar con ganchos visuales más directos en los primeros tres segundos para retener a la audiencia en TikTok e Instagram.",
+      "Probar formatos de reencuentros emotivos cortos inspirados en patrones de alto rendimiento en otras cuentas.",
+      "Introducir títulos más directos centrados en la relación entre hermanos o padres e hijos."
+    ],
+    "nuevo": [
+      "El mecanismo de alguien haciendo algo raro a la vista aporta una ventaja clara de rendimiento frente a los objetos guardados.",
+      "Los títulos que comienzan por Por qué superan ligeramente la media general de visualizaciones del canal."
+    ],
+    "confirmado": [
+      "Las historias de temática familiar cercana conectan mejor con los espectadores en todas las plataformas."
+    ],
+    "descartado": [],
+    "videos": 10,
+    "date": "2026-12-28"
+  },
+  "long": {
+    "resumen": "No hay datos propios suficientes para calcular ventajas estadísticas firmes, ya que la muestra de vídeos puntuados es cero y la sección de ventajas está vacía. Sin embargo, los vídeos ajenos con éxito muestran un fuerte interés por relatos de tensión familiar íntima, malentendidos con familiares y secretos de larga duración revelados de forma contundente.",
+    "repetir": [],
+    "evitar": [],
+    "probar": [
+      "Probar ganchos basados en llamadas telefónicas inoportunas o frases cortas de rechazo familiar, por el éxito observado en títulos como el de la llamada de la nuera a las 5.",
+      "Probar tramas centradas en secretos de padres o abuelos descubiertos años después, como maletas guardadas o llaves que ya no abren.",
+      "Probar conflictos donde un familiar cercano excluye o margina al protagonista, impulsando un giro final de independencia radical."
+    ],
+    "nuevo": [],
+    "confirmado": [],
+    "descartado": [],
+    "videos": 0,
+    "date": "2026-12-28"
+  }
+}
