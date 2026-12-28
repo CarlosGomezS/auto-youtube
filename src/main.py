@@ -20,6 +20,7 @@ from .llm import LLMUnavailable
 from .logging_utils import redact, setup_logging
 from .notifier import send_to_telegram
 from .long_script import LongScriptGenerator
+from .novel_script import NovelScriptGenerator
 from .music_maker import PALETTES
 from .outlier_finder import OutlierFinder, build_youtube_reader, fetch_transcript
 from .quota import QuotaExceeded, QuotaTracker
@@ -86,6 +87,9 @@ def find_video(video: str) -> dict[str, Any] | None:
 
 def story_details(script: dict[str, Any], form: str) -> dict[str, Any]:
     """Lo que hay que recordar de la historia para no repetirla y para aprender de ella."""
+    if form == "long" and script.get("world"):  # una sola historia
+        plot = " ".join(c["summary"] for c in script["chapters"])
+        return {"text": plot[:2500], "stories": [{"title": script["title"], "plot": plot[:900], "sketch": sketch(" ".join(p for c in script["chapters"] for p in c["paragraphs"]))}]}
     if form == "long":
         return {"text": " / ".join(f"{c['title']}: {c['summary']}" for c in script["chapters"])[:2500],
                 "stories": [{"title": c["title"], "plot": c["summary"][:300], "sketch": sketch(" ".join(c["paragraphs"]))} for c in script["chapters"]]}
@@ -181,7 +185,7 @@ def run(cfg: dict[str, Any], output: Path) -> int:
         summarize(["### Hoy no hay ningún tema que cumpla los filtros",
                    "Baja `min_views` o `min_subs_ratio`, o añade palabras clave en `config.yaml`."])
         return 0
-    generator = LongScriptGenerator(cfg) if form == "long" else ScriptGenerator(cfg)
+    generator = ScriptGenerator(cfg) if form == "short" else NovelScriptGenerator(cfg) if cfg["sleep"].get("novel") else LongScriptGenerator(cfg)
     learned = learning.load(form)
     generator.lessons = learning.lessons_for(form)
     if decided["notes"]:
