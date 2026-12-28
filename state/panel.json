@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-28T08:44:39+00:00",
+  "fecha": "2026-12-28T08:45:18+00:00",
   "buffer_fecha": "2026-12-28T08:18:28+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,8 +11,8 @@
     "short": {
       "youtube": {
         "videos": 9,
-        "visitas": 3281,
-        "mediana": 126,
+        "visitas": 3286,
+        "mediana": 127,
         "likes": 66,
         "comments": 0,
         "shares": 0,
@@ -38,7 +38,7 @@
       "suscriptores": 2240
     },
     "2026-12-28": {
-      "youtube": 377,
+      "youtube": 382,
       "suscriptores": 2240
     }
   },
@@ -50,24 +50,24 @@
     "21": 58.0,
     "22": 28.0,
     "23": 67.0,
-    "09": 9.0
+    "09": 14.0
   },
   "dias_de_curva": 2,
   "horas": {
     "short": {
       "youtube": {
         "9": {
-          "valor": -0.129,
+          "valor": -0.254,
+          "partida": 0.05,
+          "audiencia": -0.143,
+          "resultado": -0.161,
+          "videos": 3
+        },
+        "10": {
+          "valor": -0.128,
           "partida": 0.05,
           "audiencia": -0.143,
           "resultado": -0.036,
-          "videos": 2
-        },
-        "10": {
-          "valor": -0.085,
-          "partida": 0.05,
-          "audiencia": -0.143,
-          "resultado": 0.008,
           "videos": 0
         },
         "11": {
@@ -141,23 +141,23 @@
           "videos": 0
         },
         "21": {
-          "valor": 0.671,
+          "valor": 0.67,
           "partida": 0.65,
-          "audiencia": 0.021,
+          "audiencia": 0.02,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.433,
+          "valor": 0.432,
           "partida": 0.4,
-          "audiencia": 0.033,
+          "audiencia": 0.032,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.091,
+          "valor": 0.09,
           "partida": 0.1,
-          "audiencia": -0.009,
+          "audiencia": -0.01,
           "resultado": 0.0,
           "videos": 0
         }
@@ -248,23 +248,23 @@
           "videos": 0
         },
         "21": {
-          "valor": 0.671,
+          "valor": 0.67,
           "partida": 0.65,
-          "audiencia": 0.021,
+          "audiencia": 0.02,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.433,
+          "valor": 0.432,
           "partida": 0.4,
-          "audiencia": 0.033,
+          "audiencia": 0.032,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.091,
+          "valor": 0.09,
           "partida": 0.1,
-          "audiencia": -0.009,
+          "audiencia": -0.01,
           "resultado": 0.0,
           "videos": 0
         }
@@ -355,23 +355,23 @@
           "videos": 0
         },
         "21": {
-          "valor": 0.671,
+          "valor": 0.67,
           "partida": 0.65,
-          "audiencia": 0.021,
+          "audiencia": 0.02,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.433,
+          "valor": 0.432,
           "partida": 0.4,
-          "audiencia": 0.033,
+          "audiencia": 0.032,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.091,
+          "valor": 0.09,
           "partida": 0.1,
-          "audiencia": -0.009,
+          "audiencia": -0.01,
           "resultado": 0.0,
           "videos": 0
         }
@@ -464,23 +464,23 @@
           "videos": 0
         },
         "21": {
-          "valor": 0.671,
+          "valor": 0.67,
           "partida": 0.65,
-          "audiencia": 0.021,
+          "audiencia": 0.02,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.433,
+          "valor": 0.432,
           "partida": 0.4,
-          "audiencia": 0.033,
+          "audiencia": 0.032,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.091,
+          "valor": 0.09,
           "partida": 0.1,
-          "audiencia": -0.009,
+          "audiencia": -0.01,
           "resultado": 0.0,
           "videos": 0
         }
@@ -528,8 +528,8 @@
   },
   "diario": [],
   "observa": {
-    "videos": 4,
-    "visitas": 3290,
+    "videos": 5,
+    "visitas": 3295,
     "gestos": 66,
     "comentarios": 0,
     "curvas": 0,
@@ -581,7 +581,7 @@
   },
   "pedidos": {},
   "voz": {
-    "usadas": 4,
+    "usadas": 7,
     "tope": 20,
     "agotada": false
   },
@@ -625,100 +625,116 @@
     "short": {
       "style": {
         "relato": [
-          0.147,
+          0.011,
           1
         ],
         "objeto": [
-          -0.439,
+          -0.576,
           1
         ],
         "gesto": [
-          -0.362,
+          -0.499,
           1
         ],
         "conversacion": [
-          0.395,
+          0.259,
+          1
+        ],
+        "dos_vidas": [
+          0.087,
           1
         ]
       },
       "field": {
         "abuelos": [
-          0.147,
+          0.011,
           1
         ],
         "madres y padres": [
-          -0.439,
+          -0.576,
           1
         ],
         "trabajo y barrio": [
-          -0.362,
+          -0.499,
           1
         ],
         "hermanos": [
-          0.395,
+          0.259,
+          1
+        ],
+        "desconocidos buenos": [
+          0.087,
           1
         ]
       },
       "sound": {
         "piano y cuerdas": [
-          -0.362,
+          -0.499,
           1
         ],
         "guitarra y cuerdas": [
-          0.395,
+          0.259,
+          1
+        ],
+        "caja de música": [
+          0.087,
           1
         ]
       },
       "titulo": {
         "empieza por «El secreto»": [
-          0.147,
+          0.011,
           1
         ],
         "empieza por «Lo que»": [
-          -0.439,
+          -0.576,
           1
         ],
         "empieza por «Por qué»": [
-          0.026,
-          2
+          -0.102,
+          3
         ]
       },
       "titulo_largo": {
         "título de 7 a 10 palabras": [
-          -0.148,
-          4
+          -0.359,
+          5
         ]
       },
       "arranque": {},
       "protagonista": {
         "abuelos": [
-          0.147,
+          0.011,
           1
         ],
         "madres": [
-          -0.439,
+          -0.576,
           1
         ],
         "un oficio": [
-          -0.362,
+          -0.499,
           1
         ],
         "hermanos": [
-          0.395,
+          0.259,
+          1
+        ],
+        "otras personas": [
+          0.087,
           1
         ]
       },
       "duracion": {},
       "hora": {
         "por la mañana": [
-          -0.148,
-          4
+          -0.359,
+          5
         ]
       },
       "dia": {
         "en fin de semana": [
-          -0.148,
-          4
+          -0.359,
+          5
         ]
       }
     },
@@ -829,7 +845,92 @@
         "duracion": 1526
       }
     ],
-    "long": []
+    "long": [
+      {
+        "titulo": "La gallina que salvó a una cobra 🐍 #fabulas #shorts  #crecimientopersonal #espiritualidad",
+        "vistas": 4724299,
+        "veces_lo_normal": 776.38,
+        "fecha": "2026-12-11",
+        "duracion": 96
+      },
+      {
+        "titulo": "Apocalipsis escena1. Lo arrojaron a aceite hirviendo… y salió vivo 🔥según Tertuliano",
+        "vistas": 760931,
+        "veces_lo_normal": 658.81,
+        "fecha": "2026-12-17",
+        "duracion": 121
+      },
+      {
+        "titulo": "Mi abuela tiene una maleta lista hace 30 años 🧳 | Historia emotiva",
+        "vistas": 28064,
+        "veces_lo_normal": 3508.0,
+        "fecha": "2026-11-15",
+        "duracion": 164
+      },
+      {
+        "titulo": "El Esposo Millonario Vio A Su Esposa Viviendo En Una Choza… Aunque Él Le Mandaba Dinero Cada Mes",
+        "vistas": 537909,
+        "veces_lo_normal": 325.02,
+        "fecha": "2026-12-20",
+        "duracion": 2356
+      },
+      {
+        "titulo": "¡A LOS 11 AÑOS SE CONVIRTIÓ EN ESPOSA Y TERMINÓ TENIENDO 26 HIJOS! La dura historia de María",
+        "vistas": 1491787,
+        "veces_lo_normal": 359.16,
+        "fecha": "2026-12-13",
+        "duracion": 170
+      },
+      {
+        "titulo": "Mi nuera llamó a las 5: «No vendrás, gracias por pagar». Al mediodía, cancelé todo...",
+        "vistas": 93743,
+        "veces_lo_normal": 189.38,
+        "fecha": "2026-11-22",
+        "duracion": 1774
+      },
+      {
+        "titulo": "El padre que lloraba en silencio",
+        "vistas": 78305,
+        "veces_lo_normal": 50.34,
+        "fecha": "2026-12-12",
+        "duracion": 63
+      },
+      {
+        "titulo": "Mi Suegra Creyó Que Yo Dormía En El Hospital; La Llamada Que Hizo Me Hizo Cambiar Mi Testamento",
+        "vistas": 105589,
+        "veces_lo_normal": 100.47,
+        "fecha": "2026-12-09",
+        "duracion": 987
+      },
+      {
+        "titulo": "La Obligaron a Casarse, Pero Amaba al Capataz ❤️ | Historia del Oeste",
+        "vistas": 48797,
+        "veces_lo_normal": 73.6,
+        "fecha": "2026-12-11",
+        "duracion": 108
+      },
+      {
+        "titulo": "Regresó con una llave y descubrió por qué su madre había dejado de abrirle.",
+        "vistas": 71091,
+        "veces_lo_normal": 69.83,
+        "fecha": "2026-12-07",
+        "duracion": 141
+      },
+      {
+        "titulo": "Mi hija dijo: «La Navidad es solo para nuestros hijos» durante 5 años. Vendí la casa y desaparecí.",
+        "vistas": 47613,
+        "veces_lo_normal": 100.24,
+        "fecha": "2026-11-28",
+        "duracion": 2276
+      },
+      {
+        "titulo": "¿Por qué mi mamá compra medicinas fiadas? (parte 3) #shorts #historiasemotivas #novela",
+        "vistas": 33437,
+        "veces_lo_normal": 82.56,
+        "fecha": "2026-12-11",
+        "duracion": 52
+      }
+    ]
   },
   "pendientes": [],
   "videos": [
@@ -1229,7 +1330,7 @@
       "networks": {
         "youtube": {
           "days": 0.92,
-          "views": 126,
+          "views": 127,
           "likes": 3,
           "comments": 0,
           "sent": "2026-12-27T10:40:13Z",
@@ -1285,13 +1386,14 @@
       "text": "Cada noche de invierno, Manuel desviaba el último autobús dos minutos. Entraba en una calleja a oscuras y encendía un segundo las luces largas. Ningún pasajero bajaba allí jamás, ni había parada. Para los vecinos, era solo un motor encendido a medianoche. Pero en la segunda planta, una anciana esperaba en penumbra. Con su vista cansada, ya no alcanzaba a ver el reloj. Cuando la luz amarilla cruzaba el techo, ella sonreía satisfecha. Sabía que el último viaje había pasado sin novedad y ya podía descansar. A veces, velar por alguien cabe en un destello.",
       "networks": {
         "youtube": {
-          "days": 0.99,
-          "views": 729,
+          "days": 1.0,
+          "views": 733,
           "likes": 10,
           "comments": 0,
           "sent": "2026-12-27T08:52:21Z",
           "public": true,
-          "url": "https://youtu.be/YlHgsBNRkts"
+          "url": "https://youtu.be/YlHgsBNRkts",
+          "mark": 0.347
         },
         "instagram": {
           "days": 0.7,
@@ -1328,7 +1430,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": null,
+      "score": 0.347,
       "form": "short"
     },
     {
@@ -1349,7 +1451,7 @@
           "sent": "2026-12-27T08:46:51Z",
           "public": true,
           "url": "https://youtu.be/AUsOnP5aQng",
-          "mark": 1.581
+          "mark": 1.035
         },
         "instagram": {
           "days": 0.7,
@@ -1386,7 +1488,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": 1.581,
+      "score": 1.035,
       "form": "short"
     },
     {
@@ -1407,7 +1509,7 @@
           "sent": "2026-12-27T08:40:59Z",
           "public": true,
           "url": "https://youtu.be/RO8H-y46srs",
-          "mark": -1.45
+          "mark": -1.996
         },
         "tiktok": {
           "days": 0.7,
@@ -1444,7 +1546,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -1.45,
+      "score": -1.996,
       "form": "short"
     },
     {
@@ -1513,7 +1615,7 @@
           "sent": "2026-12-27T07:15:44Z",
           "public": true,
           "url": "https://youtu.be/BDty7O2pdzw",
-          "mark": -1.757
+          "mark": -2.304
         },
         "tiktok": {
           "days": 0.7,
@@ -1550,7 +1652,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -1.757,
+      "score": -2.304,
       "form": "short"
     },
     {
@@ -1571,7 +1673,7 @@
           "sent": "2026-12-27T07:10:39Z",
           "public": true,
           "url": "https://youtu.be/8W0HCTJ27X0",
-          "mark": 0.59
+          "mark": 0.044
         },
         "tiktok": {
           "days": 0.7,
@@ -1608,7 +1710,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": 0.59,
+      "score": 0.044,
       "form": "short"
     }
   ]
