@@ -241,40 +241,44 @@
       "averageTimeWatched": 0
     }
   ],
-  "buffer_fecha": "2026-12-27T22:07:50+00:00",
+  "buffer_fecha": "2026-12-28T01:23:26+00:00",
   "dias": {
     "2026-12-27": {
       "youtube": 863,
       "tiktok": 0,
       "suscriptores": 2240
+    },
+    "2026-12-28": {
+      "youtube": 212,
+      "suscriptores": 2240
     }
   },
   "ultimas": {
-    "youtube:8W0HCTJ27X0": 419,
+    "youtube:8W0HCTJ27X0": 449,
     "tiktok:8W0HCTJ27X0": 0,
-    "youtube:BDty7O2pdzw": 38,
+    "youtube:BDty7O2pdzw": 49,
     "tiktok:BDty7O2pdzw": 0,
     "tiktok:K79R4Rd5qxE": 0,
-    "youtube:RO8H-y46srs": 43,
+    "youtube:RO8H-y46srs": 50,
     "tiktok:RO8H-y46srs": 0,
-    "youtube:AUsOnP5aQng": 1241,
+    "youtube:AUsOnP5aQng": 1347,
     "tiktok:AUsOnP5aQng": 0,
-    "youtube:YlHgsBNRkts": 639,
+    "youtube:YlHgsBNRkts": 678,
     "tiktok:YlHgsBNRkts": 0,
-    "youtube:EAH4DHJD0tY": 109,
+    "youtube:EAH4DHJD0tY": 117,
     "tiktok:EAH4DHJD0tY": 0,
-    "youtube:FaxDopQprBo": 63,
+    "youtube:FaxDopQprBo": 65,
     "tiktok:FaxDopQprBo": 0,
-    "youtube:I9HQuVit4zU": 324,
+    "youtube:I9HQuVit4zU": 332,
     "tiktok:I9HQuVit4zU": 0,
     "youtube:vzzoGOX0yoI": 31,
     "tiktok:vzzoGOX0yoI": 0,
     "youtube:ovVTsVQvaLQ": 3,
     "youtube:_K8h8HMXaP0": 2,
     "youtube:dcN58le8ygs": 1,
-    "youtube:ShD3VGZKMe4": 1
+    "youtube:ShD3VGZKMe4": 2
   },
-  "fecha": "2026-12-27T22:07:50+00:00",
+  "fecha": "2026-12-28T01:23:26+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
