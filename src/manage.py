@@ -68,6 +68,22 @@ def on_youtube(session: Any, video: str, action: str, title: str, when: str) -> 
     session.put(VIDEOS, params={"part": part}, json=body, timeout=60).raise_for_status()
 
 
+def delete_on_youtube(session: Any, video: str, title: str) -> None:
+    """Borra UN vídeo para siempre. El título tiene que coincidir con el que tiene en YouTube: así no se borra otro por error."""
+    found = session.get(VIDEOS, params={"part": "snippet", "id": video}, timeout=60)
+    found.raise_for_status()
+    items = found.json().get("items") or []
+    if len(items) != 1 or items[0]["id"] != video:
+        raise ChangeError("YouTube no encuentra ese vídeo")
+    if items[0]["snippet"]["title"].strip() != title.strip() or not title.strip():
+        raise ChangeError("El título no coincide: no se borra nada")
+    session.delete(VIDEOS, params={"id": video}, timeout=60).raise_for_status()
+    after = session.get(VIDEOS, params={"part": "id", "id": video}, timeout=60)
+    after.raise_for_status()
+    if after.json().get("items"):
+        raise ChangeError("YouTube todavía lo muestra: compruébalo en Studio")
+
+
 def buffer_mutation(post: str, action: str, text: str, when: str) -> str:
     if action == "cancelar":
         return "mutation { deletePost(input: { id: %s }) { __typename ... on VoidMutationError { message } } }" % json.dumps(post)
@@ -94,7 +110,7 @@ def on_buffer(key: str, post: str, action: str, title: str, when: str) -> None:
 def main() -> int:
     setup_logging()
     action, video, value = (os.environ.get(n, "").strip() for n in ("ACCION", "VIDEO", "VALOR"))
-    if action not in ("titulo", "mover", "cancelar") or not re.fullmatch(r"[\w-]{8,40}", video):
+    if action not in ("titulo", "mover", "cancelar", "borrar") or not re.fullmatch(r"[\w-]{8,40}", video):
         log.error("Petición no válida")
         return 1
     now = datetime.now(timezone.utc)
@@ -103,6 +119,18 @@ def main() -> int:
     if not entry:
         log.error("Ese vídeo no está en el historial")
         return 1
+    if action == "borrar":
+        try:
+            session = owner.session("cambiar")
+            if not session or video != entry.get("youtube_id"):
+                raise ChangeError("Falta el permiso de YouTube o el identificador no es de YouTube")
+            delete_on_youtube(session, video, value)
+        except (ChangeError, *FAILURES) as exc:
+            log.error("%s", exc.response.text[:200] if isinstance(exc, requests.HTTPError) and exc.response is not None else exc)
+            return 1
+        changes.save(video, {**changes.load().get(video, {}), "cancelled": True, "deleted": True, "off": sorted({*(entry.get("plan") or {}), "youtube"})})
+        log.info("Borrado de YouTube: %s", video)
+        return 0
     plan, posts = entry.get("plan") or {}, entry.get("posts") or {}
     pending = [n for n, t in plan.items() if datetime.fromisoformat(t) > now + timedelta(minutes=5)]
     title = re.sub(r"[<>\s]+", " ", value).strip()[:100] if action == "titulo" else ""

@@ -6,14 +6,14 @@ on:
     inputs:
       accion:
         type: choice
-        options: [titulo, mover, cancelar]
+        options: [titulo, mover, cancelar, borrar]
         required: true
       video:
         description: "Identificador del vídeo"
         type: string
         required: true
       valor:
-        description: "El título nuevo, o la fecha y hora (2027-01-05T19:00:00+01:00)"
+        description: "El título nuevo (para borrar, el título exacto), o la fecha y hora (2027-01-05T19:00:00+01:00)"
         type: string
         default: ""
 
