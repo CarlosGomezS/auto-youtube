@@ -190,7 +190,9 @@ REVIEW = """Revisa tu guion como editor escéptico y devuelve la versión defini
 4. Comprueba la lógica paso a paso, como un espectador puntilloso: que el giro explique de verdad lo que intrigaba, que las \
 causas lleven a esas consecuencias (tiempos, cantidades, quién sabía qué, delante o detrás, antes o después) y que nada se \
 contradiga. Si algo no cuadra, cambia la historia, no lo disimules.
-5. Mantén la longitud entre {min_words} y {max_words} palabras de narración."""
+5. Ahora eres alguien que se aburre enseguida y ha parado el dedo por el título. ¿La primera frase enseña ya lo que el título promete? ¿En \
+qué frase pasarías al siguiente vídeo? Esa frase se quita o se cambia por algo que pase. Cada frase abre una duda o la responde.
+6. Mantén la longitud entre {min_words} y {max_words} palabras de narración."""
 
 
 def word_limits(cfg: dict[str, Any]) -> tuple[int, int]:

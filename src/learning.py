@@ -97,7 +97,7 @@ def gather(entries: list[dict[str, Any]], youtube: list[dict[str, Any]], posts: 
         if e.get("status") == "uploaded":
             videos[e.get("youtube_id") or e["video_hash"]] = {"id": e.get("youtube_id") or e["video_hash"], "plan": e.get("plan") or {},
                 "posts": e.get("posts") or {}, "youtube_id": e.get("youtube_id"), "title": e.get("title") or "", "theme": e.get("theme"),
-                                       "cancelled": bool(e.get("cancelled")), **({"piece": e["piece"]} if e.get("piece") else {"order": True} if e.get("order") else {}), "like": e.get("like"), "date": e["date"], "text": e.get("text", ""), "networks": {},
+                                       "cancelled": bool(e.get("cancelled")), **({"piece": e["piece"]} if e.get("piece") else {"order": True} if e.get("order") else {}), "like": e.get("like"), **({"titulos": e["titulos"]} if e.get("titulos") else {}), "date": e["date"], "text": e.get("text", ""), "networks": {},
                                        **{f: e.get(f) for f in FEATURES}}
     by_title = {_title_key(v["title"]): i for i, v in videos.items() if v["title"]} | {_title_key(t): i for t, i in aliases.items()}
     by_post = {p: i for i, v in videos.items() for p in v["posts"].values()}
@@ -239,7 +239,7 @@ def write_lessons(llm: LLM, form: str, extra: dict[str, Any] | None = None) -> d
     rows.sort(key=lambda r: -r["score"])
     shown = rows if len(rows) <= 16 else rows[:8] + rows[-8:]
     lessons = _read(LESSONS, {})
-    data = {"formato": "Shorts de menos de un minuto" if form == "short" else "vídeos largos: desde el 28 de diciembre, una sola historia de media hora; antes, colecciones",
+    data = {"formato": "Shorts de menos de un minuto" if form == "short" else "vídeos largos: desde el 28 de diciembre, una sola historia de 15 a 30 minutos; antes, colecciones",
             "videos_puntuados": len(rows),
             "videos_propios": [{"titulo": r["title"], "nota": r["score"], "redes": r["networks"], "tema": r["field"],
                                 "estructura": r["style"], "aguante": {k: v for k, v in (r.get("retencion") or {}).items() if k != "curva"}, "texto": r["text"][:900]} for r in shown],
@@ -282,7 +282,7 @@ def examples(form: str, rows: list[dict[str, Any]]) -> dict[str, Any]:
     found: dict[str, Any] = {}
     if len(ranked) >= 6:
         found = {"los_que_mas_han_gustado": pick(ranked[:3]), "los_que_menos": pick(ranked[-3:])}
-    if form == "long":  # una idea que ya ha gustado en corto es la apuesta más segura para media hora
+    if form == "long":  # una idea que ya ha gustado en corto es la apuesta más segura para una historia larga
         best = sorted((r for r in load("short") if (r.get("score") or 0) > .1 and r.get("text")), key=lambda r: -r["score"])[:3]
         found |= {"cortos_que_mas_han_gustado": pick(best)} if best else {}
     return found

@@ -130,3 +130,24 @@ def test_a_new_playlist_is_given_time():
     answers, waits = [N(status_code=404, text="playlistNotFound"), N(status_code=409, text=""), N(status_code=200, text="")], []
     session = N(post=lambda *a, **k: answers.pop(0))
     assert playlists._add(session, "PL", "v", waits.append).status_code == 200 and waits == [4, 8, 1]
+
+
+def test_long_videos_try_their_own_titles(tmp_path, monkeypatch):
+    done = []
+    monkeypatch.setattr(rescue, "FILE", tmp_path / "r.json")
+    monkeypatch.setattr(changes, "FOLDER", tmp_path / "c")
+    monkeypatch.setattr(rescue.owner, "session", lambda kind: object())
+    monkeypatch.setattr(rescue.manage, "on_youtube", lambda s, v, a, t, w: done.append(t))
+    long = {**row(1, 6, form="long"), "titulos": ["Primero de los tres", "Segundo de los tres", "Tercero de los tres"], "title": "Primero de los tres"}
+    rescue.run(None, {"long": [long]}, True, NOW)
+    assert done == ["Segundo de los tres"]
+    long["title"] = done[-1]
+    rescue.run(None, {"long": [long]}, True, NOW + timedelta(days=1))
+    assert len(done) == 1  # aún se está midiendo
+    rescue.run(None, {"long": [long]}, True, NOW + timedelta(days=4))
+    assert done[-1] == "Tercero de los tres"
+    long["title"] = done[-1]
+    rescue.run(None, {"long": [long]}, True, NOW + timedelta(days=9))
+    long["title"] = done[-1]
+    rescue.run(None, {"long": [long]}, True, NOW + timedelta(days=14))
+    assert len(done) <= 3

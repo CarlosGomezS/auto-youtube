@@ -224,7 +224,7 @@ def story_clips(chapters: list[dict[str, Any]], ends: list[float], total: float,
         except MediaError:
             cover.unlink(missing_ok=True)
         source.unlink(missing_ok=True)
-    shots = fit_shots(plan_shots(ends, total, cfg["sleep"]["shot_seconds"], fps), library.chosen, round(12 * fps))
+    shots = fit_shots(plan_shots(ends, total, cfg["sleep"]["shot_seconds"], fps), library.chosen, round(9 * fps))
     order = [f"p_{i:03d}.mp4" for i in range(len(shots))]
     subtitles = ""
     if words and cfg["subtitles"]["enabled"]:

@@ -463,14 +463,14 @@ Cada idea es el sentimiento o la situación que comparten las ocho historias del
 
 NOVEL_SCRIPT = LONG_STORY_SCRIPT + """
 
-Esta historia dura media hora y tiene que parecer una pequeña película
+Esta historia dura entre 16 y 30 minutos, lo que pida, y tiene que parecer una pequeña película
 - Personas de verdad: con defectos, dudas, dinero justo, manías y silencios. Nadie habla como un poeta ni dice lo que siente a la primera.
 - La emoción se gana: primero se les coge cariño en cosas pequeñas, y después duele. Nada de frases para hacer llorar.
 - Enfermedades, despedidas y olvidos, con delicadeza y sin detalles crudos.
 - El narrador no juzga ni explica la lección: cuenta lo que se vio, se oyó y se calló."""
 
-NOVEL_SELECTOR = _focused(EMOTIVE_SELECTOR.replace("de vídeos de menos de un minuto que", "de historias de media hora que").replace(
-    "Se cuenta en 45 segundos y se", "Da para media hora: pocos personajes, una pregunta que no se responde hasta el final y varias vueltas creíbles, y se"), """
+NOVEL_SELECTOR = _focused(EMOTIVE_SELECTOR.replace("de vídeos de menos de un minuto que", "de historias de 15 a 30 minutos que").replace(
+    "Se cuenta en 45 segundos y se", "Da para 20 minutos o más: pocos personajes, una pregunta que no se responde hasta el final y varias vueltas creíbles, y se"), """
 
 Cada idea es UNA historia completa y realista de gente corriente: padres e hijos separados por la vida, una visita que no llega, una \
 madre que lo dio todo, alguien mayor al que olvidan, un arrepentimiento, una amistad de toda la vida, un desconocido que ayuda, un secreto \
@@ -520,7 +520,7 @@ THEMES = {
         "segunda_oportunidad": "Alguien intenta arreglar tarde lo que rompió, y no sabe si le dejarán.",
         "dos_tiempos": "El presente y un recuerdo se van alternando hasta que se tocan.",
         "encuentro": "Dos desconocidos se cruzan y cada uno guarda lo que el otro necesitaba saber."}, EMOTIVE_FIELDS,
-        "una historia emotiva de media hora",
+        "una historia emotiva larga",
         "cuenten la situación concreta y dejen una pregunta en el aire, con palabras corrientes. Por ejemplo: «Cada domingo ponía un plato "
         "de más y nadie se atrevía a preguntar». Nunca «reales» ni «historia real»: es inventada"),
     # Tipos del experimento actual

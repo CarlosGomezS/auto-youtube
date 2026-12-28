@@ -328,13 +328,13 @@ theme_settings:
       collection: true     # un plano por frase, con subtítulos
       novel: true          # una sola historia por capítulos
       label: Historia completa
-      minutes: 30
+      minutes: 30            # como mucho: cada historia dura lo que pida, desde 16
       chapters: 10
       stories_per_request: 2    # capítulos por narración: 5 voces por vídeo
       words_per_story: 520      # palabras por capítulo; se piden de más porque el modelo se queda corto
       min_words_per_story: 420
       words_per_minute: 158
-      min_minutes: 25
+      min_minutes: 14
       paragraph_pause: 0.5
       chapter_pause: 2
       tail_seconds: 12
