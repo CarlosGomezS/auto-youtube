@@ -163,3 +163,12 @@ def test_a_token_from_another_client_counts_as_broken(monkeypatch):
         raise RefreshError("unauthorized_client: Unauthorized")
     monkeypatch.setattr(owner, "credentials", fail)
     assert owner.permissions()["subir"] is False
+
+
+def test_the_chain_stops_when_nothing_was_made(monkeypatch):
+    entries = [{**BASE, "date": "2027-01-04T08:30:00+00:00"}]
+    monkeypatch.setattr(P, "_entries", lambda form: entries)
+    monkeypatch.setattr(P, "needed", lambda form, now=None: True)
+    assert P.follow("short", "2027-01-04T08:01:00Z") and not P.follow("short", "2027-01-04T09:00:00Z")
+    entries[0]["piece"] = "largo"
+    assert not P.follow("short", "2027-01-04T08:01:00Z")

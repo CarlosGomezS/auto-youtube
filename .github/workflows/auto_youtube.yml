@@ -4,7 +4,8 @@ on:
   schedule:
     # Mira cada hora si falta crear algún vídeo de los que pide ajustes.json; si no, termina en segundos.
     # Empieza cuando se renueva el cupo de voz (09:00 en España) y cada vídeo queda programado para su mejor hora.
-    - cron: "17 8-20 * * *"
+    - cron: "3,17,42 8-9 * * *"
+    - cron: "17 10-20 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -32,3 +33,26 @@ jobs:
       dry_run: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.dry_run) || 'true' }}
       cuando: ${{ inputs.cuando || 'programado' }}
     secrets: inherit
+
+  # En cuanto acaba uno, empieza el siguiente que falte: el reloj de GitHub a veces llega con horas de retraso.
+  seguir:
+    needs: generar
+    if: github.event_name == 'schedule' || (!inputs.dry_run && inputs.cuando == 'programado')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - id: turno
+        run: python -m src.planner short "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .run_started_at)"
+      - if: steps.turno.outputs.falta == 'true'
+        run: gh workflow run auto_youtube.yml --ref "$GITHUB_REF_NAME" -f dry_run=false -f cuando=programado
