@@ -42,7 +42,7 @@ Deja pistas pronto, para que al final todo encaje.
 quién de quién; el pueblo o el barrio y las casas; la estación y la luz; los dos o tres objetos que vuelven; y las fechas y edades, \
 repasadas para que cuadren.
 - visual_queries: lista vacía.
-- 3 títulos de 45 a 85 caracteres que {titles}. title es el mejor, copiado tal cual.
+- 3 títulos de 45 a 85 caracteres, muy distintos entre sí, que {titles}. No empieces por «Por qué el viejo».  title es el mejor, copiado tal cual.
 - description, con saltos de línea: una primera frase de menos de 140 caracteres con la intriga; después 2 o 3 frases que inviten a \
 quedarse, sin contar el final; una pregunta personal; y en la última línea, 3 hashtags.
 - tags: de 10 a 15. thumbnail_text: de 2 a 5 palabras que duelan o intriguen («Nadie fue a buscarla»), distintas del título.
@@ -63,8 +63,8 @@ CHAPTER = """Ficha de la historia (no cambia nunca):
 Escaleta completa:
 {outline}
 
-{before}Escribe ahora el capítulo {number}, «{title}», y nada más: unas {words} palabras (nunca menos de {minimum}), en frases o \
-escenas de 10 a 30 palabras.
+{before}Escribe ahora {which} del capítulo {number}, «{title}», y nada más: unas {words} palabras (nunca menos de {minimum}), en frases o \
+escenas de 10 a 30 palabras. Son al menos {least} escenas.
 - Escribe escenas, no resúmenes: un sitio, un momento, gestos, lo que se dice y lo que se calla. Los diálogos, cortos y como habla la \
 gente, integrados en la narración y sin guiones: que se entienda quién habla.
 - Cuéntalo despacio y con detalle, sin adelantar lo que viene después ni repetir lo ya contado. No anuncies el capítulo ni digas su título. \
@@ -102,16 +102,37 @@ def _check_plan(data: Any, count: int, spanish: bool) -> list[str]:
 
 class NovelScriptGenerator(LongScriptGenerator):
     def _chapter(self, system: str, plan: dict[str, Any], index: int, words: int, minimum: int, note: str = "") -> None:
+        """En dos mitades: el modelo desarrolla mejor un trozo corto que un capítulo entero, y no se queda corto."""
+        chapters, scenes = plan["chapters"], []
+        for half in (0, 1):
+            told = " ".join(s["text"] for c in chapters[:index] for s in c.get("scenes", [])) + " " + " ".join(s["text"] for s in scenes)
+            scenes += self._half(system, plan, index, half, told.strip(), words // 2, minimum // 2, note)
+        chapters[index]["scenes"] = scenes
+
+    def _half(self, system: str, plan: dict[str, Any], index: int, half: int, told: str, words: int, minimum: int, note: str) -> list[dict[str, str]]:
         chapters = plan["chapters"]
-        told = " ".join(s["text"] for c in chapters[:index] for s in c.get("scenes", []))
         before = f"Lo ya contado, palabra por palabra; continúa con naturalidad:\n«{told[-9000:]}»\n\n" if told else ""
-        ending = ("Es el final: breve, sereno, con una imagen que se quede. Una reflexión de una o dos frases, sin moraleja ni despedidas." if index == len(chapters) - 1
-                  else "Empieza en mitad de la escena, con algo que intrigue en la primera frase." if index == 0 else "Termina con algo abierto.")
+        ending = ("Deja el capítulo a medias: la otra mitad viene después." if half == 0 and index else
+                  "Empieza en mitad de la escena, con algo que intrigue en la primera frase. Deja el capítulo a medias." if half == 0 else
+                  "Es el final de la historia: breve, sereno, con una imagen que se quede. Una reflexión de una o dos frases, sin moraleja ni despedidas."
+                  if index == len(chapters) - 1 else "Termina el capítulo con algo abierto.")
+        best: list[dict[str, Any]] = []
+
+        def check(data: Any) -> list[str]:
+            """Se piden las palabras justas, pero no se tira una buena página por unas pocas."""
+            if not validate_scenes(data, int(minimum * .75), self.spanish):
+                best.append(data)
+            return [] if len(best) >= 2 else validate_scenes(data, minimum, self.spanish)
         request = CHAPTER.format(world=plan["world"], outline="\n".join(f"{i}. {c['title']}: {c['summary']}" for i, c in enumerate(chapters, 1)), before=before,
+                                 which="la primera mitad" if half == 0 else "la segunda mitad", least=max(8, minimum // 20),
                                  number=index + 1, title=chapters[index]["title"], words=words, minimum=minimum, ending=ending, look=plan["protagonist_look"])
-        answer = self._ask(system, request + (f"\n\nCorrige además esto, que fallaba en la versión anterior: {note}" if note else ""), SCENES_SCHEMA,
-                           lambda d: validate_scenes(d, minimum, self.spanish))
-        chapters[index]["scenes"] = [{"text": capitalize(re.sub(r"\s+", " ", s["text"]).strip()), "visual_query": s["visual_query"].strip(), "pause": s["pause"]} for s in answer["scenes"]]
+        try:
+            answer = self._ask(system, request + (f"\n\nCorrige además esto, que fallaba en la versión anterior: {note}" if note else ""), SCENES_SCHEMA, check)
+        except ScriptError:
+            if not best:
+                raise
+            answer = best[-1]
+        return [{"text": capitalize(re.sub(r"\s+", " ", s["text"]).strip()), "visual_query": s["visual_query"].strip(), "pause": s["pause"]} for s in answer["scenes"]]
 
     def generate(self, idea: Idea, style: str = "", published: list[dict[str, str]] | None = None) -> dict[str, Any]:
         theme, count = get_theme(self.cfg), self.sleep["chapters"]
