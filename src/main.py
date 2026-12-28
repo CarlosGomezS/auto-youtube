@@ -72,6 +72,17 @@ def choose_and_write(cfg: dict[str, Any], generator: ScriptGenerator | LongScrip
     return None
 
 
+def ready_script(state: StateStore) -> tuple[Idea, dict[str, Any]] | None:
+    """Una historia ya escrita y revisada en guiones/, si queda alguna sin usar. Va antes que las que se inventan solas."""
+    used = {e.get("title") for e in state.entries if e["status"] != "rejected"}
+    for path in sorted((ROOT / "guiones").glob("*.json")):
+        script = json.loads(path.read_text(encoding="utf-8"))
+        if script["title"] not in used:
+            log.info("Historia ya escrita: %s", path.name)
+            return Idea(topic=script["topic"], angle=script["original_angle"], why_now="Historia preparada", field_name=script.pop("field", ""), interest=10), script
+    return None
+
+
 def find_video(video: str) -> dict[str, Any] | None:
     """Un vídeo del canal, corto o largo, por su identificador."""
     for name in dict.fromkeys(planner.STATE.values()):
@@ -200,7 +211,10 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     memory = StoryMemory([ROOT / p for p in cfg["state"]["memory_files"]])
     generator.memory = memory
     source = find_video(order["like"]) if order and order["like"] else None
-    if order:
+    written = ready_script(state) if form == "long" and not order else None
+    if written:
+        ideas = []
+    elif order:
         log.info("Pedido de la app: %s", f"otro como «{source['title']}»" if source else order["idea"])
         if source and source.get("style") in get_theme(cfg).styles:
             style = source["style"]
@@ -208,7 +222,7 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     else:
         ideas = select_ideas(generator.llm, cfg, candidates, signals, state,
                              [r for r in results if r["tipo"] == cfg["content"]["theme"]][:25], memory, learned, generator.lessons, decided["excluded"])
-    chosen = choose_and_write(cfg, generator, ideas, state, style, memory)
+    chosen = written or choose_and_write(cfg, generator, ideas, state, style, memory)
     if not chosen:
         if order:
             orders.give_up(order, state)
