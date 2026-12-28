@@ -1,0 +1,1226 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "fiction": true,
+ "topic": "Un perro que se escapa cada tarde a la misma casa",
+ "field": "hermanos",
+ "style": "secreto",
+ "title_variants": [
+  "El perro de mi padre se escapaba cada tarde a una casa que yo no conocía",
+  "Mi padre visitó nueve años a un hombre sin decirle quién era",
+  "Cada tarde, a las cinco, el perro se iba a casa de otro hombre"
+ ],
+ "original_angle": "Un hombre prometió a su mujer no volver a hablar con su hermano, y lo cumple visitándolo cada día en silencio y hablándole al perro",
+ "description": "Mi padre no podía hablar, y su perro se escapaba cada tarde a la misma hora. Un día lo seguí.\n\nUna historia sobre dos hermanos, una promesa y las maneras raras que tenemos de querernos.\n\n¿Hay alguien con quien no te hablas y en quien piensas todos los días?\n#historias #hermanos #familia",
+ "tags": [
+  "historias emotivas",
+  "relatos narrados",
+  "historia de familia",
+  "hermanos",
+  "padres e hijos",
+  "perros fieles",
+  "perdón",
+  "audiolibro",
+  "historias para reflexionar",
+  "historias para llorar",
+  "relato corto"
+ ],
+ "thumbnail_text": "Nunca le dijo quién era",
+ "thumbnail_query": "old man dog",
+ "protagonist_look": "man forty dark jacket",
+ "world": "Andrés, 40 años, narrador, hombre. Tomás, 78 años, su padre, ferroviario jubilado, seco y cumplidor; ha tenido un ictus y no puede hablar. Tizón, el perro, negro y viejo, once años. Ramón, 74 años, ciego, barba blanca, manta en las rodillas, vive en una casa baja de obreros al otro lado de la vía. Pilar, la madre, cojeaba de la pierna izquierda, murió hace cuatro años. Consuelo, 80 años, vecina de enfrente. Pueblo español pequeño con una estación vieja. Otoño, de octubre a enero, y un final en primavera y verano. Objetos: fichas de dominó, bollos de anís, dos sillas.",
+ "title": "El perro de mi padre se escapaba cada tarde a una casa que yo no conocía",
+ "footer": "Relato de ficción. Guion y voz creados con ayuda de inteligencia artificial.",
+ "chapters": [
+  {
+   "title": "A las cinco",
+   "summary": "El perro de Tomás se escapa cada tarde a las cinco. Tomás está en el hospital, sin habla.",
+   "paragraphs": [
+    "El perro de mi padre se escapaba cada tarde, a las cinco en punto, a una casa que yo no conocía.",
+    "No corría detrás de una perra ni de un gato. Se levantaba, cruzaba la puerta y se iba por la acera, como el que tiene una cita.",
+    "Y a las siete volvía, se tumbaba junto a la silla vacía de mi padre y suspiraba.",
+    "Yo no podía preguntarle a mi padre adónde iba su perro. Mi padre llevaba tres semanas en un hospital, sin poder decir una sola palabra.",
+    "Lo que yo no sabía es que en aquella casa había un hombre esperándolos a los dos. Y que mi padre llevaba nueve años visitándolo sin decirle quién era.",
+    "Tampoco sabía que a mí me habían mentido desde que tenía tres años.",
+    "Me llamo Andrés. Tengo cuarenta años y, hasta aquel mes de octubre, habría jurado que conocía a mi padre.",
+    "Se llamaba Tomás, como su padre y como su abuelo. Setenta y ocho años. Había sido ferroviario, de los que cambiaban las agujas a mano.",
+    "Le dio un ictus un domingo, mientras se afeitaba. Lo encontré yo, sentado en el borde de la bañera, con media cara llena de espuma.",
+    "Me miraba. Abría la boca. Y no salía nada.",
+    "Los médicos dijeron que entendía, que eso era buena señal, y que el habla quizá volvería y quizá no. Que había que tener paciencia.",
+    "Yo cerré mi casa, pedí unos días en el trabajo y me vine al pueblo, a la suya, a cuidar del perro y a ir y venir del hospital.",
+    "El perro se llamaba Tizón, porque era negro. Tenía once años y las patas de atrás flojas.",
+    "La primera tarde que se escapó, pensé que lo había perdido. Recorrí el pueblo entero con la correa en la mano, gritando su nombre.",
+    "A las siete en punto rascó la puerta. Venía tranquilo, seco, y con migas en el hocico.",
+    "Alguien le había dado de merendar."
+   ],
+   "visual_queries": [
+    "dark dog walking road",
+    "dog walking street alone",
+    "dog lying floor sad",
+    "empty hospital corridor",
+    "old house door",
+    "old family photo",
+    "man looking window",
+    "old railway tracks",
+    "shaving brush mirror",
+    "old man eyes closeup",
+    "doctor hospital hallway",
+    "village street spain",
+    "black dog portrait",
+    "man walking village street evening",
+    "dog door waiting",
+    "bread crumbs table"
+   ],
+   "pauses": [
+    "",
+    "",
+    "short",
+    "",
+    "long",
+    "",
+    "",
+    "",
+    "",
+    "short",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "long"
+   ],
+   "clips": [
+    [
+     "v98824"
+    ],
+    [
+     "i2727117",
+     "v111927"
+    ],
+    [
+     "v129459"
+    ],
+    [
+     "i5979689"
+    ],
+    [
+     "i8029228"
+    ],
+    [
+     "i1483781",
+     "i631084"
+    ],
+    [
+     "i2562646"
+    ],
+    [
+     "v112497",
+     "i8181296"
+    ],
+    [
+     "i6560988"
+    ],
+    [
+     "i861899"
+    ],
+    [
+     "i2607295"
+    ],
+    [
+     "i4827988",
+     "i4967963"
+    ],
+    [
+     "v98825"
+    ],
+    [
+     "i2602324"
+    ],
+    [
+     "i423398"
+    ],
+    [
+     "i1750987"
+    ]
+   ]
+  },
+  {
+   "title": "Un hombre de pocas palabras",
+   "summary": "Cómo era su padre, y la pregunta que en su casa no se hacía: por qué cojeaba su madre.",
+   "paragraphs": [
+    "Para entender por qué aquello me quitó el sueño hay que saber cómo era mi padre.",
+    "Mi padre no hacía nada sin avisar. Si iba a por el pan, lo decía. Si tardaba diez minutos más, llamaba desde una cabina.",
+    "Era seco. No malo, seco. Quería a la gente arreglándole cosas: una persiana, un enchufe, la pata de una mesa.",
+    "A mi madre la quiso así cuarenta y cinco años. Ella se llamaba Pilar y cojeaba de la pierna izquierda.",
+    "De niño le pregunté muchas veces por qué cojeaba. Siempre me respondía lo mismo: por una carretera mojada. Y se ponía a hacer otra cosa.",
+    "Aprendí pronto que en mi casa había una pregunta que no se hacía.",
+    "Mi madre murió hace cuatro años. Desde entonces, mi padre comía solo, veía el telediario sin voz y hablaba con el perro.",
+    "Eso me lo contó Consuelo, la vecina de enfrente. Ochenta años, viuda, y con mejor vista que un halcón.",
+    "Tu padre y ese animal salían todas las tardes, me dijo. A las cinco menos cinco. Hiciera frío, lloviera o jugara el Madrid.",
+    "¿Y adónde iban?",
+    "Consuelo se colocó bien la chaqueta. Miró hacia el final de la calle, donde empieza la vía vieja.",
+    "A que le diera el aire, contestó. Pero lo dijo demasiado deprisa.",
+    "Aquella noche fui al hospital y se lo pregunté a él, por si con la cabeza o con la mano podía decirme algo.",
+    "Papá, le dije, Tizón se va todas las tardes. ¿Adónde lo llevabas?",
+    "Mi padre llevaba tres semanas sin apenas moverse. Pero al oír aquello me agarró la muñeca con la mano buena, y apretó.",
+    "No me soltaba. Tenía los ojos llenos de agua. Y movía los labios como si tuviera una palabra atravesada."
+   ],
+   "visual_queries": [
+    "old man silhouette window",
+    "old telephone booth",
+    "old man repairing hands",
+    "elderly couple walking",
+    "wet road rain",
+    "empty dining table",
+    "old man alone kitchen",
+    "old woman balcony",
+    "man walking dog evening",
+    "curious man face",
+    "old railway station village",
+    "elderly woman face",
+    "hospital window night",
+    "man sitting hospital bed",
+    "holding hands hospital",
+    "old hand closeup"
+   ],
+   "pauses": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "short",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "short",
+    "",
+    "",
+    "",
+    "long"
+   ],
+   "clips": [
+    [
+     "v202743"
+    ],
+    [
+     "v39249"
+    ],
+    [
+     "i707699"
+    ],
+    [
+     "i3723548"
+    ],
+    [
+     "v8359",
+     "v152801"
+    ],
+    [
+     "i5635015"
+    ],
+    [
+     "i75553"
+    ],
+    [
+     "i7026052"
+    ],
+    [
+     "i6110198"
+    ],
+    [
+     "i2590616"
+    ],
+    [
+     "i2621144"
+    ],
+    [
+     "i1280445"
+    ],
+    [
+     "v127602"
+    ],
+    [
+     "v729"
+    ],
+    [
+     "i1761276"
+    ],
+    [
+     "i1686811"
+    ]
+   ]
+  },
+  {
+   "title": "Al otro lado de la vía",
+   "summary": "Andrés sigue al perro hasta una casa baja, donde lo espera un hombre ciego.",
+   "paragraphs": [
+    "Al día siguiente, a las cinco menos cinco, abrí la puerta de la calle y me aparté.",
+    "Tizón salió, me miró un segundo y echó a andar. Esta vez, yo fui detrás.",
+    "Bajó por la calle Mayor. Se paró en la panadería, delante del escaparate, y esperó.",
+    "Salió la panadera con una bolsa de papel y se llevó un susto al verme a mí. Ay, dijo. Es que siempre viene Tomás.",
+    "¿Y qué se lleva?, pregunté.",
+    "Dos bollos de anís, respondió. Bueno, tres. El tercero es para el perro.",
+    "Dos bollos. Mi padre era diabético. No probaba el dulce desde hacía quince años.",
+    "Pagué, cogí la bolsa y seguimos. Tizón cruzó la vía por el paso viejo, donde ya no pasan trenes, y tomó un camino de tierra.",
+    "Había allí cuatro casas bajas, de las que hizo la compañía para los obreros. Tres estaban cerradas. En la última salía humo de la chimenea.",
+    "El perro no dudó. Empujó la puerta con el hocico, porque la puerta estaba abierta, y entró como si fuera suya.",
+    "Yo me quedé fuera, con la bolsa caliente en la mano.",
+    "Y entonces oí la voz de un hombre mayor, desde dentro, muy tranquila.",
+    "Llegas tarde, Tizón, dijo. ¿Y él? ¿Tampoco viene hoy?",
+    "Me asomé. Había una mesa camilla junto a la ventana, dos sillas y una caja de dominó.",
+    "En una de las sillas, un hombre de unos setenta y tantos, con la barba blanca y una manta en las rodillas. Tenía la cabeza vuelta hacia mí, pero no me miraba.",
+    "Era ciego."
+   ],
+   "visual_queries": [
+    "open door street",
+    "black dog walking away",
+    "bakery shop window",
+    "baker bread bag",
+    "bakery bread",
+    "sweet buns bakery",
+    "plate with pastry",
+    "abandoned railway crossing",
+    "small old house chimney smoke",
+    "old door half open",
+    "man standing outside house",
+    "dark house interior",
+    "old man sitting dark room",
+    "table two chairs window",
+    "old man white beard",
+    "old man closed eyes"
+   ],
+   "pauses": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "short",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "long",
+    "",
+    "",
+    "short"
+   ],
+   "clips": [
+    [
+     "i8029228"
+    ],
+    [
+     "v98824",
+     "v111927"
+    ],
+    [
+     "i887722"
+    ],
+    [
+     "i1761219"
+    ],
+    [
+     "i3467243"
+    ],
+    [
+     "i4719023"
+    ],
+    [
+     "v26865"
+    ],
+    [
+     "i4199272",
+     "v132316"
+    ],
+    [
+     "i1874633",
+     "i7580319"
+    ],
+    [
+     "v20265"
+    ],
+    [
+     "i923865"
+    ],
+    [
+     "v20263"
+    ],
+    [
+     "i3111804"
+    ],
+    [
+     "v204490"
+    ],
+    [
+     "i845752"
+    ],
+    [
+     "i5500058"
+    ]
+   ]
+  },
+  {
+   "title": "El hombre que no hablaba",
+   "summary": "Ramón cuenta que un hombre lo visita desde hace nueve años y nunca le ha dicho una palabra.",
+   "paragraphs": [
+    "Buenas tardes, dije. Perdone. Soy...",
+    "No me dejó terminar. Se había puesto tenso, con las dos manos en la mesa.",
+    "Usted no es él, dijo. Usted pisa más fuerte.",
+    "Le conté que el perro era de mi padre, que mi padre estaba enfermo y que yo solo quería saber a qué casa venía.",
+    "El hombre tardó en hablar. Buscó con la mano la cabeza de Tizón y la dejó ahí.",
+    "¿Muy enfermo?, preguntó.",
+    "Está en el hospital. No puede hablar.",
+    "Entonces hizo una cosa muy rara. Se rio. Una risa corta, sin alegría, que se le quebró a la mitad.",
+    "Pues por mí no se preocupe, dijo. No voy a notar la diferencia.",
+    "Le pedí que me lo explicara. Y me lo explicó, despacio, mientras buscaba el bollo dentro de la bolsa.",
+    "Hace nueve años me quedé ciego, contó. Me vine a esta casa porque era barata. No conocía a nadie. Un martes, a las cinco, llamaron a la puerta.",
+    "Abrí y pregunté quién era. No me respondieron. Oí respirar a un hombre. Y oí las uñas de un perro.",
+    "El hombre entró, se sentó ahí, donde está usted, y puso algo en la mesa. Era una caja. La abrí. Eran fichas de dominó.",
+    "¿Y jugaron?",
+    "Jugamos. Dos horas. No dijo ni una palabra. A las siete se levantó y se fue.",
+    "Volvió al día siguiente. Y al otro. Lleva viniendo nueve años, todas las tardes. Y nunca, ni una sola vez, me ha dirigido la palabra.",
+    "Yo miraba aquellas dos sillas y no entendía nada.",
+    "¿Nueve años jugando con un hombre que no le dice ni quién es? ¿Y no le ha preguntado?",
+    "El viejo colocó una ficha en la mesa, de pie, y la acarició con el dedo.",
+    "Al principio, todos los días, dijo. Después dejé de hacerlo. Me dio miedo que se fuera.",
+    "Antes de marcharme, le pregunté cómo se llamaba.",
+    "Ramón, contestó. Y esperó, muy quieto, como si aquel nombre tuviera que decirme algo.",
+    "No me decía nada. Ninguna persona de mi familia se había llamado Ramón, que yo supiera."
+   ],
+   "visual_queries": [
+    "man at door",
+    "old hands table",
+    "man shoes floor",
+    "dog sitting beside man",
+    "hand petting black dog",
+    "sad old man",
+    "hospital bed window",
+    "old man laughing sad",
+    "empty chair window light",
+    "paper bag bread hands",
+    "rain window old house",
+    "dog paws floor",
+    "domino tiles",
+    "domino game hands",
+    "domino game table",
+    "old clock wall",
+    "two empty chairs",
+    "man confused face",
+    "hand domino piece",
+    "old man hands lap",
+    "man leaving house evening",
+    "old man portrait dark",
+    "sunset village road"
+   ],
+   "pauses": [
+    "",
+    "",
+    "short",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "long",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "short",
+    "",
+    "",
+    "",
+    "long",
+    "",
+    "",
+    "short"
+   ],
+   "clips": [
+    [
+     "i3036579"
+    ],
+    [
+     "i3666974"
+    ],
+    [
+     "v107337"
+    ],
+    [
+     "v98823"
+    ],
+    [
+     "v111923"
+    ],
+    [
+     "i845752"
+    ],
+    [
+     "i5985434"
+    ],
+    [
+     "i861899"
+    ],
+    [
+     "i3111804"
+    ],
+    [
+     "i1761197"
+    ],
+    [
+     "v20276",
+     "v11722"
+    ],
+    [
+     "i423398"
+    ],
+    [
+     "i1615744",
+     "i2309273"
+    ],
+    [
+     "i4703668"
+    ],
+    [
+     "i3953209"
+    ],
+    [
+     "i1250204"
+    ],
+    [
+     "i5579069"
+    ],
+    [
+     "i2562646"
+    ],
+    [
+     "v28659"
+    ],
+    [
+     "i3666974"
+    ],
+    [
+     "i4685608"
+    ],
+    [
+     "i845752"
+    ],
+    [
+     "v174751"
+    ]
+   ]
+  },
+  {
+   "title": "La foto cortada",
+   "summary": "Una foto recortada. Consuelo revela que su padre tenía un hermano.",
+   "paragraphs": [
+    "Esa noche no dormí. Me puse a mirar las fotos de la pared del pasillo, las que llevaba viendo toda la vida.",
+    "La boda de mis padres. La comunión de mi padre. Mis abuelos, delante de la estación.",
+    "Y me paré en la de mis abuelos. Mi padre estaba a la izquierda, con siete u ocho años y pantalón corto. A la derecha, el papel se acababa antes de tiempo.",
+    "La habían recortado con tijeras. Muy recto, con mucho cuidado. Y agarrada al brazo de mi padre quedaba una mano muy pequeña. La mano de otro niño.",
+    "A las ocho de la mañana estaba en la puerta de Consuelo, con la foto.",
+    "Ella la miró un rato largo. Después entró en la cocina, puso la cafetera al fuego y me señaló una silla.",
+    "Siéntate, dijo. Que esto no es para contarlo de pie.",
+    "Tu padre tenía un hermano, empezó. Cuatro años más pequeño. Eran uña y carne. Donde iba uno, iba el otro.",
+    "Se llamaba Ramón.",
+    "Noté que se me secaba la boca. ¿Se llamaba?",
+    "Consuelo negó con la cabeza. A ti te dijeron que no había nadie. A los demás, que se había ido a Alemania. Y eso era verdad. Se fue. Lo que nadie contaba era por qué.",
+    "Me bebí el café quemándome la lengua. Tú ibas en aquel coche, me dijo. No te puedes acordar. Tenías tres años."
+   ],
+   "visual_queries": [
+    "old photos wall",
+    "vintage wedding photo",
+    "vintage photo children",
+    "old scissors paper",
+    "knocking old door",
+    "coffee pot stove",
+    "old kitchen table",
+    "two boys running field",
+    "old man alone bench",
+    "glass of water table",
+    "old train station platform",
+    "old car road"
+   ],
+   "pauses": [
+    "",
+    "",
+    "",
+    "long",
+    "",
+    "",
+    "",
+    "",
+    "short",
+    "",
+    "",
+    "long"
+   ],
+   "clips": [
+    [
+     "i256874"
+    ],
+    [
+     "i631084"
+    ],
+    [
+     "i256887"
+    ],
+    [
+     "i1483781"
+    ],
+    [
+     "i8029228"
+    ],
+    [
+     "i5390723",
+     "v37935"
+    ],
+    [
+     "v204490"
+    ],
+    [
+     "i10351377"
+    ],
+    [
+     "i3156176"
+    ],
+    [
+     "v209665"
+    ],
+    [
+     "i2983560"
+    ],
+    [
+     "i4005288"
+    ]
+   ]
+  },
+  {
+   "title": "Una carretera mojada",
+   "summary": "El accidente, la pierna de su madre y la promesa que ella le pidió.",
+   "paragraphs": [
+    "Era un domingo de noviembre, contó Consuelo. Volvíais de un bautizo. Conducía Ramón, porque el coche era suyo.",
+    "Tu padre iba a su lado. Tu madre, detrás, contigo encima, dormido.",
+    "Ramón había bebido dos vinos. Solo dos. Él decía que estaba bien, y a lo mejor lo estaba. Pero llovía, y llegó a la curva de la fuente demasiado deprisa.",
+    "El coche dio la vuelta. A ti no te pasó nada, porque tu madre te envolvió con el cuerpo. A ella se le quedó la pierna debajo.",
+    "Consuelo dejó de hablar un momento. Movía la cucharilla aunque ya no quedaba azúcar.",
+    "Tu madre bailaba, dijo. ¿Eso tampoco lo sabías? Bailaba jotas en el grupo del pueblo, y la gente venía de fuera a verla.",
+    "Yo no lo sabía. Cuarenta años, y no lo sabía.",
+    "Pasó ocho meses en el hospital. Y una tarde llamó a tu padre, le hizo cerrar la puerta y le pidió una cosa.",
+    "Que no volviera a dirigirle la palabra a su hermano. Nunca. Ni una palabra, mientras viviera.",
+    "Y tu padre se lo prometió.",
+    "Me levanté. Necesitaba andar. Fui hasta la ventana de Consuelo y me quedé mirando nuestra casa, la persiana de mi padre, el banco de la puerta.",
+    "De pronto lo entendí. Y me entró una rabia que no esperaba.",
+    "Porque mi padre había ido a verlo. Nueve años. Todas las tardes. Cinco de ellos, con mi madre viva, cojeando por la cocina.",
+    "La engañó, dije.",
+    "Consuelo me miró por encima de las gafas. Y dijo una frase que entonces no entendí: ¿Tú estás seguro?"
+   ],
+   "visual_queries": [
+    "car driving rain",
+    "child sleeping car",
+    "rainy road curve",
+    "broken windshield",
+    "spoon coffee cup",
+    "dancing skirt",
+    "man head in hands",
+    "hospital room woman",
+    "closed door light",
+    "holding hands couple old",
+    "man looking out window",
+    "angry man",
+    "elderly woman kitchen",
+    "sad man window",
+    "old woman glasses"
+   ],
+   "pauses": [
+    "",
+    "",
+    "",
+    "short",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "long",
+    "",
+    "",
+    "",
+    "short",
+    ""
+   ],
+   "clips": [
+    [
+     "v8358",
+     "i1168159"
+    ],
+    [
+     "i842735"
+    ],
+    [
+     "v310193",
+     "i569013"
+    ],
+    [
+     "v178851"
+    ],
+    [
+     "v26864"
+    ],
+    [
+     "i10601237",
+     "i2178527"
+    ],
+    [
+     "i2590616"
+    ],
+    [
+     "i840127"
+    ],
+    [
+     "v20459"
+    ],
+    [
+     "i360714"
+    ],
+    [
+     "v20276"
+    ],
+    [
+     "v107264"
+    ],
+    [
+     "v43653"
+    ],
+    [
+     "i2562646"
+    ],
+    [
+     "i100344"
+    ]
+   ]
+  },
+  {
+   "title": "Lo que sabía Ramón",
+   "summary": "Ramón siempre supo quién era. Su hermano le hablaba al perro.",
+   "paragraphs": [
+    "A las cinco menos cinco, Tizón se levantó. Yo también. Pero aquel día no paré en la panadería.",
+    "Entré en la casa sin llamar. Ramón estaba en su sitio, con las fichas ya colocadas boca abajo.",
+    "Sé quién es usted, le dije.",
+    "Él no se movió. Asintió, despacio, como si llevara mucho tiempo esperando esa frase.",
+    "Y yo sé quién eres tú, respondió. Te reconocí ayer, por la voz. Tienes la misma que él a tu edad.",
+    "Me quedé helado. Porque aquello quería decir otra cosa.",
+    "Usted sabía que era mi padre. El hombre que viene. Lo ha sabido siempre.",
+    "Desde el primer día, dijo Ramón.",
+    "Pasó los dedos por las fichas hasta encontrar una. El seis doble. La puso en el centro de la mesa.",
+    "Mi hermano golpea la mesa dos veces cuando sale con el seis doble, contó. Lo hace desde que era un crío. Aquel martes sacó una ficha, pam, pam, y yo casi me caigo de la silla.",
+    "¿Y por qué no se lo dijo?",
+    "Ramón sonrió hacia donde creía que estaba yo.",
+    "Porque si le digo Tomás, sé que eres tú, tiene que hacer una de dos cosas. O contestarme, y romper la promesa. O levantarse y no volver.",
+    "Así que hice como que no lo sabía. Y él hizo como que no sabía que yo lo sabía. Y jugábamos.",
+    "Yo no encontraba qué decir. Miré al perro, que dormía debajo de la mesa, con el hocico encima del zapato de aquel hombre.",
+    "Además, añadió Ramón, hablar, lo que se dice hablar, sí que hablaba.",
+    "¿Con usted?",
+    "No, dijo. Con el perro.",
+    "Y me lo contó. Que mi padre, a mitad de partida, le decía al perro: Tizón, dile a este que lleva la chaqueta rota, que mañana le traigo otra.",
+    "Que tarde a tarde le fue contando todo lo que se había perdido. Tizón, dile que el niño pasó el sarampión. Que sacó el bachiller. Que se colocó en una oficina, el tonto, con lo bien que se le daban las manos.",
+    "El niño era yo.",
+    "Tizón, dile que Pilar ha muerto esta noche, le dijo un día. Y se quedó ahí sentado, sin tocar las fichas, hasta que se hizo oscuro."
+   ],
+   "visual_queries": [
+    "black dog door",
+    "domino pieces table",
+    "man standing dark room",
+    "old man nodding",
+    "old man profile",
+    "cold window",
+    "man face shadow",
+    "old hands together",
+    "double six domino",
+    "hand hitting table",
+    "two men talking table",
+    "old man smile",
+    "empty chair door",
+    "domino hands old",
+    "dog sleeping under table",
+    "old man talking",
+    "man listening",
+    "black dog looking",
+    "old jacket chair",
+    "boy studying desk",
+    "child holding father hand",
+    "dark window evening"
+   ],
+   "pauses": [
+    "",
+    "",
+    "",
+    "",
+    "short",
+    "",
+    "",
+    "long",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "short",
+    "",
+    "",
+    "",
+    "long",
+    "",
+    "",
+    "short",
+    "long"
+   ],
+   "clips": [
+    [
+     "i4564588"
+    ],
+    [
+     "i969104",
+     "i6795407"
+    ],
+    [
+     "i2597284"
+    ],
+    [
+     "i861899"
+    ],
+    [
+     "v564"
+    ],
+    [
+     "v2499"
+    ],
+    [
+     "i2933991"
+    ],
+    [
+     "i3190628"
+    ],
+    [
+     "i1615744"
+    ],
+    [
+     "i3953209"
+    ],
+    [
+     "i2582878"
+    ],
+    [
+     "v39887"
+    ],
+    [
+     "i2862055"
+    ],
+    [
+     "i4703668"
+    ],
+    [
+     "i423398"
+    ],
+    [
+     "v39887"
+    ],
+    [
+     "i4395124"
+    ],
+    [
+     "i8207572"
+    ],
+    [
+     "v111923"
+    ],
+    [
+     "i5991433"
+    ],
+    [
+     "i2416718"
+    ],
+    [
+     "i3106929"
+    ]
+   ]
+  },
+  {
+   "title": "Dos raciones",
+   "summary": "Andrés se niega a llevarlo al hospital, hasta que sabe quién hacía los bollos.",
+   "paragraphs": [
+    "Ramón me pidió una sola cosa. Que lo llevara al hospital.",
+    "Y yo le dije que no.",
+    "Me salió solo. Le dije que mi madre se había muerto coja y que alguien tenía que acordarse de ella. Cogí al perro del collar y me marché.",
+    "No me siento orgulloso. Lo oí llamarme desde la puerta, tropezando con el escalón, y no me volví.",
+    "En casa abrí la nevera, la cerré, y me senté en el suelo de la cocina, con la espalda en el horno, igual que cuando era pequeño.",
+    "Al rato llamaron. Era Consuelo, con un plato tapado.",
+    "No te he preguntado si has cenado, dijo. Te he traído la cena. Y vengo a contarte lo que ayer no me dejaste terminar.",
+    "Se sentó en la silla de mi madre. Nadie se sentaba nunca ahí.",
+    "¿Tú sabes quién compraba los bollos cuando tu madre vivía?, me preguntó.",
+    "No contesté.",
+    "Los hacía ella. De anís. Todas las tardes, a las cinco menos cuarto, le daba a tu padre una bolsa y le decía: toma, para el perro.",
+    "Dos bollos de anís y uno más pequeño. Para el perro.",
+    "Se me puso un nudo en la garganta.",
+    "Consuelo hablaba mirando la mesa. Se lo pregunté una vez, dijo. Pilar, tú sabes adónde va. Y ella siguió amasando.",
+    "¿Y qué dijo?",
+    "Dijo: claro que lo sé. Está ciego y está solo, y es su hermano.",
+    "Entonces, ¿por qué no le quitas la promesa, mujer? Y tu madre se limpió las manos en el delantal y me contestó una cosa que no se me ha olvidado.",
+    "Porque si se la quito, tendría que perdonarlo del todo. Y del todo no me sale. Pero puedo hacer bollos.",
+    "Consuelo se levantó y me puso el plato delante. Tu padre no la engañó nunca, hijo. Cumplió con los dos. Cada tarde, durante cinco años, cumplió con los dos.",
+    "Cuando se fue, Tizón vino y apoyó la cabeza en mi rodilla. Olía a la chimenea de aquella casa."
+   ],
+   "visual_queries": [
+    "old man walking stick",
+    "man turning away",
+    "man walking away dusk",
+    "dirt road dusk",
+    "kitchen floor dark",
+    "plate covered food",
+    "old woman food",
+    "empty kitchen chair",
+    "sweet bread basket",
+    "silent man kitchen",
+    "baking hands dough",
+    "anise buns",
+    "man crying",
+    "kneading dough old hands",
+    "old kitchen window light",
+    "old woman thinking",
+    "apron hands flour",
+    "bread oven",
+    "old woman leaving door",
+    "dog head on knee"
+   ],
+   "pauses": [
+    "",
+    "short",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "long",
+    "",
+    "",
+    "",
+    "short",
+    "",
+    "long",
+    "",
+    "short"
+   ],
+   "clips": [
+    [
+     "v282995"
+    ],
+    [
+     "v211233"
+    ],
+    [
+     "v202743"
+    ],
+    [
+     "v169572"
+    ],
+    [
+     "i440498"
+    ],
+    [
+     "v141809"
+    ],
+    [
+     "v1261"
+    ],
+    [
+     "i75553"
+    ],
+    [
+     "i712667"
+    ],
+    [
+     "i2617866"
+    ],
+    [
+     "v49549",
+     "v75700"
+    ],
+    [
+     "i2785512"
+    ],
+    [
+     "v122390"
+    ],
+    [
+     "i923037",
+     "v43653"
+    ],
+    [
+     "i2556022"
+    ],
+    [
+     "i100342"
+    ],
+    [
+     "i2021780"
+    ],
+    [
+     "v129868",
+     "v212705"
+    ],
+    [
+     "i7990937"
+    ],
+    [
+     "i5997842"
+    ]
+   ]
+  },
+  {
+   "title": "El seis doble",
+   "summary": "Los dos hermanos se encuentran en el jardín del hospital.",
+   "paragraphs": [
+    "Fui a buscarlo a la mañana siguiente. Estaba vestido, sentado en el borde de la cama, con el abrigo puesto y la caja de dominó en las rodillas.",
+    "¿Cómo sabía que iba a venir?, le pregunté.",
+    "No lo sabía, dijo. Pero tu padre también vino un día.",
+    "En el coche no habló. Llevaba una mano fuera de la ventanilla y otra en el lomo del perro. Cuando el coche empezó a girar en la curva de la fuente, lo notó en el cuerpo y me pidió que parase.",
+    "Nos quedamos allí un minuto, con el motor encendido. Olía a tierra mojada. Luego dijo: ya. Y seguimos.",
+    "A Tizón no le dejaron entrar. Así que pedí una silla de ruedas y bajé a mi padre al jardín.",
+    "Había un banco, una mesa de piedra y un árbol sin hojas. Senté a Ramón a un lado. Puse a mi padre al otro.",
+    "Mi padre lo vio. Vio al perro. Me vio a mí. Y se le descompuso la cara.",
+    "Ramón oyó las ruedas en la gravilla y levantó la cabeza. Tenía las manos encima de la caja, y le temblaban.",
+    "Treinta y siete años sin hablarse. Uno, porque lo prometió. El otro, para que el primero no se fuera.",
+    "Y ahora que ya no quedaba nadie a quien hacerle daño, mi padre no podía decir nada.",
+    "Ramón abrió la caja. Volcó las fichas en la piedra y las movió con las palmas, haciendo ese ruido de mar que hacen.",
+    "Mi padre las miraba. Levantó la mano buena, muy despacio. Buscó. Apartó una, y otra. Y cogió la que quería.",
+    "La puso en el centro. Y golpeó la mesa. Pam, pam.",
+    "Ramón se tapó los ojos con la mano. Se quedó así un rato, con los hombros moviéndose. Después se inclinó hacia el suelo, buscó la oreja del perro y le habló a él.",
+    "Tizón, dijo. Dile a mi hermano que ha tardado mucho.",
+    "Y mi padre, que no podía hablar, estiró el brazo por encima de las fichas y le agarró la mano.",
+    "Yo me fui a dar una vuelta por el jardín. Hay cosas que un hijo no tiene por qué mirar."
+   ],
+   "visual_queries": [
+    "old man coat sitting",
+    "morning light bedroom",
+    "old man smiling window",
+    "car window hand",
+    "road curve countryside",
+    "hospital garden wheelchair",
+    "park bench table",
+    "old man crying",
+    "trembling old hands",
+    "two old men bench",
+    "autumn tree bare",
+    "mixing dominoes",
+    "hand picking domino",
+    "domino on table",
+    "old man covering face",
+    "old man dog bench",
+    "old hands holding",
+    "man walking garden"
+   ],
+   "pauses": [
+    "",
+    "",
+    "long",
+    "",
+    "short",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "long",
+    "",
+    "",
+    "long",
+    "",
+    "short",
+    "",
+    "long"
+   ],
+   "clips": [
+    [
+     "i861899"
+    ],
+    [
+     "v42420"
+    ],
+    [
+     "v39887"
+    ],
+    [
+     "i7614510"
+    ],
+    [
+     "i6175186"
+    ],
+    [
+     "v229071",
+     "v432"
+    ],
+    [
+     "i3347948",
+     "v137702"
+    ],
+    [
+     "v564"
+    ],
+    [
+     "i3666974"
+    ],
+    [
+     "i2582878"
+    ],
+    [
+     "i3097419"
+    ],
+    [
+     "v28659",
+     "i1615704"
+    ],
+    [
+     "i6795407"
+    ],
+    [
+     "i1615744"
+    ],
+    [
+     "i743550"
+    ],
+    [
+     "v111923"
+    ],
+    [
+     "i360714"
+    ],
+    [
+     "i555527"
+    ]
+   ]
+  },
+  {
+   "title": "Paso",
+   "summary": "La primera palabra de su padre.",
+   "paragraphs": [
+    "Mi padre volvió a casa en enero. Con una pierna torpe y la boca un poco caída, pero volvió.",
+    "Quité la foto recortada del pasillo. En su sitio puse una nueva: dos viejos, un perro y una mesa.",
+    "Ramón venía cada tarde. Ahora era él quien cruzaba la vía, cogido de mi brazo o del collar de Tizón.",
+    "Seguían hablándose por medio del perro. Se podían hablar de frente, no había ya nada que lo impidiera. Pero les había cogido cariño a los dos esa manera.",
+    "Los bollos los hacía Consuelo. Decía que le salían igual que a mi madre. No era verdad, y nadie se lo dijo.",
+    "La logopeda nos había avisado: puede que la primera palabra tarde. Puede que sea la que menos esperéis.",
+    "Fue un jueves de marzo. Llovía. Ramón acababa de cerrar el juego por los dos lados y estaba muy contento consigo mismo.",
+    "Mi padre miró sus fichas. Las miró otra vez. Resopló. Y con una voz ronca, oxidada, que yo ya no recordaba, dijo:",
+    "Paso.",
+    "Nos quedamos los tres callados. Hasta el perro levantó la cabeza.",
+    "Y Ramón empezó a reírse. A reírse de verdad, con la cabeza hacia atrás y las lágrimas cayéndole por la barba.",
+    "Treinta y siete años esperando a que mi hermano me diga una palabra, dijo. Y me dice paso.",
+    "Mi padre también se reía, con media boca. Luego golpeó la mesa dos veces, para que siguiera la partida.",
+    "Tizón murió ese verano, de viejo, debajo de aquella mesa, un poco después de las cinco. Lo enterramos junto a la vía.",
+    "Y yo, que siempre pensé que en mi casa no se hablaba, ahora sé que se hablaba todo el tiempo. Solo que había que fijarse en quién llevaba la bolsa de bollos.",
+    "Hay gente que no sabe decir te quiero. Pero a las cinco menos cinco se pone el abrigo, compra dos bollos y va."
+   ],
+   "visual_queries": [
+    "winter village snow",
+    "picture frame wall",
+    "blind man walking",
+    "dog between people",
+    "homemade buns plate",
+    "speech notebook desk",
+    "rain window afternoon",
+    "old man playing dominoes",
+    "domino tiles closeup",
+    "dog looking up",
+    "old man laughing",
+    "two old men laughing",
+    "hand on wooden table",
+    "railway flowers grass",
+    "village sunset street",
+    "old man walking dog sunset"
+   ],
+   "pauses": [
+    "",
+    "",
+    "",
+    "",
+    "short",
+    "",
+    "",
+    "",
+    "long",
+    "",
+    "",
+    "short",
+    "",
+    "",
+    "long",
+    "long"
+   ],
+   "clips": [
+    [
+     "v205614"
+    ],
+    [
+     "i2558279"
+    ],
+    [
+     "i1869160",
+     "i2156349"
+    ],
+    [
+     "v98823"
+    ],
+    [
+     "v141809",
+     "i712667"
+    ],
+    [
+     "i1840276"
+    ],
+    [
+     "v11722"
+    ],
+    [
+     "i1615704"
+    ],
+    [
+     "i1615744"
+    ],
+    [
+     "i8207572"
+    ],
+    [
+     "v39887"
+    ],
+    [
+     "i2582878"
+    ],
+    [
+     "i3953209"
+    ],
+    [
+     "i5183165",
+     "i3397946"
+    ],
+    [
+     "i4827988",
+     "i6933458"
+    ],
+    [
+     "i6110198",
+     "i4603355"
+    ]
+   ]
+  }
+ ]
+}

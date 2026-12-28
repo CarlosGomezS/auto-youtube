@@ -50,6 +50,9 @@
         "youtube": 4,
         "tiktok": 4,
         "instagram": 4
+      },
+      "largos": {
+        "youtube": 2
       }
     }
   },
