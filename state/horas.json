@@ -137,31 +137,31 @@
         "videos": 0
       },
       "13": {
-        "valor": 0.324,
+        "valor": 0.32,
         "partida": 0.45,
         "audiencia": -0.126,
-        "resultado": 0.0,
+        "resultado": -0.004,
         "videos": 0
       },
       "14": {
-        "valor": 0.307,
+        "valor": 0.313,
         "partida": 0.45,
         "audiencia": -0.143,
-        "resultado": 0.0,
+        "resultado": 0.006,
         "videos": 1
       },
       "15": {
-        "valor": 0.157,
+        "valor": 0.192,
         "partida": 0.3,
         "audiencia": -0.143,
-        "resultado": 0.0,
-        "videos": 0
+        "resultado": 0.035,
+        "videos": 2
       },
       "16": {
-        "valor": 0.107,
+        "valor": 0.124,
         "partida": 0.25,
         "audiencia": -0.143,
-        "resultado": 0.0,
+        "resultado": 0.017,
         "videos": 0
       },
       "17": {
@@ -339,38 +339,38 @@
         "videos": 0
       },
       "11": {
-        "valor": -0.017,
+        "valor": -0.012,
         "partida": 0.1,
         "audiencia": -0.122,
-        "resultado": 0.005,
+        "resultado": 0.01,
         "videos": 0
       },
       "12": {
-        "valor": 0.144,
+        "valor": 0.161,
         "partida": 0.2,
         "audiencia": -0.063,
-        "resultado": 0.007,
+        "resultado": 0.024,
         "videos": 1
       },
       "13": {
-        "valor": 0.316,
+        "valor": 0.328,
         "partida": 0.45,
         "audiencia": -0.126,
-        "resultado": -0.009,
+        "resultado": 0.004,
         "videos": 1
       },
       "14": {
-        "valor": 0.302,
+        "valor": 0.293,
         "partida": 0.45,
         "audiencia": -0.143,
-        "resultado": -0.005,
-        "videos": 0
+        "resultado": -0.014,
+        "videos": 1
       },
       "15": {
-        "valor": 0.157,
+        "valor": 0.151,
         "partida": 0.3,
         "audiencia": -0.143,
-        "resultado": 0.0,
+        "resultado": -0.006,
         "videos": 0
       },
       "16": {
