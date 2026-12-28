@@ -89,3 +89,19 @@ def test_first_day_is_frozen_and_compared():
     known = first_day({}, rows(50), at(4, 20))
     known = first_day(first_day(known, rows(200), at(5, 9)), rows(900), at(6, 9))
     assert known["a"]["vistas"] == 200 and progress(known)["short"] == [{"dia": "2027-01-04", "videos": 1, "mediana": 200, "mejor": 200, "cerrado": True}]
+
+
+def test_no_rules_from_luck(tmp_path, monkeypatch):
+    monkeypatch.setattr(L, "LESSONS", tmp_path / "l.json"); monkeypatch.setattr(L, "DIARY", tmp_path / "d.json"); monkeypatch.setattr(L, "TRENDS", tmp_path)
+    (tmp_path / "tendencias_long.json").write_text('[{"titulo": "Ajeno"}]')
+    rows = L.score([video(i, i + 1, f"Título {i}") for i in range(5)])
+    monkeypatch.setattr(L, "load", lambda form: rows)
+
+    class LLM:
+        def ask(self, system, messages, schema):
+            self.seen = json.loads(messages[0]["content"])
+            return json.dumps({"resumen": "r", "repetir": ["maestros"], "evitar": ["taxistas"], "probar": ["p"], "nuevo": ["n"], "confirmado": [], "descartado": []})
+    llm = LLM()
+    found = L.write_lessons(llm, "long")
+    assert found["repetir"] == [] and found["evitar"] == [] and found["probar"] == ["p"] and llm.seen["videos_puntuados"] == 0
+    assert not (tmp_path / "d.json").exists()
