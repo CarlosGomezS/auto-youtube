@@ -28,6 +28,7 @@ class Asset:
     page: str
     tags: str = ""
     thumb: str = ""
+    backup: str = ""  # la misma foto en el otro servidor, por si el primero no la da
 
 
 class VisualProvider(Protocol):
@@ -75,6 +76,11 @@ def is_real(hit: dict[str, Any]) -> bool:
     return not hit.get("isAiGenerated") and not UNREAL.search(hit.get("tags", ""))
 
 
+def spare_url(hit: dict[str, Any]) -> str:
+    preview = hit.get("previewURL") or ""
+    return preview.replace("_150.", "_1280.") if "_150." in preview else ""
+
+
 def relevance(query: str, tags: str) -> int:
     """Cuántas palabras de la búsqueda aparecen en las etiquetas del clip (sin contar plurales)."""
     def stems(text: str) -> set[str]:
@@ -95,7 +101,7 @@ class Pixabay:
         """Un plano concreto, elegido a mano: v123 (vídeo) o i123 (foto)."""
         for hit in request("GET", f"https://pixabay.com/api/{'videos/' if name[0] == 'v' else ''}", params={"key": self.key, "id": name[1:]}).json().get("hits", []):
             if name[0] == "i":
-                return Asset(f"pixabay-{name}", hit["largeImageURL"], "image", hit["user"], hit["pageURL"], hit.get("tags", ""))
+                return Asset(f"pixabay-{name}", hit["largeImageURL"], "image", hit["user"], hit["pageURL"], hit.get("tags", ""), backup=spare_url(hit))
             best = pick_file([f for f in hit["videos"].values() if f.get("url")], False)
             return Asset(f"pixabay-{name}", best["url"], "video", hit["user"], hit["pageURL"], hit.get("tags", "")) if best else None
         return None
@@ -117,7 +123,7 @@ class Pixabay:
             for hit in self._get("https://pixabay.com/api/", query, image_type="photo",
                                  orientation="vertical" if portrait else "horizontal"):
                 assets.append(Asset(f"pixabay-i{hit['id']}", hit["largeImageURL"], "image", hit["user"], hit["pageURL"],
-                                    hit.get("tags", ""), hit.get("webformatURL") or ""))
+                                    hit.get("tags", ""), hit.get("webformatURL") or "", spare_url(hit)))
         return assets + loose[:3]  # antes una foto que encaje que un vídeo que no
 
     def photos(self, query: str) -> list[Asset]:
@@ -203,7 +209,12 @@ class VisualLibrary:
                 self.recent.append(asset.uid)
                 target = self.workdir / f"clip_{index:03d}{'.mp4' if asset.kind == 'video' else '.jpg'}"
                 try:
-                    download(asset.url, target)
+                    try:
+                        download(asset.url, target)
+                    except (requests.RequestException, MediaError):
+                        if not asset.backup:
+                            raise
+                        download(asset.backup, target)
                 except (requests.RequestException, MediaError) as exc:
                     log.warning("Descarga fallida de %s: %s", asset.uid, exc)
                     continue
