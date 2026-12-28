@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-28T08:45:18+00:00",
+  "fecha": "2026-12-28T08:52:22+00:00",
   "buffer_fecha": "2026-12-28T08:18:28+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,7 +11,7 @@
     "short": {
       "youtube": {
         "videos": 9,
-        "visitas": 3286,
+        "visitas": 3283,
         "mediana": 127,
         "likes": 66,
         "comments": 0,
@@ -38,7 +38,7 @@
       "suscriptores": 2240
     },
     "2026-12-28": {
-      "youtube": 382,
+      "youtube": 383,
       "suscriptores": 2240
     }
   },
@@ -50,21 +50,21 @@
     "21": 58.0,
     "22": 28.0,
     "23": 67.0,
-    "09": 14.0
+    "09": 15.0
   },
   "dias_de_curva": 2,
   "horas": {
     "short": {
       "youtube": {
         "9": {
-          "valor": -0.254,
+          "valor": -0.256,
           "partida": 0.05,
           "audiencia": -0.143,
-          "resultado": -0.161,
+          "resultado": -0.163,
           "videos": 3
         },
         "10": {
-          "valor": -0.128,
+          "valor": -0.129,
           "partida": 0.05,
           "audiencia": -0.143,
           "resultado": -0.036,
@@ -529,7 +529,7 @@
   "diario": [],
   "observa": {
     "videos": 5,
-    "visitas": 3295,
+    "visitas": 3292,
     "gestos": 66,
     "comentarios": 0,
     "curvas": 0,
@@ -629,7 +629,7 @@
           1
         ],
         "objeto": [
-          -0.576,
+          -0.577,
           1
         ],
         "gesto": [
@@ -637,11 +637,11 @@
           1
         ],
         "conversacion": [
-          0.259,
+          0.258,
           1
         ],
         "dos_vidas": [
-          0.087,
+          0.086,
           1
         ]
       },
@@ -651,7 +651,7 @@
           1
         ],
         "madres y padres": [
-          -0.576,
+          -0.577,
           1
         ],
         "trabajo y barrio": [
@@ -659,11 +659,11 @@
           1
         ],
         "hermanos": [
-          0.259,
+          0.258,
           1
         ],
         "desconocidos buenos": [
-          0.087,
+          0.086,
           1
         ]
       },
@@ -673,11 +673,11 @@
           1
         ],
         "guitarra y cuerdas": [
-          0.259,
+          0.258,
           1
         ],
         "caja de música": [
-          0.087,
+          0.086,
           1
         ]
       },
@@ -687,17 +687,17 @@
           1
         ],
         "empieza por «Lo que»": [
-          -0.576,
+          -0.577,
           1
         ],
         "empieza por «Por qué»": [
-          -0.102,
+          -0.104,
           3
         ]
       },
       "titulo_largo": {
         "título de 7 a 10 palabras": [
-          -0.359,
+          -0.361,
           5
         ]
       },
@@ -708,7 +708,7 @@
           1
         ],
         "madres": [
-          -0.576,
+          -0.577,
           1
         ],
         "un oficio": [
@@ -716,24 +716,24 @@
           1
         ],
         "hermanos": [
-          0.259,
+          0.258,
           1
         ],
         "otras personas": [
-          0.087,
+          0.086,
           1
         ]
       },
       "duracion": {},
       "hora": {
         "por la mañana": [
-          -0.359,
+          -0.361,
           5
         ]
       },
       "dia": {
         "en fin de semana": [
-          -0.359,
+          -0.361,
           5
         ]
       }
@@ -1059,7 +1059,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 0.82,
+          "days": 0.83,
           "views": 1,
           "likes": 0,
           "comments": 0,
@@ -1092,7 +1092,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 0.85,
+          "days": 0.86,
           "views": 2,
           "likes": 0,
           "comments": 0,
@@ -1215,7 +1215,7 @@
       "text": "Mi padre guardaba billetes de tren gastados en el fondo de la cartera. Todos estaban caducados desde hacía años. Ninguno servía ya para viajar a ninguna parte. Me extrañó ver tantos papeles inútiles. Hasta que miré la fecha exacta del último cartón. Coincidía con el día de aquella función escolar. Yo creí que él no había podido venir por trabajo. Pero allí estaba su asiento pagado, en la última fila. Viajó horas solo para verme actuar sin que yo le viera. Nunca me dijo que estuvo allí. Solo guardó el billete para recordar que nunca me dejó solo.",
       "networks": {
         "youtube": {
-          "days": 0.9,
+          "days": 0.91,
           "views": 343,
           "likes": 10,
           "comments": 0,
@@ -1329,7 +1329,7 @@
       "text": "Hoy se han abrazado en la plaza tras treinta años de silencio. Entre sus dedos temblorosos sostenían una carta con un sello gastado. Ayer, al mover un estante de la estafeta, el cartero encontró ese sobre. Llevaba tres décadas escondido en una grieta del suelo. En aquellas líneas, ella le pedía que no subiera a aquel tren. Durante años, los dos creyeron que el otro prefirió callar. Una simple carta perdida guardaba la verdad que los separó. Hay miradas que no envejecen cuando el perdón llega a tiempo.",
       "networks": {
         "youtube": {
-          "days": 0.92,
+          "days": 0.93,
           "views": 127,
           "likes": 3,
           "comments": 0,
@@ -1387,13 +1387,13 @@
       "networks": {
         "youtube": {
           "days": 1.0,
-          "views": 733,
+          "views": 730,
           "likes": 10,
           "comments": 0,
           "sent": "2026-12-27T08:52:21Z",
           "public": true,
           "url": "https://youtu.be/YlHgsBNRkts",
-          "mark": 0.347
+          "mark": 0.342
         },
         "instagram": {
           "days": 0.7,
@@ -1430,7 +1430,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": 0.347,
+      "score": 0.342,
       "form": "short"
     },
     {
@@ -1445,13 +1445,13 @@
       "networks": {
         "youtube": {
           "days": 1.0,
-          "views": 1368,
+          "views": 1367,
           "likes": 29,
           "comments": 0,
           "sent": "2026-12-27T08:46:51Z",
           "public": true,
           "url": "https://youtu.be/AUsOnP5aQng",
-          "mark": 1.035
+          "mark": 1.032
         },
         "instagram": {
           "days": 0.7,
@@ -1488,7 +1488,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": 1.035,
+      "score": 1.032,
       "form": "short"
     },
     {
@@ -1502,14 +1502,14 @@
       "text": "El viejo relojero apagó la luz dejando sus relojes cinco minutos adelantados. El barrio entero pensó que al anciano se le había ido la cabeza. Nadie entendía por qué adelantaba las manecillas antes de cerrar para siempre. En la pared aún colgaba el horario de los autobuses de la mañana. Cada día, los vecinos corrían al trabajo mirando de reojo ese escaparate. Creían que era tarde, apretaban el paso, y siempre llegaban a tiempo. Él nunca dijo nada. Solo les regalaba cinco minutos cada mañana. A veces, el mayor acto de amor es silencioso y lleva cuerda.",
       "networks": {
         "youtube": {
-          "days": 1.0,
+          "days": 1.01,
           "views": 59,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-27T08:40:59Z",
           "public": true,
           "url": "https://youtu.be/RO8H-y46srs",
-          "mark": -1.996
+          "mark": -1.998
         },
         "tiktok": {
           "days": 0.7,
@@ -1546,7 +1546,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -1.996,
+      "score": -1.998,
       "form": "short"
     },
     {
@@ -1608,14 +1608,14 @@
       "text": "Tras las fiestas, ordenando la cómoda de mi madre, encontré un sobre olvidado. Estaba lleno de billetes usados, doblados con paciencia durante años. Me extrañó ver tanto dinero guardado en el fondo, sin motivo aparente. Ella siempre ajustaba las cuentas del mes y nunca compraba nada para sí misma. Abrí una pequeña libreta que acompañaba a los billetes. Cada fecha anotada correspondía a una urgencia de sus hijos o nietos. No era dinero para caprichos, sino su colchón para rescatarnos sin avisar. Su mayor riqueza nunca fue lo que guardó, sino lo que estuvo dispuesta a dar.",
       "networks": {
         "youtube": {
-          "days": 1.06,
+          "days": 1.07,
           "views": 55,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T07:15:44Z",
           "public": true,
           "url": "https://youtu.be/BDty7O2pdzw",
-          "mark": -2.304
+          "mark": -2.306
         },
         "tiktok": {
           "days": 0.7,
@@ -1652,7 +1652,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -2.304,
+      "score": -2.306,
       "form": "short"
     },
     {
@@ -1667,13 +1667,13 @@
       "networks": {
         "youtube": {
           "days": 1.07,
-          "views": 498,
+          "views": 499,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-27T07:10:39Z",
           "public": true,
           "url": "https://youtu.be/8W0HCTJ27X0",
-          "mark": 0.044
+          "mark": 0.043
         },
         "tiktok": {
           "days": 0.7,
@@ -1710,7 +1710,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": 0.044,
+      "score": 0.043,
       "form": "short"
     }
   ]
