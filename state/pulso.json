@@ -17,6 +17,14 @@
       "averageTimeWatched": 0
     },
     {
+      "id": "6b321da8f9cc51f51ec29db7",
+      "updated": "2026-12-28T08:28:24.940Z",
+      "network": "instagram",
+      "title": "por qué el viejo revisor reserva dos asientos",
+      "url": "https://www.instagram.com/reel/Dhfs-a5BfdG/",
+      "sent": "2026-12-28T14:21:12.016Z"
+    },
+    {
       "id": "6b321b20f9cc51f51ec19ae6",
       "updated": "2026-12-28T12:02:46.335Z",
       "network": "tiktok",
@@ -380,7 +388,7 @@
       "averageTimeWatched": 3.98
     }
   ],
-  "buffer_fecha": "2026-12-28T14:06:03+00:00",
+  "buffer_fecha": "2026-12-28T14:52:20+00:00",
   "dias": {
     "2026-12-27": {
       "youtube": 863,
@@ -388,7 +396,7 @@
       "suscriptores": 2240
     },
     "2026-12-28": {
-      "youtube": 519,
+      "youtube": 592,
       "suscriptores": 2240,
       "tiktok": 4057,
       "instagram": 1
@@ -400,17 +408,17 @@
     "youtube:BDty7O2pdzw": 55,
     "tiktok:BDty7O2pdzw": 2,
     "tiktok:K79R4Rd5qxE": 319,
-    "youtube:RO8H-y46srs": 59,
+    "youtube:RO8H-y46srs": 60,
     "tiktok:RO8H-y46srs": 2,
     "youtube:AUsOnP5aQng": 1370,
     "tiktok:AUsOnP5aQng": 830,
-    "youtube:YlHgsBNRkts": 739,
+    "youtube:YlHgsBNRkts": 745,
     "tiktok:YlHgsBNRkts": 735,
     "youtube:EAH4DHJD0tY": 128,
     "tiktok:EAH4DHJD0tY": 685,
-    "youtube:FaxDopQprBo": 66,
+    "youtube:FaxDopQprBo": 67,
     "tiktok:FaxDopQprBo": 23,
-    "youtube:I9HQuVit4zU": 349,
+    "youtube:I9HQuVit4zU": 351,
     "tiktok:I9HQuVit4zU": 731,
     "youtube:vzzoGOX0yoI": 38,
     "tiktok:vzzoGOX0yoI": 721,
@@ -419,7 +427,7 @@
     "youtube:dcN58le8ygs": 1,
     "youtube:ShD3VGZKMe4": 2,
     "youtube:GQDtzd_TfWY": 0,
-    "youtube:krdZJI8Ia7Q": 94,
+    "youtube:krdZJI8Ia7Q": 156,
     "tiktok:krdZJI8Ia7Q": 0,
     "instagram:8W0HCTJ27X0": 29,
     "instagram:BDty7O2pdzw": 4,
@@ -431,9 +439,10 @@
     "instagram:FaxDopQprBo": 12,
     "instagram:I9HQuVit4zU": 6,
     "instagram:vzzoGOX0yoI": 0,
-    "instagram:krdZJI8Ia7Q": 1
+    "instagram:krdZJI8Ia7Q": 1,
+    "youtube:eKWcHKd5VR0": 1
   },
-  "fecha": "2026-12-28T14:06:03+00:00",
+  "fecha": "2026-12-28T14:52:20+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -447,7 +456,7 @@
     "2026-12-28T12": 21.0,
     "2026-12-28T13": 23.0,
     "2026-12-28T14": 49.0,
-    "2026-12-28T15": 36.0
+    "2026-12-28T15": 109.0
   },
   "desconectadas": [],
   "avisados": {}
