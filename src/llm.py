@@ -71,7 +71,7 @@ class GeminiLLM:
                         raise LLMError(f"Gemini rechaza la petición: {exc}") from exc
                     log.warning("%s no disponible (error %s)", model, exc.code)
                     if exc.code == 404 or (exc.code == 429 and "PerDay" in str(exc)):
-                        self.models.remove(model)  # retirado o sin cupo hasta mañana
+                        self.models = [m for m in self.models if m != model]  # retirado o sin cupo hasta mañana
                 except (httpx2.TransportError, OSError) as exc:
                     log.warning("%s: fallo de red (%s)", model, type(exc).__name__)
             if not self.models:

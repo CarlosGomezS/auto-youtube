@@ -137,15 +137,20 @@ def match_scenes(looker: Looker | None, library: VisualLibrary, scenes: list[tup
     pending = [(i, text, query) for i, (text, query) in enumerate(scenes)]
     for turn in range(opts["rounds"]):
         retry = []
-        for start in range(0, len(pending), opts["batch"]):
-            batch = pending[start:start + opts["batch"]]
+        batches = [pending[i:i + opts["batch"]] for i in range(0, len(pending), opts["batch"])]
+
+        def review(batch: list[tuple[int, str, str]]) -> dict[int, tuple[list[Asset], str]]:
             first, last = max(batch[0][0] - 6, 0), batch[-1][0] + 7
             context = " ".join(text for text, _ in scenes[first:last])
             try:
-                found = _review(looker, library, batch, opts["candidates"], context, about)
+                return _review(looker, library, batch, opts["candidates"], context, about)
             except (LLMError, ValueError, KeyError, TypeError) as exc:
                 log.warning("No se han podido revisar %d escenas: %s", len(batch), exc)
-                continue
+                return {}
+
+        with ThreadPoolExecutor(3) as pool:  # varias tandas a la vez: en una historia de media hora son decenas
+            answers = list(pool.map(review, batches))
+        for batch, found in zip(batches, answers):
             for i, text, query in batch:
                 good, better = found.get(i, ([], ""))
                 if good:
