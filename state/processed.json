@@ -799,6 +799,70 @@
         "instagram": "6b327b060bb51f3d0dae52bf",
         "tiktok": "6b327bdafa4e9e096cda10a1"
       }
+    },
+    {
+      "video_hash": "66251b1226ff73d15f5be575",
+      "topic_hash": "e40127c25b80a7b30d538715",
+      "source_topic_hash": "e40127c25b80a7b30d538715",
+      "topic": "ajedrez padre pierde",
+      "status": "uploaded",
+      "youtube_id": "iGE87Eiep04",
+      "date": "2026-12-28T15:16:27+00:00",
+      "theme": "emotivo",
+      "title": "Por qué mi padre nunca me ganó al ajedrez",
+      "field": "padres e hijos",
+      "style": "gesto",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "Un campeón de ajedrez pierde a propósito cada domingo y apunta las sonrisas de su hijo",
+      "clips": [
+        "pixabay-v19600",
+        "pixabay-i2258681",
+        "pixabay-v19459",
+        "pixabay-i1080527",
+        "pixabay-i1080528",
+        "pixabay-i2756201",
+        "pixabay-i1444419",
+        "pixabay-v32386",
+        "pixabay-v41146",
+        "pixabay-v131993",
+        "pixabay-v4848",
+        "pixabay-i1743311"
+      ],
+      "sound": "piano y coro",
+      "sketch": [
+        "malísimo",
+        "rascaba",
+        "debajo",
+        "cabeza",
+        "ganado",
+        "encontré",
+        "campeón",
+        "jugadas",
+        "sonreído",
+        "derrota",
+        "nuestras",
+        "partidas",
+        "cocina",
+        "enseñó",
+        "convencido",
+        "rendía",
+        "armario",
+        "cuando",
+        "perdía",
+        "libreta",
+        "ajedrez",
+        "domingo"
+      ],
+      "text": "Mi padre me enseñó a jugar al ajedrez, y no me ganó nunca. Perdía cada domingo, en la mesa de la cocina. Se rascaba la cabeza, movía mal la reina y se rendía. Yo crecí convencido de que era malísimo. Cuando faltó, abrí su armario y encontré once copas. Había sido campeón de ajedrez. Y no me lo dijo jamás. Al lado, una libreta con todas nuestras partidas. Y debajo de cada derrota, la misma frase: hoy ha sonreído. Ayer jugué con mi hijo. Lo tenía ganado en dos jugadas. Moví mal la reina, y me rendí.",
+      "plan": {
+        "youtube": "2026-12-28T19:10:00+00:00",
+        "tiktok": "2026-12-28T20:00:00+00:00",
+        "instagram": "2026-12-28T19:20:00+00:00"
+      },
+      "posts": {
+        "instagram": "6b327d4e8529649be9c1a6a8",
+        "tiktok": "6b327d4e342c77b881311524"
+      }
     }
   ]
 }
