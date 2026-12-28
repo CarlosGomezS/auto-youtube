@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import logging
+import re
 import time
 from typing import Any, Protocol
 
@@ -69,7 +70,8 @@ class GeminiLLM:
                         raise LLMUnavailable("Gemini rechaza GEMINI_API_KEY: revisa el secreto") from exc
                     if exc.code == 400:
                         raise LLMError(f"Gemini rechaza la petición: {exc}") from exc
-                    log.warning("%s no disponible (error %s)", model, exc.code)
+                    limit = re.findall(r"quota(?:Id|Value)'?\"?: ['\"]?([\w-]+)", str(exc)) if exc.code == 429 else []
+                    log.warning("%s no disponible (error %s) %s", model, exc.code, " ".join(dict.fromkeys(limit)))
                     if exc.code == 404 or (exc.code == 429 and "PerDay" in str(exc)):
                         self.models = [m for m in self.models if m != model]  # retirado o sin cupo hasta mañana
                 except (httpx2.TransportError, OSError) as exc:

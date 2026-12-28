@@ -100,7 +100,7 @@ visuals:
   fallback_query: warm sunset light nature
   match:                   # Gemini mira las miniaturas y elige la que cuadra con cada frase
     enabled: true
-    models: [gemini-3.8-flash, gemini-3.6-flash, gemini-3.5-flash-lite]   # los largos usan otro orden
+    models: [gemini-3.5-flash-lite, gemini-3.6-flash, gemini-3.8-flash]   # mirar fotos lo hace bien el sencillo: el cupo de los buenos es para escribir
     candidates: 5          # imágenes que mira por escena
     batch: 12              # escenas por consulta
     rounds: 3              # si ninguna encaja, busca otra cosa y vuelve a mirar

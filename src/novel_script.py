@@ -72,10 +72,12 @@ gente, integrados en la narración y sin guiones: que se entienda quién habla.
 - visual_query: lo que se ve en ESA frase, no lo que significa. Si sale el protagonista, usa siempre su aspecto: {look}. Prefiere manos, \
 espaldas, siluetas, gente de lejos, objetos y lugares: así parece la misma persona. No repitas la misma búsqueda en frases seguidas; \
 alterna plano general, medio y detalle. Mantén la estación, la hora y el tipo de casa.
+- Frases sencillas, como se habla. Ni un adjetivo de adorno: nada de «luz cenicienta», «silencio espeso» o «sonrisa leve». Que pasen cosas: \
+en cada página alguien hace, decide, pregunta o descubre algo.
 - pause: vacío casi siempre. «short» tras una frase que pesa; «long», una o dos veces como mucho, en el silencio más importante."""
 
 CHECK = """Lee la historia completa como quien la oye por primera vez y busca solo fallos que notaría: nombres, edades o parentescos que \
-cambian, objetos que aparecen sin explicación, algo que se cuenta dos veces, una pregunta que no se responde, frases que no se entienden \
+cambian, objetos que aparecen sin explicación, una escena que se cuenta dos veces, una pregunta que no se responde, frases que no se entienden \
 de oído, un personaje que sabe lo que no puede saber.
 problems: hasta 3, los más graves, con el número de capítulo y cómo arreglarlo en concreto. Si no hay ninguno, lista vacía."""
 
@@ -92,6 +94,30 @@ def validate_scenes(data: Any, minimum: int, spanish: bool) -> list[str]:
     return errors + validate_chapters({"chapters": [{"paragraphs": [s["text"] for s in data["scenes"]]}]}, 1, minimum, spanish)
 
 
+def _grams(text: str) -> set[tuple[str, ...]]:
+    words = re.findall(r"\w+", text.lower())
+    return {tuple(words[i:i + 4]) for i in range(len(words) - 3)}
+
+
+def repeated(texts: list[str], told: list[str] | None = None) -> list[str]:
+    """Frases que ya se habían dicho, aunque cambie alguna palabra."""
+    seen = set().union(*map(_grams, told or []))
+    found = []
+    for text in texts:
+        grams = _grams(text)
+        if len(grams) >= 4 and len(grams & seen) / len(grams) > .35:
+            found.append(text)
+        seen |= grams
+    return found
+
+
+def repetition_errors(texts: list[str], told: list[str]) -> list[str]:
+    again = repeated(texts, told)
+    if len(again) <= max(1, len(texts) // 15):
+        return []
+    return [f"repites {len(again)} frases que ya están contadas, como «{again[0][:90]}»: escribe lo que pasa DESPUÉS, con hechos, gestos y diálogos nuevos"]
+
+
 def _check_plan(data: Any, count: int, spanish: bool) -> list[str]:
     errors = [e.message for e in Draft202012Validator(PLAN_SCHEMA).iter_errors(data)]
     if errors or not data["suitable"]:
@@ -102,36 +128,32 @@ def _check_plan(data: Any, count: int, spanish: bool) -> list[str]:
 
 class NovelScriptGenerator(LongScriptGenerator):
     def _chapter(self, system: str, plan: dict[str, Any], index: int, words: int, minimum: int, note: str = "") -> None:
-        """En dos mitades: el modelo desarrolla mejor un trozo corto que un capítulo entero, y no se queda corto."""
+        """Si el modelo se queda corto, no se tira lo escrito: se le pide que siga."""
         chapters, scenes = plan["chapters"], []
-        for half in (0, 1):
-            told = " ".join(s["text"] for c in chapters[:index] for s in c.get("scenes", [])) + " " + " ".join(s["text"] for s in scenes)
-            scenes += self._half(system, plan, index, half, told.strip(), words // 2, minimum // 2, note)
+        others = [s["text"] for i, c in enumerate(chapters) if i != index for s in c.get("scenes", [])]
+        before = [s["text"] for c in chapters[:index] for s in c["scenes"]]
+        for turn in range(4):
+            written = sum(len(s["text"].split()) for s in scenes)
+            if written >= minimum:
+                break
+            scenes += self._part(system, plan, index, turn, before, others, scenes, max(words - written, 150), note)
+        if sum(len(s["text"].split()) for s in scenes) < minimum * .75:
+            raise ScriptError(f"El capítulo {index + 1} se queda corto")
         chapters[index]["scenes"] = scenes
 
-    def _half(self, system: str, plan: dict[str, Any], index: int, half: int, told: str, words: int, minimum: int, note: str) -> list[dict[str, str]]:
-        chapters = plan["chapters"]
-        before = f"Lo ya contado, palabra por palabra; continúa con naturalidad:\n«{told[-9000:]}»\n\n" if told else ""
-        ending = ("Deja el capítulo a medias: la otra mitad viene después." if half == 0 and index else
-                  "Empieza en mitad de la escena, con algo que intrigue en la primera frase. Deja el capítulo a medias." if half == 0 else
-                  "Es el final de la historia: breve, sereno, con una imagen que se quede. Una reflexión de una o dos frases, sin moraleja ni despedidas."
-                  if index == len(chapters) - 1 else "Termina el capítulo con algo abierto.")
-        best: list[dict[str, Any]] = []
-
-        def check(data: Any) -> list[str]:
-            """Se piden las palabras justas, pero no se tira una buena página por unas pocas."""
-            if not validate_scenes(data, int(minimum * .75), self.spanish):
-                best.append(data)
-            return [] if len(best) >= 2 else validate_scenes(data, minimum, self.spanish)
-        request = CHAPTER.format(world=plan["world"], outline="\n".join(f"{i}. {c['title']}: {c['summary']}" for i, c in enumerate(chapters, 1)), before=before,
-                                 which="la primera mitad" if half == 0 else "la segunda mitad", least=max(8, minimum // 20),
-                                 number=index + 1, title=chapters[index]["title"], words=words, minimum=minimum, ending=ending, look=plan["protagonist_look"])
-        try:
-            answer = self._ask(system, request + (f"\n\nCorrige además esto, que fallaba en la versión anterior: {note}" if note else ""), SCENES_SCHEMA, check)
-        except ScriptError:
-            if not best:
-                raise
-            answer = best[-1]
+    def _part(self, system: str, plan: dict[str, Any], index: int, turn: int, before: list[str], others: list[str],
+              scenes: list[dict[str, str]], words: int, note: str) -> list[dict[str, str]]:
+        chapters, mine = plan["chapters"], [s["text"] for s in scenes]
+        # Solo el final de lo escrito: con el texto entero delante, el modelo tiende a copiarlo en vez de seguir.
+        tail = " ".join(" ".join([*before, *mine]).split()[-110:])
+        context = f"El relato va por aquí (ya está escrito: NO lo repitas, sigue a partir de ahí):\n«...{tail}»\n\n" if tail else ""
+        ending = ("Es el final de la historia: breve, sereno, con una imagen que se quede. Una reflexión de una o dos frases, sin moraleja ni despedidas." if index == len(chapters) - 1
+                  else "Empieza en mitad de la escena, con algo que intrigue en la primera frase." if index == 0 and not turn else "Termina el capítulo con algo abierto.")
+        request = CHAPTER.format(world=plan["world"], outline="\n".join(f"{i}. {c['title']}: {c['summary']}" for i, c in enumerate(chapters, 1)), before=context,
+                                 which="lo que falta" if turn else "el texto", least=max(6, words // 22), number=index + 1, title=chapters[index]["title"], words=words,
+                                 minimum=int(words * .8), ending=ending, look=plan["protagonist_look"])
+        answer = self._ask(system, request + (f"\n\nCorrige además esto, que fallaba en la versión anterior: {note}" if note else ""), SCENES_SCHEMA,
+                           lambda d: validate_scenes(d, 80, self.spanish) or repetition_errors([s["text"] for s in d["scenes"]], [*others, *mine]))
         return [{"text": capitalize(re.sub(r"\s+", " ", s["text"]).strip()), "visual_query": s["visual_query"].strip(), "pause": s["pause"]} for s in answer["scenes"]]
 
     def generate(self, idea: Idea, style: str = "", published: list[dict[str, str]] | None = None) -> dict[str, Any]:
@@ -162,6 +184,11 @@ class NovelScriptGenerator(LongScriptGenerator):
                     self._chapter(system, plan, p["chapter"] - 1, words, minimum, p["fix"])
         except ScriptError as exc:  # el repaso mejora, pero no es imprescindible
             log.warning("Sin repaso final: %s", exc)
+        everything = [s["text"] for c in plan["chapters"] for s in c["scenes"]]
+        again = repeated(everything)
+        log.info("Frases repetidas: %d de %d", len(again), len(everything))
+        if len(again) > len(everything) * .04:  # la última barrera: antes sin vídeo que con una historia que se repite
+            raise ScriptError(f"La historia se repite: {len(again)} de {len(everything)} frases")
         for i, c in enumerate(plan["chapters"], 1):
             scenes = c.pop("scenes")
             c["paragraphs"], c["visual_queries"], c["pauses"] = ([s[k] for s in scenes] for k in ("text", "visual_query", "pause"))
