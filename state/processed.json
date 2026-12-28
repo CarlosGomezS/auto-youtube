@@ -995,6 +995,78 @@
         "instagram": "6b32800d308dc3a0c626c99c",
         "tiktok": "6b32800eb3ada33986670f2a"
       }
+    },
+    {
+      "video_hash": "f5bce151739e67e23dbab0d7",
+      "topic_hash": "0f6a2124def0fc653d8d4575",
+      "source_topic_hash": "0f6a2124def0fc653d8d4575",
+      "topic": "barquero cruza pasajeros",
+      "status": "uploaded",
+      "youtube_id": "flh1QsSgCUk",
+      "date": "2026-12-28T15:33:30+00:00",
+      "theme": "emotivo",
+      "title": "Por qué el barquero cruzaba el lago sin llevar a nadie",
+      "field": "hermanos",
+      "style": "gesto",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "Un hombre cruza el lago cada amanecer para que su hermana, que no quiere ver a nadie, le conteste con una luz",
+      "clips": [
+        "pixabay-v49500",
+        "pixabay-v153507",
+        "pixabay-v181377",
+        "pixabay-v233610",
+        "pixabay-i2903830",
+        "pixabay-v156373",
+        "pixabay-v200249",
+        "pixabay-v45470",
+        "pixabay-v178031",
+        "pixabay-v31368"
+      ],
+      "sound": "celesta y cuerdas",
+      "sketch": [
+        "volvimos",
+        "decían",
+        "quiere",
+        "cabeza",
+        "mañana",
+        "volvía",
+        "esperaba",
+        "remaba",
+        "puerta",
+        "despacio",
+        "tiempo",
+        "ladera",
+        "pueblo",
+        "personas",
+        "enviudó",
+        "levantó",
+        "encendió",
+        "cruzaba",
+        "durante",
+        "remando",
+        "niebla",
+        "llegar",
+        "amanecer",
+        "minuto",
+        "querer",
+        "orilla",
+        "llevar",
+        "contesta",
+        "palabra",
+        "barquero",
+        "hermana",
+        "perdido"
+      ],
+      "text": "Cada amanecer, un barquero cruzaba el lago sin llevar a nadie. Remaba hasta la otra orilla, esperaba un minuto y volvía. En el pueblo decían que había perdido la cabeza. Un día me subí con él. Había niebla, y no dijo ni una palabra. Al llegar, levantó un farol y lo movió tres veces. En una casa de la ladera se encendió una luz. Es mi hermana, me dijo. Desde que enviudó, no quiere ver a nadie. No me abre la puerta. Pero cada mañana me contesta. Y volvimos remando, despacio. Hay personas a las que, durante un tiempo, solo se las puede querer desde la orilla.",
+      "plan": {
+        "youtube": "2026-12-29T13:10:00+00:00",
+        "tiktok": "2026-12-29T13:00:00+00:00",
+        "instagram": "2026-12-29T13:20:00+00:00"
+      },
+      "posts": {
+        "instagram": "6b32814c9efd29bb471bea32",
+        "tiktok": "6b32814dbea3262700e5a277"
+      }
     }
   ]
 }
