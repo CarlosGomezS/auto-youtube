@@ -56,3 +56,26 @@ def test_written_shorts_are_valid():
         done = finalize(s, "Pie.")
         assert done["scenes"][0]["clips"] and "Relato de ficción" in done["description"]
         assert ready_script(N(entries=[]), "guiones/cortos")
+
+
+def test_no_undefined_names():
+    """Un nombre sin definir en una rama poco usada no se nota hasta que falla en GitHub."""
+    import ast
+    import builtins
+    from src.config import ROOT
+    for path in (ROOT / "src").glob("*.py"):
+        tree = ast.parse(path.read_text(encoding="utf-8"))
+        known = set(dir(builtins)) | {"__file__"}
+        for node in ast.walk(tree):
+            if isinstance(node, (ast.FunctionDef, ast.ClassDef)):
+                known.add(node.name)
+            elif isinstance(node, (ast.Import, ast.ImportFrom)):
+                known |= {(a.asname or a.name).split(".")[0] for a in node.names}
+            elif isinstance(node, ast.arg):
+                known.add(node.arg)
+            elif isinstance(node, ast.Name) and not isinstance(node.ctx, ast.Load):
+                known.add(node.id)
+            elif isinstance(node, ast.ExceptHandler) and node.name:
+                known.add(node.name)
+        used = {n.id for n in ast.walk(tree) if isinstance(n, ast.Name) and isinstance(n.ctx, ast.Load)}
+        assert used <= known, f"{path.name}: {used - known}"

@@ -24,7 +24,7 @@ from .novel_script import NovelScriptGenerator
 from .music_maker import PALETTES
 from .outlier_finder import OutlierFinder, build_youtube_reader, fetch_transcript
 from .quota import QuotaExceeded, QuotaTracker
-from .script_generator import ScriptError, ScriptGenerator, UnsuitableTopic
+from .script_generator import ScriptError, ScriptGenerator, UnsuitableTopic, finalize
 from .replicate import keep_pending
 from .state_store import StateStore, write_json
 from .themes import get_theme
