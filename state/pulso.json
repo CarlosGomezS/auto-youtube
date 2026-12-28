@@ -532,7 +532,7 @@
       "averageTimeWatched": 3.98
     }
   ],
-  "buffer_fecha": "2026-12-28T15:47:43+00:00",
+  "buffer_fecha": "2026-12-28T15:50:30+00:00",
   "dias": {
     "2026-12-27": {
       "youtube": 863,
@@ -540,7 +540,7 @@
       "suscriptores": 2240
     },
     "2026-12-28": {
-      "youtube": 735,
+      "youtube": 756,
       "suscriptores": 2240,
       "tiktok": 4057,
       "instagram": 1
@@ -552,26 +552,26 @@
     "youtube:BDty7O2pdzw": 53,
     "tiktok:BDty7O2pdzw": 2,
     "tiktok:K79R4Rd5qxE": 319,
-    "youtube:RO8H-y46srs": 59,
+    "youtube:RO8H-y46srs": 55,
     "tiktok:RO8H-y46srs": 2,
     "youtube:AUsOnP5aQng": 1370,
     "tiktok:AUsOnP5aQng": 830,
-    "youtube:YlHgsBNRkts": 746,
+    "youtube:YlHgsBNRkts": 745,
     "tiktok:YlHgsBNRkts": 735,
-    "youtube:EAH4DHJD0tY": 125,
+    "youtube:EAH4DHJD0tY": 128,
     "tiktok:EAH4DHJD0tY": 685,
     "youtube:FaxDopQprBo": 67,
     "tiktok:FaxDopQprBo": 23,
-    "youtube:I9HQuVit4zU": 348,
+    "youtube:I9HQuVit4zU": 349,
     "tiktok:I9HQuVit4zU": 731,
     "youtube:vzzoGOX0yoI": 38,
     "tiktok:vzzoGOX0yoI": 721,
     "youtube:ovVTsVQvaLQ": 4,
-    "youtube:_K8h8HMXaP0": 2,
+    "youtube:_K8h8HMXaP0": 0,
     "youtube:dcN58le8ygs": 1,
-    "youtube:ShD3VGZKMe4": 1,
+    "youtube:ShD3VGZKMe4": 2,
     "youtube:GQDtzd_TfWY": 0,
-    "youtube:krdZJI8Ia7Q": 212,
+    "youtube:krdZJI8Ia7Q": 214,
     "tiktok:krdZJI8Ia7Q": 0,
     "instagram:8W0HCTJ27X0": 29,
     "instagram:BDty7O2pdzw": 4,
@@ -584,15 +584,15 @@
     "instagram:I9HQuVit4zU": 6,
     "instagram:vzzoGOX0yoI": 0,
     "instagram:krdZJI8Ia7Q": 1,
-    "youtube:eKWcHKd5VR0": 19,
+    "youtube:eKWcHKd5VR0": 20,
     "youtube:JHY4L40oAYs": 8,
     "youtube:iGE87Eiep04": 0,
-    "youtube:Xl_SV3MXMt8": 0,
+    "youtube:Xl_SV3MXMt8": 1,
     "youtube:Q9J15kcVeIk": 1,
-    "youtube:flh1QsSgCUk": 0,
-    "youtube:xKTvh_CwdJs": 5
+    "youtube:flh1QsSgCUk": 2,
+    "youtube:xKTvh_CwdJs": 15
   },
-  "fecha": "2026-12-28T15:47:43+00:00",
+  "fecha": "2026-12-28T15:50:30+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -607,7 +607,7 @@
     "2026-12-28T13": 23.0,
     "2026-12-28T14": 49.0,
     "2026-12-28T15": 109.0,
-    "2026-12-28T16": 143.0
+    "2026-12-28T16": 164.0
   },
   "desconectadas": [],
   "avisados": {}
