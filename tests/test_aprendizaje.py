@@ -58,7 +58,7 @@ def test_lessons_reach_the_writers(tmp_path, monkeypatch):
     assert L.write_lessons(Analyst(), "short") is None
     outlier = SimpleNamespace(title="Ajeno", views=9, ratio_median=5, published_at="2026-12-20T00:00:00Z", duration_seconds=40)
     L.remember_trends("short", [outlier, outlier])
-    L.RESULTS.write_text(json.dumps({"short": L.score([video("a", v) for v in (5, 50, 500, 900)])}))
+    L.RESULTS.write_text(json.dumps({"short": L.score([video("a", v) for v in (60, 90, 500, 900)])}))
     assert L.write_lessons(Analyst(), "short")["videos"] == 4 and "Ajeno" in seen[0]
     assert L.lessons_for("short") == {"repetir": ["abrir con un gesto"], "probar": ["amistad"]} and L.lessons_for("long") == {}
 
