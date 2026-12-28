@@ -1,0 +1,34 @@
+{
+  "name": "e169e9fce0dbb5b00ddd9d12",
+  "form": "short",
+  "file": "https://api.github.com/repos/CarlosGomezS/auto-youtube/releases/assets/957266424",
+  "thumb": "",
+  "body": {
+    "snippet": {
+      "title": "Por qué mi padre dejaba una manzanilla en urgencias",
+      "description": "Manzanilla de urgencias: Descubre la historia detrás de la infusión que un taxista dejaba cada noche a las tres de la madrugada en el hospital.\n\nUn recuerdo de infancia sobre la gratitud silenciosa hacia quienes velan por todos mientras la ciudad duerme.\n\n¿A quién te recuerda ese gesto que nadie agradece?\n\n#historiasemotivas #relatoscortos #gratitud\n\nRelato de ficción. Guion y voz creados con ayuda de inteligencia artificial.",
+      "tags": [
+        "manzanilla de urgencias",
+        "historias de taxistas",
+        "historias para emocionar",
+        "relatos nocturnos",
+        "gestos silenciosos",
+        "historias de padres e hijos",
+        "relatos cortos de vida",
+        "historias de guardia",
+        "agradecimiento sanitario",
+        "reflexiones de medianoche"
+      ],
+      "categoryId": "22",
+      "defaultLanguage": "es",
+      "defaultAudioLanguage": "es"
+    },
+    "status": {
+      "privacyStatus": "private",
+      "publishAt": "2026-12-28T17:10:00+00:00",
+      "selfDeclaredMadeForKids": false,
+      "containsSyntheticMedia": true
+    }
+  },
+  "when": "2026-12-28T17:10:00+00:00"
+}
