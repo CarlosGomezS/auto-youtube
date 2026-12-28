@@ -100,6 +100,11 @@ class Pixabay:
                                     hit.get("tags", ""), hit.get("webformatURL") or ""))
         return assets + loose[:3]  # antes una foto que encaje que un vídeo que no
 
+    def photos(self, query: str) -> list[Asset]:
+        """Fotos apaisadas y grandes, para la miniatura."""
+        return [Asset(f"pixabay-i{h['id']}", h["largeImageURL"], "image", h["user"], h["pageURL"], h.get("tags", ""), h.get("webformatURL") or "")
+                for h in self._get("https://pixabay.com/api/", query, image_type="photo", orientation="horizontal", min_width=1280)]
+
 
 class Offline:
     def search(self, query: str, portrait: bool) -> list[Asset]:

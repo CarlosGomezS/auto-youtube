@@ -236,7 +236,7 @@ def write_lessons(llm: LLM, form: str, extra: dict[str, Any] | None = None) -> d
     rows.sort(key=lambda r: -r["score"])
     shown = rows if len(rows) <= 16 else rows[:8] + rows[-8:]
     lessons = _read(LESSONS, {})
-    data = {"formato": "Shorts de menos de un minuto" if form == "short" else "vídeos largos con varias historias",
+    data = {"formato": "Shorts de menos de un minuto" if form == "short" else "vídeos largos: desde el 28 de diciembre, una sola historia de media hora; antes, colecciones",
             "videos_puntuados": len(rows),
             "videos_propios": [{"titulo": r["title"], "nota": r["score"], "redes": r["networks"], "tema": r["field"],
                                 "estructura": r["style"], "aguante": {k: v for k, v in (r.get("retencion") or {}).items() if k != "curva"}, "texto": r["text"][:900]} for r in shown],

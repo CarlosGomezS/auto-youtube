@@ -166,7 +166,7 @@ state:
 profiles:
   long:
     experiment:
-      themes: [historias]    # en reserva: relatos, dormir, misterios, documental, epico_largo, quepasaria_largo, miedo_largo
+      themes: [novela]       # una sola historia de media hora. En reserva: historias, relatos, dormir, misterios, documental, epico_largo, quepasaria_largo, miedo_largo
       min_videos: 3
     content:
       theme: dormir
@@ -320,6 +320,31 @@ theme_settings:
     render: {grade: night, loudness_lufs: -16}
     music: {palettes: [misterio], loudness_lufs: -29}
     upload: {category_id: 24}
+  novela:
+    content:
+      keywords: [historias emotivas, relatos emotivos narrados, historias para reflexionar, historias de vida que emocionan]
+    outliers: {source_duration: any}
+    sleep:
+      collection: true     # un plano por frase, con subtítulos
+      novel: true          # una sola historia por capítulos
+      label: Historia completa
+      minutes: 30
+      chapters: 10
+      stories_per_request: 2    # capítulos por narración: 5 voces por vídeo
+      words_per_story: 520      # palabras por capítulo; se piden de más porque el modelo se queda corto
+      min_words_per_story: 420
+      words_per_minute: 158
+      min_minutes: 25
+      paragraph_pause: 0.5
+      chapter_pause: 2
+      tail_seconds: 12
+      shot_seconds: 5.5
+      noise_db: -90
+      calm_music: false
+      music_pieces: 9
+    voice: {edge_rate: "-14%", edge_pitch: "-14Hz"}
+    visuals: {fallback_query: warm sunset light nature, match: {candidates: 6}}
+    music: {loudness_lufs: -34}
   historias:
     content:
       keywords: [historias emotivas, relatos emotivos narrados, historias para reflexionar, historias de vida que emocionan]

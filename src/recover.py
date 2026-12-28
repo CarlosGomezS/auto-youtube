@@ -39,7 +39,7 @@ def main() -> int:
     lines = [f"### Rescatado: {script['title']}", ""]
     publish(cfg, state, QuotaTracker(ROOT / cfg["state"]["quota_file"], cfg["quota"]), build_uploader_client(), folder / "video.mp4",
             next(folder.glob("*.jpg"), folder / "x"), script,
-            {"video_id": f"rescate:{script['title']}", "source_title": "", "topic": script["topic"], "theme": "historias" if form == "long" else "emotivo", "title": script["title"],
+            {"video_id": f"rescate:{script['title']}", "source_title": "", "topic": script["topic"], "theme": ("novela" if script.get("world") else "historias") if form == "long" else "emotivo", "title": script["title"],
              "field": None, "style": None, "voice": None, "twist": script["original_angle"][:300], "clips": [], "sound": None, **story_details(script, form)},
             moments, list(moments), [], lines)
     summarize(lines)

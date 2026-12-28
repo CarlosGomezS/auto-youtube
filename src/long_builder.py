@@ -10,6 +10,8 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any
 
+import requests
+
 from . import pieces, tts, visuals
 from .config import video_size
 from .long_script import add_chapters
@@ -17,10 +19,11 @@ from .media import MediaError, duration, ffmpeg, probe
 from .music_maker import make_music
 from .narrator import Narrator, NarratorUnavailable
 from .subtitles import write_subtitles
-from .thumbnail import build_night_thumbnail
+from .thumbnail import build_night_thumbnail, build_story_thumbnail
 from .tts import Word
 from .video_builder import FONTS, GRADES, BuiltVideo, plan_shots, render_shot, validate_video
-from .visual_match import build_looker, match_scenes
+from .visual_match import build_looker, choose_cover, match_scenes
+from .visuals import download
 
 log = logging.getLogger("largo")
 
@@ -37,7 +40,8 @@ def tell_stories(chapters: list[dict[str, Any]], narrator: Narrator, sleep: dict
     for first in range(0, len(chapters), step):
         batch = chapters[first:first + step]
         texts = [p for c in batch for p in c["paragraphs"]]
-        pauses = [("long" if i in (0, len(c["paragraphs"]) - 1) else "") for c in batch for i in range(len(c["paragraphs"]))]
+        # En las colecciones, silencio tras el rótulo; en una historia única, los que marca el guion.
+        pauses = [("long" if i == len(c["paragraphs"]) - 1 or (i == 0 and "pauses" not in c) else c.get("pauses", [""] * (i + 1))[i]) for c in batch for i in range(len(c["paragraphs"]))]
         take = narrator.tell(texts, pauses, workdir / f"toma_{first:02d}.wav")
         used, begin = 0, 0.0
         for n, chapter in enumerate(batch):
@@ -192,19 +196,30 @@ def prepare_clips(chapters: list[dict[str, Any]], cover_query: str, cfg: dict[st
 
 
 def story_clips(chapters: list[dict[str, Any]], ends: list[float], total: float, cfg: dict[str, Any],
-                cover_query: str, workdir: Path, words: list[Word]) -> tuple[list[str], visuals.VisualLibrary, Path]:
+                cover_query: str, workdir: Path, words: list[Word], about: str = "", phrase: str = "") -> tuple[list[str], visuals.VisualLibrary, Path]:
     """Un plano para cada frase, justo lo que dura la frase. Devuelve los planos en orden."""
     library, size, fps = visuals.VisualLibrary(cfg["visuals"], video_size(cfg), workdir), video_size(cfg), cfg["render"]["fps"]
     scenes = [s for c in chapters for s in zip(c["paragraphs"], c["visual_queries"])]
     # La portada también se revisa, como una escena más.
-    match_scenes(build_looker(cfg), library, [*scenes, (chapters[0]["title"], cover_query)], cfg["visuals"]["match"])
+    match_scenes(build_looker(cfg), library, [*scenes, (chapters[0]["title"], cover_query)], cfg["visuals"]["match"], about)
     cover = workdir / "portada.png"
-    source, kind = library.get(cover_query, 9999, len(scenes))
-    try:
-        ffmpeg(*(["-ss", 1.5] if kind == "video" else []), "-i", source, "-frames:v", 1, cover)
-    except MediaError:
-        cover.unlink(missing_ok=True)
-    source.unlink(missing_ok=True)
+    picked = choose_cover(build_looker(cfg), library, [cover_query, " ".join(cover_query.split()[:2])], phrase, about) if about else None
+    if picked:
+        try:
+            download(picked[0].url, cover)
+            library.used.add(picked[0].uid)
+            library.credits[picked[0].uid] = f"{picked[0].author} ({picked[0].page})"
+            library.cover_subject = picked[1]
+        except (requests.RequestException, MediaError) as exc:
+            log.warning("Foto de portada sin descargar: %s", exc)
+            picked = None
+    source, kind = library.get(cover_query, 9999, len(scenes)) if not picked else (cover, "ya")
+    if not picked:
+        try:
+            ffmpeg(*(["-ss", 1.5] if kind == "video" else []), "-i", source, "-frames:v", 1, cover)
+        except MediaError:
+            cover.unlink(missing_ok=True)
+        source.unlink(missing_ok=True)
     shots = plan_shots(ends, total, cfg["sleep"]["shot_seconds"], fps)
     order = [f"p_{i:03d}.mp4" for i in range(len(shots))]
     subtitles = ""
@@ -279,7 +294,7 @@ def build_long_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, 
         raise MediaError(f"La narración solo dura {spoken / 60:.1f} minutos")
 
     if sleep.get("collection"):
-        order, library, cover = story_clips(chapters, ends, total, cfg, script["thumbnail_query"], workdir, words)
+        order, library, cover = story_clips(chapters, ends, total, cfg, script["thumbnail_query"], workdir, words, script.get("world", ""), script["thumbnail_text"])
     else:
         clips, library, cover = prepare_clips(chapters, script["thumbnail_query"], cfg, workdir)
         order = sequence([*starts[1:], total], clips, total + 1)
@@ -305,7 +320,7 @@ def build_long_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, 
     seconds = validate_video(final, video_size(cfg), total, tolerance=3)
     log.info("MP4 validado: %.1f min, %.0f MB", seconds / 60, final.stat().st_size / 1e6)
 
-    if sleep.get("collection") and words:
+    if sleep.get("collection") and words and not sleep.get("novel"):
         try:  # para sacar luego cada historia en vertical; si falla, el largo sale igual
             pieces.cut_material(chapters, voice, ends, words, sleep["chapter_pause"], output / "trozos.zip")
         except Exception as exc:  # noqa: BLE001
@@ -314,6 +329,10 @@ def build_long_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, 
     log.info("Descripción: %s", script["description"].replace("\n", " / "))
     if not cover.exists():
         ffmpeg("-ss", 3, "-i", workdir / order[0], "-frames:v", 1, cover)
+    if sleep.get("novel"):
+        thumbnail = build_story_thumbnail(cover, script["thumbnail_text"], FONTS / "CrimsonText-SemiBold.ttf", output / "miniatura.jpg", sleep["label"],
+                                          getattr(library, "cover_subject", None))
+        return BuiltVideo(final, thumbnail, final, seconds, sorted(set(library.credits.values())), list(library.credits))
     thumbnail = build_night_thumbnail(cover, script["thumbnail_text"], FONTS / "CrimsonText-SemiBold.ttf", output / "miniatura.jpg",
                                       label=sleep["label"])
     return BuiltVideo(final, thumbnail, final, seconds, sorted(set(library.credits.values())),
