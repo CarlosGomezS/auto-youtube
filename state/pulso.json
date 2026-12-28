@@ -1,6 +1,70 @@
 {
   "buffer": [
     {
+      "id": "6b32814c9efd29bb471bea32",
+      "updated": "2026-12-28T15:33:32.817Z",
+      "network": "instagram",
+      "title": "por qué el barquero cruzaba el lago sin llevar a nadie",
+      "url": "https://www.instagram.com/reel/Dhf2vSmAwtr/",
+      "sent": "2026-12-28T15:46:22.624Z"
+    },
+    {
+      "id": "6b32800d308dc3a0c626c99c",
+      "updated": "2026-12-28T15:28:13.269Z",
+      "network": "instagram",
+      "title": "por qué mi vecina tocaba el piano con la ventana abierta en enero",
+      "url": "https://www.instagram.com/reel/Dhf2qX7vl5G/",
+      "sent": "2026-12-28T15:45:47.088Z"
+    },
+    {
+      "id": "6b327e95fc98c3714231fcd6",
+      "updated": "2026-12-28T15:21:57.511Z",
+      "network": "instagram",
+      "title": "por qué mi vecino barría la acera de quien no le hablaba",
+      "url": "https://www.instagram.com/reel/Dhf2qdFNsCV/",
+      "sent": "2026-12-28T15:45:47.613Z"
+    },
+    {
+      "id": "6b327e9561da62bb5d111df0",
+      "updated": "2026-12-28T15:21:57.860Z",
+      "network": "tiktok",
+      "title": "por qué mi vecino barría la acera de quien no le hablaba",
+      "url": "https://tiktok.com/@unminparasentir/video/7724381428003114273",
+      "sent": "2026-12-28T15:46:30.327Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    },
+    {
+      "id": "6b327d4e8529649be9c1a6a8",
+      "updated": "2026-12-28T15:16:30.400Z",
+      "network": "instagram",
+      "title": "por qué mi padre nunca me ganó al ajedrez",
+      "url": "https://www.instagram.com/reel/Dhf2qlZqkdH/",
+      "sent": "2026-12-28T15:45:49.403Z"
+    },
+    {
+      "id": "6b327d4e342c77b881311524",
+      "updated": "2026-12-28T15:16:30.677Z",
+      "network": "tiktok",
+      "title": "por qué mi padre nunca me ganó al ajedrez",
+      "url": "https://tiktok.com/@unminparasentir/video/7724381400161439015",
+      "sent": "2026-12-28T15:46:28.935Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    },
+    {
       "id": "6b327bdafa4e9e096cda10a1",
       "updated": "2026-12-28T15:10:18.373Z",
       "network": "tiktok",
@@ -412,7 +476,7 @@
       "averageTimeWatched": 3.98
     }
   ],
-  "buffer_fecha": "2026-12-28T15:39:57+00:00",
+  "buffer_fecha": "2026-12-28T15:46:31+00:00",
   "dias": {
     "2026-12-27": {
       "youtube": 863,
@@ -420,38 +484,38 @@
       "suscriptores": 2240
     },
     "2026-12-28": {
-      "youtube": 712,
+      "youtube": 729,
       "suscriptores": 2240,
       "tiktok": 4057,
       "instagram": 1
     }
   },
   "ultimas": {
-    "youtube:8W0HCTJ27X0": 495,
+    "youtube:8W0HCTJ27X0": 501,
     "tiktok:8W0HCTJ27X0": 9,
     "youtube:BDty7O2pdzw": 53,
     "tiktok:BDty7O2pdzw": 2,
     "tiktok:K79R4Rd5qxE": 319,
-    "youtube:RO8H-y46srs": 59,
+    "youtube:RO8H-y46srs": 60,
     "tiktok:RO8H-y46srs": 2,
     "youtube:AUsOnP5aQng": 1370,
     "tiktok:AUsOnP5aQng": 830,
-    "youtube:YlHgsBNRkts": 746,
+    "youtube:YlHgsBNRkts": 745,
     "tiktok:YlHgsBNRkts": 735,
     "youtube:EAH4DHJD0tY": 125,
     "tiktok:EAH4DHJD0tY": 685,
     "youtube:FaxDopQprBo": 67,
     "tiktok:FaxDopQprBo": 23,
-    "youtube:I9HQuVit4zU": 349,
+    "youtube:I9HQuVit4zU": 351,
     "tiktok:I9HQuVit4zU": 731,
     "youtube:vzzoGOX0yoI": 38,
     "tiktok:vzzoGOX0yoI": 721,
     "youtube:ovVTsVQvaLQ": 4,
     "youtube:_K8h8HMXaP0": 2,
     "youtube:dcN58le8ygs": 1,
-    "youtube:ShD3VGZKMe4": 1,
+    "youtube:ShD3VGZKMe4": 2,
     "youtube:GQDtzd_TfWY": 0,
-    "youtube:krdZJI8Ia7Q": 208,
+    "youtube:krdZJI8Ia7Q": 211,
     "tiktok:krdZJI8Ia7Q": 0,
     "instagram:8W0HCTJ27X0": 29,
     "instagram:BDty7O2pdzw": 4,
@@ -464,15 +528,15 @@
     "instagram:I9HQuVit4zU": 6,
     "instagram:vzzoGOX0yoI": 0,
     "instagram:krdZJI8Ia7Q": 1,
-    "youtube:eKWcHKd5VR0": 17,
+    "youtube:eKWcHKd5VR0": 18,
     "youtube:JHY4L40oAYs": 8,
     "youtube:iGE87Eiep04": 0,
     "youtube:Xl_SV3MXMt8": 0,
     "youtube:Q9J15kcVeIk": 0,
     "youtube:flh1QsSgCUk": 0,
-    "youtube:xKTvh_CwdJs": 0
+    "youtube:xKTvh_CwdJs": 3
   },
-  "fecha": "2026-12-28T15:43:57+00:00",
+  "fecha": "2026-12-28T15:46:31+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -487,7 +551,7 @@
     "2026-12-28T13": 23.0,
     "2026-12-28T14": 49.0,
     "2026-12-28T15": 109.0,
-    "2026-12-28T16": 120.0
+    "2026-12-28T16": 137.0
   },
   "desconectadas": [],
   "avisados": {}
