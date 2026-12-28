@@ -1,6 +1,22 @@
 {
   "buffer": [
     {
+      "id": "6b321da95e47106afe552bb6",
+      "updated": "2026-12-28T08:28:25.274Z",
+      "network": "tiktok",
+      "title": "por qué el viejo revisor reserva dos asientos",
+      "url": "https://tiktok.com/@unminparasentir/video/7724354907637075239",
+      "sent": "2026-12-28T14:03:16.517Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    },
+    {
       "id": "6b321b20f9cc51f51ec19ae6",
       "updated": "2026-12-28T12:02:46.335Z",
       "network": "tiktok",
@@ -18,11 +34,20 @@
     },
     {
       "id": "6b321b1fdb0813d082b80664",
-      "updated": "2026-12-28T08:17:35.772Z",
+      "updated": "2026-12-28T13:50:09.900Z",
       "network": "instagram",
       "title": "el margen que dos impresores guardaban sin hablar",
       "url": "https://www.instagram.com/reel/DhffPWSRRwg/",
-      "sent": "2026-12-28T12:21:01.357Z"
+      "sent": "2026-12-28T12:21:01.357Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 100,
+      "views": 1,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.07,
+      "averageTimeWatched": 2.21,
+      "reach": 1
     },
     {
       "id": "6b313c8c3e18cd5004c27d3b",
@@ -42,11 +67,20 @@
     },
     {
       "id": "6b313bb84276e63d63990c4e",
-      "updated": "2026-12-27T16:24:24.699Z",
+      "updated": "2026-12-28T13:50:09.901Z",
       "network": "instagram",
       "title": "por qué el viejo relojero adelantaba las horas",
       "url": "https://www.instagram.com/reel/DhdWeKIpNLR/",
-      "sent": "2026-12-27T16:27:23.718Z"
+      "sent": "2026-12-27T16:27:23.718Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 50,
+      "views": 6,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.25,
+      "averageTimeWatched": 5.01,
+      "reach": 2
     },
     {
       "id": "6b313a390bfafb393b93281c",
@@ -66,11 +100,20 @@
     },
     {
       "id": "6b3139653e18cd5004c1078b",
-      "updated": "2026-12-27T16:14:29.749Z",
+      "updated": "2026-12-28T13:50:09.901Z",
       "network": "instagram",
       "title": "lo que mi madre guardaba en el fondo del cajón",
       "url": "https://www.instagram.com/reel/DhdVV_6NrrH/",
-      "sent": "2026-12-27T16:17:45.681Z"
+      "sent": "2026-12-27T16:17:45.681Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 4,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.29,
+      "averageTimeWatched": 5.71,
+      "reach": 2
     },
     {
       "id": "6b31378e7b4f623d927ed555",
@@ -90,11 +133,20 @@
     },
     {
       "id": "6b3136bb099bea9d03158419",
-      "updated": "2026-12-27T16:03:07.169Z",
+      "updated": "2026-12-28T13:50:09.901Z",
       "network": "instagram",
       "title": "por qué mi madre guardaba folletos de farmacia",
       "url": "https://www.instagram.com/reel/DhdULQ7PAsR/",
-      "sent": "2026-12-27T16:07:37.673Z"
+      "sent": "2026-12-27T16:07:37.673Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 12,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 1.95,
+      "averageTimeWatched": 10.63,
+      "reach": 10
     },
     {
       "id": "6b3135337b4f623d927da3c6",
@@ -114,11 +166,20 @@
     },
     {
       "id": "6b3134d8becfa9820183c839",
-      "updated": "2026-12-27T15:55:04.633Z",
+      "updated": "2026-12-28T13:50:09.901Z",
       "network": "instagram",
       "title": "el secreto tras las fotos borrosas del abuelo",
       "url": "https://www.instagram.com/reel/DhdTDGJOwso/",
-      "sent": "2026-12-27T15:56:02.625Z"
+      "sent": "2026-12-27T15:56:02.625Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 3.7,
+      "views": 29,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 4.48,
+      "averageTimeWatched": 9.6,
+      "reach": 27
     },
     {
       "id": "6b312efc099bea9d0312d0ff",
@@ -138,11 +199,20 @@
     },
     {
       "id": "6b312eb37b4f623d927b880e",
-      "updated": "2026-12-27T15:28:51.603Z",
+      "updated": "2026-12-28T13:50:09.901Z",
       "network": "instagram",
       "title": "lo que mi abuelo guardaba en aquella vieja hucha",
       "url": "https://www.instagram.com/reel/DhdQDLTBA8t/",
-      "sent": "2026-12-27T15:29:50.680Z"
+      "sent": "2026-12-27T15:29:50.680Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 5,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.41,
+      "averageTimeWatched": 4.12,
+      "reach": 5
     },
     {
       "id": "6b312d5abecfa982018175ab",
@@ -162,43 +232,88 @@
     },
     {
       "id": "6b312d137b4f623d927af004",
-      "updated": "2026-12-27T15:21:55.427Z",
+      "updated": "2026-12-28T13:50:09.901Z",
       "network": "instagram",
       "title": "por qué mi padre guardaba billetes de tren caducados",
       "url": "https://www.instagram.com/reel/DhdPQRSusjR/",
-      "sent": "2026-12-27T15:22:55.005Z"
+      "sent": "2026-12-27T15:22:55.005Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 6,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.69,
+      "averageTimeWatched": 5.91,
+      "reach": 6
     },
     {
       "id": "6b312b7c7b4f623d927a1ff7",
-      "updated": "2026-12-27T15:15:08.777Z",
+      "updated": "2026-12-28T13:50:09.901Z",
       "network": "instagram",
       "title": "por qué mi hermano nunca aró esa linde",
       "url": "https://www.instagram.com/reel/DhdOiSPhHsy/",
-      "sent": "2026-12-27T15:18:24.282Z"
+      "sent": "2026-12-27T15:18:24.282Z",
+      "reactions": 2,
+      "comments": 0,
+      "engagementRate": 20,
+      "views": 13,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 4.48,
+      "averageTimeWatched": 24.42,
+      "reach": 10
     },
     {
       "id": "6b3129ea463a1e36786c5bf9",
-      "updated": "2026-12-27T15:08:26.185Z",
+      "updated": "2026-12-28T13:50:09.901Z",
       "network": "instagram",
       "title": "la carta de amor que tardó treinta años en llegar",
       "url": "https://www.instagram.com/reel/DhdOKqHhf1M/",
-      "sent": "2026-12-27T15:13:51.313Z"
+      "sent": "2026-12-27T15:13:51.313Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 16.67,
+      "views": 7,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.33,
+      "averageTimeWatched": 2.49,
+      "reach": 6
     },
     {
       "id": "6b312859cd21efd2629a102c",
-      "updated": "2026-12-27T15:01:45.228Z",
+      "updated": "2026-12-28T13:50:09.901Z",
       "network": "instagram",
       "title": "por qué el autobús de medianoche cambiaba su ruta",
       "url": "https://www.instagram.com/reel/DhdNE0MhWik/",
-      "sent": "2026-12-27T15:04:56.266Z"
+      "sent": "2026-12-27T15:04:56.266Z",
+      "reactions": 2,
+      "comments": 0,
+      "engagementRate": 100,
+      "views": 3,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.19,
+      "averageTimeWatched": 3.77,
+      "reach": 2
     },
     {
       "id": "6b3126c7becfa982017e38e6",
-      "updated": "2026-12-27T14:55:03.415Z",
+      "updated": "2026-12-28T13:50:09.901Z",
       "network": "instagram",
       "title": "por qué aparecían guantes de lana en aquel viejo farol",
       "url": "https://www.instagram.com/reel/DhdMLbGufHW/",
-      "sent": "2026-12-27T14:56:02.369Z"
+      "sent": "2026-12-27T14:56:02.369Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0.08,
+      "averageTimeWatched": 4.81,
+      "reach": 0
     },
     {
       "id": "6b311f447b4f623d92750a85",
@@ -265,7 +380,7 @@
       "averageTimeWatched": 3.98
     }
   ],
-  "buffer_fecha": "2026-12-28T12:44:17+00:00",
+  "buffer_fecha": "2026-12-28T14:06:03+00:00",
   "dias": {
     "2026-12-27": {
       "youtube": 863,
@@ -273,9 +388,10 @@
       "suscriptores": 2240
     },
     "2026-12-28": {
-      "youtube": 483,
+      "youtube": 519,
       "suscriptores": 2240,
-      "tiktok": 4057
+      "tiktok": 4057,
+      "instagram": 1
     }
   },
   "ultimas": {
@@ -303,10 +419,21 @@
     "youtube:dcN58le8ygs": 1,
     "youtube:ShD3VGZKMe4": 2,
     "youtube:GQDtzd_TfWY": 0,
-    "youtube:krdZJI8Ia7Q": 58,
-    "tiktok:krdZJI8Ia7Q": 0
+    "youtube:krdZJI8Ia7Q": 94,
+    "tiktok:krdZJI8Ia7Q": 0,
+    "instagram:8W0HCTJ27X0": 29,
+    "instagram:BDty7O2pdzw": 4,
+    "instagram:K79R4Rd5qxE": 5,
+    "instagram:RO8H-y46srs": 6,
+    "instagram:AUsOnP5aQng": 13,
+    "instagram:YlHgsBNRkts": 3,
+    "instagram:EAH4DHJD0tY": 7,
+    "instagram:FaxDopQprBo": 12,
+    "instagram:I9HQuVit4zU": 6,
+    "instagram:vzzoGOX0yoI": 0,
+    "instagram:krdZJI8Ia7Q": 1
   },
-  "fecha": "2026-12-28T13:51:30+00:00",
+  "fecha": "2026-12-28T14:06:03+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -319,7 +446,8 @@
     "2026-12-28T11": 3.0,
     "2026-12-28T12": 21.0,
     "2026-12-28T13": 23.0,
-    "2026-12-28T14": 49.0
+    "2026-12-28T14": 49.0,
+    "2026-12-28T15": 36.0
   },
   "desconectadas": [],
   "avisados": {}
