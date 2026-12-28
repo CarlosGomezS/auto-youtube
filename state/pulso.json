@@ -1,6 +1,30 @@
 {
   "buffer": [
     {
+      "id": "6b327bdafa4e9e096cda10a1",
+      "updated": "2026-12-28T15:10:18.373Z",
+      "network": "tiktok",
+      "title": "por qué un perro que no era mío me acompañaba a casa",
+      "url": "https://tiktok.com/@unminparasentir/video/7724372544458886439",
+      "sent": "2026-12-28T15:12:03.718Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    },
+    {
+      "id": "6b327b060bb51f3d0dae52bf",
+      "updated": "2026-12-28T15:06:46.229Z",
+      "network": "instagram",
+      "title": "por qué un perro que no era mío me acompañaba a casa",
+      "url": "https://www.instagram.com/reel/Dhfy5OXTfvJ/",
+      "sent": "2026-12-28T15:18:02.620Z"
+    },
+    {
       "id": "6b321da95e47106afe552bb6",
       "updated": "2026-12-28T08:28:25.274Z",
       "network": "tiktok",
@@ -388,7 +412,7 @@
       "averageTimeWatched": 3.98
     }
   ],
-  "buffer_fecha": "2026-12-28T14:52:20+00:00",
+  "buffer_fecha": "2026-12-28T15:39:57+00:00",
   "dias": {
     "2026-12-27": {
       "youtube": 863,
@@ -396,7 +420,7 @@
       "suscriptores": 2240
     },
     "2026-12-28": {
-      "youtube": 681,
+      "youtube": 686,
       "suscriptores": 2240,
       "tiktok": 4057,
       "instagram": 1
@@ -408,13 +432,13 @@
     "youtube:BDty7O2pdzw": 53,
     "tiktok:BDty7O2pdzw": 2,
     "tiktok:K79R4Rd5qxE": 319,
-    "youtube:RO8H-y46srs": 59,
+    "youtube:RO8H-y46srs": 55,
     "tiktok:RO8H-y46srs": 2,
-    "youtube:AUsOnP5aQng": 1370,
+    "youtube:AUsOnP5aQng": 1360,
     "tiktok:AUsOnP5aQng": 830,
-    "youtube:YlHgsBNRkts": 746,
+    "youtube:YlHgsBNRkts": 745,
     "tiktok:YlHgsBNRkts": 735,
-    "youtube:EAH4DHJD0tY": 125,
+    "youtube:EAH4DHJD0tY": 128,
     "tiktok:EAH4DHJD0tY": 685,
     "youtube:FaxDopQprBo": 67,
     "tiktok:FaxDopQprBo": 23,
@@ -423,11 +447,11 @@
     "youtube:vzzoGOX0yoI": 38,
     "tiktok:vzzoGOX0yoI": 721,
     "youtube:ovVTsVQvaLQ": 4,
-    "youtube:_K8h8HMXaP0": 2,
+    "youtube:_K8h8HMXaP0": 0,
     "youtube:dcN58le8ygs": 1,
     "youtube:ShD3VGZKMe4": 2,
     "youtube:GQDtzd_TfWY": 0,
-    "youtube:krdZJI8Ia7Q": 198,
+    "youtube:krdZJI8Ia7Q": 200,
     "tiktok:krdZJI8Ia7Q": 0,
     "instagram:8W0HCTJ27X0": 29,
     "instagram:BDty7O2pdzw": 4,
@@ -443,7 +467,7 @@
     "youtube:eKWcHKd5VR0": 16,
     "youtube:JHY4L40oAYs": 8
   },
-  "fecha": "2026-12-28T15:39:19+00:00",
+  "fecha": "2026-12-28T15:39:57+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -458,7 +482,7 @@
     "2026-12-28T13": 23.0,
     "2026-12-28T14": 49.0,
     "2026-12-28T15": 109.0,
-    "2026-12-28T16": 89.0
+    "2026-12-28T16": 94.0
   },
   "desconectadas": [],
   "avisados": {}
