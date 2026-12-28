@@ -28,7 +28,7 @@ class Writer:
         if "problems" in keys:
             return json.dumps({"problems": [{"chapter": 4, "fix": "Carmen no puede saber lo de la carta todavía"}]})
         return json.dumps({"scenes": [{"text": f"Aquella mañana Carmen dejó la taza número {i} junto a la ventana y esperó a que alguien subiera por la escalera, como había hecho siempre.",
-                                       "visual_query": "old woman hands cup", "pause": "short" if i == 3 else ""} for i in range(20)]})
+                                       "visual_query": "old woman hands cup", "pause": "short" if i == 3 else ""} for i in range(10)]})
 
 
 def test_one_story_by_chapters(monkeypatch):
@@ -38,7 +38,7 @@ def test_one_story_by_chapters(monkeypatch):
     writer = Writer()
     script = NovelScriptGenerator(cfg, writer).generate(Idea(topic="La silla"), "ausencia")
     assert len(script["chapters"]) == 10 and all(len(c["paragraphs"]) == len(c["visual_queries"]) == len(c["pauses"]) == 20 for c in script["chapters"])
-    assert len(writer.asked) == 2 + 10 + 1 + 1 and "Lo ya contado" in writer.asked[3] and "Carmen no puede saber" in writer.asked[-1]
+    assert len(writer.asked) == 2 + 20 + 1 + 2 and "Lo ya contado" in writer.asked[3] and "la segunda mitad" in writer.asked[3] and "Carmen no puede saber" in writer.asked[-1]
     assert script["footer"].startswith("Relato de ficción")
     details = story_details(script, "long")
     assert len(details["stories"]) == 1 and details["stories"][0]["title"] == script["title"]
@@ -70,3 +70,18 @@ def test_the_person_always_ends_on_the_right(tmp_path):
     image = Image.open(out).convert("L")
     assert image.size == (1280, 720)
     assert ImageStat.Stat(image.crop((880, 250, 980, 400))).mean[0] > ImageStat.Stat(image.crop((1200, 250, 1270, 400))).mean[0] + 40
+
+
+def test_a_page_a_bit_short_is_not_thrown_away(monkeypatch):
+    monkeypatch.setenv("VIDEO_FORMAT", "long")
+    cfg = load_config()
+    apply_theme(cfg, "novela")
+
+    class Brief(Writer):
+        def ask(self, system, messages, schema):
+            data = json.loads(super().ask(system, messages, schema))
+            if "scenes" in data:
+                data["scenes"] = data["scenes"][:8]  # 200 palabras: algo menos de las 210 pedidas
+            return json.dumps(data)
+    script = NovelScriptGenerator(cfg, Brief()).generate(Idea(topic="La silla"), "ausencia")
+    assert all(len(c["paragraphs"]) == 16 for c in script["chapters"])
