@@ -1,0 +1,56 @@
+name: Escena para la miniatura
+# Dibuja escenas inventadas con un modelo abierto (FLUX.1-schnell, licencia Apache 2.0) en la propia máquina de GitHub: gratis y sin claves.
+
+on:
+  workflow_dispatch:
+    inputs:
+      escenas:
+        description: "Una descripción en inglés por línea (separadas por ||)"
+        type: string
+        required: true
+      semilla:
+        type: string
+        default: "7"
+
+permissions:
+  contents: read
+
+jobs:
+  dibujar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Preparar
+        run: |
+          free -g; nproc; df -h / | tail -1
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc
+          curl -s "https://huggingface.co/api/models/second-state/FLUX.1-schnell-GGUF" | python3 -c "import json,sys; [print(s['rfilename']) for s in json.load(sys.stdin)['siblings']]"
+          url=$(curl -s https://api.github.com/repos/leejet/stable-diffusion.cpp/releases/latest | python3 -c "
+          import json,sys
+          a=[x['browser_download_url'] for x in json.load(sys.stdin)['assets']]; print('\n'.join(a),file=sys.stderr)
+          print(next(u for u in a if 'inux' in u and 'x86_64' in u and not any(k in u.lower() for k in ('cuda','vulkan','rocm'))))")
+          echo "$url"; mkdir -p sd modelos escenas; curl -sL "$url" -o sd.zip; unzip -q sd.zip -d sd; find sd -type f | head -20
+          B=https://huggingface.co/second-state/FLUX.1-schnell-GGUF/resolve/main
+          for f in flux1-schnell-Q4_0.gguf ae.safetensors clip_l.safetensors t5xxl-Q8_0.gguf; do curl -sfL "$B/$f" -o "modelos/$f" || echo "no está $f"; done; ls -la modelos
+      - name: Dibujar
+        env:
+          ESCENAS: ${{ inputs.escenas }}
+          SEMILLA: ${{ inputs.semilla }}
+        run: |
+          bin=$(find sd -type f \( -name sd -o -name sd-cli \) | head -1); chmod +x "$bin"; export LD_LIBRARY_PATH=$(dirname "$bin")
+          python3 - "$bin" <<'P'
+          import os, re, subprocess, sys, time
+          for n, scene in enumerate(s.strip() for s in os.environ["ESCENAS"].split("||")):
+              if not scene: continue
+              t = time.time()
+              r = subprocess.run([sys.argv[1], "--diffusion-model", "modelos/flux1-schnell-Q4_0.gguf", "--vae", "modelos/ae.safetensors", "--clip_l", "modelos/clip_l.safetensors",
+                  "--t5xxl", "modelos/t5xxl-Q8_0.gguf", "-p", scene, "--cfg-scale", "1.0", "--sampling-method", "euler", "--steps", "4", "-W", "1024", "-H", "576",
+                  "-s", re.sub(r"\D", "", os.environ["SEMILLA"]) or "7", "-o", f"escenas/{n}.png", "-t", str(os.cpu_count())], capture_output=True, text=True)
+              print(n, r.returncode, round(time.time() - t), "s"); print((r.stdout + r.stderr)[-1500:] if r.returncode else "", flush=True)
+          P
+          ls -la escenas
+      - uses: actions/upload-artifact@v4
+        with:
+          name: escenas
+          path: escenas
+          retention-days: 3
