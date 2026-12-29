@@ -2,31 +2,31 @@
   "short": {
     "youtube": {
       "9": {
-        "valor": 0.211,
+        "valor": 0.213,
         "partida": 0.05,
-        "audiencia": -0.03,
-        "resultado": 0.191,
+        "audiencia": -0.027,
+        "resultado": 0.19,
         "videos": 3
       },
       "10": {
         "valor": -0.103,
         "partida": 0.05,
         "audiencia": -0.214,
-        "resultado": 0.062,
+        "resultado": 0.061,
         "videos": 0
       },
       "11": {
-        "valor": -0.147,
+        "valor": -0.148,
         "partida": 0.1,
         "audiencia": -0.214,
-        "resultado": -0.033,
+        "resultado": -0.034,
         "videos": 2
       },
       "12": {
-        "valor": -0.03,
+        "valor": -0.031,
         "partida": 0.2,
         "audiencia": -0.214,
-        "resultado": -0.016,
+        "resultado": -0.017,
         "videos": 2
       },
       "13": {
@@ -109,9 +109,9 @@
     },
     "tiktok": {
       "9": {
-        "valor": 0.02,
+        "valor": 0.023,
         "partida": 0.05,
-        "audiencia": -0.03,
+        "audiencia": -0.027,
         "resultado": 0.0,
         "videos": 0
       },
@@ -165,14 +165,14 @@
         "videos": 3
       },
       "17": {
-        "valor": -0.05,
+        "valor": -0.051,
         "partida": 0.4,
         "audiencia": 0.018,
         "resultado": -0.468,
         "videos": 3
       },
       "18": {
-        "valor": 0.671,
+        "valor": 0.67,
         "partida": 0.65,
         "audiencia": 0.195,
         "resultado": -0.174,
@@ -216,9 +216,9 @@
     },
     "instagram": {
       "9": {
-        "valor": 0.02,
+        "valor": 0.023,
         "partida": 0.05,
-        "audiencia": -0.03,
+        "audiencia": -0.027,
         "resultado": 0.0,
         "videos": 0
       },
@@ -325,9 +325,9 @@
   "long": {
     "youtube": {
       "9": {
-        "valor": 0.02,
+        "valor": 0.023,
         "partida": 0.05,
-        "audiencia": -0.03,
+        "audiencia": -0.027,
         "resultado": 0.0,
         "videos": 0
       },
