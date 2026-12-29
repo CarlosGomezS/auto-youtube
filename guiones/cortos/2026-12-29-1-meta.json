@@ -1,0 +1,118 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "fiction": true,
+ "topic": "corredora que llega última a propósito",
+ "original_angle": "La mejor corredora del pueblo se queda siempre la última para que nadie llegue solo a la meta, y un año el pueblo hace lo mismo por ella",
+ "title_variants": [
+  "Por qué mi hermana llegaba siempre la última a la meta",
+  "Era la más rápida del pueblo y siempre llegaba la última",
+  "Mi hermana perdía la carrera a propósito cada año"
+ ],
+ "title": "Por qué mi hermana llegaba siempre la última a la meta",
+ "description": "Era la más rápida del pueblo, y cada año llegaba la última.\n\nUn relato sobre dos hermanas, una carrera popular y la forma más callada de no dejar solo a nadie.\n\n¿Quién se ha quedado contigo cuando ibas el último?\n#hermanas #carrera #historiasemotivas",
+ "tags": [
+  "historia de hermanas",
+  "hermanas",
+  "carrera popular",
+  "correr",
+  "san silvestre",
+  "historias emotivas",
+  "relato corto",
+  "gestos de bondad",
+  "historias que emocionan",
+  "historia bonita",
+  "compañerismo"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "Siempre la última",
+ "field": "hermanas",
+ "style": "gesto",
+ "scenes": [
+  {
+   "narration": "Cada año, mi hermana llegaba la última en la carrera del pueblo.",
+   "visual_query": "woman running race",
+   "clips": [
+    "v120679"
+   ]
+  },
+  {
+   "narration": "Y era la más rápida. Yo la veía entrenar al amanecer.",
+   "visual_query": "woman running sunrise",
+   "clips": [
+    "i7705055"
+   ]
+  },
+  {
+   "narration": "Pero en la carrera trotaba despacio, casi andando.",
+   "visual_query": "running shoes road",
+   "clips": [
+    "i2661560"
+   ]
+  },
+  {
+   "narration": "En la meta, algunos se reían de ella.",
+   "visual_query": "crowd marathon spectators",
+   "clips": [
+    "v120682"
+   ]
+  },
+  {
+   "narration": "Un año corrí a su lado y lo entendí.",
+   "visual_query": "two women running",
+   "clips": [
+    "i3851151"
+   ]
+  },
+  {
+   "narration": "Delante iba un hombre mayor, a punto de rendirse.",
+   "visual_query": "senior man running",
+   "clips": [
+    "i5863698"
+   ]
+  },
+  {
+   "narration": "Ella no lo adelantaba. Solo dejaba que oyera sus pasos.",
+   "visual_query": "runner legs asphalt",
+   "clips": [
+    "v15748"
+   ]
+  },
+  {
+   "narration": "En mi primera carrera llegué la última, me dijo. Ya no quedaba nadie en la meta.",
+   "visual_query": "empty street barrier",
+   "clips": [
+    "i6881040"
+   ]
+  },
+  {
+   "narration": "Desde entonces, el último puesto es mío.",
+   "visual_query": "woman runner back",
+   "clips": [
+    "v215946"
+   ]
+  },
+  {
+   "narration": "Yo no supe guardar el secreto.",
+   "visual_query": "women talking bench",
+   "clips": [
+    "i7555799"
+   ]
+  },
+  {
+   "narration": "Este año le falló la rodilla, y siguió cojeando.",
+   "visual_query": "runner knee pain",
+   "clips": [
+    "v189735"
+   ]
+  },
+  {
+   "narration": "Al mirar atrás, vio a medio pueblo trotando despacio. Nadie quería adelantarla.",
+   "visual_query": "marathon runners crowd",
+   "clips": [
+    "i7111384",
+    "v22913"
+   ]
+  }
+ ]
+}
