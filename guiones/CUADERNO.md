@@ -40,6 +40,9 @@ Todavía ninguna: hay muy pocos vídeos.
 - 29/12: camisa, pescador, café y hermana (cortos); perro y piso (largos). Se escribieron antes de que hubiera apuestas. La camisa, el pescador y
   la hermana no tienen roce entre dos; si se quedan muy por debajo del vecino, la sospecha del roce gana fuerza.
 
+- **Los favoritos de Carlos del 29/12 son el café y la hermana**, y lo dijo antes de que salieran. Si gustan más que la camisa y el pescador (me
+  gusta por visita, no solo visitas), su gusto es una buena señal para elegir ideas. Ninguno de los dos lleva enfado: son gratitud y orgullo.
+
 ## Descartado
 
 - «Empezar con una pregunta hace que funcione»: los folletos de farmacia también empezaban con una y no arrancaron.
