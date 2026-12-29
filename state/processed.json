@@ -1322,6 +1322,71 @@
         "instagram": "6b3371875a6ad1030a344864",
         "tiktok": "6b3371885a6ad1030a344865"
       }
+    },
+    {
+      "video_hash": "79212d7797e8f4d252a253c6",
+      "topic_hash": "eeae802d3ed09e212fcbba7d",
+      "source_topic_hash": "eeae802d3ed09e212fcbba7d",
+      "topic": "cafe desconocido pagado",
+      "status": "uploaded",
+      "youtube_id": null,
+      "date": "2026-12-29T08:47:08+00:00",
+      "theme": "emotivo",
+      "title": "Un desconocido me pagaba el café cada mañana",
+      "field": "desconocidos buenos",
+      "style": "gesto",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "El desconocido que pagaba el café era el propio camarero, que inventó la historia para que no diera vergüenza volver",
+      "clips": [
+        "pixabay-v32246",
+        "pixabay-i2592467",
+        "pixabay-v69546",
+        "pixabay-i2603515",
+        "pixabay-v8340",
+        "pixabay-i1943586",
+        "pixabay-v227113",
+        "pixabay-v51326",
+        "pixabay-i6878196",
+        "pixabay-i2608479",
+        "pixabay-v216597"
+      ],
+      "sound": "arpa y chelo",
+      "sketch": [
+        "quedado",
+        "vuelto",
+        "entero",
+        "empleo",
+        "siguió",
+        "gracias",
+        "caliente",
+        "mañana",
+        "pregunté",
+        "invitaba",
+        "pagado",
+        "encontré",
+        "alguien",
+        "durante",
+        "cuando",
+        "harías",
+        "contesta",
+        "pregunta",
+        "secando",
+        "camarero",
+        "desconocido",
+        "trabajo",
+        "pagara",
+        "habrías"
+      ],
+      "text": "¿Qué harías si un desconocido te pagara el café cada mañana? A mí me pasó durante un año entero. El camarero solo me decía: ya está pagado. Yo me había quedado sin trabajo, y era lo único caliente del día. Cuando por fin encontré empleo, quise darle las gracias. Pregunté quién era. El camarero siguió secando un vaso. No era nadie, me dijo. Te invitaba yo. Si te lo llego a decir, no habrías vuelto. Ahora, cada mañana, dejo pagado un café de más. Y cuando alguien pregunta, él contesta: un desconocido.",
+      "plan": {
+        "youtube": "2026-12-29T19:10:00+00:00",
+        "tiktok": "2026-12-29T20:00:00+00:00",
+        "instagram": "2026-12-29T19:20:00+00:00"
+      },
+      "posts": {
+        "instagram": "6b33739013c76ae06231477c",
+        "tiktok": "6b33739113c76ae062314785"
+      }
     }
   ]
 }
