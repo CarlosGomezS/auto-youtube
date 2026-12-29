@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import logging
 import os
+import time
 from pathlib import Path
 
 import requests
@@ -39,7 +40,7 @@ def save(video: Path, name: str, kind: str = ".mp4") -> str:
         return ""
     try:
         url = _release()["upload_url"].split("{")[0]
-        asset = request("POST", url, params={"name": f"{name}{kind}"}, data=video.read_bytes(), timeout=600,
+        asset = request("POST", url, params={"name": f"{name}_{int(time.time())}{kind}"}, data=video.read_bytes(), timeout=600,
                         headers={**_headers(), "Content-Type": "video/mp4" if kind == ".mp4" else "application/zip"}).json()
         log.info("Vídeo guardado para reintentarlo sin volver a crearlo: %s", name)
         return asset["url"]
