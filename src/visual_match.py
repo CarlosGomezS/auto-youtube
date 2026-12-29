@@ -88,8 +88,8 @@ def _review(looker: Looker, library: VisualLibrary, scenes: list[tuple[int, str,
 
 COVER_SYSTEM = """Eliges la foto de la miniatura de un relato emotivo en YouTube. Recibes la ficha de la historia, la frase que llevará \
 encima y fotos numeradas. Elige la que más emocione y dé ganas de saber qué pasa.
-- Mejor con una persona que por sexo y edad pueda ser el protagonista, seria o pensativa, de perfil, de espaldas o a contraluz; bien \
-visible y no diminuta. Si ninguna persona encaja, un objeto o un lugar de la historia, con luz bonita.
+- Lo primero, una CARA: una persona que por sexo y edad pueda ser el protagonista, seria o dolida, en primer plano, que ocupe al menos un tercio de \
+la foto y se entienda a tamaño de sello. Nada de siluetas ni figuras lejanas. Solo si ninguna encaja, unas manos o un objeto de la historia en grande.
 - Descarta: texto, carteles, logotipos, collages, dibujos, gente posando o sonriendo a cámara, otra época u otra cultura, desnudez, \
 sangre, y fotos oscuras en las que no se distinga nada a tamaño pequeño.
 - best: el número, o 0 si no vale ninguna. subject_x: dónde está el centro de la persona o del objeto, de 0 (borde izquierdo) a 100 \

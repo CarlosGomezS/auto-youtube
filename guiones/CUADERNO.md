@@ -46,9 +46,9 @@ Todavía ninguna: hay muy pocos vídeos.
 - **«Vídeo relacionado» en los cortos, todavía no.** YouTube pide las funciones avanzadas, que en este canal solo llegan con historial (avisa de que
   suele tardar un par de meses). También hacen falta para solicitar la monetización. Volver a mirarlo a finales de febrero.
 
-- **Prueba de títulos en los largos, 29/12.** El del perro sale con el conflicto en el título («Mi padre visitó nueve años a un hombre sin decirle
-  quién era») y el del piso, con el misterio amable. Si el primero consigue bastantes más visitas, el conflicto en el título ayuda. Salen a horas
-  distintas (18:10 y 21:10), así que solo es un indicio.
+- **Los largos de hoy, con cara y con conflicto.** Los dos estrenan título y miniatura antes de salir: «Mi padre visitó nueve años a un hombre sin
+  decirle quién era» (18:10) y «Le dijo a su hijo que no volviera, y pagó doce años un piso vacío por si volvía» (21:10). Primero hay que mirar si
+  YouTube los enseña más que el del coche (1 impresión en casi un día). Con más de 300 impresiones, mirar el porcentaje de clics.
 
 - **Los favoritos de Carlos del 29/12 son el café y la hermana**, y lo dijo antes de que salieran. Si gustan más que la camisa y el pescador (me
   gusta por visita, no solo visitas), su gusto es una buena señal para elegir ideas. Ninguno de los dos lleva enfado: son gratitud y orgullo.

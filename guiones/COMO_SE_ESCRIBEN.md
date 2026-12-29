@@ -59,6 +59,23 @@ saber qué hizo y si hizo bien. Usar ese mecanismo a la manera de este canal:
 - Si un corto propio ha gustado mucho, el largo puede tocar el mismo nervio con otra gente, otro lugar y otra historia.
 - No copiar nunca un título ni una trama ajena.
 
+**Lo que se vio en YouTube el 29/12/2026.** Buscando historias de familia salen largos ajenos con entre 100.000 y 3 millones de visitas, algunos de
+hace pocas semanas. Casi todos coinciden en esto, y los nuestros no lo tenían:
+
+- **El título ya es la escena.** Quién le hizo qué a quién, y qué pasó después. Alguien vació una cuenta, echó a sus padres, volvió sin avisar o calló
+  una herencia. Nada de «un gesto raro» ni de objetos con misterio: eso vale para el corto, que sale solo, no para el largo, que hay que elegirlo.
+- **Hay algo en juego que cualquiera entiende:** la casa, el dinero, un hijo que no llama, una madre que estorba, una frase que no se puede retirar.
+- **La injusticia se cuenta en el primer minuto,** con la frase exacta. Después se quiere ver qué hace quien la ha sufrido.
+- **En la miniatura hay una cara grande.** Nunca una silueta lejos ni un paisaje.
+
+Nuestra diferencia es lo que viene después: los dos tienen parte de razón y no se busca la venganza. Conflicto fuerte por fuera, ternura por dentro.
+Nunca se escribe «historia real», que es lo que hacen muchos de ellos.
+
+**La miniatura del largo:** `miniatura` lleva de 2 a 5 palabras que NO repiten el título, mejor la frase que hizo daño («Si te vas, no vuelvas») o el
+castigo («Nueve años callado»). `busqueda_miniatura` pide una cara: edad, sexo y gesto («sad elderly woman portrait»). Con el vídeo ya subido hay que
+MIRAR la miniatura que ha salido. Si no se ve una cara clara y grande, se hace otra con `build_story_thumbnail`, se guarda en
+`assets/miniaturas/ID.jpg` y se lanza el workflow `canal.yml` con `hacer=miniatura` y `valor=ID`.
+
 **Largo:** UNA sola historia en 10 capítulos, de 2.500 a 4.500 palabras (de 16 a 30 minutos, lo que pida, sin relleno), de 140 a 200 frases de
 48 palabras como mucho. En los primeros 30 segundos: el gesto raro, lo que está en juego y una promesa. Cada capítulo responde una pregunta y
 abre otra; hacia la mitad, algo cambia el sentido de lo que creíamos, y queda una última vuelta para el capítulo 8 o 9. Pocos personajes, con
