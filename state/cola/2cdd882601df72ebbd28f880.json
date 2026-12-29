@@ -1,0 +1,34 @@
+{
+  "name": "2cdd882601df72ebbd28f880",
+  "form": "short",
+  "file": "https://api.github.com/repos/CarlosGomezS/auto-youtube/releases/assets/963879041",
+  "thumb": "",
+  "body": {
+    "snippet": {
+      "title": "Por qué el pescador devolvía al mar todo lo que pescaba",
+      "description": "Pescaba durante horas y devolvía al mar hasta el último pez.\n\nUn relato sobre un padre, un hijo que vive lejos y una llamada a la misma hora.\n\n¿A quién llamas tú solo para contarle el día?\n#padres #mar #historiasemotivas\n\nRelato de ficción. Guion y voz creados con ayuda de inteligencia artificial.",
+      "tags": [
+        "historia de un pescador",
+        "padre e hijo",
+        "mar",
+        "historias emotivas",
+        "relato corto",
+        "amor de padre",
+        "emigrar",
+        "historias que emocionan",
+        "historia bonita",
+        "familia lejos"
+      ],
+      "categoryId": "22",
+      "defaultLanguage": "es",
+      "defaultAudioLanguage": "es"
+    },
+    "status": {
+      "privacyStatus": "private",
+      "publishAt": "2026-12-29T13:10:00+00:00",
+      "selfDeclaredMadeForKids": false,
+      "containsSyntheticMedia": true
+    }
+  },
+  "when": "2026-12-29T13:10:00+00:00"
+}

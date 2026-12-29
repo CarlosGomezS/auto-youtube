@@ -1261,6 +1261,67 @@
         "balcón",
         "guardar"
       ]
+    },
+    {
+      "video_hash": "2cdd882601df72ebbd28f880",
+      "topic_hash": "d83cbb576d9d3cd20094caf5",
+      "source_topic_hash": "d83cbb576d9d3cd20094caf5",
+      "topic": "devuelve peces pescador",
+      "status": "uploaded",
+      "youtube_id": null,
+      "date": "2026-12-29T08:38:27+00:00",
+      "theme": "emotivo",
+      "title": "Por qué el pescador devolvía al mar todo lo que pescaba",
+      "field": "padres e hijos",
+      "style": "gesto",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "Un hombre pesca y suelta los peces solo para tener algo que contarle a su hijo, que vive lejos",
+      "clips": [
+        "pixabay-v125025",
+        "pixabay-i3071970",
+        "pixabay-i1164953",
+        "pixabay-v137316",
+        "pixabay-v179625",
+        "pixabay-i9105399",
+        "pixabay-v209629",
+        "pixabay-i1868513",
+        "pixabay-v6522",
+        "pixabay-v9490",
+        "pixabay-v36705",
+        "pixabay-v302098"
+      ],
+      "sound": "caja de música",
+      "sketch": [
+        "pescador",
+        "puerto",
+        "enorme",
+        "sacaba",
+        "momento",
+        "sentido",
+        "teléfono",
+        "plegable",
+        "pregunté",
+        "despacio",
+        "pescaba",
+        "llegaba",
+        "señaló",
+        "cuento",
+        "durante",
+        "sonriendo",
+        "amanecer",
+        "devolvía",
+        "picado"
+      ],
+      "text": "Un pescador devolvía al mar cada pez que sacaba. Todos, uno a uno, durante horas. En el puerto se reían de él. Llegaba al amanecer y se iba con el cubo vacío. Un día le pregunté qué sentido tenía. Me señaló una silla plegable, vacía, al lado de la suya. Ahí pescaba mi hijo, me dijo. Ahora vive muy lejos. A las nueve me llama, y le cuento lo que ha picado. En ese momento sonó el teléfono. Hoy uno enorme, le dijo sonriendo. Y soltó el pez, muy despacio.",
+      "plan": {
+        "youtube": "2026-12-29T13:10:00+00:00",
+        "tiktok": "2026-12-29T13:00:00+00:00",
+        "instagram": "2026-12-29T12:20:00+00:00"
+      },
+      "posts": {
+        "instagram": "6b3371875a6ad1030a344864",
+        "tiktok": "6b3371885a6ad1030a344865"
+      }
     }
   ]
 }
