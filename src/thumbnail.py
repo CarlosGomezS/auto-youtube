@@ -139,7 +139,7 @@ def build_story_thumbnail(photo: Path, text: str, font_path: Path, target: Path,
     image = Image.blend(image, tone, .16 if scene else .38)  # en una escena manda la luz natural
     veil = Image.new("L", (width, 1))
     if scene:
-        veil.putdata([int(250 * min(1, max(0, (room + 130 - x) / 190))) for x in range(width)])
+        veil.putdata([int(255 * min(1, max(0, (room + 175 - x) / 170))) for x in range(width)])  # tapa del todo el borde de la foto
     else:
         veil.putdata([int(246 * min(1, max(0, 1.12 - (x / (width * .74)) ** 1.7))) for x in range(width)])
     image = Image.composite(Image.new("RGB", SIZE, "#0f1440"), image, veil.resize(SIZE))
