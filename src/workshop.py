@@ -21,6 +21,7 @@ from .script_generator import missing_accents, validate_script
 
 LONG, SHORT = ROOT / "guiones", ROOT / "guiones" / "cortos"
 PAUSES = {"": "", "s": "short", "l": "long"}
+BANNED = {"v564"}  # vídeos que a mitad enseñan letreros en inglés u otra cosa que en la miniatura no se ve
 NEEDED = ("topic", "original_angle", "title_variants", "title", "description", "tags", "thumbnail_text", "field", "style")
 
 
@@ -64,6 +65,7 @@ def check(script: dict[str, Any], form: str) -> list[str]:
         if any(chosen) and (len(chosen) != len(rows) or not all(chosen)):  # o todas, o ninguna: si no, se descolocarían
             errors.append("hay planos sin imagen elegida")
         errors += [f"identificador de imagen raro: {n}" for g in chosen for n in g if not re.fullmatch(r"[vi]\d+", n)]
+        errors += [f"imagen descartada, no se puede usar: {n}" for g in chosen for n in g if n in BANNED]
         return errors
     except (KeyError, TypeError, AttributeError) as exc:
         return [f"mal formado: {exc!r}"]

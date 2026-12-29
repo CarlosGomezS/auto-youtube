@@ -73,7 +73,8 @@ Plano 1, candidata 3. Plano 2, dos seguidas (si la frase es larga). Plano 3, la 
     python -m src.workshop poner guiones/A.json /tmp/muestras/fotos/candidatos.json elecciones.txt
 
 La imagen tiene que enseñar lo que dice la frase, ser una foto o un vídeo real (nada de dibujos, 3D, IA ni fondos verdes) y no contradecir la
-historia: edad, época del año, día o noche. Manos, espaldas, objetos y lugares antes que caras. Sin marcas. No repetir en un corto; en un largo,
+historia: edad, época del año, día o noche. Manos, espaldas, objetos y lugares antes que caras. Sin marcas, sin
+carteles ni camisetas con letras. En los vídeos (v) la miniatura es solo un instante: ante la duda, mejor una foto (i). No repetir en un corto; en un largo,
 con más de 10 planos por medio. Si ninguna vale, otra búsqueda con otras palabras. O todas las frases llevan imagen, o ninguna.
 
 ## 5. Comprobar y subir
