@@ -43,6 +43,8 @@ Todavía ninguna: hay muy pocos vídeos.
 - **Los largos hasta el 29/12 salieron oscuros y con la voz baja.** El del piso tenía 1 de cada 4 planos casi en negro: heredaba la luz de los
   antiguos vídeos para dormir. Desde el 30/12 salen claros y al volumen normal. Por eso, lo que aguante la gente en los largos de antes no
   se puede comparar sin más con los nuevos.
+- **YouTube todavía nos tiene por un canal de música.** Del 1 al 26 de diciembre el canal tuvo unas 80 visitas al día, y las búsquedas por las que
+  llegaban eran de canciones. Sospecha: por eso casi no enseña los largos. Lo que lo cambia es subir cada día lo mismo, para la misma gente.
 - **Visto en Studio el 29/12.** El largo del coche: 1 impresión de miniatura y 0 % de clics en casi un día; su única visita vino de un enlace de fuera.
   YouTube casi no lo ha enseñado, así que todavía no se puede juzgar ni su título ni su miniatura. Antes de comparar largos, mirar las impresiones:
   sin unos cientos, la comparación no dice nada. El corto del vecino: el 81,2 % se quedó a verlo y la duración media es 0:49 en un vídeo de 0:47.

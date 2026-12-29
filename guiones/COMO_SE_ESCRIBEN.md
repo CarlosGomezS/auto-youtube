@@ -68,6 +68,17 @@ hace pocas semanas. Casi todos coinciden en esto, y los nuestros no lo tenían:
 - **La injusticia se cuenta en el primer minuto,** con la frase exacta. Después se quiere ver qué hace quien la ha sufrido.
 - **En la miniatura hay una cara grande.** Nunca una silueta lejos ni un paisaje.
 
+**El caso que hay que tener delante.** Un canal con 46 vídeos y 3.700 suscriptores, sin cortos, tenía el 29/12/2026 largos con 1,4 millones,
+509.000, 414.000 y 336.000 visitas, todos de menos de un mes. Sus 4 primeros vídeos, de otro tema, no pasaron de 195. O sea: no hace falta un canal
+grande, hace falta que el título y la miniatura se entiendan de un vistazo. Lo que se repite en sus mejores:
+
+- **Alguien vuelve, sigue o abre una puerta, y encuentra una escena que no esperaba.** Dos partes: lo que iba a hacer… y lo que vio.
+- **La miniatura es esa misma escena,** con dos personas y a plena luz. Se entiende sin leer.
+- **De 19 a 27 minutos.** De sus 7 vídeos con más de 150.000 visitas, 5 duran eso. Los de más de 40 se quedaron por debajo de 15.000.
+- **No todos funcionan:** la mayoría se queda entre 1.000 y 10.000. Es cosa de insistir y mejorar, no de acertar a la primera.
+
+Usar el mecanismo (volver y descubrir, seguir a alguien, una puerta que se abre), nunca sus tramas, sus millonarios ni sus títulos.
+
 Nuestra diferencia es lo que viene después: los dos tienen parte de razón y no se busca la venganza. Conflicto fuerte por fuera, ternura por dentro.
 Nunca se escribe «historia real», que es lo que hacen muchos de ellos.
 
