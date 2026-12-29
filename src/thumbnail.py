@@ -148,7 +148,7 @@ def build_story_thumbnail(photo: Path, text: str, font_path: Path, target: Path,
     image = Image.composite(Image.new("RGB", SIZE, "#0f1440"), image, floor.resize(SIZE))
 
     draw = ImageDraw.Draw(image, "RGBA")
-    lines, font = _fit_text(draw, text.strip().rstrip("."), font_path, room + 60 if scene else 700, 4 if scene else 3, 158, 84)
+    lines, font = _fit_text(draw, text.strip().rstrip("."), font_path, room + 10 if scene else 700, 4 if scene else 3, 158, 84)
     step = int(font.size * .94)
     y = (height - step * len(lines)) // 2 - 34
     shadow = Image.new("L", SIZE, 0)
