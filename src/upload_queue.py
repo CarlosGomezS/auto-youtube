@@ -29,8 +29,10 @@ def add(name: str, form: str, video: Path, thumbnail: Path | None, body: dict[st
 
 
 def waiting() -> list[dict[str, Any]]:
-    """Primero los que antes tenían que salir."""
-    return sorted((json.loads(p.read_text(encoding="utf-8")) for p in FOLDER.glob("*.json")), key=lambda i: i["when"])
+    """Primero los que aún llegan a su hora, por orden; al final, los que ya la han perdido, que no tienen prisa."""
+    late = (datetime.now(timezone.utc) + timedelta(minutes=20)).timestamp()
+    items = [json.loads(p.read_text(encoding="utf-8")) for p in FOLDER.glob("*.json")]
+    return sorted(items, key=lambda i: ((t := datetime.fromisoformat(i["when"]).timestamp()) < late, t))
 
 
 def moment(item: dict[str, Any], now: datetime) -> str:
