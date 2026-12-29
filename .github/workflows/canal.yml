@@ -1,0 +1,37 @@
+name: Cara del canal
+# Banner, descripción, marca de agua, vídeo de portada y lo que se oculta. Los datos llegan como variables: nunca se ejecutan como órdenes.
+
+on:
+  workflow_dispatch:
+    inputs:
+      hacer:
+        type: choice
+        options: [cara, portada, ocultar, lista]
+        required: true
+      valor:
+        description: "Identificador del vídeo (varios, separados por espacios, para ocultar) o de la lista"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  canal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Hacer el cambio
+        env:
+          HACER: ${{ inputs.hacer }}
+          VALOR: ${{ inputs.valor }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: python -m src.brand
