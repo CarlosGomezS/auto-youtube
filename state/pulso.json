@@ -580,7 +580,7 @@
       "averageTimeWatched": 3.98
     }
   ],
-  "buffer_fecha": "2026-12-29T05:02:21+00:00",
+  "buffer_fecha": "2026-12-29T07:28:03+00:00",
   "dias": {
     "2026-12-27": {
       "youtube": 863,
@@ -594,38 +594,38 @@
       "instagram": 1
     },
     "2026-12-29": {
-      "youtube": 4886,
+      "youtube": 6510,
       "tiktok": 0,
       "instagram": 0,
       "suscriptores": 2270
     }
   },
   "ultimas": {
-    "youtube:8W0HCTJ27X0": 504,
+    "youtube:8W0HCTJ27X0": 505,
     "tiktok:8W0HCTJ27X0": 9,
-    "youtube:BDty7O2pdzw": 57,
+    "youtube:BDty7O2pdzw": 58,
     "tiktok:BDty7O2pdzw": 2,
     "tiktok:K79R4Rd5qxE": 319,
     "youtube:RO8H-y46srs": 63,
     "tiktok:RO8H-y46srs": 2,
-    "youtube:AUsOnP5aQng": 1383,
+    "youtube:AUsOnP5aQng": 1385,
     "tiktok:AUsOnP5aQng": 830,
-    "youtube:YlHgsBNRkts": 825,
+    "youtube:YlHgsBNRkts": 826,
     "tiktok:YlHgsBNRkts": 735,
-    "youtube:EAH4DHJD0tY": 130,
+    "youtube:EAH4DHJD0tY": 132,
     "tiktok:EAH4DHJD0tY": 685,
     "youtube:FaxDopQprBo": 67,
     "tiktok:FaxDopQprBo": 23,
-    "youtube:I9HQuVit4zU": 358,
+    "youtube:I9HQuVit4zU": 363,
     "tiktok:I9HQuVit4zU": 731,
     "youtube:vzzoGOX0yoI": 37,
     "tiktok:vzzoGOX0yoI": 721,
     "youtube:ovVTsVQvaLQ": 4,
-    "youtube:_K8h8HMXaP0": 3,
+    "youtube:_K8h8HMXaP0": 4,
     "youtube:dcN58le8ygs": 0,
     "youtube:ShD3VGZKMe4": 4,
     "youtube:GQDtzd_TfWY": 0,
-    "youtube:krdZJI8Ia7Q": 312,
+    "youtube:krdZJI8Ia7Q": 315,
     "tiktok:krdZJI8Ia7Q": 0,
     "instagram:8W0HCTJ27X0": 29,
     "instagram:BDty7O2pdzw": 4,
@@ -638,17 +638,17 @@
     "instagram:I9HQuVit4zU": 6,
     "instagram:vzzoGOX0yoI": 0,
     "instagram:krdZJI8Ia7Q": 1,
-    "youtube:eKWcHKd5VR0": 118,
-    "youtube:JHY4L40oAYs": 801,
-    "youtube:iGE87Eiep04": 900,
-    "youtube:Xl_SV3MXMt8": 4835,
-    "youtube:Q9J15kcVeIk": 52,
-    "youtube:flh1QsSgCUk": 829,
-    "youtube:xKTvh_CwdJs": 1373,
-    "youtube:bLvpAyKhOZQ": 137,
+    "youtube:eKWcHKd5VR0": 132,
+    "youtube:JHY4L40oAYs": 874,
+    "youtube:iGE87Eiep04": 901,
+    "youtube:Xl_SV3MXMt8": 6166,
+    "youtube:Q9J15kcVeIk": 61,
+    "youtube:flh1QsSgCUk": 900,
+    "youtube:xKTvh_CwdJs": 1437,
+    "youtube:bLvpAyKhOZQ": 182,
     "youtube:P3O39IgY0fs": 1
   },
-  "fecha": "2026-12-29T05:02:21+00:00",
+  "fecha": "2026-12-29T07:28:03+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -676,7 +676,9 @@
     "2026-12-29T02": 406.7,
     "2026-12-29T03": 880.0,
     "2026-12-29T05": 769.0,
-    "2026-12-29T06": 769.0
+    "2026-12-29T06": 769.0,
+    "2026-12-29T07": 812.0,
+    "2026-12-29T08": 812.0
   },
   "desconectadas": [],
   "avisados": {},
@@ -744,49 +746,49 @@
     "krdZJI8Ia7Q": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 313,
+      "vistas": 316,
       "cerrado": false
     },
     "eKWcHKd5VR0": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 118,
+      "vistas": 132,
       "cerrado": false
     },
     "JHY4L40oAYs": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 801,
+      "vistas": 874,
       "cerrado": false
     },
     "iGE87Eiep04": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 900,
+      "vistas": 901,
       "cerrado": false
     },
     "Xl_SV3MXMt8": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 4835,
+      "vistas": 6166,
       "cerrado": false
     },
     "Q9J15kcVeIk": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 52,
+      "vistas": 61,
       "cerrado": false
     },
     "flh1QsSgCUk": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 829,
+      "vistas": 900,
       "cerrado": false
     },
     "xKTvh_CwdJs": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 1373,
+      "vistas": 1437,
       "cerrado": false
     },
     "ovVTsVQvaLQ": {
@@ -816,7 +818,7 @@
     "bLvpAyKhOZQ": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 137,
+      "vistas": 182,
       "cerrado": false
     },
     "P3O39IgY0fs": {
