@@ -1,17 +1,31 @@
 {
-  "fecha": "2026-12-28T19:03:00+00:00",
+  "fecha": "2026-12-29T01:49:52+00:00",
   "permisos": {
     "subir": true,
     "cambiar": true,
     "audiencia": true,
     "dinero": true
   },
-  "videos": {},
-  "visitas_shorts_90": 747,
-  "horas_todas": 904.8,
+  "videos": {
+    "8W0HCTJ27X0": {
+      "media_s": 22,
+      "porcentaje": 45.5,
+      "suscriptores": 0,
+      "visitas": 36
+    },
+    "BDty7O2pdzw": {
+      "media_s": 44,
+      "porcentaje": 96.5,
+      "suscriptores": 0,
+      "visitas": 5
+    }
+  },
+  "visitas_shorts_90": 851,
+  "horas_todas": 904.3,
   "horas_dia": {
     "2026-12-27": 0.0,
-    "2026-12-28": 0.0
+    "2026-12-28": 0.0,
+    "2026-12-29": 0.0
   },
   "horas": 0.0
 }
