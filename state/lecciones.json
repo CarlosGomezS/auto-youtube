@@ -1,40 +1,48 @@
 {
   "short": {
-    "resumen": "Los vídeos que mejor funcionan superan con creces la media cuando combinan un título con «Por qué» y una acción extraña visible que esconde un cuidado silencioso entre familiares o vecinos, destacando con gran fuerza en YouTube y TikTok. Por el contrario, los relatos basados pasivamente en descubrir objetos guardados en cajones o desvanes y aquellos protagonizados por oficios se hunden entre -0.79 y -1.21 de nota. En Instagram el alcance sigue siendo mínimo de manera transversal.",
+    "resumen": "Los vídeos que mejor funcionan superan ampliamente la media cuando arrancan con una costumbre extraña a la vista (+0,51) y emplean títulos de más de 10 palabras (+0,42) publicados por la tarde entre semana. El mejor ejemplo es el del vecino que barría la acera (18.728 visitas, nota +2.5), donde un arranque intrigante y un gesto de cuidado silencioso enganchan al espectador. Por el contrario, las historias basadas en un objeto guardado en un cajón (-0,60) y las que arrancan describiendo una escena estática (-0,36) fracasan en el enganche inicial, cayendo drásticamente en la retención.",
     "repetir": [
-      "Plantear la trama alrededor de alguien que hace algo raro a la vista de los demás (+0.11 en 5 vídeos), porque genera una intriga visual que empuja a descubrir el motivo.",
-      "Comenzar los títulos con la fórmula «Por qué» (+0.06 en 6 vídeos), porque promete una explicación inmediata y mejora el enganche frente a frases enunciativas."
+      "Arrancar el guion mostrando una costumbre extraña a la vista (+0,51), porque genera intriga visual inmediata y engancha desde el primer segundo.",
+      "Usar títulos largos de más de 10 palabras (+0,42), porque dan el contexto emocional adecuado para despertar curiosidad.",
+      "Publicar por la tarde y entre semana (+0,57 y +0,38), porque es cuando la audiencia de YouTube responde mejor.",
+      "Centrar la historia en padres o vecinos (+0,33 y +0,27), porque genera una fuerte identificación cotidiana.",
+      "Estructurar los relatos sobre un gesto de cuidado silencioso y arrancar con 'Por qué' (+0,28 y +0,13), porque promete la resolución de un enigma."
     ],
     "evitar": [
-      "Centrar el relato en el hallazgo de un objeto guardado en un cajón o desván (-0.28 en 4 vídeos), porque resulta pasivo y carece de dinamismo.",
-      "Hacer que el protagonista se defina principalmente por un oficio (-0.23 en 3 vídeos), porque crea una distancia emocional que frena la identificación personal.",
-      "Arrancar el guion describiendo una escena estática o de ambientación (-0.17 en 3 vídeos), porque retrasa la entrada al conflicto y debilita la retención inicial."
+      "Centrar la trama en descubrir un objeto guardado en un cajón o libreta (-0,60), porque resulta pasivo y aburre a la audiencia.",
+      "Publicar por la mañana o durante los fines de semana (-0,51 y -0,48), porque muestran una marcada penalización en distribución.",
+      "Iniciar el guion describiendo una escena o ambientación estática (-0,36), porque causa fugas masivas antes del segundo 5.",
+      "Emplear títulos medianos de 7 a 10 palabras (-0,27), porque se quedan cortos en el planteamiento del dilema."
     ],
     "probar": [
-      "Explorar historias de rencores superados entre hermanos con gestos silenciosos, aprovechando el impacto rotundo del vídeo de la linde familiar (+1.58).",
-      "Reducir la duración a formatos ultra cortos de 25 a 30 segundos, siguiendo el patrón de enorme éxito de los reencuentros emotivos ajenos.",
-      "Probar historias de protección y lealtad con animales cotidianos, visto el entusiasmo reflejado en los comentarios de la comunidad."
+      "Explorar tramas de lealtad y agradecimiento silencioso con animales cotidianos (nota +1.089 en la historia del perro), dado su alto ratio de interacción.",
+      "Probar historias sobre rencores familiares no hablados expresados a través de gestos prácticos (nota +1.357 en el vídeo del hermano y la linde), aprovechando su alta retención final del 82.8%.",
+      "Adaptar la dinámica de reencuentros emotivos con alta carga afectiva vista en vídeos ajenos de gran rendimiento para Shorts."
     ],
     "nuevo": [
-      "Arrancar con la descripción estática de una escena muestra una clara desventaja medida de -0.17 en tres vídeos."
+      "Los títulos de más de 10 palabras destacan con una ventaja medida de +0,42 frente a los de longitud media.",
+      "La publicación por la tarde se posiciona como la franja horaria más ventajosa (+0,57)."
     ],
     "confirmado": [
-      "El mecanismo de alguien haciendo algo raro a la vista se confirma como el motor más sólido de retención con +0.11.",
-      "Centrar la historia en descubrir un objeto guardado se consolida como un patrón perdedor con -0.28 en cuatro vídeos.",
-      "Los protagonistas centrados en un oficio rinden peor (-0.23) frente a los vínculos familiares directos."
+      "Arrancar con una costumbre extraña a la vista se consolida como el factor más fuerte de retención (+0,51).",
+      "El recurso del objeto guardado se ratifica como un patrón perdedor (-0,60).",
+      "Las historias de gestos prácticos y silenciosos funcionan sistemáticamente mejor que las explicaciones nostálgicas."
     ],
-    "descartado": [],
-    "videos": 10,
+    "descartado": [
+      "Se descartan todas las lecciones sobre redes ajenas como TikTok e Instagram, ajustando todo el criterio exclusivamente a datos de YouTube."
+    ],
+    "videos": 16,
     "date": "2026-12-29"
   },
   "long": {
-    "resumen": "Actualmente no hay datos propios suficientes para calcular ventajas estadísticas firmes, por lo que las recomendaciones se apoyan en los patrones de éxito observados en los vídeos ajenos. Estos destacan el interés por conflictos familiares íntimos, revelaciones tardías y frases de rechazo directo.",
+    "resumen": "Sin datos de vídeos propios ni ventajas estadísticas medidas, se dejan vacíos los apartados de repetir, evitar y nuevo. El análisis se apoya en los éxitos de canales ajenos y las decisiones del dueño, identificando un patrón claro en historias de rechazo familiar explícito, sacrificios silenciosos prolongados en el tiempo y decisiones radicales de distanciamiento.",
     "repetir": [],
     "evitar": [],
     "probar": [
-      "Probar ganchos basados en frases cortas de rechazo familiar o llamadas inesperadas, reflejando el atractivo de los conflictos íntimos.",
-      "Probar tramas sobre secretos de padres o abuelos descubiertos mucho tiempo después, como objetos guardados o llaves que ya no abren.",
-      "Probar conflictos donde un familiar margina al protagonista, motivando un giro final de distanciamiento o decisión radical."
+      "Abrir con una frase directa de rechazo o exclusión por parte de un familiar cercano para activar rabia e indignación inmediata.",
+      "Estructurar la trama sobre sacrificios en silencio o pagos sostenidos durante años que se descubren al final, como sugiere el criterio del dueño.",
+      "Utilizar la presencia de un objeto cotidiano misterioso (una llave, una maleta sin abrir) para sostener la intriga principal.",
+      "Desarrollar giros donde el desprecio sufriente culmina en un acto firme de desvinculación o modificación de testamento."
     ],
     "nuevo": [],
     "confirmado": [],

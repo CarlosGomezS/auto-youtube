@@ -15,15 +15,18 @@
   {
     "fecha": "2026-12-29",
     "formato": "short",
-    "videos": 10,
+    "videos": 16,
     "nuevo": [
-      "Arrancar con la descripción estática de una escena muestra una clara desventaja medida de -0.17 en tres vídeos."
+      "Los títulos de más de 10 palabras destacan con una ventaja medida de +0,42 frente a los de longitud media.",
+      "La publicación por la tarde se posiciona como la franja horaria más ventajosa (+0,57)."
     ],
     "confirmado": [
-      "El mecanismo de alguien haciendo algo raro a la vista se confirma como el motor más sólido de retención con +0.11.",
-      "Centrar la historia en descubrir un objeto guardado se consolida como un patrón perdedor con -0.28 en cuatro vídeos.",
-      "Los protagonistas centrados en un oficio rinden peor (-0.23) frente a los vínculos familiares directos."
+      "Arrancar con una costumbre extraña a la vista se consolida como el factor más fuerte de retención (+0,51).",
+      "El recurso del objeto guardado se ratifica como un patrón perdedor (-0,60).",
+      "Las historias de gestos prácticos y silenciosos funcionan sistemáticamente mejor que las explicaciones nostálgicas."
     ],
-    "descartado": []
+    "descartado": [
+      "Se descartan todas las lecciones sobre redes ajenas como TikTok e Instagram, ajustando todo el criterio exclusivamente a datos de YouTube."
+    ]
   }
 ]
