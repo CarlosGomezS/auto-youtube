@@ -40,6 +40,12 @@ Todavía ninguna: hay muy pocos vídeos.
 - 29/12: camisa, pescador, café y hermana (cortos); perro y piso (largos). Se escribieron antes de que hubiera apuestas. La camisa, el pescador y
   la hermana no tienen roce entre dos; si se quedan muy por debajo del vecino, la sospecha del roce gana fuerza.
 
+- **Visto en Studio el 29/12.** El largo del coche: 1 impresión de miniatura y 0 % de clics en casi un día; su única visita vino de un enlace de fuera.
+  YouTube casi no lo ha enseñado, así que todavía no se puede juzgar ni su título ni su miniatura. Antes de comparar largos, mirar las impresiones:
+  sin unos cientos, la comparación no dice nada. El corto del vecino: el 81,2 % se quedó a verlo y la duración media es 0:49 en un vídeo de 0:47.
+- **«Vídeo relacionado» en los cortos, todavía no.** YouTube pide las funciones avanzadas, que en este canal solo llegan con historial (avisa de que
+  suele tardar un par de meses). También hacen falta para solicitar la monetización. Volver a mirarlo a finales de febrero.
+
 - **Prueba de títulos en los largos, 29/12.** El del perro sale con el conflicto en el título («Mi padre visitó nueve años a un hombre sin decirle
   quién era») y el del piso, con el misterio amable. Si el primero consigue bastantes más visitas, el conflicto en el título ayuda. Salen a horas
   distintas (18:10 y 21:10), así que solo es un indicio.
