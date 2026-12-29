@@ -6,7 +6,7 @@ on:
     inputs:
       hacer:
         type: choice
-        options: [cara, portada, ocultar, lista, miniatura]
+        options: [cara, portada, ocultar, lista, miniatura, estadisticas]
         required: true
       valor:
         description: "Identificador del vídeo (varios, separados por espacios, para ocultar) o de la lista"
@@ -34,4 +34,5 @@ jobs:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-        run: python -m src.brand
+        run: |
+          if [ "$HACER" = estadisticas ]; then python -m src.deep; else python -m src.brand; fi
