@@ -27,11 +27,15 @@ def video(style, views, days=3, watch=0, network="youtube"):
     return {"style": style, "field": "x", "sound": "y", "title": style, "text": "", "networks": {network: {"days": days, "views": views, "watch": watch}}}
 
 
-def test_score_compares_each_network_with_itself():
+def test_only_youtube_decides_the_score():
     rows = L.score([video("a", 1000), video("b", 100), video("c", 10), video("nuevo", 5, days=.2),
                     video("d", 40, network="instagram"), video("e", 10, network="instagram"), video("f", 10, network="instagram")])
     marks = {r["style"]: r["score"] for r in rows}
-    assert marks["a"] > 1 and marks["b"] == 0 and marks["c"] < -1 and marks["nuevo"] is None and marks["d"] > .5
+    assert marks["a"] > 1 and marks["b"] == 0 and marks["c"] < -1 and marks["nuevo"] is None
+    assert marks["d"] is None and rows[4]["networks"]["instagram"]["mark"] > .5  # se mide para la app, pero no decide
+    ignored = [video(s, v) for s, v in (("a", 1000), ("b", 100), ("c", 10))]
+    ignored[0]["networks"]["tiktok"] = {"days": 3, "views": 0, "watch": 0}
+    assert L.score(ignored)[0]["score"] == marks["a"]
     longer = L.score([video("ven", 100, watch=30), video("huyen", 100, watch=8), video("normal", 100, watch=15)])
     assert longer[0]["score"] > longer[2]["score"] > longer[1]["score"]
 

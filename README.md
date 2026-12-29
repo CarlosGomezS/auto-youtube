@@ -205,7 +205,7 @@ Lo que decides se guarda en `ajustes.json`: vídeos al día por red, horas, tema
 
 ## Cómo aprende
 Cada día, `informe.yml` junta las visitas de YouTube, TikTok e Instagram (estas dos, a través de Buffer) y:
-1. **Puntúa cada Short** comparándolo con lo normal del canal en cada red: visitas, tiempo medio visto, compartidos y guardados. No juzga nada con menos de un día.
+1. **Puntúa cada vídeo** solo por YouTube, comparándolo con lo normal del canal: visitas, me gusta, comentarios y cuánto aguanta la gente. TikTok e Instagram se miden, pero no cuentan. No juzga nada con menos de un día.
 2. **Mide qué funciona**: estructura, tema y música. Desde 8 vídeos puntuados, lo que mejor va sale más a menudo, sin dejar de probar cosas nuevas.
 3. **Escribe lecciones**: Gemini compara los mejores con los peores, y con lo que triunfa en otros canales, y deja qué repetir, qué evitar y qué probar. El editor y el guionista las leen antes de cada vídeo.
 
