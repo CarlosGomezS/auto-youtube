@@ -94,6 +94,22 @@ def public_hours(session: Any, start: str, youtube: Any) -> tuple[float, int]:
     return round(sum(m for v, m in rows if v in alive) / 60, 1), len(alive)
 
 
+def reach(session: Any, start: str, by_id: dict[str, dict[str, Any]]) -> dict[str, dict[str, Any]]:
+    """Cuántos se quedan en vez de pasar de largo, cuántos lo comparten y, en los largos, por dónde llega la gente."""
+    found: dict[str, dict[str, Any]] = {}
+    try:
+        for video, views, engaged, shares in _report(session, start, "views,engagedViews,shares", dimensions="video", sort="-views", maxResults=200):
+            if video in by_id and views >= MIN_VIEWS:
+                found[video] = {"se_quedan": round(100 * min(engaged / views, 1), 1), "compartidos": shares}
+        for video in [v for v, r in by_id.items() if r.get("form") == "long"][-8:]:
+            ways = {k: n for k, n in _report(session, start, "views", dimensions="insightTrafficSourceType", filters=f"video=={video}") if n}
+            if ways:
+                found.setdefault(video, {})["llegan_por"] = ways
+    except FAILURES as exc:  # es un extra: sin él se sigue aprendiendo de lo demás
+        log.warning("No se sabe cuántos se quedan: %s", str(exc)[:200])
+    return found
+
+
 def update(rows: list[dict[str, Any]], now: datetime, youtube: Any = None) -> dict[str, Any]:
     """Lee lo nuevo y lo guarda. `rows`: vídeos con id, seconds, text, form."""
     known = json.loads(FILE.read_text(encoding="utf-8")) if FILE.exists() else {}
@@ -110,6 +126,9 @@ def update(rows: list[dict[str, Any]], now: datetime, youtube: Any = None) -> di
             for video, views, _, seconds, percent, subs in stats:
                 if video in by_id:
                     videos[video] = {**videos.get(video, {}), "media_s": round(seconds), "porcentaje": round(percent, 1), "suscriptores": subs, "visitas": views}
+            for video, extra in reach(session, year, by_id).items():
+                if video in videos:
+                    videos[video].update(extra)
             watched = {kind: minutes / 60 for kind, minutes in _report(session, year, "estimatedMinutesWatched", dimensions="creatorContentType")}
             shorts = {kind: views for kind, views in _report(session, quarter, "views", dimensions="creatorContentType")}
             find = lambda table, *names: sum(v for k, v in table.items() if re.sub(r"[^a-z]", "", str(k).lower()) in names)  # noqa: E731
@@ -147,4 +166,4 @@ def attach(videos: list[dict[str, Any]]) -> None:
         data = found.get(video.get("youtube_id") or "")
         if data and "youtube" in video["networks"]:
             video["networks"]["youtube"]["watch"] = data["media_s"]
-            video["retencion"] = {k: data[k] for k in ("media_s", "porcentaje", "suscriptores", "pasan_del_arranque", "mitad_s", "caida_s", "caida", "frase", "curva") if k in data}
+            video["retencion"] = {k: data[k] for k in ("media_s", "porcentaje", "suscriptores", "pasan_del_arranque", "mitad_s", "caida_s", "caida", "frase", "curva", "se_quedan", "compartidos", "llegan_por") if k in data}

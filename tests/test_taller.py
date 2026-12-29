@@ -59,3 +59,25 @@ def test_a_bad_story_is_skipped(tmp_path, monkeypatch):
 @pytest.mark.parametrize("broken", [{}, {"title": "x"}, {"chapters": None}])
 def test_check_never_breaks(broken):
     assert w.check(broken, "long")
+
+
+def test_bets_and_results(monkeypatch, tmp_path):
+    form, script = w.build(HEAD.replace("---", "apuesta: Se quedarán por el roce\n---") + "\n".join(f"{t}|shirt" for t in LINES))
+    assert script["apuesta"] == "Se quedarán por el roce" and w.check(script, form) == []
+    from src import learning
+    row = {"title": "Uno", "score": .5, "text": "Texto", "apuesta": "Por el roce", "networks": {"youtube": {"views": 90, "likes": 3, "days": 1.2}}, "retencion": {"se_quedan": 61.0}, "rasgos": {}}
+    (tmp_path / "state").mkdir()
+    (tmp_path / "state" / "tendencias_long.json").write_text("[]", encoding="utf-8")
+    monkeypatch.setattr(w, "ROOT", tmp_path)
+    monkeypatch.setattr(learning, "load", lambda f: [row] if f == "short" else [])
+    text = w.results()
+    assert "Uno" in text and "se_quedan 61.0" in text and "apuesta: Por el roce" in text
+
+
+def test_reach_says_who_stays(monkeypatch):
+    from src import audience
+    def report(session, start, metrics, **k):
+        return [["a", 200, 130, 4], ["pocas", 5, 5, 0]] if "engagedViews" in metrics else [["YT_SEARCH", 7], ["SUBSCRIBER", 0]]
+    monkeypatch.setattr(audience, "_report", report)
+    found = audience.reach(None, "2026-01-01", {"a": {"form": "short"}, "pocas": {"form": "short"}, "largo": {"form": "long"}})
+    assert found == {"a": {"se_quedan": 65.0, "compartidos": 4}, "largo": {"llegan_por": {"YT_SEARCH": 7}}}

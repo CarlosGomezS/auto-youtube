@@ -78,7 +78,7 @@ def test_best_and_worst_texts_and_role_reach_the_writer(tmp_path, monkeypatch):
     said = L.lessons_for("short")
     assert said["los_que_mas_han_gustado"][0]["visitas"] == 10000 and said["los_que_menos"][-1]["visitas"] == 10
     assert L.lessons_for("long")["cortos_que_mas_han_gustado"]
-    assert [L.role(n)[:3] for n in range(4)] == ["A L", "A L", "PRU", "A L"]
+    assert [L.role(n)[:3] for n in range(4)] == ["A L", "PRU", "A L", "PRU"]
 
 
 def test_first_day_is_frozen_and_compared():

@@ -217,6 +217,7 @@ function aguante(v) {
   const x = v.retencion; if (!x) return null;
   const c = x.curva || [], W = 600, A = 150, max = Math.max(1, ...c), pt = c.map((y, i) => [i / Math.max(1, c.length - 1) * W, A - y / max * (A - 12)]), dibujo = 'M' + pt.map(q => q.map(n => n.toFixed(1)).join(' ')).join('L');
   return [h('h3', { style: 'margin:24px 0 8px' }, 'Cuánto aguantan'), h('div', { clase: 'aguante' }, c.length > 3 && s('svg', { viewBox: `0 0 ${W} ${A}`, role: 'img', 'aria-label': 'Gente que sigue viendo el vídeo, del principio al final' }, s('path', { d: `${dibujo}V${A}H0Z`, fill: '#9fb0f2', opacity: .45 }), s('path', { d: dibujo, fill: 'none', stroke: 'var(--indigo)', 'stroke-width': 5, 'stroke-linejoin': 'round' })),
+    x.se_quedan != null && h('p', {}, `De cada 100 personas a las que les sale, ${Math.round(x.se_quedan)} se quedan a verlo.`),
     h('p', {}, `De media lo ven ${num(x.media_s)} segundos, el ${num(x.porcentaje)} % del vídeo.`, x.pasan_del_arranque != null && ` ${Math.min(100, x.pasan_del_arranque)} de cada 100 pasan de los primeros segundos.`),
     x.caida_s != null && h('p', {}, h('b', {}, `Donde más gente se va: segundo ${num(x.caida_s)}. `), x.frase && `Justo al oír «${x.frase}…».`),
     x.suscriptores > 0 && h('p', {}, `Te ha dado ${num(x.suscriptores)} suscriptores.`))];

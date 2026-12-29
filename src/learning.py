@@ -97,7 +97,7 @@ def gather(entries: list[dict[str, Any]], youtube: list[dict[str, Any]], posts: 
         if e.get("status") == "uploaded":
             videos[e.get("youtube_id") or e["video_hash"]] = {"id": e.get("youtube_id") or e["video_hash"], "plan": e.get("plan") or {},
                 "posts": e.get("posts") or {}, "youtube_id": e.get("youtube_id"), "title": e.get("title") or "", "theme": e.get("theme"),
-                                       "cancelled": bool(e.get("cancelled")), **({"piece": e["piece"]} if e.get("piece") else {"order": True} if e.get("order") else {}), "like": e.get("like"), **({"titulos": e["titulos"]} if e.get("titulos") else {}), "date": e["date"], "text": e.get("text", ""), "networks": {},
+                                       "cancelled": bool(e.get("cancelled")), **({"piece": e["piece"]} if e.get("piece") else {"order": True} if e.get("order") else {}), "like": e.get("like"), **({"apuesta": e["apuesta"]} if e.get("apuesta") else {}), **({"titulos": e["titulos"]} if e.get("titulos") else {}), "date": e["date"], "text": e.get("text", ""), "networks": {},
                                        **{f: e.get(f) for f in FEATURES}}
     by_title = {_title_key(v["title"]): i for i, v in videos.items() if v["title"]} | {_title_key(t): i for t, i in aliases.items()}
     by_post = {p: i for i, v in videos.items() for p in v["posts"].values()}
@@ -139,6 +139,8 @@ def score(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
                 ripe.setdefault(name, []).append(n)
     base = {name: (statistics.median(n["views"] for n in group), statistics.median(interest(n) for n in group),
                    statistics.median([n["watch"] for n in group if n.get("watch")] or [0])) for name, group in ripe.items()}
+    stays = [r["retencion"]["se_quedan"] for r in rows if (r.get("retencion") or {}).get("se_quedan")]
+    stayed = statistics.median(stays) if len(stays) >= 5 else None
     usual = statistics.median(fans.values()) if len(fans) >= 5 else None
     for row in rows:
         marks = []
@@ -151,6 +153,9 @@ def score(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
                 mark += 0.25 * math.log((interest(n) + 0.01) / (engaged + 0.01))
             if n.get("watch") and watch:
                 mark += 0.5 * math.log(n["watch"] / watch)  # lo que la gente aguanta mirando es lo que más pesa en el algoritmo
+            stay = (row.get("retencion") or {}).get("se_quedan") if name == "youtube" else None
+            if stay and stayed:
+                mark += 0.6 * math.log(stay / stayed)  # quedarse o pasar de largo: lo primero que mira YouTube para seguir enseñándolo
             if name == "youtube" and usual is not None and id(row) in fans:
                 mark += 0.15 * math.log((fans[id(row)] + 1) / (usual + 1))
             n["mark"] = round(max(-2.5, min(2.5, mark)), 3)
@@ -205,6 +210,9 @@ otros canales pequeños que han tenido mucho más éxito del normal; y tus lecci
 la longitud. Busca la causa, no la anécdota.
 - «aguante» dice cuántos pasan del arranque (%), en qué segundo se ha ido la mitad y en qué segundo y frase se va más gente de golpe. \
 Es el dato que más enseña: explica qué tiene esa frase y cómo escribirla para que se queden.
+- «se_quedan» es el % que no pasa de largo al ver el principio: mide el arranque. «porcentaje» es cuánto aguantan después: mide la historia. \
+«compartidos» y los «me gusta» miden si ha tocado a alguien. Di cuál de las tres cosas ha fallado o ha acertado en cada vídeo.
+- «apuesta» es lo que su autor creía que iba a pasar y por qué. Dile si acertó.
 - Fíjate en si un vídeo va bien en una red y mal en otra.
 - De los vídeos ajenos aprende el mecanismo (qué emoción, qué promesa del título), nunca la historia.
 - Sé honesto con la muestra: «ventajas» solo trae rasgos con tres vídeos o más, y «repetir» y «evitar» solo pueden salir de ahí. Lo que veas en uno o dos vídeos es una sospecha y va en «probar». Si «ventajas» está vacío, deja «repetir», «evitar» y «nuevo» vacíos. Si no hay datos propios \
@@ -242,7 +250,7 @@ def write_lessons(llm: LLM, form: str, extra: dict[str, Any] | None = None) -> d
     data = {"formato": "Shorts de menos de un minuto" if form == "short" else "vídeos largos: desde el 28 de diciembre, una sola historia de 15 a 30 minutos; antes, colecciones",
             "videos_puntuados": len(rows),
             "videos_propios": [{"titulo": r["title"], "nota": r["score"], "redes": r["networks"], "tema": r["field"],
-                                "estructura": r["style"], "aguante": {k: v for k, v in (r.get("retencion") or {}).items() if k != "curva"}, "texto": r["text"][:900]} for r in shown],
+                                "estructura": r["style"], "aguante": {k: v for k, v in (r.get("retencion") or {}).items() if k != "curva"}, "texto": r["text"][:900], **({"apuesta": r["apuesta"]} if r.get("apuesta") else {})} for r in shown],
             "ventajas": {f: {v: {"nota": round(a, 2), "videos": n} for v, (a, n) in effects(rows, f).items() if n >= MIN_PROOF} for f in (*FEATURES, *observe.TRAITS)},
             **{k: v for k, v in (extra or {}).items() if v},
             "videos_ajenos_con_exito": trends[-30:] + followed.as_trends(form)[:15], "lecciones_anteriores": lessons.get(form, {})}
@@ -289,8 +297,8 @@ def examples(form: str, rows: list[dict[str, Any]]) -> dict[str, Any]:
 
 
 def role(made_today: int) -> str:
-    """Dos de cada tres van a lo seguro y el tercero prueba algo: sin probar no se aprende nada nuevo."""
-    if made_today % 3 == 2:
+    """Uno va a lo seguro y el siguiente prueba algo: sin probar no se aprende nada nuevo."""
+    if made_today % 2 == 1:
         return "PRUEBA: hoy toca experimentar. Usa una de «probar», o cambia UNA cosa importante respecto a lo que ya gusta (el tipo de protagonista, la emoción o el arranque)."
     return "A LO SEGURO: usa el mismo mecanismo que los que más han gustado, con gente, lugar y gesto completamente distintos."
 

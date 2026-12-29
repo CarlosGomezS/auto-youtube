@@ -267,6 +267,8 @@ def run(cfg: dict[str, Any], output: Path) -> int:
                "twist": script["original_angle"][:300], "clips": built.clips, "sound": sound,
                **({"order": order["id"]} if order else {}), **({"like": order["like"]} if source else {})}
     details |= story_details(script, form)
+    if script.get("apuesta"):
+        details["apuesta"] = script["apuesta"]
     if form == "long":  # si no arranca, se prueban los otros dos sin que nadie tenga que hacer nada
         details["titulos"] = script["title_variants"][:3]
     if dry_run:

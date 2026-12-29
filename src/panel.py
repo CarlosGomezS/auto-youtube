@@ -192,9 +192,10 @@ def main() -> int:
     alive = {r["id"] for r in stats}
     rows = {}
     texts |= {e["youtube_id"]: e["text"] for e in entries["short"] if e.get("youtube_id") and e.get("text")}
+    forms = {e["youtube_id"]: form for form, group in entries.items() for e in group if e.get("youtube_id")}
     heard = _read("audiencia.json", {})
     if manual or not heard.get("fecha") or now - datetime.fromisoformat(heard["fecha"]) > timedelta(minutes=AUDIENCE_EVERY):
-        heard = audience.update([{"id": r["id"], "seconds": r["segundos"], "text": texts.get(r["id"], "")} for r in stats], now, youtube)
+        heard = audience.update([{"id": r["id"], "seconds": r["segundos"], "text": texts.get(r["id"], ""), "form": forms.get(r["id"], "short")} for r in stats], now, youtube)
     for form in entries:
         found = learning.gather(entries[form], stats, posts if form == "short" else [], aliases, now)
         # Fuera los que ya no están en YouTube, salvo los que esperan su hora o viven en otra red.

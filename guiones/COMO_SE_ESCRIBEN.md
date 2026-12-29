@@ -3,12 +3,30 @@
 Las historias de `guiones/*.json` (largos) y `guiones/cortos/*.json` (cortos) se usan antes que nada, por orden de nombre. Si no hay, o si
 una está mal, las escribe Gemini ese día sin que nadie haga nada. Cada una se usa una sola vez. El canal se llama «Un Minuto para Sentir».
 
-## 1. Mirar qué falta y qué está funcionando
+## 1. Aprender antes de escribir
 
     python -m src.workshop faltan
+    python -m src.workshop resultados
 
-Antes de escribir, leer `state/lecciones.json` (lo aprendido), `state/rendimiento.json` (visitas, tiempo visto y nota de cada vídeo) y los textos y
-giros de `state/processed.json`, `state/processed_long.json` y `guiones/`: ninguna historia puede repetirse, ni con otro personaje.
+Es la parte más importante de la noche. `resultados` da, de cada vídeo, las visitas por red, los me gusta, cuántos se quedan en vez de pasar de
+largo (`se_quedan`), cuánto aguantan (`porcentaje`, `mitad_s`, y la `frase` en la que se va más gente), su texto y la apuesta que se hizo.
+
+Con eso, poner al día `guiones/CUADERNO.md` ANTES de pensar ideas:
+
+1. **Comprobar las apuestas** de los vídeos con más de un día: ¿acertó o falló?, ¿por qué? Separar las tres causas: el arranque (se quedan o pasan
+   de largo), la historia (aguantan o se van, y en qué frase) y el corazón (me gusta, comentarios, compartidos). Una historia buena con un mal
+   arranque no es una mala historia.
+2. **Buscar explicaciones que compitan.** Comparar siempre el mejor con el peor de los parecidos: si los dos llevan lo mismo, esa no es la causa.
+   Contar también con la suerte, la hora y que YouTube reparte a tandas.
+3. **Mover las reglas** entre «sospecha» (1 o 2 vídeos), «pista» (de 3 a 5) y «regla» (6 o más, sin contraejemplos claros). Una regla que falla baja.
+   Se borra lo desmentido, con una línea que diga por qué.
+4. **Elegir el experimento de mañana:** una sola cosa que cambiar para salir de dudas.
+
+Leer también `state/lecciones.json`, `state/processed.json`, `state/processed_long.json` y `guiones/`: ninguna historia puede repetirse, ni con
+otro personaje. El cuaderno se sube a `main` como los guiones, y no pasa de unas 120 líneas: lo viejo se resume.
+
+Cada borrador lleva una línea `apuesta:` con lo que se espera y por qué, de forma que se pueda comprobar («Se quedarán más que en el del jardinero,
+porque la primera frase ya enfrenta a dos personas»). De los 2 cortos, uno aplica lo mejor que sabemos y el otro es el experimento.
 
 ## 2. La historia
 
@@ -25,6 +43,19 @@ giros de `state/processed.json`, `state/processed_long.json` y `guiones/`: ningu
 
 **Corto:** de 90 a 115 palabras, de 9 a 12 frases, una por plano, y la respuesta antes del final. Título de 35 a 70 caracteres; «Por qué…»
 es el que mejor va, pero no en todos. De los 2 del día, 1 a lo seguro y 1 que pruebe algo distinto.
+
+**Para que alguien pulse un largo.** Un corto le sale a la gente; un largo hay que elegirlo, así que el título y la miniatura son la mitad del
+trabajo. Los largos ajenos que triunfan en canales pequeños (`resultados` los lista) comparten un mecanismo: una persona mayor, casi siempre en
+primera persona, sufre una injusticia concreta de alguien de su familia, dicha con la frase exacta que le soltaron, y toma una decisión. Se quiere
+saber qué hizo y si hizo bien. Usar ese mecanismo a la manera de este canal:
+
+- Un conflicto entre dos personas que se quieren, no solo un gesto misterioso. Los dos con parte de razón. Sin villanos de telenovela, millonarios
+  ni venganzas: dignidad, orgullo, perdón o un límite puesto a tiempo.
+- El título lleva una situación que duele y una decisión o una pregunta, y se entiende sin saber nada más. De 55 a 75 caracteres. Escribir 15, y
+  quedarse con los 3 mejores y más distintos.
+- La historia cumple lo que dice el título en el primer minuto, y la pregunta grande («¿hizo bien?») aguanta hasta el último capítulo.
+- Si un corto propio ha gustado mucho, el largo puede tocar el mismo nervio con otra gente, otro lugar y otra historia.
+- No copiar nunca un título ni una trama ajena.
 
 **Largo:** UNA sola historia en 10 capítulos, de 2.500 a 4.500 palabras (de 16 a 30 minutos, lo que pida, sin relleno), de 140 a 200 frases de
 48 palabras como mucho. En los primeros 30 segundos: el gesto raro, lo que está en juego y una promesa. Cada capítulo responde una pregunta y
@@ -66,6 +97,7 @@ de línea); después `---`; después una frase por línea con su búsqueda de im
     miniatura: Hasta cuatro palabras
     campo: vecinos
     estilo: gesto
+    apuesta: Se quedarán porque la primera frase enseña algo raro que se puede ver; dudo del final
     ---
     Cada lunes, mi abuela tendía una camisa que no era de nadie.|white shirt clothesline
 

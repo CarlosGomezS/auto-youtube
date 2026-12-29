@@ -1,6 +1,7 @@
 """El taller: historias escritas a mano (por Claude, cada noche) que van antes que las que inventa Gemini.
 
     python -m src.workshop faltan                       cuántas hay que escribir para hoy
+    python -m src.workshop resultados                   qué ha funcionado, con cifras y apuestas
     python -m src.workshop montar borrador.txt          borrador -> guiones/*.json, sin imágenes
     python -m src.workshop pedir CARPETA guion.json...   escribe las búsquedas de imágenes
     python -m src.workshop poner guion.json candidatos.json elecciones.txt
@@ -81,6 +82,8 @@ def advice(script: dict[str, Any], form: str) -> list[str]:
             if n in last and i - last[n] < (10 if form == "long" else 99):
                 notes.append(f"la imagen {n} se repite en los planos {last[n] + 1} y {i + 1}")
             last[n] = i
+    if not script.get("apuesta"):
+        notes.append("falta la apuesta: por qué creemos que va a funcionar")
     if form == "long" and len(script["chapters"]) != 10:
         notes.append(f"tiene {len(script['chapters'])} capítulos en vez de 10")
     return notes
@@ -93,7 +96,7 @@ def build(text: str) -> tuple[str, dict[str, Any]]:
     titles = [t.strip() for t in meta.pop("titulos").split("|")]
     script: dict[str, Any] = {"suitable": True, "unsuitable_reason": "", "fiction": True, "topic": meta["tema"], "original_angle": meta["angulo"], "title_variants": titles,
                               "title": titles[0], "description": meta["descripcion"], "tags": [t.strip() for t in meta["etiquetas"].split(",")],
-                              "thumbnail_prompt": "", "thumbnail_text": meta["miniatura"], "field": meta["campo"], "style": meta["estilo"]}
+                              "thumbnail_prompt": "", "thumbnail_text": meta["miniatura"], "field": meta["campo"], "style": meta["estilo"], **({"apuesta": meta["apuesta"]} if meta.get("apuesta") else {})}
     lines = [line.strip() for line in body.strip().splitlines() if line.strip()]
     if not lines[0].startswith("#"):
         script["scenes"] = [{"narration": t.strip(), "visual_query": q.strip()} for t, q in (line.split("|")[:2] for line in lines)]
@@ -165,11 +168,37 @@ def missing() -> dict[str, int]:
     return result
 
 
+def results() -> str:
+    """Todo lo que se sabe de cada vídeo propio, y los largos ajenos que han triunfado en canales pequeños."""
+    from . import learning
+    panel = ROOT / "state" / "panel.json"  # se refresca varias veces al día; rendimiento.json, una
+    fresh = _read(panel).get("videos", []) if panel.exists() else []
+    out = [f"Datos del {_read(panel).get('fecha', '')}"] if fresh else []
+    for form, name in (("short", "CORTOS"), ("long", "LARGOS")):
+        rows = [r for r in ([v for v in fresh if v.get("form") == form] or learning.load(form)) if any(n.get("views") for n in r["networks"].values())]
+        out.append(f"\n# {name} (nota: 0 = lo normal del canal, +0,7 = el doble, -0,7 = la mitad)")
+        for r in sorted(rows, key=lambda r: -sum(n.get("views") or 0 for n in r["networks"].values())):
+            seen, kept = {n: x.get("views") for n, x in r["networks"].items()}, r.get("retencion") or {}
+            tube = r["networks"].get("youtube") or {}
+            out.append(f"\n## {r['title']}\nnota {r['score']} · {round(tube.get('days') or 0, 1)} días · visitas {seen} · me gusta {tube.get('likes')} · comentarios {tube.get('comments')}")
+            if kept:
+                out.append("aguante: " + ", ".join(f"{k} {v}" for k, v in kept.items() if k != "curva"))
+            out.append("rasgos: " + ", ".join(f"{k}: {v}" for k, v in (r.get("rasgos") or {}).items()))
+            out.append(f"apuesta: {r.get('apuesta') or '(sin apuesta escrita)'}\ntexto: {r['text'][:600]}")
+        out.append("\nmedido: " + ("; ".join(learning.proven(rows)) or "aún nada seguro"))
+    trends = [t for t in _read(ROOT / "state" / "tendencias_long.json") if t["duracion"] >= 600]
+    out.append("\n# LARGOS DE OTROS CANALES QUE HAN TRIUNFADO (solo para aprender el mecanismo del título; nunca la historia)")
+    out += [f"{t['vistas']} visitas, {round(t['veces_lo_normal'])} veces lo normal, {t['duracion'] // 60} min: {t['titulo']}" for t in sorted(trends, key=lambda t: -t["veces_lo_normal"])[:25]]
+    return "\n".join(out)
+
+
 def main(args: list[str]) -> int:
     command = args[0] if args else ""
     if command == "faltan":
         need = missing()
         print(f"Largos por escribir: {need['long']} · Cortos por escribir: {need['short']}")
+    elif command == "resultados":
+        print(results())
     elif command == "montar":
         for name in args[1:]:
             path = Path(name)
