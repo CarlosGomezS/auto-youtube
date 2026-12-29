@@ -11,5 +11,19 @@
       "Las historias de temática familiar cercana conectan mejor con los espectadores en todas las plataformas."
     ],
     "descartado": []
+  },
+  {
+    "fecha": "2026-12-29",
+    "formato": "short",
+    "videos": 10,
+    "nuevo": [
+      "Arrancar con la descripción estática de una escena muestra una clara desventaja medida de -0.17 en tres vídeos."
+    ],
+    "confirmado": [
+      "El mecanismo de alguien haciendo algo raro a la vista se confirma como el motor más sólido de retención con +0.11.",
+      "Centrar la historia en descubrir un objeto guardado se consolida como un patrón perdedor con -0.28 en cuatro vídeos.",
+      "Los protagonistas centrados en un oficio rinden peor (-0.23) frente a los vínculos familiares directos."
+    ],
+    "descartado": []
   }
 ]
