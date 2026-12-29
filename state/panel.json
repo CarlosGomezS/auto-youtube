@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-29T10:45:03+00:00",
+  "fecha": "2026-12-29T10:46:54+00:00",
   "buffer_fecha": "2026-12-29T10:42:27+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,9 +11,9 @@
     "short": {
       "youtube": {
         "videos": 18,
-        "visitas": 16571,
+        "visitas": 16487,
         "mediana": 346.5,
-        "likes": 473,
+        "likes": 471,
         "comments": 12,
         "shares": 0,
         "saves": 0
@@ -62,7 +62,7 @@
       "instagram": 1
     },
     "2026-12-29": {
-      "youtube": 8863,
+      "youtube": 8867,
       "tiktok": 0,
       "instagram": 0,
       "suscriptores": 2280
@@ -77,7 +77,7 @@
     "22": 174.0,
     "23": 691.0,
     "09": 939.0,
-    "11": 678.0,
+    "11": 682.0,
     "12": 21.0,
     "13": 23.0,
     "14": 49.0,
@@ -98,23 +98,23 @@
     "short": {
       "youtube": {
         "9": {
-          "valor": 0.302,
+          "valor": 0.301,
           "partida": 0.05,
           "audiencia": 0.061,
           "resultado": 0.19,
           "videos": 3
         },
         "10": {
-          "valor": 0.141,
+          "valor": 0.142,
           "partida": 0.05,
-          "audiencia": 0.03,
+          "audiencia": 0.031,
           "resultado": 0.061,
           "videos": 0
         },
         "11": {
           "valor": -0.027,
           "partida": 0.1,
-          "audiencia": -0.094,
+          "audiencia": -0.093,
           "resultado": -0.034,
           "videos": 2
         },
@@ -212,16 +212,16 @@
           "videos": 0
         },
         "10": {
-          "valor": 0.08,
+          "valor": 0.081,
           "partida": 0.05,
-          "audiencia": 0.03,
+          "audiencia": 0.031,
           "resultado": 0.0,
           "videos": 0
         },
         "11": {
-          "valor": 0.006,
+          "valor": 0.007,
           "partida": 0.1,
-          "audiencia": -0.094,
+          "audiencia": -0.093,
           "resultado": 0.0,
           "videos": 0
         },
@@ -319,16 +319,16 @@
           "videos": 0
         },
         "10": {
-          "valor": 0.08,
+          "valor": 0.081,
           "partida": 0.05,
-          "audiencia": 0.03,
+          "audiencia": 0.031,
           "resultado": 0.0,
           "videos": 0
         },
         "11": {
-          "valor": 0.006,
+          "valor": 0.007,
           "partida": 0.1,
-          "audiencia": -0.094,
+          "audiencia": -0.093,
           "resultado": 0.0,
           "videos": 0
         },
@@ -428,16 +428,16 @@
           "videos": 0
         },
         "10": {
-          "valor": 0.08,
+          "valor": 0.081,
           "partida": 0.05,
-          "audiencia": 0.03,
+          "audiencia": 0.031,
           "resultado": 0.0,
           "videos": 0
         },
         "11": {
-          "valor": 0.006,
+          "valor": 0.007,
           "partida": 0.1,
-          "audiencia": -0.094,
+          "audiencia": -0.093,
           "resultado": 0.0,
           "videos": 0
         },
@@ -613,7 +613,7 @@
       {
         "dia": "2026-12-28",
         "videos": 9,
-        "mediana": 917,
+        "mediana": 891,
         "mejor": 8125,
         "cerrado": false
       }
@@ -683,8 +683,8 @@
   ],
   "observa": {
     "videos": 14,
-    "visitas": 20727,
-    "gestos": 555,
+    "visitas": 20643,
+    "gestos": 553,
     "comentarios": 12,
     "curvas": 0,
     "horas": 32,
@@ -795,7 +795,7 @@
           1
         ],
         "objeto": [
-          -0.287,
+          -0.288,
           1
         ],
         "recuerdo": [
@@ -811,7 +811,7 @@
           1
         ],
         "dos_vidas": [
-          0.184,
+          0.185,
           1
         ],
         "reencuentro": [
@@ -837,7 +837,7 @@
           1
         ],
         "madres y padres": [
-          -0.287,
+          -0.288,
           1
         ],
         "infancia": [
@@ -853,7 +853,7 @@
           1
         ],
         "desconocidos buenos": [
-          0.184,
+          0.185,
           1
         ],
         "amor que llega": [
@@ -883,7 +883,7 @@
           1
         ],
         "caja de música": [
-          0.184,
+          0.185,
           1
         ],
         "arpa y chelo": [
@@ -905,11 +905,11 @@
       },
       "mecanismo": {
         "alguien hace algo raro a la vista": [
-          0.097,
+          0.098,
           5
         ],
         "un objeto guardado": [
-          -0.266,
+          -0.267,
           4
         ],
         "un hallazgo": [
@@ -923,7 +923,7 @@
           1
         ],
         "empieza por «Lo que»": [
-          -0.311,
+          -0.312,
           2
         ],
         "empieza por «Por qué»": [
@@ -937,17 +937,17 @@
       },
       "titulo_largo": {
         "título de 7 a 10 palabras": [
-          -0.079,
+          -0.08,
           10
         ]
       },
       "arranque": {
         "una escena": [
-          -0.184,
+          -0.183,
           3
         ],
         "un hallazgo": [
-          -0.311,
+          -0.312,
           2
         ],
         "una pregunta": [
@@ -955,7 +955,7 @@
           2
         ],
         "una costumbre extraña": [
-          0.184,
+          0.185,
           1
         ],
         "un recuerdo en primera persona": [
@@ -969,7 +969,7 @@
           2
         ],
         "madres": [
-          -0.389,
+          -0.39,
           2
         ],
         "un oficio": [
@@ -981,7 +981,7 @@
           1
         ],
         "vecinos": [
-          0.184,
+          0.185,
           1
         ],
         "padres": [
@@ -991,7 +991,7 @@
       },
       "duracion": {
         "de 35 a 45 segundos": [
-          -0.09,
+          -0.091,
           9
         ],
         "menos de 35 segundos": [
@@ -1015,7 +1015,7 @@
       },
       "dia": {
         "en fin de semana": [
-          -0.079,
+          -0.08,
           10
         ]
       }
@@ -1378,13 +1378,13 @@
       "form": "long"
     },
     {
-      "id": "1ec2dbda9b32ee6dd3c354d1",
+      "id": "I_-xz7Ez2dc",
       "plan": {
         "youtube": "2026-12-29T21:10:00+00:00",
         "tiktok": "2026-12-29T22:00:00+00:00",
         "instagram": "2026-12-29T21:20:00+00:00"
       },
-      "youtube_id": null,
+      "youtube_id": "I_-xz7Ez2dc",
       "title": "Por qué mi hermana llegaba siempre la última a la meta",
       "cancelled": false,
       "like": null,
@@ -1406,13 +1406,13 @@
       "form": "short"
     },
     {
-      "id": "79212d7797e8f4d252a253c6",
+      "id": "uRmjPX248zk",
       "plan": {
         "youtube": "2026-12-29T19:10:00+00:00",
         "tiktok": "2026-12-29T20:00:00+00:00",
         "instagram": "2026-12-29T19:20:00+00:00"
       },
-      "youtube_id": null,
+      "youtube_id": "uRmjPX248zk",
       "title": "Un desconocido me pagaba el café cada mañana",
       "cancelled": false,
       "like": null,
@@ -1434,13 +1434,13 @@
       "form": "short"
     },
     {
-      "id": "2cdd882601df72ebbd28f880",
+      "id": "GcwD6iIbqnE",
       "plan": {
         "youtube": "2026-12-29T13:10:00+00:00",
         "tiktok": "2026-12-29T13:00:00+00:00",
         "instagram": "2026-12-29T12:20:00+00:00"
       },
-      "youtube_id": null,
+      "youtube_id": "GcwD6iIbqnE",
       "title": "Por qué el pescador devolvía al mar todo lo que pescaba",
       "cancelled": false,
       "like": null,
@@ -1462,11 +1462,11 @@
       "form": "short"
     },
     {
-      "id": "258e6b775850e37bf696be28",
+      "id": "O2QDc7WGLoo",
       "plan": {
         "youtube": "2026-12-29T20:10:00+00:00"
       },
-      "youtube_id": null,
+      "youtube_id": "O2QDc7WGLoo",
       "title": "Durante doce años pagó el alquiler de un piso donde no vivía nadie",
       "cancelled": false,
       "like": null,
@@ -1493,13 +1493,13 @@
       "form": "long"
     },
     {
-      "id": "b43524c560ff5af8aeb7fab9",
+      "id": "niha8r0-vHE",
       "plan": {
         "youtube": "2026-12-29T17:10:00+00:00",
         "tiktok": "2026-12-29T18:00:00+00:00",
         "instagram": "2026-12-29T17:20:00+00:00"
       },
-      "youtube_id": null,
+      "youtube_id": "niha8r0-vHE",
       "title": "Por qué mi abuela tendía cada lunes una camisa que no era de nadie",
       "cancelled": false,
       "like": null,
@@ -1521,13 +1521,13 @@
       "form": "short"
     },
     {
-      "id": "b231e86c71ff8a05dcc0b3ed",
+      "id": "WY5NA8mEEJ0",
       "plan": {
-        "youtube": "2026-12-28T18:24:01+00:00",
+        "youtube": "2026-12-30T08:10:00+00:00",
         "tiktok": "2026-12-28T18:24:01+00:00",
         "instagram": "2026-12-28T18:24:01+00:00"
       },
-      "youtube_id": null,
+      "youtube_id": "WY5NA8mEEJ0",
       "title": "Por qué el caballo de mi abuelo se paraba siempre en la misma verja",
       "cancelled": false,
       "like": null,
@@ -1591,7 +1591,7 @@
       "networks": {
         "youtube": {
           "days": 0.79,
-          "views": 1465,
+          "views": 1440,
           "likes": 28,
           "comments": 0,
           "sent": "2026-12-28T15:42:56Z",
@@ -1719,7 +1719,7 @@
       "networks": {
         "youtube": {
           "days": 0.79,
-          "views": 68,
+          "views": 66,
           "likes": 3,
           "comments": 0,
           "sent": "2026-12-28T15:42:46Z",
@@ -1847,7 +1847,7 @@
       "networks": {
         "youtube": {
           "days": 0.79,
-          "views": 917,
+          "views": 914,
           "likes": 19,
           "comments": 2,
           "sent": "2026-12-28T15:42:41Z",
@@ -1911,8 +1911,8 @@
       "networks": {
         "youtube": {
           "days": 0.82,
-          "views": 942,
-          "likes": 50,
+          "views": 891,
+          "likes": 48,
           "comments": 2,
           "sent": "2026-12-28T15:07:06Z",
           "public": true,
@@ -2082,7 +2082,7 @@
       "networks": {
         "youtube": {
           "days": 0.86,
-          "views": 141,
+          "views": 137,
           "likes": 6,
           "comments": 0,
           "sent": "2026-12-28T14:10:17Z",
@@ -2102,7 +2102,7 @@
           "watch": 0
         },
         "instagram": {
-          "days": 0.8,
+          "days": 0.9,
           "views": null,
           "sent": "2026-12-28T14:21:12.016Z",
           "updated": "2026-12-28T08:28:24.940Z",
@@ -2239,7 +2239,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 1.9,
+          "days": 1.91,
           "views": 0,
           "likes": 0,
           "comments": 0,
@@ -2474,7 +2474,7 @@
           "sent": "2026-12-27T10:55:07Z",
           "public": true,
           "url": "https://youtu.be/FaxDopQprBo",
-          "mark": -0.548
+          "mark": -0.549
         },
         "tiktok": {
           "days": 1.8,
@@ -2594,13 +2594,13 @@
       "networks": {
         "youtube": {
           "days": 2.08,
-          "views": 830,
+          "views": 832,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-27T08:52:21Z",
           "public": true,
           "url": "https://youtu.be/YlHgsBNRkts",
-          "mark": 1.706
+          "mark": 1.708
         },
         "instagram": {
           "days": 1.8,
@@ -2642,7 +2642,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": 0.738,
+      "score": 0.739,
       "form": "short"
     },
     {
@@ -2657,13 +2657,13 @@
       "networks": {
         "youtube": {
           "days": 2.08,
-          "views": 1387,
+          "views": 1385,
           "likes": 29,
           "comments": 0,
           "sent": "2026-12-27T08:46:51Z",
           "public": true,
           "url": "https://youtu.be/AUsOnP5aQng",
-          "mark": 2.286
+          "mark": 2.285
         },
         "instagram": {
           "days": 1.8,
@@ -2836,14 +2836,14 @@
       "networks": {
         "youtube": {
           "days": 2.15,
-          "views": 60,
+          "views": 59,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T07:15:44Z",
           "public": true,
           "url": "https://youtu.be/BDty7O2pdzw",
           "watch": 44,
-          "mark": -0.846
+          "mark": -0.86
         },
         "tiktok": {
           "days": 1.8,
@@ -2890,7 +2890,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -1.149,
+      "score": -1.154,
       "form": "short"
     },
     {
@@ -2905,14 +2905,14 @@
       "networks": {
         "youtube": {
           "days": 2.15,
-          "views": 507,
+          "views": 509,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-27T07:10:39Z",
           "public": true,
           "url": "https://youtu.be/8W0HCTJ27X0",
           "watch": 22,
-          "mark": 1.096
+          "mark": 1.099
         },
         "tiktok": {
           "days": 1.8,
@@ -2959,7 +2959,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -0.074,
+      "score": -0.073,
       "form": "short"
     }
   ]
