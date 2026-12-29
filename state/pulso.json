@@ -34,6 +34,30 @@
       "reach": 0
     },
     {
+      "id": "6b336b037cf40506c88889aa",
+      "updated": "2026-12-29T08:10:43.317Z",
+      "network": "instagram",
+      "title": "por qué mi abuela tendía cada lunes una camisa que no era de nadie",
+      "url": "https://www.instagram.com/reel/DhinkJai1nk/",
+      "sent": "2026-12-29T17:32:45.180Z"
+    },
+    {
+      "id": "6b336b0328d8733306f4bcd9",
+      "updated": "2026-12-29T08:10:43.816Z",
+      "network": "tiktok",
+      "title": "por qué mi abuela tendía cada lunes una camisa que no era de nadie",
+      "url": "https://tiktok.com/@unminparasentir/video/7724788226145144103",
+      "sent": "2026-12-29T18:05:08.481Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    },
+    {
       "id": "6b32a9a1b3ada339867863fe",
       "updated": "2026-12-29T11:07:44.309Z",
       "network": "tiktok",
@@ -694,7 +718,7 @@
       "averageTimeWatched": 3.97
     }
   ],
-  "buffer_fecha": "2026-12-29T16:35:03+00:00",
+  "buffer_fecha": "2026-12-29T18:41:27+00:00",
   "dias": {
     "2026-12-27": {
       "youtube": 863,
@@ -708,7 +732,7 @@
       "instagram": 1
     },
     "2026-12-29": {
-      "youtube": 17125,
+      "youtube": 18783,
       "tiktok": 139,
       "instagram": 105,
       "suscriptores": 2290
@@ -739,7 +763,7 @@
     "youtube:dcN58le8ygs": 0,
     "youtube:ShD3VGZKMe4": 4,
     "youtube:GQDtzd_TfWY": 0,
-    "youtube:krdZJI8Ia7Q": 372,
+    "youtube:krdZJI8Ia7Q": 393,
     "tiktok:krdZJI8Ia7Q": 2,
     "instagram:8W0HCTJ27X0": 106,
     "instagram:BDty7O2pdzw": 4,
@@ -752,13 +776,13 @@
     "instagram:I9HQuVit4zU": 7,
     "instagram:vzzoGOX0yoI": 11,
     "instagram:krdZJI8Ia7Q": 2,
-    "youtube:eKWcHKd5VR0": 157,
-    "youtube:JHY4L40oAYs": 1002,
-    "youtube:iGE87Eiep04": 928,
-    "youtube:Xl_SV3MXMt8": 14767,
-    "youtube:Q9J15kcVeIk": 76,
+    "youtube:eKWcHKd5VR0": 160,
+    "youtube:JHY4L40oAYs": 1035,
+    "youtube:iGE87Eiep04": 930,
+    "youtube:Xl_SV3MXMt8": 15711,
+    "youtube:Q9J15kcVeIk": 75,
     "youtube:flh1QsSgCUk": 935,
-    "youtube:xKTvh_CwdJs": 1573,
+    "youtube:xKTvh_CwdJs": 1645,
     "youtube:bLvpAyKhOZQ": 236,
     "youtube:P3O39IgY0fs": 1,
     "tiktok:eKWcHKd5VR0": 70,
@@ -780,13 +804,15 @@
     "instagram:xKTvh_CwdJs": 4,
     "instagram:WY5NA8mEEJ0": 8,
     "instagram:GcwD6iIbqnE": 0,
-    "youtube:GcwD6iIbqnE": 1089,
-    "youtube:WY5NA8mEEJ0": 69,
+    "youtube:GcwD6iIbqnE": 1289,
+    "youtube:WY5NA8mEEJ0": 88,
     "youtube:O2QDc7WGLoo": 1,
     "youtube:CgyXhPWPa_w": 0,
-    "youtube:niha8r0-vHE": 36
+    "youtube:niha8r0-vHE": 333,
+    "youtube:uRmjPX248zk": 8,
+    "youtube:I_-xz7Ez2dc": 59
   },
-  "fecha": "2026-12-29T17:30:57+00:00",
+  "fecha": "2026-12-29T18:41:27+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -825,7 +851,8 @@
     "2026-12-29T15": 1890.0,
     "2026-12-29T16": 1925.0,
     "2026-12-29T17": 908.0,
-    "2026-12-29T18": 1335.0
+    "2026-12-29T18": 1335.0,
+    "2026-12-29T19": 1658.0
   },
   "desconectadas": [],
   "avisados": {},
@@ -978,12 +1005,12 @@
       "dia": "2026-12-28",
       "forma": "short",
       "vistas": 148,
-      "cerrado": false
+      "cerrado": true
     },
     "GcwD6iIbqnE": {
       "dia": "2026-12-29",
       "forma": "short",
-      "vistas": 1089,
+      "vistas": 1289,
       "cerrado": false
     },
     "O2QDc7WGLoo": {
@@ -1001,7 +1028,19 @@
     "niha8r0-vHE": {
       "dia": "2026-12-29",
       "forma": "short",
-      "vistas": 36,
+      "vistas": 333,
+      "cerrado": false
+    },
+    "uRmjPX248zk": {
+      "dia": "2026-12-29",
+      "forma": "short",
+      "vistas": 8,
+      "cerrado": false
+    },
+    "I_-xz7Ez2dc": {
+      "dia": "2026-12-29",
+      "forma": "short",
+      "vistas": 59,
       "cerrado": false
     }
   }
