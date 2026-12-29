@@ -1,12 +1,12 @@
 {
   "pausado": false,
   "shorts": {
-    "youtube": 2,
-    "tiktok": 2,
-    "instagram": 2
+    "youtube": 3,
+    "tiktok": 3,
+    "instagram": 3
   },
   "largos": {
-    "youtube": 1
+    "youtube": 2
   },
   "horas": {
     "modo": "auto",
