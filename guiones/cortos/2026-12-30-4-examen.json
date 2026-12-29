@@ -1,0 +1,78 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "fiction": true,
+ "topic": "abuelo suspende a propósito el examen de conducir",
+ "original_angle": "Un viudo suspende once veces el teórico para seguir sentándose junto a una compañera que hacía lo mismo por él",
+ "title_variants": [
+  "Mi abuelo se sabía todas las respuestas y suspendió once veces el examen",
+  "Mi abuelo suspendió once veces a propósito el examen de conducir",
+  "Once suspensos seguidos, y mi abuelo salía sonriendo"
+ ],
+ "title": "Mi abuelo se sabía todas las respuestas y suspendió once veces el examen",
+ "description": "Se sabía todas las respuestas, y suspendió el examen once veces seguidas.\n\nUn relato con humor sobre un abuelo, una autoescuela y las ganas de no aprobar nunca.\n\n¿Qué has hecho tú por sentarte al lado de alguien?\n#abuelos #amor #historiasemotivas",
+ "tags": [
+  "historias emotivas",
+  "relato corto",
+  "abuelos",
+  "amor en la madurez",
+  "autoescuela",
+  "examen de conducir",
+  "historias con humor",
+  "historia de amor",
+  "segundas oportunidades",
+  "historia bonita",
+  "nietos"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "Once veces suspendido",
+ "field": "amor en la madurez",
+ "style": "gesto",
+ "apuesta": "Experimento. El título no empieza por «Por qué», pero enseña una contradicción clara. Si a los dos días anda cerca de los otros tres, el «Por qué» no hace falta. Prueba también humor y amor, así que si falla no se sabrá del todo la causa",
+ "scenes": [
+  {
+   "narration": "Mi abuelo se sabía todas las respuestas, y suspendió el examen once veces.",
+   "visual_query": "elderly man glasses writing"
+  },
+  {
+   "narration": "El teórico de conducir, con setenta y cuatro años.",
+   "visual_query": "driving school car"
+  },
+  {
+   "narration": "Yo le preguntaba en casa, y no fallaba ni una.",
+   "visual_query": "grandfather grandson table"
+  },
+  {
+   "narration": "Pero volvía de la autoescuela con otro suspenso. Y silbando.",
+   "visual_query": "old man walking smiling street"
+  },
+  {
+   "narration": "Fui a hablar con el profesor.",
+   "visual_query": "classroom desks empty"
+  },
+  {
+   "narration": "Falla siempre cuatro, me dijo. Las justas para suspender.",
+   "visual_query": "exam paper pencil"
+  },
+  {
+   "narration": "Entonces señaló la mesa de al lado.",
+   "visual_query": "two chairs classroom window"
+  },
+  {
+   "narration": "Ahí se sienta Teresa. También lleva once. También falla cuatro.",
+   "visual_query": "elegant senior woman smiling"
+  },
+  {
+   "narration": "Los dos se sabían el libro de memoria. Lo que no sabían era cómo quedar en otro sitio.",
+   "visual_query": "senior couple shy talking"
+  },
+  {
+   "narration": "El doce de mayo aprobaron juntos.",
+   "visual_query": "senior couple laughing"
+  },
+  {
+   "narration": "Coche no se han comprado. Van andando a todas partes, del brazo y muy despacio.",
+   "visual_query": "elderly couple walking arm in arm"
+  }
+ ]
+}

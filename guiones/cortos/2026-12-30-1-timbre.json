@@ -1,0 +1,74 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "fiction": true,
+ "topic": "anciana que llama al timbre y sale corriendo",
+ "original_angle": "Una mujer de ochenta años llama al timbre de su vecina y se escapa, para que la vecina, que no se levanta por nadie, ande aunque sea enfadada",
+ "title_variants": [
+  "Por qué mi madre, con ochenta años, llamaba al timbre y salía corriendo",
+  "Mi madre llamaba cada tarde al timbre de la vecina y se escondía",
+  "Por qué mi madre hacía enfadar cada tarde a su vecina"
+ ],
+ "title": "Por qué mi madre, con ochenta años, llamaba al timbre y salía corriendo",
+ "description": "Con ochenta años, llamaba al timbre de la vecina y salía corriendo. Y no era una gamberrada.\n\nUn relato sobre dos vecinas que no se hablan y una manera muy rara de cuidar.\n\n¿Quién te hace enfadar porque te quiere?\n#vecinas #madres #historiasemotivas",
+ "tags": [
+  "historias emotivas",
+  "relato corto",
+  "vecinas",
+  "madres",
+  "historias con humor",
+  "abuelas",
+  "gestos de cariño",
+  "historias que emocionan",
+  "reconciliación",
+  "comunidad de vecinos",
+  "historia bonita"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "Llamaba y se escondía",
+ "field": "vecinos",
+ "style": "gesto",
+ "apuesta": "De los cuatro, el que más visitas tendrá a los dos días: el gesto es absurdo, se ve en el título y además hay un enfado entre dos. Si gana otro sin enfado, el enfado no hacía falta",
+ "scenes": [
+  {
+   "narration": "Mi madre, con ochenta años, llamaba al timbre de la vecina y salía corriendo.",
+   "visual_query": "finger pressing doorbell"
+  },
+  {
+   "narration": "Bueno, corriendo. Se escondía en el rellano, muerta de risa.",
+   "visual_query": "old woman laughing"
+  },
+  {
+   "narration": "La vecina era Encarna. No se hablaban desde una reunión de escalera.",
+   "visual_query": "apartment building stairs"
+  },
+  {
+   "narration": "Tardaba un mundo en abrir, y se la oía gritar por todo el portal.",
+   "visual_query": "old wooden apartment door"
+  },
+  {
+   "narration": "Mamá, que ya no tienes edad, le dije.",
+   "visual_query": "adult son elderly mother talking"
+  },
+  {
+   "narration": "Ella dejó de reírse.",
+   "visual_query": "serious elderly woman face"
+  },
+  {
+   "narration": "Desde que enviudó no se levanta del sillón. Y el médico le ha mandado andar.",
+   "visual_query": "elderly woman armchair window"
+  },
+  {
+   "narration": "Por mí no lo hará. Por reñirme, son doce pasos de ida y doce de vuelta.",
+   "visual_query": "elderly person walking hallway cane"
+  },
+  {
+   "narration": "Ayer sonó nuestro timbre. Mi madre abrió, y no había nadie.",
+   "visual_query": "open door empty hallway"
+  },
+  {
+   "narration": "Solo se oía, en la escalera, a Encarna aguantándose la risa.",
+   "visual_query": "elderly woman smiling happy"
+  }
+ ]
+}

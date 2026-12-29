@@ -1,0 +1,74 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "fiction": true,
+ "topic": "barbero corta el pelo a un hombre calvo",
+ "original_angle": "Un barbero sigue haciendo cada viernes el corte completo a un cliente que ha perdido el pelo por un tratamiento",
+ "title_variants": [
+  "Por qué el barbero le cortaba el pelo cada viernes a un hombre calvo",
+  "El barbero que cortaba el pelo a un hombre que no tenía ni uno",
+  "Cada viernes, un hombre calvo pedía hora en la barbería"
+ ],
+ "title": "Por qué el barbero le cortaba el pelo cada viernes a un hombre calvo",
+ "description": "Cada viernes, a las cinco, el barbero le cortaba el pelo a un hombre que no tenía ni uno.\n\nUn relato sobre un oficio, una costumbre y la forma más sencilla de tratar a alguien como siempre.\n\n¿Quién te trató como siempre cuando más falta te hacía?\n#barberia #amistad #historiasemotivas",
+ "tags": [
+  "historias emotivas",
+  "relato corto",
+  "barbero",
+  "barbería",
+  "amistad",
+  "oficios",
+  "historias que emocionan",
+  "gestos de bondad",
+  "esperanza",
+  "historia bonita",
+  "superación"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "Sin un solo pelo",
+ "field": "compañeros de trabajo",
+ "style": "gesto",
+ "apuesta": "Se quedarán en la primera frase porque la contradicción se ve entera, y es el que más me gusta por visita tendrá de los cuatro, por el final con esperanza",
+ "scenes": [
+  {
+   "narration": "Cada viernes, el barbero le cortaba el pelo a un hombre calvo.",
+   "visual_query": "barber shop haircut man"
+  },
+  {
+   "narration": "Calvo del todo. Ni un pelo en la cabeza.",
+   "visual_query": "bald man back head"
+  },
+  {
+   "narration": "Le ponía la capa y abría las tijeras en el aire. Veinte minutos.",
+   "visual_query": "barber scissors comb"
+  },
+  {
+   "narration": "Los que esperaban se miraban unos a otros.",
+   "visual_query": "men waiting barbershop"
+  },
+  {
+   "narration": "Un día le pregunté si encima le cobraba.",
+   "visual_query": "barber shop interior mirror"
+  },
+  {
+   "narration": "Claro, me dijo. Si no le cobro, sabrá que me da pena.",
+   "visual_query": "barber portrait serious"
+  },
+  {
+   "narration": "Lleva treinta años viniendo. El tratamiento le ha quitado el pelo. Los viernes no se los voy a quitar yo.",
+   "visual_query": "empty barber chair window"
+  },
+  {
+   "narration": "En mayo, el hombre se sentó y no dijo nada.",
+   "visual_query": "spring street trees sunlight"
+  },
+  {
+   "narration": "Le había salido una pelusa blanca, como de pollito.",
+   "visual_query": "white short hair head"
+  },
+  {
+   "narration": "Al barbero le temblaban las tijeras. Ahora sí, le dijo. Ahora no te me muevas.",
+   "visual_query": "barber hands scissors closeup"
+  }
+ ]
+}
