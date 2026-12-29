@@ -3,8 +3,11 @@ name: Vídeos largos
 on:
   schedule:
     # Igual que los Shorts: solo trabaja si falta algún largo de los que pide ajustes.json.
-    - cron: "7,37 8-9 * * *"
-    - cron: "37 10-20/2 * * *"
+    - cron: "7,37 3-8 * * *"
+    - cron: "37 9-20 * * *"
+  push:                     # Claude ha terminado de escribir las historias de la noche
+    branches: [main]
+    paths: ["guiones/LISTO"]
   workflow_dispatch:
     inputs:
       dry_run:
@@ -36,7 +39,7 @@ jobs:
   # En cuanto acaba uno, empieza el siguiente que falte: el reloj de GitHub a veces llega con horas de retraso.
   seguir:
     needs: generar
-    if: github.event_name == 'schedule' || (!inputs.dry_run && inputs.cuando == 'programado')
+    if: github.event_name != 'workflow_dispatch' || (!inputs.dry_run && inputs.cuando == 'programado')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:

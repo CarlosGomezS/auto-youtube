@@ -82,3 +82,9 @@ con más de 10 planos por medio. Si ninguna vale, otra búsqueda con otras palab
     python -m pytest -q                  tiene que pasar
 
 Subir a `main` cada historia en cuanto esté lista, sin esperar a tenerlas todas: así, si algo se corta, lo hecho ya sirve.
+
+## 6. Dar la salida
+
+Cuando esté todo subido, y nunca antes, escribir la fecha y la hora en `guiones/LISTO` y subirlo a `main`. Ese cambio pone en marcha a la
+vez los cortos y los largos, uno detrás de otro, hasta completar el día. Si nadie da la salida, el programa empieza solo a partir de las 4:00
+con lo que haya, y Gemini escribe lo que falte. El objetivo es tener todos los vídeos del día creados y programados a las 5:00.

@@ -1,6 +1,6 @@
 """Decide cuándo sale cada vídeo en cada red. Solo biblioteca estándar: también lo usa la comprobación rápida de los workflows.
 
-Los vídeos se crean pronto, en cuanto se renueva el cupo de voz, y se dejan programados para las mejores horas. En modo automático
+Los vídeos se crean de madrugada, para tenerlos todos listos a las 5, y se dejan programados para las mejores horas. En modo automático
 esas horas salen de tres cosas: lo que dicen los estudios sobre España, a qué horas ve la gente ESTOS vídeos y qué tal les ha ido
 a los publicados a cada hora. Al principio manda lo primero; con las semanas, lo segundo y lo tercero.
 """
@@ -169,7 +169,7 @@ if __name__ == "__main__":  # python -m src.planner short [inicio del turno ante
     if len(sys.argv) > 2:
         answer = str(follow(sys.argv[1], sys.argv[2])).lower()
     else:
-        answer = "true" if os.environ.get("GITHUB_EVENT_NAME") != "schedule" or needed(sys.argv[1]) else "false"
+        answer = "true" if os.environ.get("GITHUB_EVENT_NAME") not in ("schedule", "push") or needed(sys.argv[1]) else "false"
     print("Hace falta un vídeo:", answer)
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
