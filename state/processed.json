@@ -1387,6 +1387,81 @@
         "instagram": "6b33739013c76ae06231477c",
         "tiktok": "6b33739113c76ae062314785"
       }
+    },
+    {
+      "video_hash": "1ec2dbda9b32ee6dd3c354d1",
+      "topic_hash": "36e99bb0279404ee8d46c0c7",
+      "source_topic_hash": "36e99bb0279404ee8d46c0c7",
+      "topic": "corredora llega proposito ultima",
+      "status": "uploaded",
+      "youtube_id": null,
+      "date": "2026-12-29T08:52:31+00:00",
+      "theme": "emotivo",
+      "title": "Por qué mi hermana llegaba siempre la última a la meta",
+      "field": "hermanas",
+      "style": "gesto",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "La mejor corredora del pueblo se queda siempre la última para que nadie llegue solo a la meta, y un año el pueblo hace lo mismo por ella",
+      "clips": [
+        "pixabay-v120679",
+        "pixabay-i7705055",
+        "pixabay-i2661560",
+        "pixabay-v120682",
+        "pixabay-i3851151",
+        "pixabay-i5863698",
+        "pixabay-v15748",
+        "pixabay-i6881040",
+        "pixabay-v215946",
+        "pixabay-i7555799",
+        "pixabay-v189735",
+        "pixabay-i7111384",
+        "pixabay-v22913"
+      ],
+      "sound": "guitarra y cuerdas",
+      "sketch": [
+        "llegué",
+        "trotaba",
+        "algunos",
+        "entonces",
+        "siguió",
+        "dejaba",
+        "puesto",
+        "quería",
+        "primera",
+        "entrenar",
+        "rendirse",
+        "despacio",
+        "rodilla",
+        "pueblo",
+        "última",
+        "rápida",
+        "quedaba",
+        "llegaba",
+        "adelantaba",
+        "andando",
+        "trotando",
+        "delante",
+        "entendí",
+        "carrera",
+        "último",
+        "amanecer",
+        "hombre",
+        "secreto",
+        "cojeando",
+        "adelantarla",
+        "hermana",
+        "guardar"
+      ],
+      "text": "Cada año, mi hermana llegaba la última en la carrera del pueblo. Y era la más rápida. Yo la veía entrenar al amanecer. Pero en la carrera trotaba despacio, casi andando. En la meta, algunos se reían de ella. Un año corrí a su lado y lo entendí. Delante iba un hombre mayor, a punto de rendirse. Ella no lo adelantaba. Solo dejaba que oyera sus pasos. En mi primera carrera llegué la última, me dijo. Ya no quedaba nadie en la meta. Desde entonces, el último puesto es mío. Yo no supe guardar el secreto. Este año le falló la rodilla, y siguió cojeando. Al mirar atrás, vio a medio pueblo trotando despacio. Nadie quería adelantarla.",
+      "plan": {
+        "youtube": "2026-12-29T21:10:00+00:00",
+        "tiktok": "2026-12-29T22:00:00+00:00",
+        "instagram": "2026-12-29T21:20:00+00:00"
+      },
+      "posts": {
+        "instagram": "6b3374d5f01cea63a0e98510",
+        "tiktok": "6b3374d52e0f5d2fa06a45b5"
+      }
     }
   ]
 }

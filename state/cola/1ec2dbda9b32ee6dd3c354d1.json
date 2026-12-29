@@ -1,0 +1,35 @@
+{
+  "name": "1ec2dbda9b32ee6dd3c354d1",
+  "form": "short",
+  "file": "https://api.github.com/repos/CarlosGomezS/auto-youtube/releases/assets/963944421",
+  "thumb": "",
+  "body": {
+    "snippet": {
+      "title": "Por qué mi hermana llegaba siempre la última a la meta",
+      "description": "Era la más rápida del pueblo, y cada año llegaba la última.\n\nUn relato sobre dos hermanas, una carrera popular y la forma más callada de no dejar solo a nadie.\n\n¿Quién se ha quedado contigo cuando ibas el último?\n#hermanas #carrera #historiasemotivas\n\nRelato de ficción. Guion y voz creados con ayuda de inteligencia artificial.",
+      "tags": [
+        "historia de hermanas",
+        "hermanas",
+        "carrera popular",
+        "correr",
+        "san silvestre",
+        "historias emotivas",
+        "relato corto",
+        "gestos de bondad",
+        "historias que emocionan",
+        "historia bonita",
+        "compañerismo"
+      ],
+      "categoryId": "22",
+      "defaultLanguage": "es",
+      "defaultAudioLanguage": "es"
+    },
+    "status": {
+      "privacyStatus": "private",
+      "publishAt": "2026-12-29T21:10:00+00:00",
+      "selfDeclaredMadeForKids": false,
+      "containsSyntheticMedia": true
+    }
+  },
+  "when": "2026-12-29T21:10:00+00:00"
+}
