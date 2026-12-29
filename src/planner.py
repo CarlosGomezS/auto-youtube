@@ -23,6 +23,7 @@ STATE = {"short": S.ROOT / "state" / "processed.json", "long": S.ROOT / "state" 
 FIRST, LAST = 9, 23
 # Punto de partida: picos de mediodía (13-15) y tarde-noche (18-22) en España.
 PRIOR = {9: .05, 10: .05, 11: .10, 12: .20, 13: .45, 14: .45, 15: .30, 16: .25, 17: .40, 18: .65, 19: .60, 20: .60, 21: .65, 22: .40, 23: .10}
+PROOF = 14
 MINUTES = {"youtube": 10, "tiktok": 0, "instagram": 20}  # no todo a la vez
 
 
@@ -37,7 +38,7 @@ def hour_values(curve: dict[int, float], days: float, marks: dict[int, list[floa
         ahead = (curve.get(hour, 0) + curve.get((hour + 1) % 24, 0)) / 2
         audience = trust * max(-1.0, min(1.0, math.log((ahead + mean * .2) / (mean * 1.2)))) if mean else 0.0
         near = [(m, 1 if h == hour else .35) for h in (hour - 1, hour, hour + 1) for m in marks.get(h, [])]
-        result = sum(m * w for m, w in near) / (sum(w for _, w in near) + 5)
+        result = sum(m * w for m, w in near) / (sum(w for _, w in near) + PROOF)  # dos o tres aciertos no hacen buena una hora
         values[hour] = {"valor": round(PRIOR[hour] + audience + result, 3), "partida": PRIOR[hour], "audiencia": round(audience, 3),
                         "resultado": round(result, 3), "videos": len(marks.get(hour, []))}
     return values
