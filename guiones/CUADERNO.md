@@ -1,63 +1,73 @@
 # Cuaderno de lo aprendido
 
 Lo pone al día Claude cada noche, antes de escribir (ver COMO_SE_ESCRIBEN.md). Sospecha: 1 o 2 vídeos. Pista: de 3 a 5. Regla: 6 o más, sin
-contraejemplos claros.
+contraejemplos claros. Última puesta al día: 30/12/2026, con 25 cortos y 2 largos de historias que tienen visitas.
 
 ## En una frase
 
-**Lo que más engancha ahora son dos personas que llevan años sin hablarse, y una que cuida de la otra sin decírselo.** Lo tienen tus dos cortos más
-vistos. Son solo dos: se está comprobando.
+**Lo que más se ve son gestos que parecen no tener sentido ya desde el título:** barrer la acera del que no te habla, soltar todo lo que pescas, regar
+un árbol seco. Los que solo son amables o misteriosos se quedan muy atrás.
 
 ## Reglas
 
-Todavía ninguna: hay muy pocos vídeos.
+Todavía ninguna. La pista del gesto absurdo tiene seis vídeos a favor, pero se ha visto mirando hacia atrás: tiene que acertar antes hacia delante.
 
 ## Pistas
 
-- **Alguien hace algo raro a la vista de todos, una y otra vez, y el título pregunta por qué.** A favor: el hermano que no aró la linde (1.381 en
-  YouTube), el autobús que cambiaba la ruta (789), el vecino que barría la acera (más de 8.000), el jardinero, el ajedrez, el barquero, el perro.
-  En contra: el piano (65) lleva lo mismo y no arrancó; el relojero, también (61). Ayuda, pero no basta.
-- **Un objeto guardado que se encuentra funciona peor:** el cajón (55), los folletos (67). Contraejemplo: los billetes de tren (354 y 731 en TikTok).
+- **El gesto se contradice a sí mismo, y se nota en el título.** Quien lo hace sale perdiendo o no saca nada. A favor: el vecino (18.779 en
+  YouTube), el pescador (2.512 en diez horas), el jardinero (1.761), el hermano de la linde (1.398), la camisa (948 en seis horas) y el barquero (936).
+  Los amables o curiosos, pero sin contradicción, van peor: el revisor (167), los guantes (40), el caballo (96 en ocho horas). En contra: el piano (82),
+  que también es raro; el relojero (64) no cuenta del todo, porque el título dice que atrasa los relojes y la historia que los adelanta.
+- **Alguien hace algo raro a la vista de todos va mejor que un objeto guardado.** El cajón (61) y los folletos (68) son de los peores. Contraejemplo a medias:
+  los billetes de tren (364).
+- **La historia puede ser buena y no verla nadie.** El cajón lo aguanta el 81 % de media, igual que el hermano, pero solo se quedó a verlo el 35 %. Y al
+  revés: el autobús atrajo al 44 % y casi la mitad se fue a los 11 segundos. Hacen falta las dos cosas: primera frase y ritmo.
 
 ## Sospechas
 
-- **El roce entre dos personas.** Los dos mejores, el vecino («la acera de quien no le hablaba») y el hermano («nunca aró esa linde»), tienen un
-  enfado entre dos que se conocen (nueve y veinte años sin hablarse), y uno cuida del otro sin decírselo. El piano, el relojero o el barquero son un gesto amable sin nadie enfrente.
-  Es la mejor explicación que hay ahora de por qué unos «gestos raros» vuelan y otros no.
-- **Un título que ya cuenta el conflicto.** «…de quien no le hablaba» deja una pregunta doble: por qué lo hace y por qué no se hablan.
-- **El perro gusta más de lo que se ve:** 50 me gusta en 940 visitas (5 %), frente al 3 % del vecino y el 2 % del jardinero.
+- **El enfado entre dos personas ayuda, pero no es la explicación.** Hasta ayer era la favorita. Baja porque el pescador, sin ningún enfado, es ya el segundo más
+  visto, y los dos impresores, con veinte años sin hablarse, se quedaron en 428. El vecino, además, lleva las dos cosas: enfado y gesto absurdo.
+- **El título tiene que enseñar la rareza entera.** La hermana que llegaba la última (227) era la más rápida del pueblo, y eso el título no lo decía. Leído solo,
+  llegar la última no extraña a nadie.
+- **Los animales gustan mucho a quien los ve:** el perro, 57 me gusta en 1.076 visitas (5 %); el caballo, 9 en 96 (9 %, con muy pocas). El vecino, 2 %.
+- **YouTube reparte a tandas, y tarda.** El vecino pasó de 2.992 a 18.728 en un día, sin que cambiara nada. No dar por perdido ni por ganado un corto antes de dos días.
+- **En TikTok las cifras todavía no dicen qué gusta.** Cinco vídeos del día 27 tienen casi las mismas visitas (de 722 a 832), también los que en YouTube
+  fracasaron. Parece el empujón que TikTok da a cuentas nuevas. Desde el 28, casi todos están entre 0 y 225.
 - **Los largos no los encuentra nadie:** ninguno propio ha pasado de 4 visitas en YouTube. No se sabe si son buenos: el fallo está antes, en que
-  alguien los pulse. Los ajenos que triunfan ponen en el título un conflicto familiar con la frase exacta que dolió.
+  alguien los pulse, o en que YouTube los enseñe.
 
 ## Dudas que hay que resolver
 
-1. ¿Es el roce entre dos personas, o el vecino tuvo suerte? Experimento del 30/12: un corto con roce y otro con gesto raro sin roce.
-2. ¿Un largo con conflicto familiar en el título consigue más visitas que uno con misterio amable (coche, perro, piso)?
-3. ¿«Por qué» en el título, o vale cualquier título que enseñe el gesto? El café del 29/12 no lo lleva.
+1. ¿Basta el gesto absurdo, o hace falta también un enfado? Los cuatro cortos del 30/12 llevan gesto absurdo; solo el del timbre lleva enfado.
+2. ¿Hace falta «Por qué» en el título? El café, sin él, va por 286 en cinco horas, pero su gesto era amable, no absurdo. El experimento del 30/12 es un gesto
+   absurdo sin «Por qué» (el abuelo que suspendía).
+3. ¿Un largo con conflicto familiar en el título consigue más visitas que uno con misterio amable? Hoy, 1 visita cada uno: todavía no se puede saber.
+4. ¿Influye el tamaño del título? Los de más de diez palabras incluyen los mejores, pero también el piano, el caballo y la hermana. Parece que lo que cuenta
+   es que quepa la contradicción, no las palabras.
+
+## Apuestas comprobadas
+
+- **29/12, el roce entre dos.** Se apostó a que la camisa, el pescador y la hermana, sin enfado, quedarían muy por debajo del vecino. A la misma edad no se puede
+  comparar todavía, pero el pescador ya ha superado a todos los demás. No se cumple del todo: por eso baja la sospecha del roce.
+- **29/12, los favoritos de Carlos, el café y la hermana.** Muy pronto (cinco horas). El café gusta bastante a quien lo ve (10 de 286, un 3,5 %); la
+  hermana, menos (3 de 227), aunque ya tiene 2 comentarios. La camisa, 1,5 %; el pescador, 2,8 %. Volver a mirar el 31.
 
 ## Apuestas pendientes de comprobar
 
-- 29/12: camisa, pescador, café y hermana (cortos); perro y piso (largos). Se escribieron antes de que hubiera apuestas. La camisa, el pescador y
-  la hermana no tienen roce entre dos; si se quedan muy por debajo del vecino, la sospecha del roce gana fuerza.
+- **29/12, los largos del perro y del piso.** Llevaban ocho horas y 1 visita cada uno. Con más de 300 impresiones, mirar el porcentaje de clics.
 
-- **Los largos hasta el 29/12 salieron oscuros y con la voz baja.** El del piso tenía 1 de cada 4 planos casi en negro: heredaba la luz de los
-  antiguos vídeos para dormir. Desde el 30/12 salen claros y al volumen normal. Por eso, lo que aguante la gente en los largos de antes no
-  se puede comparar sin más con los nuevos.
-- **YouTube todavía nos tiene por un canal de música.** Del 1 al 26 de diciembre el canal tuvo unas 80 visitas al día, y las búsquedas por las que
-  llegaban eran de canciones. Sospecha: por eso casi no enseña los largos. Lo que lo cambia es subir cada día lo mismo, para la misma gente.
-- **Visto en Studio el 29/12.** El largo del coche: 1 impresión de miniatura y 0 % de clics en casi un día; su única visita vino de un enlace de fuera.
-  YouTube casi no lo ha enseñado, así que todavía no se puede juzgar ni su título ni su miniatura. Antes de comparar largos, mirar las impresiones:
-  sin unos cientos, la comparación no dice nada. El corto del vecino: el 81,2 % se quedó a verlo y la duración media es 0:49 en un vídeo de 0:47.
-- **«Vídeo relacionado» en los cortos, todavía no.** YouTube pide las funciones avanzadas, que en este canal solo llegan con historial (avisa de que
-  suele tardar un par de meses). También hacen falta para solicitar la monetización. Volver a mirarlo a finales de febrero.
+## Para tener en cuenta
 
-- **Los largos de hoy, con cara y con conflicto.** Los dos estrenan título y miniatura antes de salir: «Mi padre visitó nueve años a un hombre sin
-  decirle quién era» (18:10) y «Le dijo a su hijo que no volviera, y pagó doce años un piso vacío por si volvía» (21:10). Primero hay que mirar si
-  YouTube los enseña más que el del coche (1 impresión en casi un día). Con más de 300 impresiones, mirar el porcentaje de clics.
-
-- **Los favoritos de Carlos del 29/12 son el café y la hermana**, y lo dijo antes de que salieran. Si gustan más que la camisa y el pescador (me
-  gusta por visita, no solo visitas), su gusto es una buena señal para elegir ideas. Ninguno de los dos lleva enfado: son gratitud y orgullo.
+- **Los largos hasta el 29/12 salieron oscuros y con la voz baja.** Desde el 30/12 salen claros y al volumen normal: lo que aguante la gente en los de antes no se
+  puede comparar sin más con los nuevos.
+- **YouTube todavía nos tiene por un canal de música.** Del 1 al 26 de diciembre las búsquedas por las que llegaban eran de canciones. Sospecha: por eso casi no
+  enseña los largos. Lo que lo cambia es subir cada día lo mismo, para la misma gente.
+- **Visto en Studio el 29/12.** El largo del coche: 1 impresión de miniatura en casi un día. Antes de comparar largos, mirar las impresiones: sin unos cientos, la
+  comparación no dice nada. El corto del vecino: el 81,2 % se quedó a verlo y la duración media es 0:49 en un vídeo de 0:47.
+- **«Vídeo relacionado» en los cortos, todavía no.** YouTube pide las funciones avanzadas, que llegan con historial (un par de meses). También hacen falta para
+  solicitar la monetización. Volver a mirarlo a finales de febrero.
 
 ## Descartado
 
 - «Empezar con una pregunta hace que funcione»: los folletos de farmacia también empezaban con una y no arrancaron.
+- «Lo que engancha es que dos lleven años sin hablarse»: el pescador va muy bien sin eso y los impresores, con eso, no. Queda como ayuda, no como causa.
