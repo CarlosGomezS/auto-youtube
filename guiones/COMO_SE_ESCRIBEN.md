@@ -28,7 +28,7 @@ negrita y sigue con en qué se apoya, y se mantienen los apartados y sus nombres
 El cuaderno se sube a `main` como los guiones, y no pasa de unas 120 líneas: lo viejo se resume.
 
 Cada borrador lleva una línea `apuesta:` con lo que se espera y por qué, de forma que se pueda comprobar («Se quedarán más que en el del jardinero,
-porque la primera frase ya enfrenta a dos personas»). De los 3 cortos, dos aplican lo mejor que sabemos y el otro es el experimento.
+porque la primera frase ya enfrenta a dos personas»). De los 4 cortos, tres aplican lo mejor que sabemos y el otro es el experimento.
 De los 2 largos, igual: uno con lo mejor que sabemos y otro que pruebe otra cosa.
 
 ## 2. La historia
@@ -110,7 +110,7 @@ primero no arranca, el programa prueba los otros.
 
 ### El listón: pocos y muy buenos
 
-Desde el 30/12/2026 se hacen 2 largos y 3 cortos al día (lo decidió Carlos el 29/12), y cada uno tiene que ser de verdad distinto. YouTube no paga (y puede cerrar) los canales
+Desde el 30/12/2026 se hacen 2 largos y 4 cortos al día (lo decidió Carlos el 29/12 por la tarde; manda siempre `ajustes.json`, aunque otra nota diga 3), y cada uno tiene que ser de verdad distinto. YouTube no paga (y puede cerrar) los canales
 de vídeos en serie, con plantilla o que manipulan las emociones. Así que, cada noche:
 
 1. **Diez ideas antes de escribir una.** Apuntar 10 para los largos y 10 para los cortos, en una frase. Tachar las que se parezcan a algo ya
