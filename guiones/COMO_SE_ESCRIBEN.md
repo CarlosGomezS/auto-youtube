@@ -88,6 +88,20 @@ castigo («Nueve años callado»). `busqueda_miniatura` pide una cara: edad, sex
 MIRAR la miniatura que ha salido. Si no se ve una cara clara y grande, se hace otra con `build_story_thumbnail`, se guarda en
 `assets/miniaturas/ID.jpg` y se lanza el workflow `canal.yml` con `hacer=miniatura` y `valor=ID`.
 
+**La escena de la miniatura** (aprobada por Carlos el 29/12; ejemplo: `assets/miniaturas/O2QDc7WGLoo.jpg`). Mejor que una cara suelta, el momento
+que duele con las dos personas de la historia, a plena luz. Se dibuja gratis en GitHub, unos 26 minutos por imagen:
+1. **De noche, quien escribe,** antes de dar la salida: dos versiones de cada largo, todas en UN solo turno de `portada.yml` (`escenas`, en inglés,
+   separadas por `||`; el archivo 0.png es la primera, 1.png la segunda…). Apuntar en `guiones/ESCENAS.md` qué número es de qué largo y su frase.
+   Como la que salió bien: «Realistic photograph, [persona principal] on the right in the foreground, close-up, face fully visible and in focus, [gesto];
+   behind, in the center, [la otra persona, haciendo qué], face visible; [lugar], bright daylight, natural skin, plain wall on the left». Dos personas
+   como mucho. Nada de animales, manos en primer plano, juegos ni objetos con números: ahí es donde falla. Sin niños, nombres ni gente conocida.
+2. **A las 7:00, quien repasa:** traer la rama `escenas`, comprobar que es del turno de hoy y MIRAR cada imagen ampliada: cabezas, ojos, manos, dedos, brazos,
+   ropa, y que edad y sexo son los de la historia. Con un solo fallo, no se usa (el 29/12 un hombre salió sin cabeza). La mejor se monta con
+   `build_story_thumbnail(foto, frase, letra, destino, "Historia completa", scene=(inicio, fin))`, que recorta la foto entre esas dos posiciones (0 a 1): dentro, las dos
+   personas enteras y a la izquierda sitio para la frase. Mirar el resultado grande y a 320 píxeles: ni la frase ni la hora de YouTube (abajo a la derecha) tapan una cara.
+   Luego, `assets/miniaturas/ID.jpg` y `canal.yml`, como arriba.
+3. **Si no hay ninguna buena o no ha terminado,** se queda la miniatura de la cara, y se dice.
+
 **Largo:** UNA sola historia en 10 capítulos, de 2.500 a 4.500 palabras (de 16 a 30 minutos, lo que pida, sin relleno), de 140 a 200 frases de
 48 palabras como mucho. En los primeros 30 segundos: el gesto raro, lo que está en juego y una promesa. Cada capítulo responde una pregunta y
 abre otra; hacia la mitad, algo cambia el sentido de lo que creíamos, y queda una última vuelta para el capítulo 8 o 9. Pocos personajes, con

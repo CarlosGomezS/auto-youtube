@@ -102,7 +102,7 @@ def build(text: str) -> tuple[str, dict[str, Any]]:
         script["scenes"] = [{"narration": t.strip(), "visual_query": q.strip()} for t, q in (line.split("|")[:2] for line in lines)]
         return "short", script
     script |= {"thumbnail_query": meta["busqueda_miniatura"], "protagonist_look": meta["aspecto"], "world": meta["mundo"],
-               "footer": "Relato de ficción. Guion y voz creados con ayuda de inteligencia artificial.", "chapters": []}
+               "footer": "Relato de ficción. Guion, voz y algunas imágenes creados con ayuda de inteligencia artificial.", "chapters": []}
     for line in lines:
         if line.startswith("#"):
             title, summary = line.lstrip("# ").split("|")

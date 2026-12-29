@@ -143,7 +143,7 @@ upload:
   contains_synthetic_media: true   # declara a YouTube que hay contenido generado con IA
   notify_subscribers: true # solo avisa del primer vídeo del día
   include_stock_credits: false     # Pixabay no lo exige y ensucia la descripción
-  description_footer: "Guion y voz creados con ayuda de inteligencia artificial."
+  description_footer: "Guion, voz y algunas imágenes creados con ayuda de inteligencia artificial."
 
 social:                    # el mismo Short en otras redes, con la clave BUFFER_API_KEY
   enabled: true
