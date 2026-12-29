@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-29T11:24:29+00:00",
-  "buffer_fecha": "2026-12-29T10:42:27+00:00",
+  "fecha": "2026-12-29T11:28:01+00:00",
+  "buffer_fecha": "2026-12-29T11:28:01+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
     "nombre": "Un Minuto para Sentir",
@@ -11,18 +11,18 @@
     "short": {
       "youtube": {
         "videos": 18,
-        "visitas": 17103,
+        "visitas": 17100,
         "mediana": 346.5,
-        "likes": 485,
+        "likes": 486,
         "comments": 12,
         "shares": 0,
         "saves": 0
       },
       "tiktok": {
-        "videos": 11,
-        "visitas": 4057,
-        "mediana": 319,
-        "likes": 74,
+        "videos": 20,
+        "visitas": 4628,
+        "mediana": 44.0,
+        "likes": 91,
         "comments": 0,
         "shares": 0,
         "saves": 0
@@ -62,8 +62,8 @@
       "instagram": 1
     },
     "2026-12-29": {
-      "youtube": 9488,
-      "tiktok": 0,
+      "youtube": 9492,
+      "tiktok": 139,
       "instagram": 0,
       "suscriptores": 2280
     }
@@ -78,7 +78,7 @@
     "23": 691.0,
     "09": 939.0,
     "11": 765.0,
-    "12": 559.0,
+    "12": 563.0,
     "13": 23.0,
     "14": 49.0,
     "15": 109.0,
@@ -105,23 +105,23 @@
           "videos": 3
         },
         "10": {
-          "valor": 0.145,
+          "valor": 0.144,
           "partida": 0.05,
           "audiencia": 0.033,
           "resultado": 0.061,
           "videos": 0
         },
         "11": {
-          "valor": 0.074,
+          "valor": 0.075,
           "partida": 0.1,
           "audiencia": 0.008,
           "resultado": -0.034,
           "videos": 2
         },
         "12": {
-          "valor": 0.055,
+          "valor": 0.056,
           "partida": 0.2,
-          "audiencia": -0.128,
+          "audiencia": -0.127,
           "resultado": -0.017,
           "videos": 2
         },
@@ -226,49 +226,49 @@
           "videos": 0
         },
         "12": {
-          "valor": 0.011,
+          "valor": 0.012,
           "partida": 0.2,
-          "audiencia": -0.128,
+          "audiencia": -0.127,
           "resultado": -0.061,
           "videos": 0
         },
         "13": {
-          "valor": 0.095,
+          "valor": 0.089,
           "partida": 0.45,
           "audiencia": -0.214,
-          "resultado": -0.141,
+          "resultado": -0.147,
           "videos": 1
         },
         "14": {
-          "valor": 0.33,
+          "valor": 0.298,
           "partida": 0.45,
           "audiencia": -0.214,
-          "resultado": 0.095,
+          "resultado": 0.062,
           "videos": 1
         },
         "15": {
-          "valor": 0.33,
+          "valor": 0.273,
           "partida": 0.3,
           "audiencia": -0.185,
-          "resultado": 0.216,
+          "resultado": 0.159,
           "videos": 3
         },
         "16": {
-          "valor": -0.049,
+          "valor": -0.092,
           "partida": 0.25,
           "audiencia": -0.159,
-          "resultado": -0.14,
+          "resultado": -0.183,
           "videos": 3
         },
         "17": {
-          "valor": -0.052,
+          "valor": -0.064,
           "partida": 0.4,
           "audiencia": -0.009,
-          "resultado": -0.443,
+          "resultado": -0.455,
           "videos": 3
         },
         "18": {
-          "valor": 0.642,
+          "valor": 0.641,
           "partida": 0.65,
           "audiencia": 0.166,
           "resultado": -0.174,
@@ -333,9 +333,9 @@
           "videos": 0
         },
         "12": {
-          "valor": 0.053,
+          "valor": 0.054,
           "partida": 0.2,
-          "audiencia": -0.128,
+          "audiencia": -0.127,
           "resultado": -0.019,
           "videos": 0
         },
@@ -442,9 +442,9 @@
           "videos": 0
         },
         "12": {
-          "valor": 0.072,
+          "valor": 0.073,
           "partida": 0.2,
-          "audiencia": -0.128,
+          "audiencia": -0.127,
           "resultado": 0.0,
           "videos": 1
         },
@@ -612,8 +612,8 @@
       },
       {
         "dia": "2026-12-28",
-        "videos": 9,
-        "mediana": 914,
+        "videos": 10,
+        "mediana": 631.5,
         "mejor": 8637,
         "cerrado": false
       }
@@ -683,8 +683,8 @@
   ],
   "observa": {
     "videos": 15,
-    "visitas": 21259,
-    "gestos": 567,
+    "visitas": 21827,
+    "gestos": 585,
     "comentarios": 12,
     "curvas": 0,
     "horas": 33,
@@ -791,7 +791,7 @@
     "short": {
       "style": {
         "relato": [
-          -0.327,
+          -0.341,
           2
         ],
         "objeto": [
@@ -799,7 +799,7 @@
           1
         ],
         "recuerdo": [
-          -0.036,
+          -0.043,
           1
         ],
         "gesto": [
@@ -807,33 +807,33 @@
           1
         ],
         "conversacion": [
-          0.438,
+          0.416,
           1
         ],
         "dos_vidas": [
-          0.229,
+          0.206,
           1
         ],
         "reencuentro": [
-          0.057,
+          0.038,
           1
         ],
         "reflexion": [
-          -0.194,
+          -0.196,
           1
         ],
         "historia": [
-          0.166,
+          0.143,
           1
         ],
         "carta": [
-          -0.052,
+          -0.074,
           1
         ]
       },
       "field": {
         "abuelos": [
-          0.002,
+          -0.015,
           1
         ],
         "madres y padres": [
@@ -841,7 +841,7 @@
           1
         ],
         "infancia": [
-          -0.036,
+          -0.043,
           1
         ],
         "trabajo y barrio": [
@@ -849,27 +849,27 @@
           1
         ],
         "hermanos": [
-          0.438,
+          0.416,
           1
         ],
         "desconocidos buenos": [
-          0.229,
+          0.206,
           1
         ],
         "amor que llega": [
-          0.057,
+          0.038,
           1
         ],
         "madres e hijos": [
-          -0.194,
+          -0.196,
           1
         ],
         "padres e hijos": [
-          0.166,
+          0.143,
           1
         ],
         "invierno y Navidad": [
-          -0.052,
+          -0.074,
           1
         ],
         "compañeros de trabajo": [
@@ -883,113 +883,113 @@
           2
         ],
         "guitarra y cuerdas": [
-          0.438,
+          0.416,
           1
         ],
         "caja de música": [
-          0.229,
+          0.206,
           1
         ],
         "arpa y chelo": [
-          0.057,
+          0.038,
           1
         ],
         "piano y chelo": [
-          -0.194,
+          -0.196,
           1
         ],
         "celesta y cuerdas": [
-          0.166,
+          0.143,
           1
         ],
         "guitarra y coro": [
-          -0.052,
+          -0.074,
           1
         ]
       },
       "mecanismo": {
         "alguien hace algo raro a la vista": [
-          0.174,
+          0.132,
           5
         ],
         "un objeto guardado": [
-          -0.38,
+          -0.396,
           5
         ],
         "un hallazgo": [
-          0.057,
+          0.038,
           1
         ]
       },
       "titulo": {
         "empieza por «El secreto»": [
-          0.002,
+          -0.015,
           1
         ],
         "empieza por «Lo que»": [
-          -0.257,
+          -0.263,
           2
         ],
         "empieza por «Por qué»": [
-          0.142,
+          0.101,
           6
         ],
         "nombra a una persona o un objeto": [
-          -0.283,
+          -0.298,
           2
         ]
       },
       "titulo_largo": {
         "título de 7 a 10 palabras": [
-          -0.101,
+          -0.14,
           11
         ]
       },
       "arranque": {
         "una escena": [
-          -0.354,
+          -0.374,
           4
         ],
         "un hallazgo": [
-          -0.257,
+          -0.263,
           2
         ],
         "una pregunta": [
-          0.196,
+          0.176,
           2
         ],
         "una costumbre extraña": [
-          0.229,
+          0.206,
           1
         ],
         "un recuerdo en primera persona": [
-          0.091,
+          0.055,
           2
         ]
       },
       "protagonista": {
         "abuelos": [
-          -0.027,
+          -0.047,
           2
         ],
         "madres": [
-          -0.384,
+          -0.385,
           2
         ],
         "un oficio": [
-          -0.175,
+          -0.203,
           3
         ],
         "hermanos": [
-          0.438,
+          0.416,
           1
         ],
         "vecinos": [
-          0.229,
+          0.206,
           1
         ],
         "padres": [
-          0.166,
+          0.143,
           1
         ],
         "otras personas": [
@@ -999,31 +999,31 @@
       },
       "duracion": {
         "de 35 a 45 segundos": [
-          -0.0,
+          -0.039,
           9
         ],
         "menos de 35 segundos": [
-          -0.283,
+          -0.298,
           2
         ]
       },
       "hora": {
         "por la mañana": [
-          -0.009,
+          -0.042,
           7
         ],
         "por la tarde": [
-          -0.036,
+          -0.043,
           1
         ],
         "a mediodía": [
-          -0.198,
+          -0.228,
           3
         ]
       },
       "dia": {
         "en fin de semana": [
-          0.017,
+          -0.024,
           10
         ],
         "entre semana": [
@@ -1548,15 +1548,15 @@
       "networks": {
         "tiktok": {
           "days": 0.7,
-          "views": null,
+          "views": 71,
           "sent": "2026-12-28T18:27:20.522Z",
-          "updated": "2026-12-28T18:25:37.787Z",
+          "updated": "2026-12-29T11:07:44.309Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724422880548654375",
-          "likes": 0,
+          "likes": 2,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 0
+          "watch": 8.4
         },
         "instagram": {
           "days": 0.7,
@@ -1603,7 +1603,7 @@
       "networks": {
         "youtube": {
           "days": 0.82,
-          "views": 1484,
+          "views": 1486,
           "likes": 28,
           "comments": 0,
           "sent": "2026-12-28T15:42:56Z",
@@ -1624,9 +1624,9 @@
         },
         "tiktok": {
           "days": 0.8,
-          "views": null,
+          "views": 0,
           "sent": "2026-12-28T15:47:06.517Z",
-          "updated": "2026-12-28T15:38:30.575Z",
+          "updated": "2026-12-29T11:07:44.309Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724381581380455713",
           "likes": 0,
           "shares": 0,
@@ -1676,9 +1676,9 @@
         },
         "tiktok": {
           "days": 0.8,
-          "views": null,
+          "views": 0,
           "sent": "2026-12-28T15:47:06.642Z",
-          "updated": "2026-12-28T15:33:33.225Z",
+          "updated": "2026-12-29T11:07:44.309Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724381568168480039",
           "likes": 0,
           "shares": 0,
@@ -1731,7 +1731,7 @@
       "networks": {
         "youtube": {
           "days": 0.82,
-          "views": 70,
+          "views": 65,
           "likes": 3,
           "comments": 0,
           "sent": "2026-12-28T15:42:46Z",
@@ -1740,9 +1740,9 @@
         },
         "tiktok": {
           "days": 0.8,
-          "views": null,
+          "views": 0,
           "sent": "2026-12-28T15:46:32.815Z",
-          "updated": "2026-12-28T15:28:14.478Z",
+          "updated": "2026-12-29T11:07:44.309Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724381414447205671",
           "likes": 0,
           "shares": 0,
@@ -1796,7 +1796,7 @@
         "youtube": {
           "days": 0.82,
           "views": 8637,
-          "likes": 278,
+          "likes": 280,
           "comments": 8,
           "sent": "2026-12-28T15:42:41Z",
           "public": true,
@@ -1816,9 +1816,9 @@
         },
         "tiktok": {
           "days": 0.8,
-          "views": null,
+          "views": 0,
           "sent": "2026-12-28T15:46:30.327Z",
-          "updated": "2026-12-28T15:21:57.860Z",
+          "updated": "2026-12-29T11:07:44.309Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724381428003114273",
           "likes": 0,
           "shares": 0,
@@ -1880,15 +1880,15 @@
         },
         "tiktok": {
           "days": 0.8,
-          "views": null,
+          "views": 65,
           "sent": "2026-12-28T15:46:28.935Z",
-          "updated": "2026-12-28T15:16:30.677Z",
+          "updated": "2026-12-29T11:07:44.309Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724381400161439015",
-          "likes": 0,
+          "likes": 1,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 0
+          "watch": 9.45
         }
       },
       "style": "gesto",
@@ -1932,15 +1932,15 @@
         },
         "tiktok": {
           "days": 0.8,
-          "views": null,
+          "views": 225,
           "sent": "2026-12-28T15:12:03.718Z",
-          "updated": "2026-12-28T15:10:18.373Z",
+          "updated": "2026-12-29T11:07:44.309Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724372544458886439",
-          "likes": 0,
+          "likes": 14,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 0
+          "watch": 12.86
         },
         "instagram": {
           "days": 0.8,
@@ -2051,15 +2051,15 @@
         },
         "tiktok": {
           "days": 0.8,
-          "views": null,
+          "views": 1,
           "sent": "2026-12-28T17:04:07.870Z",
-          "updated": "2026-12-28T08:44:05.853Z",
+          "updated": "2026-12-29T11:07:44.309Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724401603087781153",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 0
+          "watch": 4.67
         }
       },
       "style": null,
@@ -2093,9 +2093,9 @@
       "text": "Guardo dos billetes sin nombre para el último tren de la costa. Los pasajeros creen que es una manía de jubilado nostálgico. Cada viernes dejo dos camelias frescas en la ventanilla. El vagón avanza despacio entre los campos helados. En la tercera parada sube ella con su abrigo gris. Perdió la voz hace años, pero su mirada aún me busca. Se sienta a mi lado y roza las flores con los dedos. Las camelias le dicen en silencio que volvemos a viajar juntos. El verdadero cariño nunca necesita palabras para hacerse entender.",
       "networks": {
         "youtube": {
-          "days": 0.88,
-          "views": 137,
-          "likes": 6,
+          "days": 0.89,
+          "views": 136,
+          "likes": 5,
           "comments": 0,
           "sent": "2026-12-28T14:10:17Z",
           "public": true,
@@ -2103,15 +2103,15 @@
         },
         "tiktok": {
           "days": 0.9,
-          "views": null,
+          "views": 70,
           "sent": "2026-12-28T14:03:16.517Z",
-          "updated": "2026-12-28T08:28:25.274Z",
+          "updated": "2026-12-29T11:07:44.309Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724354907637075239",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 0
+          "watch": 3.43
         },
         "instagram": {
           "days": 0.9,
@@ -2167,15 +2167,15 @@
         },
         "tiktok": {
           "days": 1.0,
-          "views": 0,
+          "views": 2,
           "sent": "2026-12-28T12:02:38.664Z",
-          "updated": "2026-12-28T12:02:46.335Z",
+          "updated": "2026-12-29T11:07:44.309Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724323802695437601",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 0,
+          "watch": 4.63,
           "mark": -2.5
         },
         "instagram": {
@@ -2287,7 +2287,7 @@
       "text": "",
       "networks": {
         "youtube": {
-          "days": 1.96,
+          "days": 1.97,
           "views": 4,
           "likes": 0,
           "comments": 0,
@@ -2379,16 +2379,16 @@
         },
         "tiktok": {
           "days": 1.9,
-          "views": 721,
+          "views": 722,
           "sent": "2026-12-27T13:15:22.944Z",
-          "updated": "2026-12-28T12:02:46.335Z",
+          "updated": "2026-12-29T11:07:44.309Z",
           "url": "https://tiktok.com/@unminparasentir/video/7723971386414271777",
           "likes": 11,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 3.98,
-          "mark": 0.973
+          "watch": 3.97,
+          "mark": 0.701
         }
       },
       "style": "carta",
@@ -2404,7 +2404,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": -0.208,
+      "score": -0.298,
       "form": "short"
     },
     {
@@ -2418,7 +2418,7 @@
       "text": "Mi padre guardaba billetes de tren gastados en el fondo de la cartera. Todos estaban caducados desde hacía años. Ninguno servía ya para viajar a ninguna parte. Me extrañó ver tantos papeles inútiles. Hasta que miré la fecha exacta del último cartón. Coincidía con el día de aquella función escolar. Yo creí que él no había podido venir por trabajo. Pero allí estaba su asiento pagado, en la última fila. Viajó horas solo para verme actuar sin que yo le viera. Nunca me dijo que estuvo allí. Solo guardó el billete para recordar que nunca me dejó solo.",
       "networks": {
         "youtube": {
-          "days": 2.01,
+          "days": 2.02,
           "views": 363,
           "likes": 10,
           "comments": 0,
@@ -2431,14 +2431,14 @@
           "days": 1.8,
           "views": 731,
           "sent": "2026-12-27T15:24:49.310Z",
-          "updated": "2026-12-28T12:02:46.335Z",
+          "updated": "2026-12-29T11:07:44.309Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724004746834611489",
           "likes": 15,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 3.02,
-          "mark": 0.895
+          "mark": 0.624
         },
         "instagram": {
           "days": 1.8,
@@ -2467,7 +2467,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": 0.664,
+      "score": 0.574,
       "form": "short"
     },
     {
@@ -2488,20 +2488,20 @@
           "sent": "2026-12-27T10:55:07Z",
           "public": true,
           "url": "https://youtu.be/FaxDopQprBo",
-          "mark": -0.549
+          "mark": -0.548
         },
         "tiktok": {
           "days": 1.8,
           "views": 23,
           "sent": "2026-12-27T16:09:39.402Z",
-          "updated": "2026-12-28T12:02:46.335Z",
+          "updated": "2026-12-29T11:07:44.309Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724016151352708385",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 2.49,
-          "mark": -2.47
+          "mark": -2.5
         },
         "instagram": {
           "days": 1.8,
@@ -2530,7 +2530,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -0.775,
+      "score": -0.784,
       "form": "short"
     },
     {
@@ -2568,16 +2568,16 @@
         },
         "tiktok": {
           "days": 1.9,
-          "views": 685,
+          "views": 733,
           "sent": "2026-12-27T14:18:58.801Z",
-          "updated": "2026-12-28T12:02:46.335Z",
+          "updated": "2026-12-29T11:07:44.309Z",
           "url": "https://tiktok.com/@unminparasentir/video/7723987791956331815",
           "likes": 9,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 4.48,
-          "mark": 0.959
+          "watch": 4.39,
+          "mark": 0.735
         }
       },
       "style": "reencuentro",
@@ -2593,7 +2593,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": 0.228,
+      "score": 0.153,
       "form": "short"
     },
     {
@@ -2608,13 +2608,13 @@
       "networks": {
         "youtube": {
           "days": 2.11,
-          "views": 832,
+          "views": 831,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-27T08:52:21Z",
           "public": true,
           "url": "https://youtu.be/YlHgsBNRkts",
-          "mark": 1.708
+          "mark": 1.707
         },
         "instagram": {
           "days": 1.8,
@@ -2631,16 +2631,16 @@
         },
         "tiktok": {
           "days": 1.9,
-          "views": 735,
+          "views": 736,
           "sent": "2026-12-27T14:11:37.535Z",
-          "updated": "2026-12-28T12:02:46.335Z",
+          "updated": "2026-12-29T11:07:44.309Z",
           "url": "https://tiktok.com/@unminparasentir/video/7723985880431578401",
           "likes": 22,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 6.92,
-          "mark": 1.383
+          "watch": 6.91,
+          "mark": 1.111
         }
       },
       "style": "dos_vidas",
@@ -2656,7 +2656,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": 0.914,
+      "score": 0.823,
       "form": "short"
     },
     {
@@ -2671,13 +2671,13 @@
       "networks": {
         "youtube": {
           "days": 2.11,
-          "views": 1385,
+          "views": 1387,
           "likes": 29,
           "comments": 0,
           "sent": "2026-12-27T08:46:51Z",
           "public": true,
           "url": "https://youtu.be/AUsOnP5aQng",
-          "mark": 2.285
+          "mark": 2.286
         },
         "instagram": {
           "days": 1.8,
@@ -2694,16 +2694,16 @@
         },
         "tiktok": {
           "days": 1.9,
-          "views": 830,
+          "views": 832,
           "sent": "2026-12-27T14:24:43.310Z",
-          "updated": "2026-12-28T12:02:46.335Z",
+          "updated": "2026-12-29T11:07:44.309Z",
           "url": "https://tiktok.com/@unminparasentir/video/7723989269114522919",
           "likes": 15,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 15.51,
-          "mark": 1.818
+          "watch": 15.52,
+          "mark": 1.549
         }
       },
       "style": "conversacion",
@@ -2719,7 +2719,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": 1.753,
+      "score": 1.663,
       "form": "short"
     },
     {
@@ -2733,7 +2733,7 @@
       "text": "El viejo relojero apagó la luz dejando sus relojes cinco minutos adelantados. El barrio entero pensó que al anciano se le había ido la cabeza. Nadie entendía por qué adelantaba las manecillas antes de cerrar para siempre. En la pared aún colgaba el horario de los autobuses de la mañana. Cada día, los vecinos corrían al trabajo mirando de reojo ese escaparate. Creían que era tarde, apretaban el paso, y siempre llegaban a tiempo. Él nunca dijo nada. Solo les regalaba cinco minutos cada mañana. A veces, el mayor acto de amor es silencioso y lleva cuerda.",
       "networks": {
         "youtube": {
-          "days": 2.11,
+          "days": 2.12,
           "views": 63,
           "likes": 1,
           "comments": 0,
@@ -2746,13 +2746,13 @@
           "days": 1.8,
           "views": 2,
           "sent": "2026-12-27T16:29:38.329Z",
-          "updated": "2026-12-28T12:02:46.335Z",
+          "updated": "2026-12-29T11:07:44.309Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724021463757458727",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 2.08,
+          "watch": 1.51,
           "mark": -2.5
         },
         "instagram": {
@@ -2797,16 +2797,16 @@
       "networks": {
         "tiktok": {
           "days": 1.8,
-          "views": 319,
+          "views": 404,
           "sent": "2026-12-27T15:31:11.555Z",
-          "updated": "2026-12-28T12:02:46.335Z",
+          "updated": "2026-12-29T11:07:44.309Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724006558975266081",
           "likes": 2,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 2.72,
-          "mark": -0.126
+          "watch": 2.75,
+          "mark": -0.184
         },
         "instagram": {
           "days": 1.8,
@@ -2835,7 +2835,7 @@
         "hora": "por la tarde",
         "dia": "en fin de semana"
       },
-      "score": -0.144,
+      "score": -0.173,
       "form": "short"
     },
     {
@@ -2849,7 +2849,7 @@
       "text": "Tras las fiestas, ordenando la cómoda de mi madre, encontré un sobre olvidado. Estaba lleno de billetes usados, doblados con paciencia durante años. Me extrañó ver tanto dinero guardado en el fondo, sin motivo aparente. Ella siempre ajustaba las cuentas del mes y nunca compraba nada para sí misma. Abrí una pequeña libreta que acompañaba a los billetes. Cada fecha anotada correspondía a una urgencia de sus hijos o nietos. No era dinero para caprichos, sino su colchón para rescatarnos sin avisar. Su mayor riqueza nunca fue lo que guardó, sino lo que estuvo dispuesta a dar.",
       "networks": {
         "youtube": {
-          "days": 2.17,
+          "days": 2.18,
           "views": 59,
           "likes": 0,
           "comments": 0,
@@ -2863,7 +2863,7 @@
           "days": 1.8,
           "views": 2,
           "sent": "2026-12-27T16:19:43.665Z",
-          "updated": "2026-12-28T12:02:46.335Z",
+          "updated": "2026-12-29T11:07:44.309Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724018913763265831",
           "likes": 0,
           "shares": 0,
@@ -2932,14 +2932,14 @@
           "days": 1.8,
           "views": 9,
           "sent": "2026-12-27T15:58:18.297Z",
-          "updated": "2026-12-28T12:02:46.335Z",
+          "updated": "2026-12-29T11:07:44.309Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724013380633120033",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 10.67,
-          "mark": -2.294
+          "mark": -2.5
         },
         "instagram": {
           "days": 1.8,
@@ -2973,7 +2973,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": 0.007,
+      "score": -0.062,
       "form": "short"
     }
   ]
