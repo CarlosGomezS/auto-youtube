@@ -8,7 +8,7 @@ import os
 import shutil
 import sys
 import tempfile
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -115,6 +115,24 @@ def story_details(script: dict[str, Any], form: str) -> dict[str, Any]:
     return {"sketch": sketch(script["narration_script"]), "text": script["narration_script"]}
 
 
+def point_to_long(description: str, entries: list[dict[str, Any]], moment: str) -> str:
+    """La descripción de un corto con la historia larga más reciente que ya se pueda ver cuando salga. Sin ninguna, se queda igual."""
+    at = datetime.fromisoformat(moment) if moment else datetime.now(timezone.utc)
+    ready = []
+    for entry in entries:
+        if entry.get("status") != "uploaded" or not entry.get("youtube_id"):
+            continue
+        out = datetime.fromisoformat((entry.get("plan") or {}).get("youtube") or entry["date"])
+        if at - timedelta(days=7) <= out <= at:
+            ready.append((out, entry))
+    if not ready:
+        return description
+    long = max(ready, key=lambda pair: pair[0])[1]
+    line = f"▶ Si te ha gustado, tienes una historia larga en el canal: «{long['title']}» https://youtu.be/{long['youtube_id']}"
+    body, _, last = description.rstrip().rpartition("\n")
+    return f"{body.rstrip()}\n\n{line}\n\n{last}" if body and last.startswith("#") else f"{description.rstrip()}\n\n{line}"
+
+
 def publish(cfg: dict[str, Any], state: StateStore, quota: QuotaTracker, client: Any, video: Path, thumbnail: Path, script: dict[str, Any],
             entry: dict[str, Any], moments: dict[str, str], networks: list[str], credits: list[str], lines: list[str]) -> str:
     """Sube a YouTube (o a la cola, si hoy no admite más) y reparte en las demás redes. Devuelve el identificador de YouTube, o ''."""
@@ -122,7 +140,8 @@ def publish(cfg: dict[str, Any], state: StateStore, quota: QuotaTracker, client:
     form, opts, now = cfg["content"]["format"], cfg["upload"], datetime.now(timezone.utc)
     video_id, waiting = "", False
     if "youtube" in networks:
-        body = build_body(script, opts, credits, moments.get("youtube", ""))
+        shown = script if form == "long" else {**script, "description": point_to_long(script["description"], planner._entries("long"), moments.get("youtube", ""))}
+        body = build_body(shown, opts, credits, moments.get("youtube", ""))
         try:
             video_id = upload_video(client, video, body, quota, opts["notify_subscribers"] and state.made_today("uploaded") == 0)  # un solo aviso al día
         except UploadLimit as exc:
