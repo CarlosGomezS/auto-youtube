@@ -1,13 +1,29 @@
 {
   "buffer": [
     {
+      "id": "6b3371885a6ad1030a344865",
+      "updated": "2026-12-29T08:38:32.121Z",
+      "network": "tiktok",
+      "title": "por qué el pescador devolvía al mar todo lo que pescaba",
+      "url": "https://tiktok.com/@unminparasentir/video/7724710541050072359",
+      "sent": "2026-12-29T13:03:14.165Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    },
+    {
       "id": "6b3371875a6ad1030a344864",
-      "updated": "2026-12-29T12:50:13.844Z",
+      "updated": "2026-12-29T13:50:12.094Z",
       "network": "instagram",
       "title": "por qué el pescador devolvía al mar todo lo que pescaba",
       "url": "https://www.instagram.com/reel/DhiEB9rs7Eh/",
       "sent": "2026-12-29T12:21:06.948Z",
-      "reactions": 0,
+      "reactions": 1,
       "comments": 0,
       "engagementRate": 0,
       "views": 0,
@@ -35,7 +51,7 @@
     },
     {
       "id": "6b32a946bea3262700f67d02",
-      "updated": "2026-12-29T12:50:13.845Z",
+      "updated": "2026-12-29T13:50:12.120Z",
       "network": "instagram",
       "title": "por qué el caballo de mi abuelo se paraba siempre en la misma verja",
       "url": "https://www.instagram.com/reel/DhgI7QZzqpx/",
@@ -52,7 +68,7 @@
     },
     {
       "id": "6b328276fc98c3714233a729",
-      "updated": "2026-12-29T12:50:13.845Z",
+      "updated": "2026-12-29T13:50:12.123Z",
       "network": "instagram",
       "title": "por qué el jardinero regaba cada día un árbol seco",
       "url": "https://www.instagram.com/reel/Dhf2xmYpS5z/",
@@ -101,20 +117,20 @@
     },
     {
       "id": "6b32814c9efd29bb471bea32",
-      "updated": "2026-12-29T12:50:13.845Z",
+      "updated": "2026-12-29T13:50:12.128Z",
       "network": "instagram",
       "title": "por qué el barquero cruzaba el lago sin llevar a nadie",
       "url": "https://www.instagram.com/reel/Dhf2vSmAwtr/",
       "sent": "2026-12-28T15:46:22.624Z",
       "reactions": 1,
       "comments": 0,
-      "engagementRate": 25,
-      "views": 5,
+      "engagementRate": 20,
+      "views": 6,
       "shares": 0,
       "saves": 0,
-      "totalTimeWatched": 0.37,
-      "averageTimeWatched": 5.48,
-      "reach": 4
+      "totalTimeWatched": 0.38,
+      "averageTimeWatched": 4.54,
+      "reach": 5
     },
     {
       "id": "6b32800eb3ada33986670f2a",
@@ -134,24 +150,24 @@
     },
     {
       "id": "6b32800d308dc3a0c626c99c",
-      "updated": "2026-12-29T12:50:13.845Z",
+      "updated": "2026-12-29T13:50:12.119Z",
       "network": "instagram",
       "title": "por qué mi vecina tocaba el piano con la ventana abierta en enero",
       "url": "https://www.instagram.com/reel/Dhf2qX7vl5G/",
       "sent": "2026-12-28T15:45:47.088Z",
       "reactions": 1,
       "comments": 0,
-      "engagementRate": 5.56,
-      "views": 18,
+      "engagementRate": 4.76,
+      "views": 22,
       "shares": 0,
       "saves": 0,
-      "totalTimeWatched": 2.65,
-      "averageTimeWatched": 8.84,
-      "reach": 18
+      "totalTimeWatched": 5.27,
+      "averageTimeWatched": 15.07,
+      "reach": 21
     },
     {
       "id": "6b327e95fc98c3714231fcd6",
-      "updated": "2026-12-29T12:50:13.845Z",
+      "updated": "2026-12-29T13:50:12.118Z",
       "network": "instagram",
       "title": "por qué mi vecino barría la acera de quien no le hablaba",
       "url": "https://www.instagram.com/reel/Dhf2qdFNsCV/",
@@ -184,20 +200,20 @@
     },
     {
       "id": "6b327d4e8529649be9c1a6a8",
-      "updated": "2026-12-29T12:50:13.845Z",
+      "updated": "2026-12-29T13:50:12.110Z",
       "network": "instagram",
       "title": "por qué mi padre nunca me ganó al ajedrez",
       "url": "https://www.instagram.com/reel/Dhf2qlZqkdH/",
       "sent": "2026-12-28T15:45:49.403Z",
-      "reactions": 16,
+      "reactions": 17,
       "comments": 0,
-      "engagementRate": 12.99,
-      "views": 205,
+      "engagementRate": 13.55,
+      "views": 209,
       "shares": 0,
       "saves": 2,
-      "totalTimeWatched": 50.87,
-      "averageTimeWatched": 19.44,
-      "reach": 154
+      "totalTimeWatched": 51.21,
+      "averageTimeWatched": 19.45,
+      "reach": 155
     },
     {
       "id": "6b327d4e342c77b881311524",
@@ -233,24 +249,24 @@
     },
     {
       "id": "6b327b060bb51f3d0dae52bf",
-      "updated": "2026-12-29T12:50:13.845Z",
+      "updated": "2026-12-29T13:50:12.117Z",
       "network": "instagram",
       "title": "por qué un perro que no era mío me acompañaba a casa",
       "url": "https://www.instagram.com/reel/Dhfy5OXTfvJ/",
       "sent": "2026-12-28T15:18:02.620Z",
       "reactions": 27,
       "comments": 0,
-      "engagementRate": 20.95,
-      "views": 219,
+      "engagementRate": 20.53,
+      "views": 224,
       "shares": 1,
       "saves": 3,
-      "totalTimeWatched": 67.13,
-      "averageTimeWatched": 25.49,
-      "reach": 148
+      "totalTimeWatched": 67.3,
+      "averageTimeWatched": 25.08,
+      "reach": 151
     },
     {
       "id": "6b322155f9cc51f51ec3f766",
-      "updated": "2026-12-29T12:50:13.845Z",
+      "updated": "2026-12-29T13:50:12.105Z",
       "network": "instagram",
       "title": "por qué mi padre dejaba una manzanilla en urgencias",
       "url": "https://www.instagram.com/reel/DhgCZosJl3H/",
@@ -299,7 +315,7 @@
     },
     {
       "id": "6b321da8f9cc51f51ec29db7",
-      "updated": "2026-12-29T12:50:13.845Z",
+      "updated": "2026-12-29T13:50:12.109Z",
       "network": "instagram",
       "title": "por qué el viejo revisor reserva dos asientos",
       "url": "https://www.instagram.com/reel/Dhfs-a5BfdG/",
@@ -332,7 +348,7 @@
     },
     {
       "id": "6b321b1fdb0813d082b80664",
-      "updated": "2026-12-29T12:50:13.845Z",
+      "updated": "2026-12-29T13:50:12.133Z",
       "network": "instagram",
       "title": "el margen que dos impresores guardaban sin hablar",
       "url": "https://www.instagram.com/reel/DhffPWSRRwg/",
@@ -365,7 +381,7 @@
     },
     {
       "id": "6b313bb84276e63d63990c4e",
-      "updated": "2026-12-29T12:50:13.845Z",
+      "updated": "2026-12-29T13:50:12.132Z",
       "network": "instagram",
       "title": "por qué el viejo relojero adelantaba las horas",
       "url": "https://www.instagram.com/reel/DhdWeKIpNLR/",
@@ -398,7 +414,7 @@
     },
     {
       "id": "6b3139653e18cd5004c1078b",
-      "updated": "2026-12-29T12:50:13.845Z",
+      "updated": "2026-12-29T13:50:12.131Z",
       "network": "instagram",
       "title": "lo que mi madre guardaba en el fondo del cajón",
       "url": "https://www.instagram.com/reel/DhdVV_6NrrH/",
@@ -431,7 +447,7 @@
     },
     {
       "id": "6b3136bb099bea9d03158419",
-      "updated": "2026-12-29T12:50:13.846Z",
+      "updated": "2026-12-29T13:50:12.124Z",
       "network": "instagram",
       "title": "por qué mi madre guardaba folletos de farmacia",
       "url": "https://www.instagram.com/reel/DhdULQ7PAsR/",
@@ -464,7 +480,7 @@
     },
     {
       "id": "6b3134d8becfa9820183c839",
-      "updated": "2026-12-29T12:50:13.846Z",
+      "updated": "2026-12-29T13:50:12.121Z",
       "network": "instagram",
       "title": "el secreto tras las fotos borrosas del abuelo",
       "url": "https://www.instagram.com/reel/DhdTDGJOwso/",
@@ -497,7 +513,7 @@
     },
     {
       "id": "6b312eb37b4f623d927b880e",
-      "updated": "2026-12-29T12:50:13.846Z",
+      "updated": "2026-12-29T13:50:12.115Z",
       "network": "instagram",
       "title": "lo que mi abuelo guardaba en aquella vieja hucha",
       "url": "https://www.instagram.com/reel/DhdQDLTBA8t/",
@@ -530,7 +546,7 @@
     },
     {
       "id": "6b312d137b4f623d927af004",
-      "updated": "2026-12-29T12:50:13.846Z",
+      "updated": "2026-12-29T13:50:12.107Z",
       "network": "instagram",
       "title": "por qué mi padre guardaba billetes de tren caducados",
       "url": "https://www.instagram.com/reel/DhdPQRSusjR/",
@@ -547,7 +563,7 @@
     },
     {
       "id": "6b312b7c7b4f623d927a1ff7",
-      "updated": "2026-12-29T12:50:13.846Z",
+      "updated": "2026-12-29T13:50:12.111Z",
       "network": "instagram",
       "title": "por qué mi hermano nunca aró esa linde",
       "url": "https://www.instagram.com/reel/DhdOiSPhHsy/",
@@ -564,7 +580,7 @@
     },
     {
       "id": "6b3129ea463a1e36786c5bf9",
-      "updated": "2026-12-29T12:50:13.846Z",
+      "updated": "2026-12-29T13:50:12.112Z",
       "network": "instagram",
       "title": "la carta de amor que tardó treinta años en llegar",
       "url": "https://www.instagram.com/reel/DhdOKqHhf1M/",
@@ -581,7 +597,7 @@
     },
     {
       "id": "6b312859cd21efd2629a102c",
-      "updated": "2026-12-29T12:50:13.846Z",
+      "updated": "2026-12-29T13:50:12.114Z",
       "network": "instagram",
       "title": "por qué el autobús de medianoche cambiaba su ruta",
       "url": "https://www.instagram.com/reel/DhdNE0MhWik/",
@@ -598,7 +614,7 @@
     },
     {
       "id": "6b3126c7becfa982017e38e6",
-      "updated": "2026-12-29T12:50:13.846Z",
+      "updated": "2026-12-29T13:50:12.130Z",
       "network": "instagram",
       "title": "por qué aparecían guantes de lana en aquel viejo farol",
       "url": "https://www.instagram.com/reel/DhdMLbGufHW/",
@@ -678,7 +694,7 @@
       "averageTimeWatched": 3.97
     }
   ],
-  "buffer_fecha": "2026-12-29T12:54:03+00:00",
+  "buffer_fecha": "2026-12-29T14:17:00+00:00",
   "dias": {
     "2026-12-27": {
       "youtube": 863,
@@ -692,9 +708,9 @@
       "instagram": 1
     },
     "2026-12-29": {
-      "youtube": 11067,
+      "youtube": 12175,
       "tiktok": 139,
-      "instagram": 91,
+      "instagram": 105,
       "suscriptores": 2280
     }
   },
@@ -736,10 +752,10 @@
     "instagram:I9HQuVit4zU": 7,
     "instagram:vzzoGOX0yoI": 11,
     "instagram:krdZJI8Ia7Q": 2,
-    "youtube:eKWcHKd5VR0": 154,
-    "youtube:JHY4L40oAYs": 947,
-    "youtube:iGE87Eiep04": 923,
-    "youtube:Xl_SV3MXMt8": 10150,
+    "youtube:eKWcHKd5VR0": 141,
+    "youtube:JHY4L40oAYs": 968,
+    "youtube:iGE87Eiep04": 917,
+    "youtube:Xl_SV3MXMt8": 11174,
     "youtube:Q9J15kcVeIk": 68,
     "youtube:flh1QsSgCUk": 935,
     "youtube:xKTvh_CwdJs": 1486,
@@ -756,16 +772,17 @@
     "tiktok:WY5NA8mEEJ0": 71,
     "instagram:eKWcHKd5VR0": 2,
     "instagram:bLvpAyKhOZQ": 5,
-    "instagram:JHY4L40oAYs": 219,
-    "instagram:iGE87Eiep04": 205,
+    "instagram:JHY4L40oAYs": 224,
+    "instagram:iGE87Eiep04": 209,
     "instagram:Xl_SV3MXMt8": 6,
-    "instagram:Q9J15kcVeIk": 18,
-    "instagram:flh1QsSgCUk": 5,
+    "instagram:Q9J15kcVeIk": 22,
+    "instagram:flh1QsSgCUk": 6,
     "instagram:xKTvh_CwdJs": 4,
     "instagram:WY5NA8mEEJ0": 8,
-    "instagram:GcwD6iIbqnE": 0
+    "instagram:GcwD6iIbqnE": 0,
+    "youtube:GcwD6iIbqnE": 63
   },
-  "fecha": "2026-12-29T12:54:03+00:00",
+  "fecha": "2026-12-29T14:17:00+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -800,7 +817,8 @@
     "2026-12-29T10": 758.0,
     "2026-12-29T11": 762.0,
     "2026-12-29T12": 626.0,
-    "2026-12-29T13": 1491.0
+    "2026-12-29T13": 1491.0,
+    "2026-12-29T15": 1108.0
   },
   "desconectadas": [],
   "avisados": {},
@@ -875,36 +893,36 @@
       "dia": "2026-12-28",
       "forma": "short",
       "vistas": 226,
-      "cerrado": false
+      "cerrado": true
     },
     "JHY4L40oAYs": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 1391,
+      "vistas": 1417,
       "cerrado": false
     },
     "iGE87Eiep04": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 1193,
+      "vistas": 1191,
       "cerrado": false
     },
     "Xl_SV3MXMt8": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 10156,
+      "vistas": 11180,
       "cerrado": false
     },
     "Q9J15kcVeIk": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 86,
+      "vistas": 90,
       "cerrado": false
     },
     "flh1QsSgCUk": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 940,
+      "vistas": 941,
       "cerrado": false
     },
     "xKTvh_CwdJs": {
@@ -958,7 +976,7 @@
     "GcwD6iIbqnE": {
       "dia": "2026-12-29",
       "forma": "short",
-      "vistas": 0,
+      "vistas": 63,
       "cerrado": false
     }
   }
