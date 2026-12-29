@@ -97,16 +97,25 @@ def public_hours(session: Any, start: str, youtube: Any) -> tuple[float, int]:
 def reach(session: Any, start: str, by_id: dict[str, dict[str, Any]]) -> dict[str, dict[str, Any]]:
     """Cuántos se quedan en vez de pasar de largo, cuántos lo comparten y, en los largos, por dónde llega la gente."""
     found: dict[str, dict[str, Any]] = {}
-    try:
-        for video, views, engaged, shares in _report(session, start, "views,engagedViews,shares", dimensions="video", sort="-views", maxResults=200):
-            if video in by_id and views >= MIN_VIEWS:
-                found[video] = {"se_quedan": round(100 * min(engaged / views, 1), 1), "compartidos": shares}
-        for video in [v for v, r in by_id.items() if r.get("form") == "long"][-8:]:
-            ways = {k: n for k, n in _report(session, start, "views", dimensions="insightTrafficSourceType", filters=f"video=={video}") if n}
-            if ways:
-                found.setdefault(video, {})["llegan_por"] = ways
-    except FAILURES as exc:  # es un extra: sin él se sigue aprendiendo de lo demás
-        log.warning("No se sabe cuántos se quedan: %s", str(exc)[:200])
+
+    def ask(metrics: str, **extra: Any) -> list[list[Any]]:
+        """Cada dato por separado: juntos, YouTube contesta a veces con un error y se perderían todos."""
+        try:
+            return _report(session, start, metrics, **extra)
+        except FAILURES as exc:
+            log.warning("Sin el dato «%s»: %s", metrics, str(exc)[:160])
+            return []
+
+    for video, views, engaged in ask("views,engagedViews", dimensions="video", sort="-views", maxResults=200):
+        if video in by_id and views >= MIN_VIEWS:
+            found.setdefault(video, {})["se_quedan"] = round(100 * min(engaged / views, 1), 1)
+    for video, views, shares in ask("views,shares", dimensions="video", sort="-views", maxResults=200):
+        if video in by_id and views >= MIN_VIEWS:
+            found.setdefault(video, {})["compartidos"] = shares
+    for video in [v for v, r in by_id.items() if r.get("form") == "long"][-8:]:
+        ways = {k: n for k, n in ask("views", dimensions="insightTrafficSourceType", filters=f"video=={video}") if n}
+        if ways:
+            found.setdefault(video, {})["llegan_por"] = ways
     return found
 
 

@@ -77,7 +77,9 @@ def test_bets_and_results(monkeypatch, tmp_path):
 def test_reach_says_who_stays(monkeypatch):
     from src import audience
     def report(session, start, metrics, **k):
-        return [["a", 200, 130, 4], ["pocas", 5, 5, 0]] if "engagedViews" in metrics else [["YT_SEARCH", 7], ["SUBSCRIBER", 0]]
+        if "dimensions" in k and k["dimensions"] == "insightTrafficSourceType":
+            return [["YT_SEARCH", 7], ["SUBSCRIBER", 0]]
+        return [["a", 200, 130 if "engagedViews" in metrics else 4], ["pocas", 5, 5]]
     monkeypatch.setattr(audience, "_report", report)
     found = audience.reach(None, "2026-01-01", {"a": {"form": "short"}, "pocas": {"form": "short"}, "largo": {"form": "long"}})
     assert found == {"a": {"se_quedan": 65.0, "compartidos": 4}, "largo": {"llegan_por": {"YT_SEARCH": 7}}}
