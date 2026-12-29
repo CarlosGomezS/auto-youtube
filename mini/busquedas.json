@@ -1,1418 +1,1202 @@
 [
  {
-  "n": "2026-12-30-1-casa-1",
-  "t": "Volví del hospital un martes de febrero, y en el balcón de mi casa había un cartel. Se vende.",
-  "q": "balcony old house street",
+  "n": "2026-12-30-2-boda-1",
+  "t": "Mejor no vengas, mamá.",
+  "q": "sad woman phone call",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-2",
-  "t": "Me habían dado el alta un día antes, y no avisé a nadie. Quería dar una sorpresa.",
-  "q": "old man taxi suitcase",
+  "n": "2026-12-30-2-boda-2",
+  "t": "Eso le dijo su hijo por teléfono, un martes de mayo, a las cinco de la tarde. Se casaba en junio.",
+  "q": "telephone kitchen wall",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-3",
-  "t": "Pensé que el taxista se había equivocado de calle. Pero la puerta era la mía. La pinté yo de verde.",
-  "q": "old green wooden door",
+  "n": "2026-12-30-2-boda-3",
+  "t": "Quiero que por un día salga todo bien, añadió. Solo por un día.",
+  "q": "young man phone window worried",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-4",
-  "t": "Tengo setenta y nueve años, una cadera nueva y muy mal genio. Lo digo para que se entienda lo que hice después.",
-  "q": "elderly man cane portrait",
+  "n": "2026-12-30-2-boda-4",
+  "t": "Nieves tenía sesenta y un años, el teléfono sujeto con el hombro y las dos manos llenas de harina.",
+  "q": "flour hands dough woman",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-5",
-  "t": "Lo normal habría sido llamar a mis hijos y pegar cuatro gritos. Los tenía ya en la boca.",
-  "q": "old man angry face",
+  "n": "2026-12-30-2-boda-5",
+  "t": "Podía haber preguntado por qué. Era lo más fácil del mundo.",
+  "q": "woman thinking kitchen",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-6",
-  "t": "Y en vez de eso, me senté en el banco de enfrente, saqué el teléfono y marqué el número del cartel.",
-  "q": "old man phone bench",
+  "n": "2026-12-30-2-boda-6",
+  "t": "Dijo: vale. Y colgó.",
+  "q": "hanging up phone hand",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-7",
-  "t": "Contestó una chica muy simpática. Le dije que me interesaba la casa. Que si se podía ver.",
-  "q": "young woman talking phone office",
+  "n": "2026-12-30-2-boda-7",
+  "t": "Luego se quedó mirando el corcho de la cocina, donde apuntaban los banquetes. Bajó con el dedo hasta el catorce de junio.",
+  "q": "cork board notes paper",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-8",
-  "t": "Claro que sí, me dijo. ¿A nombre de quién le pongo la cita?",
-  "q": "woman writing agenda phone",
+  "n": "2026-12-30-2-boda-8",
+  "t": "Sábado. Boda de Rubén y Clara. Ciento veinte cubiertos.",
+  "q": "wedding table plates set",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-9",
-  "t": "Miré mi balcón, mis macetas secas, mi persiana torcida.",
-  "q": "dry plants pots balcony",
+  "n": "2026-12-30-2-boda-9",
+  "t": "Llevaba un mes trabajando en aquella casa de comidas. No se lo había contado a su hijo, porque su hijo tampoco había preguntado.",
+  "q": "restaurant kitchen cook woman",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-10",
-  "t": "Y le di el nombre de un primo mío que se fue a Francia.",
-  "q": "old man smiling phone",
+  "n": "2026-12-30-2-boda-10",
+  "t": "Así que él le pidió que no fuera a la boda. Y ella era la cocinera del banquete.",
+  "q": "chef woman white jacket",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-11",
-  "t": "Así fue como, a mis años, visité mi propia casa como si no la hubiera pisado nunca.",
-  "q": "old house hallway door",
+  "n": "2026-12-30-2-boda-11",
+  "t": "Pudo cambiar el turno. Pudo ponerse mala. Pudo decírselo, que habría sido lo normal.",
+  "q": "calendar june",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-12",
-  "t": "Y en cuarenta minutos, de boca de una desconocida, me enteré de más cosas de mis hijos que en los últimos diez años.",
-  "q": "empty living room window light",
+  "n": "2026-12-30-2-boda-12",
+  "t": "No hizo ninguna de las tres cosas. Y el día de la boda, entre el segundo plato y el postre, se asomó al comedor y vio dos sillas vacías.",
+  "q": "empty chairs wedding table",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-13",
-  "t": "También me enteré de una mía. Pero esa tardé más en querer oírla.",
-  "q": "old man thinking window",
+  "n": "2026-12-30-2-boda-13",
+  "t": "Entonces entendió que llevaba un mes enfadada por algo que no había pasado.",
+  "q": "mature woman surprised face",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-14",
-  "t": "La chica se llamaba Nerea. Tendría veintiséis años, una carpeta contra el pecho y los zapatos equivocados para mis escalones.",
-  "q": "young woman folder real estate",
+  "n": "2026-12-30-2-boda-14",
+  "t": "Hay que decirlo pronto: Nieves no era una santa.",
+  "q": "mature woman arms crossed",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-15",
-  "t": "Cuidado con el primero, me dijo. Está más alto que los otros.",
-  "q": "old stone step door",
+  "n": "2026-12-30-2-boda-15",
+  "t": "Cocinaba como nadie, trabajaba como dos y no debía un euro. Pero tenía un defecto, y lo tenía a gritos.",
+  "q": "cook busy kitchen steam",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-16",
-  "t": "Ya lo sé, contesté. Y me corregí: ya lo veo.",
-  "q": "elderly man walking stick stairs",
+  "n": "2026-12-30-2-boda-16",
+  "t": "Siempre quería decir la última palabra.",
+  "q": "woman pointing finger talking",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-17",
-  "t": "Yo hice ese escalón. Fui fontanero cuarenta y un años, y aquella casa la levanté los domingos, con un cuñado y una hormigonera prestada.",
-  "q": "bricklayer building wall",
+  "n": "2026-12-30-2-boda-17",
+  "t": "Se había casado con un hombre que tenía exactamente el mismo.",
+  "q": "middle aged couple arguing",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-18",
-  "t": "El escalón nos salió alto porque se nos acabó el cemento bueno. Medio siglo llevo oyendo quejas.",
-  "q": "cement trowel work",
+  "n": "2026-12-30-2-boda-18",
+  "t": "Fermín arreglaba ruedas. Era cabezón, puntual y gracioso, menos con ella. Estuvieron juntos once años, y discutieron nueve.",
+  "q": "tire workshop mechanic",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-19",
-  "t": "Entramos. Olía a mi casa, y me costó no colgar la chaqueta en su sitio.",
-  "q": "coat rack hallway",
+  "n": "2026-12-30-2-boda-19",
+  "t": "Discutían por el dinero, por la sal, por la manera de doblar un mapa.",
+  "q": "folded road map car",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-20",
-  "t": "En el pasillo faltaban las fotos. Quedaban los rectángulos, más claros que el resto de la pared.",
-  "q": "empty wall picture frame marks",
+  "n": "2026-12-30-2-boda-20",
+  "t": "Yo no grito, decía ella. Yo hablo claro. Y se la oía desde la panadería.",
+  "q": "open window village street",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-21",
-  "t": "Sé qué había en cada uno. La boda. La comunión de Marisa. Chema con la bici, sin dos dientes.",
-  "q": "old family photos",
+  "n": "2026-12-30-2-boda-21",
+  "t": "El día de la comunión de Rubén, discutieron en el aparcamiento del restaurante. Cuarenta minutos. Nadie se acuerda ya de por qué.",
+  "q": "restaurant parking cars",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-22",
-  "t": "¿Y esto?, pregunté, señalando la pared.",
-  "q": "old man pointing",
+  "n": "2026-12-30-2-boda-22",
+  "t": "Dentro se enfriaba el cordero, y los invitados miraban el mantel.",
+  "q": "guests table silent dinner",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-23",
-  "t": "Los hijos han quitado lo personal, dijo ella. Es lo que se aconseja. Así el comprador se imagina su vida aquí.",
-  "q": "cardboard boxes empty room",
+  "n": "2026-12-30-2-boda-23",
+  "t": "Se separaron aquel otoño. Y desde entonces, cada vez que coincidían, era como juntar dos cables pelados.",
+  "q": "autumn leaves street",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-24",
-  "t": "Le pregunté por el dueño. Bajó un poco la voz, como si las paredes fueran de él. Lo eran.",
-  "q": "woman whispering serious",
+  "n": "2026-12-30-2-boda-24",
+  "t": "El bautizo de una prima. La graduación. Una noche en urgencias, por una muñeca rota, en que los echaron de la sala de espera a los dos.",
+  "q": "hospital waiting room",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-25",
-  "t": "Es un señor mayor, me explicó. Se cayó en enero y está en el hospital. Cuando salga, la hija se lo lleva a la ciudad.",
-  "q": "hospital corridor bed",
+  "n": "2026-12-30-2-boda-25",
+  "t": "Rubén creció en medio. Aprendió a mirar la hora, a cambiar de tema y a decir: bueno, nos vamos ya.",
+  "q": "boy sad window",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-26",
-  "t": "¿Y él quiere vender?",
-  "q": "elderly man serious face",
+  "n": "2026-12-30-2-boda-26",
+  "t": "De mayor se fue a vivir a otra ciudad. Los llamaba por separado, los domingos. A ella a las doce y a él a las doce y media.",
+  "q": "young man walking city",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-27",
-  "t": "Nerea miró la carpeta. Era mala mintiendo, y eso me gustó.",
-  "q": "young woman looking down papers",
+  "n": "2026-12-30-2-boda-27",
+  "t": "Nieves lo sabía. Y tenía una explicación para todo eso. La explicación era Fermín.",
+  "q": "mature woman serious look",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-28",
-  "t": "Él todavía no lo sabe, me dijo.",
-  "q": "young woman sad face",
+  "n": "2026-12-30-2-boda-28",
+  "t": "Así que, cuando su hijo le dijo que no fuera, ni lo dudó. Ha elegido a su padre, pensó.",
+  "q": "woman looking window sad",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-29",
-  "t": "Y me enseñó el mensaje de la hija, para que viera que era verdad. Papá no lo sabe. No lo comentéis en el pueblo.",
-  "q": "text message smartphone closeup",
+  "n": "2026-12-30-2-boda-29",
+  "t": "Y se le quedó ahí, como una espina de las finas.",
+  "q": "fish bone plate",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-30",
-  "t": "Me agarré a la barandilla. Ella pensó que era por la pierna.",
-  "q": "old hand railing stairs",
+  "n": "2026-12-30-2-boda-30",
+  "t": "A la semana siguiente vinieron los novios a elegir el menú. Nieves los vio aparcar y se metió en la cámara de las verduras.",
+  "q": "young couple car arriving restaurant",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-31",
-  "t": "Antes de operarme había venido mi hija con un notario. Es un poder, papá, para lo del banco. El hombre lo leyó entero, y yo no escuché.",
-  "q": "signing document hand pen",
+  "n": "2026-12-30-2-boda-31",
+  "t": "A tres grados, con una caja de puerros por asiento. Allí estuvo veinticinco minutos.",
+  "q": "leeks vegetables box",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-32",
-  "t": "Valía para el banco. Y para todo lo demás.",
-  "q": "notary stamp document",
+  "n": "2026-12-30-2-boda-32",
+  "t": "¿Se puede saber qué haces?, le preguntó Santi, el ayudante, que tenía diecinueve años y siempre abría la puerta que no era.",
+  "q": "young cook apprentice kitchen",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-33",
-  "t": "¿Seguimos por la cocina?, preguntó Nerea. Y yo, que no podía hablar, le hice un gesto con el bastón. Usted primero.",
-  "q": "old simple kitchen",
+  "n": "2026-12-30-2-boda-33",
+  "t": "Inventario, contestó ella, con los labios morados.",
+  "q": "vegetables shelves storage",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-34",
-  "t": "En la cocina me dijo que aquella pared se podía tirar.",
-  "q": "kitchen wall interior old",
+  "n": "2026-12-30-2-boda-34",
+  "t": "Yolanda, la camarera, entró con las notas. Aperitivo, crema de marisco, merluza, ternera, tarta. Lo de siempre.",
+  "q": "waitress notepad restaurant",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-35",
-  "t": "Esa pared aguanta el piso de arriba, le contesté. Se quedó mirándome. Digo yo, añadí. Por el sonido.",
-  "q": "old man knocking wall",
+  "n": "2026-12-30-2-boda-35",
+  "t": "Y una cosa rara, dijo. Son ciento dieciocho invitados, pero quieren ciento veinte cubiertos.",
+  "q": "dinner table cutlery glasses",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-36",
-  "t": "Toqué con los nudillos y puse cara de entendido.",
-  "q": "knuckles hand wall",
+  "n": "2026-12-30-2-boda-36",
+  "t": "Pues sobran dos.",
+  "q": "woman counting fingers",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-37",
-  "t": "La estufa de leña estaba templada. Me extrañó. Le pasé la mano por encima sin decir nada.",
-  "q": "wood stove warm",
+  "n": "2026-12-30-2-boda-37",
+  "t": "Eso le he dicho yo. Y el novio me ha dicho que no sobran. Que se pongan.",
+  "q": "groom serious portrait",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-38",
-  "t": "Al final le pregunté el precio. Y cuando lo dijo, casi me siento.",
-  "q": "surprised elderly man",
+  "n": "2026-12-30-2-boda-38",
+  "t": "Nieves se encogió de hombros. Hay gente que cuenta mal.",
+  "q": "chef woman shrug kitchen",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-39",
-  "t": "Doscientos cuarenta mil euros. En mi calle, la última se vendió por noventa.",
-  "q": "village street houses spain",
+  "n": "2026-12-30-2-boda-39",
+  "t": "Y luego está esto, dijo Yolanda. Me lo ha dado ella, aparte, para la cocina. Es una sorpresa para él.",
+  "q": "handwritten note paper hand",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-40",
-  "t": "¿Está de broma?",
-  "q": "old man frowning",
+  "n": "2026-12-30-2-boda-40",
+  "t": "Era una hoja doblada, con letra redonda.",
+  "q": "folded letter closeup",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-41",
-  "t": "Nerea miró hacia la puerta. Luego cerró la carpeta, como quien se quita el uniforme.",
-  "q": "young woman closing folder",
+  "n": "2026-12-30-2-boda-41",
+  "t": "Mi novio habla siempre de un plato de su madre, ponía. No sé cómo se llama. Son patatas rebozadas, con un caldo amarillo. Las comía de pequeño, los domingos malos.",
+  "q": "potatoes peeling rustic table",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-42",
-  "t": "Mire, no debería decírselo, me dijo. Pero es la tercera vez que la enseño y me da apuro. No vale eso ni de lejos.",
-  "q": "embarrassed young woman",
+  "n": "2026-12-30-2-boda-42",
+  "t": "Su madre no puede venir. ¿Ustedes sabrían hacer algo parecido?",
+  "q": "woman reading note kitchen",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-43",
-  "t": "Empezó en ciento veinte, siguió. Y cada vez que alguien se interesa, el hijo me llama y me dice que la suba.",
-  "q": "man phone call serious",
+  "n": "2026-12-30-2-boda-43",
+  "t": "Nieves la leyó de pie. Luego la leyó sentada.",
+  "q": "mature woman reading letter",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-44",
-  "t": "¿La sube cuando hay interés?",
-  "q": "old man confused",
+  "n": "2026-12-30-2-boda-44",
+  "t": "Se llaman patatas a la importancia. Es un plato de cuando no hay nada. Patata, huevo, harina, un poco de azafrán, y paciencia.",
+  "q": "saffron spice eggs flour",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-45",
-  "t": "Cada vez. Y me pide que avise de las goteras. Que lo diga siempre, lo primero.",
-  "q": "water drops ceiling leak",
+  "n": "2026-12-30-2-boda-45",
+  "t": "Lo hacía cuando no llegaban a fin de mes, y a ella le daba vergüenza. Le ponía ese nombre muy alto, para que el niño no se diera cuenta.",
+  "q": "poor kitchen old pot stove",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-46",
-  "t": "Yo miré al techo. En aquella casa no había entrado una gota de agua en cuarenta y siete años. Era mi orgullo.",
-  "q": "white ceiling old lamp",
+  "n": "2026-12-30-2-boda-46",
+  "t": "Los domingos malos. Así que sí se había dado cuenta.",
+  "q": "boy eating table kitchen",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-47",
-  "t": "¿Y usted ha visto alguna?",
-  "q": "young woman looking up ceiling",
+  "n": "2026-12-30-2-boda-47",
+  "t": "¿Sabes hacerlo?, preguntó Yolanda.",
+  "q": "waitress asking kitchen",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-48",
-  "t": "Ni una, dijo Nerea. Eso es lo raro.",
-  "q": "young woman shrugging",
+  "n": "2026-12-30-2-boda-48",
+  "t": "Me suena, dijo Nieves.",
+  "q": "woman cook small smile sad",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-49",
-  "t": "Quise ver las habitaciones de arriba. Me enseñó dos. La tercera, la del fondo, estaba cerrada con llave.",
-  "q": "closed bedroom door hallway",
+  "n": "2026-12-30-2-boda-49",
+  "t": "Para ciento veinte personas hacen falta treinta kilos de patatas. La noche antes, Santi y ella los pelaron mano a mano.",
+  "q": "peeling potatoes hands bucket",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-50",
-  "t": "Son trastos, me dijo. El hijo no quiere que se abra.",
-  "q": "old door lock key",
+  "n": "2026-12-30-2-boda-50",
+  "t": "Se cortan gordas, de un dedo. Se pasan por harina, luego por huevo, y se fríen sin prisa. Después van al caldo, y ahí no se las toca.",
+  "q": "frying potatoes pan oil",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-51",
-  "t": "Salimos a la calle. Me dio la mano, y me preguntó si me lo pensaría.",
-  "q": "handshake elderly young",
+  "n": "2026-12-30-2-boda-51",
+  "t": "¿Y si las mueves?, preguntó él.",
+  "q": "young man cook learning",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-52",
-  "t": "Le dije que quería verla otra vez, al día siguiente. Que para una casa hay que ir dos veces, como para una boda.",
-  "q": "old man smiling street",
+  "n": "2026-12-30-2-boda-52",
+  "t": "Si las mueves, se rompen. Es un plato que se hace estándose quieto.",
+  "q": "stew pot simmering",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-53",
-  "t": "Se rio. Subió a su coche. Y yo me quedé allí, delante de mi puerta, sin tener dónde dormir.",
-  "q": "old man alone street",
+  "n": "2026-12-30-2-boda-53",
+  "t": "A Santi se le escapó un bostezo. Miró la foto que ella tenía en la puerta de la taquilla, al lado del delantal limpio.",
+  "q": "old photo locker",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-54",
-  "t": "Mis hijos no se hablaban. Eso hay que contarlo ya.",
-  "q": "two empty chairs table",
+  "n": "2026-12-30-2-boda-54",
+  "t": "Un niño con una bici y un diente menos.",
+  "q": "child bicycle smiling old",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-55",
-  "t": "Desde hacía dos años, se comunicaban por mensajes de tres palabras. Llevo a papá. Compra tú pastillas. Vale.",
-  "q": "smartphone message hand",
+  "n": "2026-12-30-2-boda-55",
+  "t": "Miró la hoja de la boda, con los nombres. Miró otra vez la foto. Era despistado, pero no tanto.",
+  "q": "young man thinking kitchen",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-56",
-  "t": "No hubo una pelea grande. Fue peor. Fue ir dejando de coger el teléfono.",
-  "q": "phone ringing table",
+  "n": "2026-12-30-2-boda-56",
+  "t": "Rubén, dijo despacio. ¿Tu hijo no se llama Rubén?",
+  "q": "surprised young cook",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-57",
-  "t": "Marisa vive en la ciudad, a ciento cuarenta kilómetros, y trabaja en una gestoría. Venía todos los sábados.",
-  "q": "woman driving car highway",
+  "n": "2026-12-30-2-boda-57",
+  "t": "Nieves siguió pelando. La monda salía entera, en una sola tira.",
+  "q": "potato peel knife",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-58",
-  "t": "Chema vive a diez minutos y reparte el pan. Venía cuando podía. Que era poco.",
-  "q": "bread delivery van bakery",
+  "n": "2026-12-30-2-boda-58",
+  "t": "¿Y te ha dejado en la cocina?, preguntó él, indignado. ¿El día de su boda?",
+  "q": "angry young man",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-59",
-  "t": "Ella le echaba en cara los kilómetros. Él le decía que nadie se los había pedido. Y yo, en medio, subía la tele.",
-  "q": "old man watching television",
+  "n": "2026-12-30-2-boda-59",
+  "t": "No sabe que estoy. Me pidió que no fuera.",
+  "q": "cook woman looking down hands",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-60",
-  "t": "Eso también hay que contarlo. Yo subía la tele.",
-  "q": "remote control hand",
+  "n": "2026-12-30-2-boda-60",
+  "t": "El chico abrió la boca, la cerró, y cogió otra patata.",
+  "q": "bucket potatoes kitchen floor",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-61",
-  "t": "Aquella noche cogí una habitación encima del bar. El Rubio me subió una tortilla y no preguntó. En los pueblos, no preguntar es una manera de preguntar.",
-  "q": "small hotel room bed",
+  "n": "2026-12-30-2-boda-61",
+  "t": "Pues yo se lo echaba salado, dijo al rato.",
+  "q": "salt hand cooking",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-62",
-  "t": "Desde la ventana se veía mi tejado. Doscientos metros. Nunca había visto mi casa desde fuera, de noche.",
-  "q": "village rooftops evening",
+  "n": "2026-12-30-2-boda-62",
+  "t": "Ella se rio, por primera vez en un mes. Y luego se puso seria.",
+  "q": "woman laughing kitchen",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-63",
-  "t": "Llamé a Marisa. Tenía que recogerme al día siguiente en el hospital, así que le mentí.",
-  "q": "elderly man phone room",
+  "n": "2026-12-30-2-boda-63",
+  "t": "A mi hijo le voy a dar de comer el día de su boda, le dijo. Eso no me lo puede quitar nadie. Ni él.",
+  "q": "chef woman proud portrait",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-64",
-  "t": "El médico quiere verme el jueves, le dije. Ven el jueves.",
-  "q": "worried woman phone home",
+  "n": "2026-12-30-2-boda-64",
+  "t": "¿Y si se entera?",
+  "q": "kitchen lamp evening work",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-65",
-  "t": "¿Te duele algo?, me preguntó enseguida.",
-  "q": "worried woman face phone",
+  "n": "2026-12-30-2-boda-65",
+  "t": "Se enterará de que están ricas.",
+  "q": "golden potatoes dish",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-66",
-  "t": "Le dije que no.",
-  "q": "old man looking down",
+  "n": "2026-12-30-2-boda-66",
+  "t": "Apagó la luz. Pero en el coche, antes de arrancar, estuvo un rato con las manos en el volante. Porque una cosa es callarse por orgullo, y otra llamarlo regalo.",
+  "q": "woman sitting car steering wheel",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-67",
-  "t": "¿Seguro, papá?",
-  "q": "woman phone window",
+  "n": "2026-12-30-2-boda-67",
+  "t": "Y a esas horas, sola, no sabía muy bien cuál de las dos estaba haciendo.",
+  "q": "car dashboard street evening",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-68",
-  "t": "Y noté una cosa en su voz que no le conocía. Tenía miedo. No de mí. De que sonara el teléfono.",
-  "q": "tired woman closeup",
+  "n": "2026-12-30-2-boda-68",
+  "t": "El sábado amaneció limpio, con olor a hierba y a mar.",
+  "q": "green coast meadow sea",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-69",
-  "t": "Estuve a punto de decírselo. Lo he visto, hija. He visto el cartel.",
-  "q": "old man face sad window light",
+  "n": "2026-12-30-2-boda-69",
+  "t": "A las doce llegaron las flores. A la una, los músicos. A la una y media, desde la ventana de los fregaderos, Nieves vio unos zapatos azules cruzar el jardín.",
+  "q": "wedding flowers garden arch",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-70",
-  "t": "Pero me salió lo de siempre. Todo bien. Buenas noches.",
-  "q": "phone on bedside table",
+  "n": "2026-12-30-2-boda-70",
+  "t": "La ventana era baja y daba a un seto. Solo se veía a la gente de rodilla para abajo.",
+  "q": "garden hedge grass sunlight",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-71",
-  "t": "Me acosté vestido. Y a eso de las diez, por hacer algo, volví a asomarme.",
-  "q": "window curtain night street",
+  "n": "2026-12-30-2-boda-71",
+  "t": "Los conoció por la manera de andar. Rubén metía un poco el pie izquierdo. Lo llevó dos años a un especialista, en autobús.",
+  "q": "men dress shoes grass",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-72",
-  "t": "En mi casa había una luz encendida. Arriba. En el cuarto del fondo.",
-  "q": "house window light night",
+  "n": "2026-12-30-2-boda-72",
+  "t": "Está ahí, pensó. A doce metros.",
+  "q": "wedding ceremony garden guests",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-73",
-  "t": "A la mañana siguiente había más gente. Una pareja joven esperaba en la acera, con una furgoneta vieja mal aparcada.",
-  "q": "young couple street van",
+  "n": "2026-12-30-2-boda-73",
+  "t": "En la cocina había un ruido terrible. Los fuegos, el lavavajillas y el extractor, que sonaba como un avión.",
+  "q": "restaurant kitchen flames pans",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-74",
-  "t": "Él se llamaba Saúl. Ella, Noelia. Estaba embarazada, y se le empezaba a notar.",
-  "q": "pregnant woman couple",
+  "n": "2026-12-30-2-boda-74",
+  "t": "Vio pasar un vestido blanco, muy deprisa. Vio quedarse quietos todos los zapatos.",
+  "q": "bride dress walking grass",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-75",
-  "t": "Nerea me pidió perdón. Era la única hora que podían. ¿Le importa que la vean los tres juntos?",
-  "q": "real estate agent couple house",
+  "n": "2026-12-30-2-boda-75",
+  "t": "Y entonces Nieves, con la crema al fuego y ciento veinte platos por salir, levantó la mano y apagó el extractor.",
+  "q": "hand switch button wall",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-76",
-  "t": "Al contrario, dije. Así me ayudan a decidirme.",
-  "q": "old man friendly smile",
+  "n": "2026-12-30-2-boda-76",
+  "t": "Apagó los fuegos. Apagó el lavavajillas. Santi dejó el cuchillo en la tabla. Yolanda sujetó la puerta para que no batiera.",
+  "q": "kitchen still quiet steel",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-77",
-  "t": "Noelia iba tocándolo todo. El marco de las puertas, los azulejos, la barandilla. Como se toca a un caballo.",
-  "q": "hand touching wall",
+  "n": "2026-12-30-2-boda-77",
+  "t": "Se quedaron los tres sin moverse, mirando el seto.",
+  "q": "cooks standing kitchen",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-78",
-  "t": "Él miraba el papel con el precio, y se le iba poniendo cara de domingo por la tarde.",
-  "q": "young man reading paper worried",
+  "n": "2026-12-30-2-boda-78",
+  "t": "Al principio no se oía nada. Luego una voz de mujer, que leía. Luego, risas. Y luego la de él.",
+  "q": "wedding couple vows",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-79",
-  "t": "No llegamos ni de lejos, le oí decir. Solo por verla, contestó ella.",
-  "q": "young couple talking window",
+  "n": "2026-12-30-2-boda-79",
+  "t": "Era una voz de hombre. Pero al final, en la última palabra, le salió un gallo, como a los trece años.",
+  "q": "groom emotional smiling",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-80",
-  "t": "En el baño, Saúl quiso ver cómo salía el agua. Abrió el grifo del lavabo. Estaba duro, y tiró fuerte.",
-  "q": "old bathroom faucet",
+  "n": "2026-12-30-2-boda-80",
+  "t": "Sí, quiero.",
+  "q": "wedding rings hands",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-81",
-  "t": "Se quedó con el grifo en la mano.",
-  "q": "broken faucet water",
+  "n": "2026-12-30-2-boda-81",
+  "t": "Fuera aplaudieron. Dentro, Santi se sonó con una servilleta de las buenas.",
+  "q": "guests applauding wedding",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-82",
-  "t": "El chorro llegó al techo. Noelia gritó, Nerea tiró la carpeta, y Saúl intentaba tapar aquello con las dos manos y con la frente.",
-  "q": "water splash pipe burst",
+  "n": "2026-12-30-2-boda-82",
+  "t": "Nieves volvió a encender el fuego.",
+  "q": "gas stove flame lighting",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-83",
-  "t": "¿Dónde se corta el agua?, chillaba Nerea. ¡Que no lo sé! ¡Que no me lo han dicho!",
-  "q": "panicked young woman",
+  "n": "2026-12-30-2-boda-83",
+  "t": "Venga, dijo, sin volverse. Que esto se pega.",
+  "q": "stirring soup pot",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-84",
-  "t": "Yo ni lo pensé.",
-  "q": "old man walking inside house",
+  "n": "2026-12-30-2-boda-84",
+  "t": "A las tres y diez salió a tirar la basura. Y detrás de los cubos, sentado en una caja de refrescos, había un hombre con traje gris.",
+  "q": "man suit sitting alone outside",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-85",
-  "t": "Fui al pasillo. Conté tres baldosas desde la esquina, di un golpe con el bastón en el zócalo y saltó una tapa que no se veía.",
-  "q": "old floor tiles hallway",
+  "n": "2026-12-30-2-boda-85",
+  "t": "Llevaba corbata. Llevaba un clavel. Y se estaba comiendo un plátano.",
+  "q": "carnation flower suit lapel",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-86",
-  "t": "Metí la mano y cerré la llave. Media vuelta a la izquierda, porque la puse al revés. Fue un descuido del año setenta y nueve.",
-  "q": "water valve pipe hand",
+  "n": "2026-12-30-2-boda-86",
+  "t": "¿Fermín?",
+  "q": "surprised mature woman outdoors",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-87",
-  "t": "Y se hizo el silencio.",
-  "q": "dripping water silence",
+  "n": "2026-12-30-2-boda-87",
+  "t": "Él se puso de pie tan deprisa que se le cayó el plátano.",
+  "q": "senior man grey suit surprised",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-88",
-  "t": "Cuando me levanté, los tres estaban en la puerta del baño, chorreando.",
-  "q": "wet floor bathroom",
+  "n": "2026-12-30-2-boda-88",
+  "t": "¿Nieves? ¿Qué haces tú vestida de médico?",
+  "q": "chef jacket white buttons",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-89",
-  "t": "Nerea me miraba la mano. Luego miró el zócalo. Luego me miró a mí, y vi cómo lo iba juntando todo, pieza a pieza.",
-  "q": "surprised young woman portrait",
+  "n": "2026-12-30-2-boda-89",
+  "t": "Es de cocinera, animal. ¿Y qué haces tú aquí fuera? ¿Ya le has montado algo dentro?",
+  "q": "angry mature woman gesture",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-90",
-  "t": "¿Cómo sabía usted que eso estaba ahí?",
-  "q": "young woman serious eyes",
+  "n": "2026-12-30-2-boda-90",
+  "t": "¿Dentro? Yo no estoy dentro. Estoy aquí.",
+  "q": "back door restaurant alley",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-91",
-  "t": "No tuve ganas de seguir mintiendo.",
-  "q": "elderly man looking camera",
+  "n": "2026-12-30-2-boda-91",
+  "t": "Hubo un silencio largo. Se oían los platos, y una gaviota.",
+  "q": "seagull roof sky",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-92",
-  "t": "Porque la puse yo, dije.",
-  "q": "plumber old hands",
+  "n": "2026-12-30-2-boda-92",
+  "t": "Nieves miró el clavel. Miró la caja de refrescos. Y notó que algo que tenía muy bien colocado desde hacía un mes empezaba a moverse.",
+  "q": "confused mature woman portrait",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-93",
-  "t": "Nerea se echó a llorar. Me pidió perdón siete u ocho veces, y al final tuve que consolarla yo, que era el vendido.",
-  "q": "young woman crying",
+  "n": "2026-12-30-2-boda-93",
+  "t": "¿A ti te ha invitado?, preguntó.",
+  "q": "mature couple talking serious",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-94",
-  "t": "Aquella pareja nos ayudó a secar. No nos conocían de nada, y no se quisieron ir hasta dejar el suelo seco. Se me quedó grabado.",
-  "q": "mop floor cleaning",
+  "n": "2026-12-30-2-boda-94",
+  "t": "No. Me llamó un martes, dijo él. Que mejor no fuera. Que quería que por un día saliera todo bien.",
+  "q": "senior man sad face suit",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-95",
-  "t": "Le pedí a Nerea que no avisara a mis hijos. Pero se lo pedí tarde.",
-  "q": "woman phone hallway",
+  "n": "2026-12-30-2-boda-95",
+  "t": "¿Un martes de mayo?",
+  "q": "calendar page may",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-96",
-  "t": "Marisa llegó a las dos. Había hecho los ciento cuarenta kilómetros sin parar, y traía el abrigo mal abrochado.",
-  "q": "woman coat hurry street",
+  "n": "2026-12-30-2-boda-96",
+  "t": "A las cinco y media.",
+  "q": "clock wall afternoon",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-97",
-  "t": "Me encontró sentado en mi cocina. En mi silla.",
-  "q": "old man sitting kitchen table",
+  "n": "2026-12-30-2-boda-97",
+  "t": "A ella la había llamado a las cinco.",
+  "q": "old wall phone",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-98",
-  "t": "Yo tenía el discurso preparado desde el martes. Era muy bueno. Tenía hasta pausas.",
-  "q": "old man kitchen serious",
+  "n": "2026-12-30-2-boda-98",
+  "t": "He venido solo a verlo de lejos, explicó Fermín. Lo he visto salir. Está guapo. Se le ha caído el arroz por dentro de la camisa.",
+  "q": "rice throwing wedding",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-99",
-  "t": "Me has vendido la casa, le dije.",
-  "q": "father daughter argument",
+  "n": "2026-12-30-2-boda-99",
+  "t": "¿Y no le preguntaste por qué?, dijo ella.",
+  "q": "woman serious question",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-100",
-  "t": "Aún no, contestó. Y se sentó enfrente, sin quitarse el abrigo. Pero sí. Lo iba a hacer.",
-  "q": "woman sitting table coat",
+  "n": "2026-12-30-2-boda-100",
+  "t": "Claro que le pregunté. ¿Tú no?",
+  "q": "senior man raised eyebrows",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-101",
-  "t": "¿Y pensabas decírmelo cuándo?",
-  "q": "elderly man upset",
+  "n": "2026-12-30-2-boda-101",
+  "t": "Nieves no contestó. Y para que ella no contestara, tenía que ser grave.",
+  "q": "mature woman silent looking away",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-102",
-  "t": "Cuando ya no pudieras decir que no.",
-  "q": "serious middle aged woman portrait",
+  "n": "2026-12-30-2-boda-102",
+  "t": "Me dijo que no podía elegir, siguió él. Que si venía uno, dolía, y si veníamos los dos, ya sabía cómo acababa. Que nos quería a los dos, pero que nos tenía miedo.",
+  "q": "empty garden chairs wedding",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-103",
-  "t": "Me quedé sin discurso.",
-  "q": "silent kitchen clock",
+  "n": "2026-12-30-2-boda-103",
+  "t": "Miedo, repitió ella.",
+  "q": "mature woman hurt face",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-104",
-  "t": "¿Sabes cuánto tiempo estuviste en el suelo del baño?, me preguntó. ¿Te lo ha dicho alguien?",
-  "q": "bathroom floor tiles",
+  "n": "2026-12-30-2-boda-104",
+  "t": "Se sentó en la caja de refrescos. Él se quedó de pie, con el plátano a los pies, sin saber dónde poner las manos.",
+  "q": "crates backyard wall",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-105",
-  "t": "Le dije que un rato.",
-  "q": "old man shrugging",
+  "n": "2026-12-30-2-boda-105",
+  "t": "Desde dentro gritó Yolanda. ¡Nieves! ¡Que han fallado dos camareros y no hay copas!",
+  "q": "waitress calling door",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-106",
-  "t": "Once horas, papá.",
-  "q": "wall clock closeup",
+  "n": "2026-12-30-2-boda-106",
+  "t": "Nieves se levantó. Lo miró de arriba abajo.",
+  "q": "woman hands hips",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-107",
-  "t": "Te encontré yo, siguió. El sábado, a las nueve, con los churros en la mano. Estabas helado. Me dijiste: no le digas nada a tu hermano, que se preocupa.",
-  "q": "churros paper bag breakfast",
+  "n": "2026-12-30-2-boda-107",
+  "t": "¿Tú sigues sabiendo fregar?",
+  "q": "sink dishes foam",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-108",
-  "t": "De eso yo no me acordaba.",
-  "q": "old man closed eyes",
+  "n": "2026-12-30-2-boda-108",
+  "t": "Fermín se quitó la chaqueta, se dobló los puños y metió los brazos en el agua hasta el codo.",
+  "q": "man washing dishes sleeves",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-109",
-  "t": "Desde aquel día no duermo, me dijo. Cada vez que suena el teléfono, me levanto pensando qué ropa me pongo para ir a enterrarte.",
-  "q": "woman awake bed night",
+  "n": "2026-12-30-2-boda-109",
+  "t": "Este es Fermín, dijo ella a los demás. Viene de refuerzo.",
+  "q": "kitchen staff team",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-110",
-  "t": "Yo miraba la mesa. Hay un sitio donde Chema grabó una letra con un tenedor, y le riñeron a ella.",
-  "q": "old wooden table scratches",
+  "n": "2026-12-30-2-boda-110",
+  "t": "¿De qué agencia?, preguntó Santi.",
+  "q": "young cook curious",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-111",
-  "t": "Me tenías que haber preguntado, le dije. Es lo único que te digo. Preguntar.",
-  "q": "old man hand table",
+  "n": "2026-12-30-2-boda-111",
+  "t": "De la peor, contestó Nieves.",
+  "q": "mature woman smirk",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-112",
-  "t": "Te pregunté, contestó. Cuatro veces te pedí que vinieras conmigo. Te pregunté si te habías caído antes. Me juraste que no.",
-  "q": "daughter talking old father",
+  "n": "2026-12-30-2-boda-112",
+  "t": "Durante veinte minutos solo hablaron de copas. Era un milagro pequeño, y nadie lo mencionó.",
+  "q": "clean wine glasses drying",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-113",
-  "t": "Me puse rojo. A los setenta y nueve años.",
-  "q": "elderly man embarrassed",
+  "n": "2026-12-30-2-boda-113",
+  "t": "Luego él puso una mojada en la bandeja. Y ella dijo: así no.",
+  "q": "wet glass tray",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-114",
-  "t": "Benita me lo ha contado, papá. Fueron tres. Le hiciste prometer que no me lo diría.",
-  "q": "old woman neighbor door",
+  "n": "2026-12-30-2-boda-114",
+  "t": "Y él dijo: ya empezamos.",
+  "q": "annoyed senior man",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-115",
-  "t": "La casa se había quedado muy callada.",
-  "q": "quiet house interior sunlight",
+  "n": "2026-12-30-2-boda-115",
+  "t": "Se miraron. Los dos cogieron aire. Santi se escondió detrás de la nevera.",
+  "q": "couple facing each other tense",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-116",
-  "t": "Así que tú me engañaste a mí, dijo Marisa. Y yo te he engañado a ti. No sé quién empezó, y estoy muy cansada para mirarlo.",
-  "q": "tired woman hands face",
+  "n": "2026-12-30-2-boda-116",
+  "t": "Una hora, dijo Nieves entonces, muy bajo. Una hora, Fermín. Una hora sin tener razón.",
+  "q": "mature woman pleading eyes",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-117",
-  "t": "Aún faltaba uno. Chema entró a las cuatro, con la ropa del reparto y harina en las cejas.",
-  "q": "man flour work clothes",
+  "n": "2026-12-30-2-boda-117",
+  "t": "Él lo pensó. Se notaba que le parecía mucho.",
+  "q": "senior man thinking face",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-118",
-  "t": "Vio a su hermana. Vio a su padre. Miró hacia la puerta por la que acababa de entrar.",
-  "q": "worried man doorway",
+  "n": "2026-12-30-2-boda-118",
+  "t": "¿Ninguno de los dos?",
+  "q": "wet hands towel",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-119",
-  "t": "Ni se te ocurra, le dijo Marisa.",
-  "q": "angry woman pointing",
+  "n": "2026-12-30-2-boda-119",
+  "t": "Ninguno.",
+  "q": "mature woman nodding",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-120",
-  "t": "Era la primera frase entera que se decían en dos años.",
-  "q": "brother sister serious",
+  "n": "2026-12-30-2-boda-120",
+  "t": "Vale, dijo él. Y secó la copa.",
+  "q": "drying glass cloth",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-121",
-  "t": "Yo le pregunté una sola cosa. ¿Qué goteras?",
-  "q": "old man raised eyebrow",
+  "n": "2026-12-30-2-boda-121",
+  "t": "Al rato, con la vista en el agua, Fermín habló de otra cosa.",
+  "q": "dish water bubbles sink",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-122",
-  "t": "Chema se sentó. Se frotó la cara, y se le quedó blanca del todo.",
-  "q": "man covering face hands",
+  "n": "2026-12-30-2-boda-122",
+  "t": "¿Te acuerdas de la comunión? ¿Del aparcamiento?",
+  "q": "parked cars old restaurant",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-123",
-  "t": "Marisa no entendía nada. Así que se lo expliqué yo. Los ciento veinte mil. Los ciento ochenta. Los doscientos cuarenta. Las goteras.",
-  "q": "calculator papers table",
+  "n": "2026-12-30-2-boda-123",
+  "t": "Me acuerdo de que empezaste tú, iba a decir ella. Se mordió la lengua. Le dolió de verdad.",
+  "q": "woman biting lip",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-124",
-  "t": "La cara de mi hija fue cambiando muy despacio.",
-  "q": "woman shocked face",
+  "n": "2026-12-30-2-boda-124",
+  "t": "Yo creía que el niño estaba dentro, dijo Fermín. Con sus primos. Me lo contó en mayo, por teléfono.",
+  "q": "children party table",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-125",
-  "t": "Me dijiste que sí, le dijo a su hermano. Te lo pedí en el hospital y me dijiste: haz lo que quieras, Marisa. Me dijiste que sí.",
-  "q": "hospital waiting room chairs",
+  "n": "2026-12-30-2-boda-125",
+  "t": "Estaba en el coche, Nieves. En el asiento de atrás. Había ido a coger la pelota, y no se atrevió a salir.",
+  "q": "child back seat car window",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-126",
-  "t": "Y era que no, dijo él, mirando la mesa.",
-  "q": "sad man looking down",
+  "n": "2026-12-30-2-boda-126",
+  "t": "Cuarenta minutos.",
+  "q": "car window reflection",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-127",
-  "t": "Llevo mes y medio pidiendo permiso en el trabajo, gritó ella. ¡Buscando un piso con ascensor! ¡Y tú poniendo goteras!",
-  "q": "frustrated woman shouting",
+  "n": "2026-12-30-2-boda-127",
+  "t": "Nieves tenía un plato en la mano. Lo dejó en la mesa con mucho cuidado, como si estuviera lleno.",
+  "q": "plate hands white table",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-128",
-  "t": "Chema no se defendió. Eso me enfadó más todavía.",
-  "q": "man silent sitting",
+  "n": "2026-12-30-2-boda-128",
+  "t": "Veinticuatro años llevaba contando aquella tarde. La contaba muy bien. Sabía lo que había dicho él y lo que había dicho ella, palabra por palabra.",
+  "q": "woman sad remembering window",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-129",
-  "t": "Porque a ella la entendía. Me había quitado la casa a la cara, o casi. Pero él había dejado sola a su hermana con todo, y encima se creía el bueno.",
-  "q": "old man angry kitchen",
+  "n": "2026-12-30-2-boda-129",
+  "t": "Nunca había sabido quién la escuchaba.",
+  "q": "boy face behind glass",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-130",
-  "t": "¿Y por qué no lo dijiste?, le pregunté. Tan fácil como decir: yo no quiero vender.",
-  "q": "father son talking",
+  "n": "2026-12-30-2-boda-130",
+  "t": "Salieron las patatas. Ciento veinte platos pequeños, con el caldo amarillo y una hoja de perejil.",
+  "q": "potato stew yellow broth plate",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-131",
-  "t": "Se encogió de hombros. Tiene cincuenta años y se encoge igual que a los seis.",
-  "q": "man shrugging sad",
+  "n": "2026-12-30-2-boda-131",
+  "t": "Yolanda empujó la puerta con la cadera y desapareció. Nieves se quedó mirando cómo batía, cada vez más despacio.",
+  "q": "restaurant swing door",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-132",
-  "t": "Y yo entonces me acordé de la estufa templada. Y de la luz de la noche anterior.",
-  "q": "fire wood stove closeup",
+  "n": "2026-12-30-2-boda-132",
+  "t": "Volvió al minuto. Venía sin bandeja.",
+  "q": "waitress hurry restaurant",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-133",
-  "t": "Le tendí la mano, con la palma hacia arriba.",
-  "q": "open palm old hand",
+  "n": "2026-12-30-2-boda-133",
+  "t": "Ha probado una, dijo. Ha dejado el tenedor. Y se ha quedado mirando el plato como si le hablara.",
+  "q": "fork plate food closeup",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-134",
-  "t": "Dame la llave de arriba, le dije.",
-  "q": "old key hand",
+  "n": "2026-12-30-2-boda-134",
+  "t": "¿Y qué ha dicho?",
+  "q": "worried cook woman",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-135",
-  "t": "Tardé en subir. Un escalón, y el bastón. Otro escalón, y el bastón. Los dos detrás de mí, sin atreverse a ayudarme.",
-  "q": "old man climbing stairs cane",
+  "n": "2026-12-30-2-boda-135",
+  "t": "Nada. Me ha preguntado quién está en la cocina.",
+  "q": "groom sitting table serious",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-136",
-  "t": "Abrí la puerta. No había trastos.",
-  "q": "opening door bedroom light",
+  "n": "2026-12-30-2-boda-136",
+  "t": "Todos miraron a Nieves. Ella se estaba secando las manos en un trapo seco.",
+  "q": "hands cloth apron",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-137",
-  "t": "Había una cama hecha deprisa. Una maleta abierta en el suelo. Dos camisas en una percha, colgadas del pomo de la ventana.",
-  "q": "open suitcase bedroom",
+  "n": "2026-12-30-2-boda-137",
+  "t": "Le he dicho que la cocinera, siguió Yolanda. No sabía qué decirle.",
+  "q": "waitress shrug",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-138",
-  "t": "En la mesilla, un despertador puesto a las tres y media de la madrugada. La hora del pan.",
-  "q": "alarm clock bedside",
+  "n": "2026-12-30-2-boda-138",
+  "t": "Aquella puerta tenía una ventana redonda, a la altura de los ojos. En dos meses, Nieves no se había asomado nunca. Era para que no chocaran las bandejas.",
+  "q": "round window door",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-139",
-  "t": "Y en la silla, amontonadas con mucho cuidado, todas las fotos del pasillo.",
-  "q": "stack old photo frames",
+  "n": "2026-12-30-2-boda-139",
+  "t": "Se asomó.",
+  "q": "mature woman peeking window",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-140",
-  "t": "Marisa se tapó la boca.",
-  "q": "woman hand over mouth",
+  "n": "2026-12-30-2-boda-140",
+  "t": "Vio las mesas largas, las flores, los abuelos de la novia. Vio a Clara, con una mano en el brazo de Rubén.",
+  "q": "wedding banquet long table flowers",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-141",
-  "t": "¿Desde cuándo?, le pregunté.",
-  "q": "elderly man concerned",
+  "n": "2026-12-30-2-boda-141",
+  "t": "Y al lado de su hijo, en la mesa principal, vio dos sillas vacías.",
+  "q": "two empty chairs table white",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-142",
-  "t": "Desde enero, contestó él. En noviembre me separé. Estuve un tiempo durmiendo en la furgoneta. Luego te ingresaron, y tenía llave.",
-  "q": "van parked winter morning",
+  "n": "2026-12-30-2-boda-142",
+  "t": "No eran sillas que sobraban. Tenían su plato, sus copas y su servilleta doblada. Y el pan, partido.",
+  "q": "set table napkin bread",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-143",
-  "t": "No miraba a nadie. Hablaba con el radiador.",
-  "q": "man standing window back",
+  "n": "2026-12-30-2-boda-143",
+  "t": "Les habían servido la crema. Les habían servido la merluza. Y ahora, delante de cada silla, se enfriaba un plato pequeño de patatas.",
+  "q": "cold soup plate table",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-144",
-  "t": "Si se vendía, dijo, yo no tenía adónde ir. Y si lo contaba, me lo ibais a tener que arreglar. Bastante teníais.",
-  "q": "lonely man bed sitting",
+  "n": "2026-12-30-2-boda-144",
+  "t": "Ciento dieciocho invitados. Ciento veinte cubiertos.",
+  "q": "place setting empty seat",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-145",
-  "t": "¿Y no podías llamarme al hospital?, le dije. ¿Decirme: papá, estoy en tu casa?",
-  "q": "elderly man hospital bed phone",
+  "n": "2026-12-30-2-boda-145",
+  "t": "No contaba mal nadie. Eran para ellos dos.",
+  "q": "groom looking empty chair",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-146",
-  "t": "Entonces sí me miró.",
-  "q": "man eyes tears closeup",
+  "n": "2026-12-30-2-boda-146",
+  "t": "Fermín, dijo ella, sin apartarse del cristal. Ven aquí. Mira.",
+  "q": "mature couple looking together",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-147",
-  "t": "¿Tú sabes lo que dices de mí en el bar, papá?",
-  "q": "spanish bar counter men",
+  "n": "2026-12-30-2-boda-147",
+  "t": "Él se acercó con las manos chorreando. Miró un buen rato. Y no dijo nada, que en él era como echarse a llorar.",
+  "q": "senior man tears eyes",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-148",
-  "t": "No sabía por dónde iba. Hasta que lo repitió, y me oí a mí mismo.",
-  "q": "old men cafe",
+  "n": "2026-12-30-2-boda-148",
+  "t": "Cuando volvieron a mirar, en la mesa principal había tres sillas vacías.",
+  "q": "empty chair wedding reception",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-149",
-  "t": "A este no he tenido que recogerlo nunca. Lo digo desde hace treinta años. Le pongo la mano en el hombro y lo digo.",
-  "q": "hand on shoulder father son",
+  "n": "2026-12-30-2-boda-149",
+  "t": "El novio se había levantado. Y venía hacia la puerta.",
+  "q": "groom walking blue suit",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-150",
-  "t": "Delante de todos. Con él al lado.",
-  "q": "men bar talking",
+  "n": "2026-12-30-2-boda-150",
+  "t": "Rubén empujó la puerta y se quedó en el umbral.",
+  "q": "young man suit doorway",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-151",
-  "t": "Yo lo decía como un piropo.",
-  "q": "old man regret face",
+  "n": "2026-12-30-2-boda-151",
+  "t": "Vio a su madre con la chaquetilla llena de caldo. Vio a su padre en mangas de camisa, con un trapo al hombro. Los dos en la misma habitación.",
+  "q": "mature couple standing kitchen",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-152",
-  "t": "Era lo mejor que sabía decirle. Que nunca me había dado un disgusto. Y él se había pasado la vida procurando que siguiera siendo verdad.",
-  "q": "father son old photo",
+  "n": "2026-12-30-2-boda-152",
+  "t": "Miró el techo, las paredes, los platos. Como quien busca lo que se ha roto.",
+  "q": "groom worried look",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-153",
-  "t": "Durmió en una furgoneta, en diciembre, por no estropearme la frase.",
-  "q": "frost car window",
+  "n": "2026-12-30-2-boda-153",
+  "t": "No ha pasado nada, le dijo Nieves enseguida. Llevamos una hora.",
+  "q": "mature woman gentle hands",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-154",
-  "t": "Me senté en su cama. Los muelles sonaron igual que siempre. Y le dije lo único que se me ocurrió.",
-  "q": "old bed springs mattress",
+  "n": "2026-12-30-2-boda-154",
+  "t": "Una hora y cuarto, dijo Fermín.",
+  "q": "wristwatch man hand",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-155",
-  "t": "La estufa hay que cargarla por detrás, que si no, no tira.",
-  "q": "firewood loading stove",
+  "n": "2026-12-30-2-boda-155",
+  "t": "Ella lo miró. Cogió aire. Y dijo: una hora y cuarto, sí.",
+  "q": "woman deep breath smile",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-156",
-  "t": "Se echó a reír. Y luego ya no era risa. Marisa se sentó al otro lado. Cabíamos los tres, muy justos.",
-  "q": "siblings hugging father",
+  "n": "2026-12-30-2-boda-156",
+  "t": "Rubén se apoyó en la nevera. No sabía si reírse. Trabajas aquí, dijo.",
+  "q": "young man leaning wall",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-157",
-  "t": "Aquella noche cenamos huevos fritos en mi cocina. Nadie arregló nada. Pero nadie subió la tele.",
-  "q": "fried eggs dinner table",
+  "n": "2026-12-30-2-boda-157",
+  "t": "Desde abril.",
+  "q": "woman shy looking down",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-158",
-  "t": "Marisa seguía queriendo que me fuera con ella. Chema seguía queriendo que no se vendiera. Los dos tenían razón, y las dos razones no cabían en la misma casa.",
-  "q": "family dinner kitchen talking",
+  "n": "2026-12-30-2-boda-158",
+  "t": "¿Y por qué no me lo dijiste, mamá?",
+  "q": "son talking mother",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-159",
-  "t": "A la mañana siguiente me levanté antes que nadie. Salí al balcón con unos alicates.",
-  "q": "pliers tool hand",
+  "n": "2026-12-30-2-boda-159",
+  "t": "¿Y por qué no te pregunté yo?, contestó ella. Me dijiste que no viniera, y te dije vale. Te colgué. He estado un mes pensando que habías elegido.",
+  "q": "mother apologizing son",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-160",
-  "t": "Benita estaba barriendo su puerta. Me vio cortar los alambres y bajar el cartel.",
-  "q": "old woman sweeping street",
+  "n": "2026-12-30-2-boda-160",
+  "t": "Elegí, dijo él. Elegí que nadie gritara.",
+  "q": "groom sad eyes portrait",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-161",
-  "t": "Eso es, Eladio, me dijo. Que se enteren.",
-  "q": "old neighbor woman smiling",
+  "n": "2026-12-30-2-boda-161",
+  "t": "Nieves notó cómo le subía la contestación. La tenía entera, con su principio y su final. Y era buenísima.",
+  "q": "woman holding back words",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-162",
-  "t": "Entré con él debajo del brazo. Lo puse encima de la mesa, al lado del café. Mis hijos me miraban sin respirar.",
-  "q": "coffee cup morning table",
+  "n": "2026-12-30-2-boda-162",
+  "t": "Se la tragó.",
+  "q": "woman swallowing eyes closed",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-163",
-  "t": "Ya está, dijo Chema. Se acabó.",
-  "q": "relieved man smile",
+  "n": "2026-12-30-2-boda-163",
+  "t": "Lo del coche, le dijo. Lo de la comunión. No lo sabía, hijo. Perdóname.",
+  "q": "mother touching son face",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-164",
-  "t": "Yo busqué el rotulador de marcar tuberías. Taché el teléfono de la agencia. Y debajo escribí, con mi letra de albarán: razón, aquí. Preguntar por el dueño.",
-  "q": "marker pen writing cardboard",
+  "n": "2026-12-30-2-boda-164",
+  "t": "Y no añadió nada. Ni pero, ni es que tu padre. Se quedó ahí, con la frase a medias, que era lo más difícil que había hecho en toda la jornada.",
+  "q": "mature woman humble tears",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-165",
-  "t": "Y lo volví a colgar.",
-  "q": "man hanging sign balcony",
+  "n": "2026-12-30-2-boda-165",
+  "t": "Perdóname tú también lo mío, dijo Fermín, mirando el desagüe.",
+  "q": "senior man head down",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-166",
-  "t": "La casa la vendo yo, les dije cuando entré. No porque me caiga. Que me caigo. Es que tiene catorce escalones y yo una cadera que no los quiere.",
-  "q": "old staircase interior",
+  "n": "2026-12-30-2-boda-166",
+  "t": "Rubén se limpió la cara con la manga del traje nuevo. Luego se acercó a la puerta y la abrió del todo.",
+  "q": "groom wiping tears",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-167",
-  "t": "Marisa se echó a llorar. Había ganado, y no le había sabido a nada.",
-  "q": "woman crying kitchen",
+  "n": "2026-12-30-2-boda-167",
+  "t": "La mesa está puesta, dijo. Lleva puesta desde las dos.",
+  "q": "wedding table sunlight garden",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-168",
-  "t": "Lo que me dolió no fue la casa, le dije. La casa son ladrillos, y sé lo que costaron. Lo que me dolió fue enterarme por el balcón.",
-  "q": "old man daughter holding hands",
+  "n": "2026-12-30-2-boda-168",
+  "t": "Yo no puedo salir así, protestó Nieves. Mírame. Huelo a sofrito.",
+  "q": "apron stains cook",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-169",
-  "t": "Luego llamé a Nerea. Le pedí el teléfono de aquella pareja, los del grifo.",
-  "q": "old man phone smiling",
+  "n": "2026-12-30-2-boda-169",
+  "t": "Mamá.",
+  "q": "son smiling mother",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-170",
-  "t": "Vinieron el domingo. Les dije el precio de verdad, noventa mil. Saúl le apretó la mano a ella. Llegaban a ochenta y seis, y con ayuda de los padres.",
-  "q": "young couple holding hands hope",
+  "n": "2026-12-30-2-boda-170",
+  "t": "Y salió. Con la chaquetilla, los zuecos y el pelo como lo tenía. Detrás iba Fermín, con los puños mojados y el clavel torcido.",
+  "q": "mother son arm walking",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-171",
-  "t": "Les dije que ochenta y cinco, si me dejaban una tarde para explicarles la casa.",
-  "q": "handshake house deal",
+  "n": "2026-12-30-2-boda-171",
+  "t": "Clara fue la primera en levantarse. Le dio un beso, y le dijo al oído: ya sabía yo que me sonaba esa cara. Se ha dejado usted una nota mía en el bolsillo.",
+  "q": "bride hugging mature woman",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-172",
-  "t": "Marisa hizo la cuenta, y me miró como si me hubiera vuelto a caer.",
-  "q": "woman surprised calculator",
+  "n": "2026-12-30-2-boda-172",
+  "t": "Nieves se sentó. Fermín se sentó. Entre los dos cabía un plato.",
+  "q": "mature couple sitting table",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-173",
-  "t": "Nerea cobró su parte. Se la había ganado, con la ducha que se llevó.",
-  "q": "young woman laughing",
+  "n": "2026-12-30-2-boda-173",
+  "t": "Y entonces él probó las patatas y dijo, bien alto: les falta sal.",
+  "q": "man tasting food spoon",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-174",
-  "t": "Los hijos de un fontanero creen que lo importante es el tejado, le dije. Y yo a esa chica la vi fregar mi baño con una mano en la barriga.",
-  "q": "pregnant woman smiling home",
+  "n": "2026-12-30-2-boda-174",
+  "t": "En la mesa principal se paró hasta el aire. Rubén miró la hora, sin querer.",
+  "q": "guests staring dinner table",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-175",
-  "t": "La tarde de las explicaciones duró hasta la noche. Les enseñé los ruidos.",
-  "q": "old house interior evening light",
+  "n": "2026-12-30-2-boda-175",
+  "t": "Nieves dejó el tenedor. Se volvió hacia él muy despacio.",
+  "q": "woman turning head serious",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-176",
-  "t": "Este golpe es la tubería cuando se enfría. No es nadie. Este silbido es la chimenea, que avisa de que cambia el tiempo. Y el tercer escalón cruje, pero no se rompe.",
-  "q": "chimney smoke roof",
+  "n": "2026-12-30-2-boda-176",
+  "t": "Le acercó el salero.",
+  "q": "salt shaker table hand",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-177",
-  "t": "Noelia lo apuntaba todo en el móvil. Yo hice como que no me daba cuenta de que también me estaba grabando la voz.",
-  "q": "woman hands phone recording",
+  "n": "2026-12-30-2-boda-177",
+  "t": "Por la noche, cuando se fueron los invitados, quedó una cazuela por fregar. La fregaron entre los tres. Clara estaba sentada en la encimera, descalza, comiendo tarta con la mano.",
+  "q": "wedding cake slice evening",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-178",
-  "t": "Me fui a un bajo de alquiler, en la plaza, al lado del bar. Dos cuartos, ni un escalón, y una ducha en la que cabe una silla.",
-  "q": "small apartment living room",
+  "n": "2026-12-30-2-boda-178",
+  "t": "Lo de los domingos malos, dijo Nieves, frotando. Yo creía que no te enterabas de que no había dinero.",
+  "q": "scrubbing pot sink",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-179",
-  "t": "Chema se quedó conmigo siete meses. Sin esconderse. Pagaba la mitad de la luz y dejaba harina en todas partes.",
-  "q": "bread loaves kitchen flour",
+  "n": "2026-12-30-2-boda-179",
+  "t": "Rubén se quedó parado, con el trapo en la mano.",
+  "q": "young man thoughtful shirt",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-180",
-  "t": "Una tarde, en el bar, alguien me preguntó si era verdad que tenía al hijo en casa. Le puse la mano en el hombro.",
-  "q": "father son bar smiling",
+  "n": "2026-12-30-2-boda-180",
+  "t": "¿Qué dinero?, preguntó.",
+  "q": "young man confused smile",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-181",
-  "t": "A este lo he recogido yo, dije. Y bien orgulloso que estoy.",
-  "q": "proud old man",
+  "n": "2026-12-30-2-boda-181",
+  "t": "Los domingos malos eran cuando habíais discutido el sábado, dijo. Entonces tú hacías esas patatas.",
+  "q": "rain window sunday kitchen",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-182",
-  "t": "Marisa me hizo colgarme al cuello un botón de esos, por si me caigo. Lo llevé dos semanas en un cajón. Un sábado me miró, y me lo puse.",
-  "q": "elderly man necklace pendant",
+  "n": "2026-12-30-2-boda-182",
+  "t": "Y como no se pueden mover, te quedabas callada, mirando la cazuela. Y papá ponía la mesa para no estorbar.",
+  "q": "father setting table home",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-183",
-  "t": "Ahora duerme, me dice. Con el teléfono en silencio.",
-  "q": "woman sleeping peaceful",
+  "n": "2026-12-30-2-boda-183",
+  "t": "Estabais los dos en la misma habitación, sin gritar, lo que tardaba en hacerse el caldo. Una hora, más o menos.",
+  "q": "steam pot stove window light",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-184",
-  "t": "En la casa grande cabíamos doce, y no venía nadie. En este bajo cabemos cuatro, y el domingo pasado comimos ocho, con los platos en las rodillas.",
-  "q": "big family lunch small table",
+  "n": "2026-12-30-2-boda-184",
+  "t": "Era mi comida favorita, dijo.",
+  "q": "happy boy eating spoon",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-185",
-  "t": "Mis hijos siguen discutiendo. Pero ahora discuten delante, y a gritos, como la gente que se quiere.",
-  "q": "brother sister laughing",
+  "n": "2026-12-30-2-boda-185",
+  "t": "Nieves cerró el grifo. Fermín miró a otro lado.",
+  "q": "water tap closing",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-186",
-  "t": "En junio me llamó Saúl. Había nacido la niña, y el grifo de la cocina goteaba. ¿Podía pasarme?",
-  "q": "newborn baby hand",
+  "n": "2026-12-30-2-boda-186",
+  "t": "Nadie dijo la última palabra. Se quedó allí, encima de la mesa, y no la cogió nadie.",
+  "q": "empty kitchen table light",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-187",
-  "t": "Subí hasta allí con el bastón, despacio. Le di un cuarto de vuelta a la llave y listo. Me sacaron un café.",
-  "q": "repairing faucet wrench",
+  "n": "2026-12-30-2-boda-187",
+  "t": "No volvieron a estar juntos, si es lo que os preguntáis. Ni falta que hacía. Se cruzaban en la plaza, se saludaban, y a los cinco minutos se iba cada uno por su lado, antes de que se torciera.",
+  "q": "village square walking people",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-188",
-  "t": "En julio fue la cisterna. En agosto, una junta del patio.",
-  "q": "garden tap water",
+  "n": "2026-12-30-2-boda-188",
+  "t": "Lo llamaban el minutero.",
+  "q": "kitchen timer",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-189",
-  "t": "En septiembre volvió a ser el grifo. Me agaché, con lo que me cuesta, y me quedé mirándolo.",
-  "q": "kitchen sink pipes",
+  "n": "2026-12-30-2-boda-189",
+  "t": "En septiembre sonó el teléfono de la cocina. Un martes. Nieves tenía las manos llenas de harina.",
+  "q": "phone ringing kitchen flour",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-190",
-  "t": "No estaba roto. Lo habían aflojado. Se veía en la tuerca la marca del destornillador, brillante, de aquella misma mañana.",
-  "q": "screwdriver metal nut",
+  "n": "2026-12-30-2-boda-190",
+  "t": "El domingo venid a comer, dijo su hijo. Los dos.",
+  "q": "young man phone smiling",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-191",
-  "t": "Noelia estaba de espaldas, preparando la cafetera, con la niña en el brazo. Muy concentrada.",
-  "q": "mother holding baby kitchen",
+  "n": "2026-12-30-2-boda-191",
+  "t": "Ella iba a contestar vale. Se paró.",
+  "q": "mature woman phone smile",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-192",
-  "t": "Le pasé el dedo por la rosca. Lo apreté despacio. Y no dije ni una palabra.",
-  "q": "old hands wrench tool",
+  "n": "2026-12-30-2-boda-192",
+  "t": "¿Y eso por qué?, preguntó.",
+  "q": "woman phone listening",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-193",
-  "t": "Esto tiene mala pinta, le avisé, secándome las manos. En octubre voy a tener que volver.",
-  "q": "old man smiling warm light",
+  "n": "2026-12-30-2-boda-193",
+  "t": "Porque quiero, mamá.",
+  "q": "young couple home kitchen",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-casa-194",
-  "t": "Y ella, sin darse la vuelta, dijo que sí. Que ya se lo parecía.",
-  "q": "woman smiling window kitchen",
+  "n": "2026-12-30-2-boda-194",
+  "t": "Aquel domingo cocinó Rubén. Hizo patatas a la importancia. Las movió cuatro veces. Se le rompieron todas, se le pegó el caldo, y el azafrán se le fue de la mano.",
+  "q": "burnt pot messy stove",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-timbre-1",
-  "t": "Mi madre, con ochenta años, llamaba al timbre de la vecina y salía corriendo.",
-  "q": "finger pressing doorbell",
+  "n": "2026-12-30-2-boda-195",
+  "t": "Las sacó a la mesa tan contento.",
+  "q": "young man serving food table",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-timbre-2",
-  "t": "Bueno, corriendo. Se escondía en el rellano, muerta de risa.",
-  "q": "old woman laughing",
+  "n": "2026-12-30-2-boda-196",
+  "t": "Nieves probó una. Fermín probó otra. Eran, con mucha diferencia, las peores patatas que habían comido en su vida.",
+  "q": "mature people eating table",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-timbre-3",
-  "t": "La vecina era Encarna. No se hablaban desde una reunión de escalera.",
-  "q": "apartment building stairs",
+  "n": "2026-12-30-2-boda-197",
+  "t": "¿Qué tal?, preguntó Rubén.",
+  "q": "young man hopeful smile",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-timbre-4",
-  "t": "Tardaba un mundo en abrir, y se la oía gritar por todo el portal.",
-  "q": "old wooden apartment door",
+  "n": "2026-12-30-2-boda-198",
+  "t": "Nieves miró a Fermín. Fermín miró a Nieves.",
+  "q": "mature man woman look each other",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-timbre-5",
-  "t": "Mamá, que ya no tienes edad, le dije.",
-  "q": "adult son elderly mother talking",
+  "n": "2026-12-30-2-boda-199",
+  "t": "Y por primera vez en treinta y cinco años, estuvieron de acuerdo en algo.",
+  "q": "mature couple smiling secretly",
   "k": 5
  },
  {
-  "n": "2026-12-30-1-timbre-6",
-  "t": "Ella dejó de reírse.",
-  "q": "serious elderly woman face",
-  "k": 5
- },
- {
-  "n": "2026-12-30-1-timbre-7",
-  "t": "Desde que enviudó no se levanta del sillón. Y el médico le ha mandado andar.",
-  "q": "elderly woman armchair window",
-  "k": 5
- },
- {
-  "n": "2026-12-30-1-timbre-8",
-  "t": "Por mí no lo hará. Por reñirme, son doce pasos de ida y doce de vuelta.",
-  "q": "elderly person walking hallway cane",
-  "k": 5
- },
- {
-  "n": "2026-12-30-1-timbre-9",
-  "t": "Ayer sonó nuestro timbre. Mi madre abrió, y no había nadie.",
-  "q": "open door empty hallway",
-  "k": 5
- },
- {
-  "n": "2026-12-30-1-timbre-10",
-  "t": "Solo se oía, en la escalera, a Encarna aguantándose la risa.",
-  "q": "elderly woman smiling happy",
-  "k": 5
- },
- {
-  "n": "2026-12-30-2-barbero-1",
-  "t": "Cada viernes, el barbero le cortaba el pelo a un hombre calvo.",
-  "q": "barber shop haircut man",
-  "k": 5
- },
- {
-  "n": "2026-12-30-2-barbero-2",
-  "t": "Calvo del todo. Ni un pelo en la cabeza.",
-  "q": "bald man back head",
-  "k": 5
- },
- {
-  "n": "2026-12-30-2-barbero-3",
-  "t": "Le ponía la capa y abría las tijeras en el aire. Veinte minutos.",
-  "q": "barber scissors comb",
-  "k": 5
- },
- {
-  "n": "2026-12-30-2-barbero-4",
-  "t": "Los que esperaban se miraban unos a otros.",
-  "q": "men waiting barbershop",
-  "k": 5
- },
- {
-  "n": "2026-12-30-2-barbero-5",
-  "t": "Un día le pregunté si encima le cobraba.",
-  "q": "barber shop interior mirror",
-  "k": 5
- },
- {
-  "n": "2026-12-30-2-barbero-6",
-  "t": "Claro, me dijo. Si no le cobro, sabrá que me da pena.",
-  "q": "barber portrait serious",
-  "k": 5
- },
- {
-  "n": "2026-12-30-2-barbero-7",
-  "t": "Lleva treinta años viniendo. El tratamiento le ha quitado el pelo. Los viernes no se los voy a quitar yo.",
-  "q": "empty barber chair window",
-  "k": 5
- },
- {
-  "n": "2026-12-30-2-barbero-8",
-  "t": "En mayo, el hombre se sentó y no dijo nada.",
-  "q": "spring street trees sunlight",
-  "k": 5
- },
- {
-  "n": "2026-12-30-2-barbero-9",
-  "t": "Le había salido una pelusa blanca, como de pollito.",
-  "q": "white short hair head",
-  "k": 5
- },
- {
-  "n": "2026-12-30-2-barbero-10",
-  "t": "Al barbero le temblaban las tijeras. Ahora sí, le dijo. Ahora no te me muevas.",
-  "q": "barber hands scissors closeup",
-  "k": 5
- },
- {
-  "n": "2026-12-30-3-cartero-1",
-  "t": "Cada mañana, el cartero le entregaba una carta a un perro.",
-  "q": "dog waiting gate",
-  "k": 5
- },
- {
-  "n": "2026-12-30-3-cartero-2",
-  "t": "El perro la cogía con los dientes, muy serio, y entraba en casa.",
-  "q": "dog carrying mouth",
-  "k": 5
- },
- {
-  "n": "2026-12-30-3-cartero-3",
-  "t": "En el pueblo lo contaban como un chiste.",
-  "q": "people laughing village cafe",
-  "k": 5
- },
- {
-  "n": "2026-12-30-3-cartero-4",
-  "t": "Un verano hice la ruta con él, y vi los sobres. No llevaban sello.",
-  "q": "envelope hands",
-  "k": 5
- },
- {
-  "n": "2026-12-30-3-cartero-5",
-  "t": "Los escribía él, por la noche. Dos líneas.",
-  "q": "man writing letter table lamp",
-  "k": 5
- },
- {
-  "n": "2026-12-30-3-cartero-6",
-  "t": "Ya hay higos. Ha parido la vaca de Benito.",
-  "q": "cow calf meadow",
-  "k": 5
- },
- {
-  "n": "2026-12-30-3-cartero-7",
-  "t": "Ahí vive Aurora, me dijo. Hace once años que no le escribe nadie.",
-  "q": "old village house door",
-  "k": 5
- },
- {
-  "n": "2026-12-30-3-cartero-8",
-  "t": "Si se la doy yo, pensará que es lástima. Al perro se la coge.",
-  "q": "elderly woman dog petting",
-  "k": 5
- },
- {
-  "n": "2026-12-30-3-cartero-9",
-  "t": "Un lunes, el perro no quiso el sobre.",
-  "q": "dog sitting looking up",
-  "k": 5
- },
- {
-  "n": "2026-12-30-3-cartero-10",
-  "t": "Ya traía uno en la boca.",
-  "q": "dog face closeup outdoors",
-  "k": 5
- },
- {
-  "n": "2026-12-30-3-cartero-11",
-  "t": "Era para el cartero. Dentro ponía: cuénteme más de la vaca.",
-  "q": "reading letter smiling man",
-  "k": 5
- },
- {
-  "n": "2026-12-30-4-examen-1",
-  "t": "Mi abuelo se sabía todas las respuestas, y suspendió el examen once veces.",
-  "q": "elderly man glasses writing",
-  "k": 5
- },
- {
-  "n": "2026-12-30-4-examen-2",
-  "t": "El teórico de conducir, con setenta y cuatro años.",
-  "q": "driving school car",
-  "k": 5
- },
- {
-  "n": "2026-12-30-4-examen-3",
-  "t": "Yo le preguntaba en casa, y no fallaba ni una.",
-  "q": "grandfather grandson table",
-  "k": 5
- },
- {
-  "n": "2026-12-30-4-examen-4",
-  "t": "Pero volvía de la autoescuela con otro suspenso. Y silbando.",
-  "q": "old man walking smiling street",
-  "k": 5
- },
- {
-  "n": "2026-12-30-4-examen-5",
-  "t": "Fui a hablar con el profesor.",
-  "q": "classroom desks empty",
-  "k": 5
- },
- {
-  "n": "2026-12-30-4-examen-6",
-  "t": "Falla siempre cuatro, me dijo. Las justas para suspender.",
-  "q": "exam paper pencil",
-  "k": 5
- },
- {
-  "n": "2026-12-30-4-examen-7",
-  "t": "Entonces señaló la mesa de al lado.",
-  "q": "two chairs classroom window",
-  "k": 5
- },
- {
-  "n": "2026-12-30-4-examen-8",
-  "t": "Ahí se sienta Teresa. También lleva once. También falla cuatro.",
-  "q": "elegant senior woman smiling",
-  "k": 5
- },
- {
-  "n": "2026-12-30-4-examen-9",
-  "t": "Los dos se sabían el libro de memoria. Lo que no sabían era cómo quedar en otro sitio.",
-  "q": "senior couple shy talking",
-  "k": 5
- },
- {
-  "n": "2026-12-30-4-examen-10",
-  "t": "El doce de mayo aprobaron juntos.",
-  "q": "senior couple laughing",
-  "k": 5
- },
- {
-  "n": "2026-12-30-4-examen-11",
-  "t": "Coche no se han comprado. Van andando a todas partes, del brazo y muy despacio.",
-  "q": "elderly couple walking arm in arm",
+  "n": "2026-12-30-2-boda-200",
+  "t": "Buenísimas, dijeron.",
+  "q": "family laughing lunch table",
   "k": 5
  }
 ]
