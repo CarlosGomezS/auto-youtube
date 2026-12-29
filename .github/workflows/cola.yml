@@ -72,7 +72,7 @@ jobs:
           git commit -q -m "chore: cola de YouTube [skip ci]"
           for intento in 1 2 3 4 5; do
             git push -q && exit 0
-            git pull -q --rebase
+            git pull -q --rebase -X theirs
             sleep 5
           done
           exit 1

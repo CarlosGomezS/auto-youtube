@@ -55,7 +55,7 @@ jobs:
           git commit -m "chore: Short llevado a otras redes [skip ci]"
           for intento in 1 2 3 4 5; do
             git push && exit 0
-            git pull --rebase
+            git pull -q --rebase -X theirs
             sleep 5
           done
           exit 1

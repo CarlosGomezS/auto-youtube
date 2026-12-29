@@ -1197,6 +1197,70 @@
         "instagram": "6b32a946bea3262700f67d02",
         "tiktok": "6b32a9a1b3ada339867863fe"
       }
+    },
+    {
+      "video_hash": "b43524c560ff5af8aeb7fab9",
+      "topic_hash": "ecac7ef5b99ab5f9c9e22f1e",
+      "source_topic_hash": "ecac7ef5b99ab5f9c9e22f1e",
+      "topic": "abuela camisa lunes tiende",
+      "status": "uploaded",
+      "youtube_id": null,
+      "date": "2026-12-29T08:10:22+00:00",
+      "theme": "emotivo",
+      "title": "Por qué mi abuela tendía cada lunes una camisa que no era de nadie",
+      "field": "vecinos",
+      "style": "gesto",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "Una camisa tendida es la señal acordada entre dos vecinos mayores que viven solos",
+      "clips": [
+        "pixabay-i405878",
+        "pixabay-i5961193",
+        "pixabay-v34818",
+        "pixabay-v36846",
+        "pixabay-v48686",
+        "pixabay-v137603",
+        "pixabay-v178664",
+        "pixabay-i3189350",
+        "pixabay-i3974502",
+        "pixabay-i963150",
+        "pixabay-v183449"
+      ],
+      "sound": "guitarra y cuerdas",
+      "text": "Cada lunes, mi abuela tendía una camisa que no era de nadie. Blanca, de hombre, siempre limpia. La lavaba, la tendía y la volvía a guardar. Las vecinas decían que estaba perdiendo la cabeza. Un lunes la recogí yo antes de tiempo, y me riñó. Déjala hasta las doce, me dijo. A las doce la mira. A las doce, un anciano salió al balcón de enfrente y levantó la mano. Los dos vivimos solos, me explicó. Es nuestra manera de decir: sigo aquí. El lunes que ella faltó, tendí yo la camisa. Y a las doce, él levantó la mano.",
+      "plan": {
+        "youtube": "2026-12-29T17:10:00+00:00",
+        "tiktok": "2026-12-29T18:00:00+00:00",
+        "instagram": "2026-12-29T17:20:00+00:00"
+      },
+      "posts": {},
+      "sketch": [
+        "vecinas",
+        "nuestra",
+        "blanca",
+        "lavaba",
+        "explicó",
+        "decían",
+        "cabeza",
+        "enfrente",
+        "recogí",
+        "volvía",
+        "manera",
+        "tiempo",
+        "abuela",
+        "vivimos",
+        "levantó",
+        "siempre",
+        "déjala",
+        "perdiendo",
+        "estaba",
+        "camisa",
+        "tendía",
+        "hombre",
+        "limpia",
+        "anciano",
+        "balcón",
+        "guardar"
+      ]
     }
   ]
 }
