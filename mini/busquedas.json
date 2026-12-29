@@ -1,158 +1,110 @@
 [
  {
-  "n": "2026-12-29-1-meta-1",
-  "t": "Cada año, mi hermana llegaba la última en la carrera del pueblo.",
-  "q": "woman running race",
+  "n": "b-1",
+  "t": "elderly man jogging park",
+  "q": "elderly man jogging park",
   "k": 5
  },
  {
-  "n": "2026-12-29-1-meta-2",
-  "t": "Y era la más rápida. Yo la veía entrenar al amanecer.",
-  "q": "woman running sunrise",
+  "n": "b-2",
+  "t": "senior runner",
+  "q": "senior runner",
   "k": 5
  },
  {
-  "n": "2026-12-29-1-meta-3",
-  "t": "Ese día trotaba despacio, casi andando.",
-  "q": "running shoes road",
+  "n": "b-3",
+  "t": "tired runner",
+  "q": "tired runner",
   "k": 5
  },
  {
-  "n": "2026-12-29-1-meta-4",
-  "t": "En la meta, algunos se reían de ella.",
-  "q": "crowd marathon spectators",
+  "n": "b-4",
+  "t": "exhausted man running",
+  "q": "exhausted man running",
   "k": 5
  },
  {
-  "n": "2026-12-29-1-meta-5",
-  "t": "Un año corrí a su lado y lo entendí.",
-  "q": "two women running",
+  "n": "b-5",
+  "t": "old man walking road",
+  "q": "old man walking road",
   "k": 5
  },
  {
-  "n": "2026-12-29-1-meta-6",
-  "t": "Delante iba un hombre mayor, a punto de rendirse.",
-  "q": "senior man running",
+  "n": "b-6",
+  "t": "grey hair man running",
+  "q": "grey hair man running",
   "k": 5
  },
  {
-  "n": "2026-12-29-1-meta-7",
-  "t": "Ella no lo adelantaba. Solo dejaba que oyera sus pasos.",
-  "q": "runner legs asphalt",
+  "n": "b-7",
+  "t": "runner hands on knees",
+  "q": "runner hands on knees",
   "k": 5
  },
  {
-  "n": "2026-12-29-1-meta-8",
-  "t": "En mi primera carrera llegué la última, me dijo. Ya no quedaba nadie en la meta.",
-  "q": "empty street barrier",
+  "n": "b-8",
+  "t": "marathon start crowd",
+  "q": "marathon start crowd",
   "k": 5
  },
  {
-  "n": "2026-12-29-1-meta-9",
-  "t": "Desde entonces, el último puesto es mío.",
-  "q": "woman runner back",
+  "n": "b-9",
+  "t": "charity run people",
+  "q": "charity run people",
   "k": 5
  },
  {
-  "n": "2026-12-29-1-meta-10",
-  "t": "Yo no supe guardar el secreto.",
-  "q": "women talking bench",
+  "n": "b-10",
+  "t": "fun run street",
+  "q": "fun run street",
   "k": 5
  },
  {
-  "n": "2026-12-29-1-meta-11",
-  "t": "Este año le falló la rodilla, y siguió cojeando.",
-  "q": "runner knee pain",
+  "n": "b-11",
+  "t": "people jogging together",
+  "q": "people jogging together",
   "k": 5
  },
  {
-  "n": "2026-12-29-1-meta-12",
-  "t": "Al mirar atrás, vio a medio pueblo trotando despacio. Nadie quería adelantarla.",
-  "q": "marathon runners crowd",
+  "n": "b-12",
+  "t": "woman runner race number",
+  "q": "woman runner race number",
   "k": 5
  },
  {
-  "n": "2026-12-29-1-meta-13",
-  "t": "alt 1 carrera",
-  "q": "marathon runners street",
+  "n": "b-13",
+  "t": "woman jogging",
+  "q": "woman jogging",
   "k": 5
  },
  {
-  "n": "2026-12-29-1-meta-14",
-  "t": "alt 2 amanecer",
-  "q": "runner silhouette sunrise",
+  "n": "b-14",
+  "t": "female runner legs",
+  "q": "female runner legs",
   "k": 5
  },
  {
-  "n": "2026-12-29-1-meta-15",
-  "t": "alt 3 trote",
-  "q": "jogging shoes slow",
+  "n": "b-15",
+  "t": "city marathon runners front",
+  "q": "city marathon runners front",
   "k": 5
  },
  {
-  "n": "2026-12-29-1-meta-16",
-  "t": "alt 4 meta publico",
-  "q": "finish line race",
+  "n": "b-16",
+  "t": "crowd running towards camera",
+  "q": "crowd running towards camera",
   "k": 5
  },
  {
-  "n": "2026-12-29-1-meta-17",
-  "t": "alt 5 dos hermanas",
-  "q": "friends jogging park",
+  "n": "b-17",
+  "t": "old man sportswear",
+  "q": "old man sportswear",
   "k": 5
  },
  {
-  "n": "2026-12-29-1-meta-18",
-  "t": "alt 6 hombre mayor",
-  "q": "old man jogging",
-  "k": 5
- },
- {
-  "n": "2026-12-29-1-meta-19",
-  "t": "alt 7 pasos",
-  "q": "feet running road",
-  "k": 5
- },
- {
-  "n": "2026-12-29-1-meta-20",
-  "t": "alt 8 calle vacia",
-  "q": "empty road village",
-  "k": 5
- },
- {
-  "n": "2026-12-29-1-meta-21",
-  "t": "alt 9 espalda",
-  "q": "woman jogging road behind",
-  "k": 5
- },
- {
-  "n": "2026-12-29-1-meta-22",
-  "t": "alt 10 secreto",
-  "q": "women friends whisper",
-  "k": 5
- },
- {
-  "n": "2026-12-29-1-meta-23",
-  "t": "alt 11 rodilla",
-  "q": "knee injury hands",
-  "k": 5
- },
- {
-  "n": "2026-12-29-1-meta-24",
-  "t": "alt 12 grupo",
-  "q": "people running group",
-  "k": 5
- },
- {
-  "n": "2026-12-29-1-meta-25",
-  "t": "alt 13 grupo",
-  "q": "group walking road",
-  "k": 5
- },
- {
-  "n": "2026-12-29-1-meta-26",
-  "t": "alt 14",
-  "q": "woman tying running shoes",
+  "n": "b-18",
+  "t": "man sweating exercise",
+  "q": "man sweating exercise",
   "k": 5
  }
 ]
