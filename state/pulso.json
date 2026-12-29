@@ -580,7 +580,7 @@
       "averageTimeWatched": 3.97
     }
   ],
-  "buffer_fecha": "2026-12-29T11:28:01+00:00",
+  "buffer_fecha": "2026-12-29T11:30:15+00:00",
   "dias": {
     "2026-12-27": {
       "youtube": 863,
@@ -594,7 +594,7 @@
       "instagram": 1
     },
     "2026-12-29": {
-      "youtube": 9492,
+      "youtube": 9576,
       "tiktok": 139,
       "instagram": 0,
       "suscriptores": 2280
@@ -603,14 +603,14 @@
   "ultimas": {
     "youtube:8W0HCTJ27X0": 509,
     "tiktok:8W0HCTJ27X0": 9,
-    "youtube:BDty7O2pdzw": 59,
+    "youtube:BDty7O2pdzw": 60,
     "tiktok:BDty7O2pdzw": 2,
     "tiktok:K79R4Rd5qxE": 404,
     "youtube:RO8H-y46srs": 63,
     "tiktok:RO8H-y46srs": 2,
     "youtube:AUsOnP5aQng": 1387,
     "tiktok:AUsOnP5aQng": 832,
-    "youtube:YlHgsBNRkts": 831,
+    "youtube:YlHgsBNRkts": 832,
     "tiktok:YlHgsBNRkts": 736,
     "youtube:EAH4DHJD0tY": 132,
     "tiktok:EAH4DHJD0tY": 733,
@@ -638,11 +638,11 @@
     "instagram:I9HQuVit4zU": 6,
     "instagram:vzzoGOX0yoI": 0,
     "instagram:krdZJI8Ia7Q": 1,
-    "youtube:eKWcHKd5VR0": 136,
+    "youtube:eKWcHKd5VR0": 141,
     "youtube:JHY4L40oAYs": 947,
-    "youtube:iGE87Eiep04": 914,
-    "youtube:Xl_SV3MXMt8": 8637,
-    "youtube:Q9J15kcVeIk": 65,
+    "youtube:iGE87Eiep04": 917,
+    "youtube:Xl_SV3MXMt8": 8708,
+    "youtube:Q9J15kcVeIk": 68,
     "youtube:flh1QsSgCUk": 930,
     "youtube:xKTvh_CwdJs": 1486,
     "youtube:bLvpAyKhOZQ": 207,
@@ -657,7 +657,7 @@
     "tiktok:xKTvh_CwdJs": 0,
     "tiktok:WY5NA8mEEJ0": 71
   },
-  "fecha": "2026-12-29T11:28:01+00:00",
+  "fecha": "2026-12-29T11:30:15+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -691,7 +691,7 @@
     "2026-12-29T09": 920.0,
     "2026-12-29T10": 758.0,
     "2026-12-29T11": 762.0,
-    "2026-12-29T12": 542.0
+    "2026-12-29T12": 626.0
   },
   "desconectadas": [],
   "avisados": {},
@@ -765,7 +765,7 @@
     "eKWcHKd5VR0": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 206,
+      "vistas": 211,
       "cerrado": false
     },
     "JHY4L40oAYs": {
@@ -777,19 +777,19 @@
     "iGE87Eiep04": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 979,
+      "vistas": 982,
       "cerrado": false
     },
     "Xl_SV3MXMt8": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 8637,
+      "vistas": 8708,
       "cerrado": false
     },
     "Q9J15kcVeIk": {
       "dia": "2026-12-28",
       "forma": "short",
-      "vistas": 65,
+      "vistas": 68,
       "cerrado": false
     },
     "flh1QsSgCUk": {
