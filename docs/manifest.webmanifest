@@ -1,2 +1,2 @@
-{"name": "Media Luz · Panel", "short_name": "Media Luz", "start_url": "./", "display": "standalone", "background_color": "#e8f0ff", "theme_color": "#e8f0ff", "lang": "es",
+{"name": "Un Minuto para Sentir", "short_name": "Un Minuto", "start_url": "./", "display": "standalone", "background_color": "#190f17", "theme_color": "#190f17", "lang": "es",
  "icons": [{"src": "icono-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icono-512.png", "sizes": "512x512", "type": "image/png"}]}

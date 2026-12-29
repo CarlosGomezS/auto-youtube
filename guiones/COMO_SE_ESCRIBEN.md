@@ -23,7 +23,9 @@ Con eso, poner al día `guiones/CUADERNO.md` ANTES de pensar ideas:
 4. **Elegir el experimento de mañana:** una sola cosa que cambiar para salir de dudas.
 
 Leer también `state/lecciones.json`, `state/processed.json`, `state/processed_long.json` y `guiones/`: ninguna historia puede repetirse, ni con
-otro personaje. El cuaderno se sube a `main` como los guiones, y no pasa de unas 120 líneas: lo viejo se resume.
+otro personaje. Carlos lo lee en la app, así que se escribe para él: sin tecnicismos, cada punto empieza por la idea en
+negrita y sigue con en qué se apoya, y se mantienen los apartados y sus nombres. «En una frase» lleva un solo punto, lo más importante de hoy.
+El cuaderno se sube a `main` como los guiones, y no pasa de unas 120 líneas: lo viejo se resume.
 
 Cada borrador lleva una línea `apuesta:` con lo que se espera y por qué, de forma que se pueda comprobar («Se quedarán más que en el del jardinero,
 porque la primera frase ya enfrenta a dos personas»). De los 2 cortos, uno aplica lo mejor que sabemos y el otro es el experimento.

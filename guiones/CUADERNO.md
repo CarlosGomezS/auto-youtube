@@ -3,6 +3,11 @@
 Lo pone al día Claude cada noche, antes de escribir (ver COMO_SE_ESCRIBEN.md). Sospecha: 1 o 2 vídeos. Pista: de 3 a 5. Regla: 6 o más, sin
 contraejemplos claros.
 
+## En una frase
+
+**Lo que más engancha ahora son dos personas que llevan años sin hablarse, y una que cuida de la otra sin decírselo.** Lo tienen tus dos cortos más
+vistos. Son solo dos: se está comprobando.
+
 ## Reglas
 
 Todavía ninguna: hay muy pocos vídeos.
