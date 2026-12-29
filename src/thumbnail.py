@@ -102,12 +102,25 @@ def _fit_text(draw: ImageDraw.ImageDraw, text: str, font_path: Path, width: int,
 
 
 def build_story_thumbnail(photo: Path, text: str, font_path: Path, target: Path, label: str, subject: float | None = None,
-                          channel: str = "Un Minuto para Sentir") -> Path:
-    """La portada de siempre: a la derecha, la persona con luz cálida; a la izquierda, la frase; abajo, la ventana encendida del canal."""
+                          channel: str = "Un Minuto para Sentir", scene: tuple[float, float] | None = None) -> Path:
+    """`scene`: la foto enseña a dos personas entre esas posiciones (0 izquierda, 1 derecha); se ven las dos y la frase va más estrecha.
+
+    La portada de siempre: a la derecha, la persona con luz cálida; a la izquierda, la frase; abajo, la ventana encendida del canal."""
     width, height = SIZE
     with Image.open(photo) as source:
         image = ImageOps.exif_transpose(source).convert("RGB")
-    if subject is not None:  # se sabe dónde está la persona (0 izquierda, 1 derecha): se encuadra para que caiga a la derecha
+    room = 0
+    if scene:
+        start, end = (int(v * image.width) for v in scene)
+        image = image.crop((start, 0, end, image.height))
+        image = image.resize((round(image.width * height / image.height), height), Image.LANCZOS)
+        room = max(0, width - image.width)  # lo que queda libre a la izquierda es para la frase
+        edge = image.crop((0, 0, 4, height)).resize((max(1, room), height)).filter(ImageFilter.GaussianBlur(20))
+        canvas = Image.new("RGB", SIZE)
+        canvas.paste(edge, (0, 0))
+        canvas.paste(image, (width - image.width, 0))
+        image = canvas
+    elif subject is not None:  # se sabe dónde está la persona (0 izquierda, 1 derecha): se encuadra para que caiga a la derecha
         if subject < .5:
             image, subject = ImageOps.mirror(image), 1 - subject
         full = min(image.width, image.height * width / height)
@@ -115,24 +128,27 @@ def build_story_thumbnail(photo: Path, text: str, font_path: Path, target: Path,
         x = min(max(subject * image.width - .73 * crop, 0), image.width - crop)
         y = (image.height - crop * height / width) * .3
         image = image.crop((int(x), int(y), int(x + crop), int(y + crop * height / width)))
-    image = ImageOps.fit(image, SIZE, Image.LANCZOS, centering=(.5, .35))
+    image = image if scene else ImageOps.fit(image, SIZE, Image.LANCZOS, centering=(.5, .35))
     edges = image.convert("L").resize((320, 180)).filter(ImageFilter.FIND_EDGES).crop((4, 4, 316, 176))
     left, right = (ImageStat.Stat(edges.crop(box)).mean[0] for box in ((0, 0, 140, 172), (172, 0, 312, 172)))
-    if subject is None and left > right * 1.15:  # la persona estaba a la izquierda: se le da la vuelta para dejar sitio a la frase
+    if not scene and subject is None and left > right * 1.15:  # la persona estaba a la izquierda: se le da la vuelta para dejar sitio a la frase
         image = ImageOps.mirror(image)
     image = ImageEnhance.Contrast(ImageEnhance.Color(image).enhance(.92)).enhance(1.08)
     # Luz de tarde: ámbar en las luces y azul noche en las sombras.
     tone = ImageOps.colorize(image.convert("L"), "#0d1238", "#ffe9c4", "#b0724a")
-    image = Image.blend(image, tone, .38)
+    image = Image.blend(image, tone, .16 if scene else .38)  # en una escena manda la luz natural
     veil = Image.new("L", (width, 1))
-    veil.putdata([int(246 * min(1, max(0, 1.12 - (x / (width * .74)) ** 1.7))) for x in range(width)])
+    if scene:
+        veil.putdata([int(250 * min(1, max(0, (room + 130 - x) / 190))) for x in range(width)])
+    else:
+        veil.putdata([int(246 * min(1, max(0, 1.12 - (x / (width * .74)) ** 1.7))) for x in range(width)])
     image = Image.composite(Image.new("RGB", SIZE, "#0f1440"), image, veil.resize(SIZE))
     floor = Image.new("L", (1, height))
-    floor.putdata([int(190 * max(0, (y / height - .62) / .38) ** 1.4) for y in range(height)])
+    floor.putdata([int((120 if scene else 190) * max(0, (y / height - .62) / .38) ** 1.4) for y in range(height)])
     image = Image.composite(Image.new("RGB", SIZE, "#0f1440"), image, floor.resize(SIZE))
 
     draw = ImageDraw.Draw(image, "RGBA")
-    lines, font = _fit_text(draw, text.strip().rstrip("."), font_path, 700, 3, 158, 84)
+    lines, font = _fit_text(draw, text.strip().rstrip("."), font_path, room + 60 if scene else 700, 4 if scene else 3, 158, 84)
     step = int(font.size * .94)
     y = (height - step * len(lines)) // 2 - 34
     shadow = Image.new("L", SIZE, 0)
