@@ -143,7 +143,7 @@ def publish(cfg: dict[str, Any], state: StateStore, quota: QuotaTracker, client:
         shown = script if form == "long" else {**script, "description": point_to_long(script["description"], planner._entries("long"), moments.get("youtube", ""))}
         body = build_body(shown, opts, credits, moments.get("youtube", ""))
         try:
-            video_id = upload_video(client, video, body, quota, opts["notify_subscribers"] and state.made_today("uploaded") == 0)  # un solo aviso al día
+            video_id = upload_video(client, video, body, quota, opts["notify_subscribers"] and form == "long" and state.made_today("uploaded") == 0)  # un aviso al día, y para el largo
         except UploadLimit as exc:
             log.warning("%s: el vídeo queda en la cola y se sube solo cuando haya hueco", exc)
             waiting = True

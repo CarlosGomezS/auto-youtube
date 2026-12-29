@@ -147,7 +147,9 @@ Plano 1, candidata 3. Plano 2, dos seguidas (si la frase es larga). Plano 3, la 
 La imagen tiene que enseñar lo que dice la frase, ser una foto o un vídeo real (nada de dibujos, 3D, IA ni fondos verdes) y no contradecir la
 historia: edad, época del año, día o noche. Manos, espaldas, objetos y lugares antes que caras. Sin marcas, sin
 carteles ni camisetas con letras. En los vídeos (v) la miniatura es solo un instante: ante la duda, mejor una foto (i). No repetir en un corto; en un largo,
-con más de 10 planos por medio. Si ninguna vale, otra búsqueda con otras palabras. O todas las frases llevan imagen, o ninguna.
+con más de 10 planos por medio. Nada casi negro: la gente lo ve en el móvil y a plena luz. Una noche se cuenta con una
+calle o una ventana encendida, no con una silueta en negro, y como mucho 1 de cada 8 planos puede ser oscuro. Que la casa sea la de la historia:
+un piso humilde no es un palacio ni una casa con torre. Al menos 1 de cada 3 planos lleva una persona. Si ninguna vale, otra búsqueda con otras palabras. O todas las frases llevan imagen, o ninguna.
 
 ## 5. Comprobar y subir
 

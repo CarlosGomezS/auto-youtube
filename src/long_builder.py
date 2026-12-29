@@ -21,7 +21,7 @@ from .narrator import Narrator, NarratorUnavailable
 from .subtitles import write_subtitles
 from .thumbnail import build_night_thumbnail, build_story_thumbnail
 from .tts import Word
-from .video_builder import FONTS, GRADES, BuiltVideo, fit_shots, plan_shots, render_shot, validate_video
+from .video_builder import FONTS, GRADES, BuiltVideo, brightness, fit_shots, lift, plan_shots, render_shot, validate_video
 from .visual_match import build_looker, choose_cover, hand_picked, match_scenes
 from .visuals import download
 
@@ -244,7 +244,8 @@ def story_clips(chapters: list[dict[str, Any]], ends: list[float], total: float,
 
     def work(i: int, source: Path, kind: str) -> None:
         try:
-            render_shot(source, kind, shots[i][1], size, fps, workdir / order[i], i, look(i))
+            light = lift(brightness(source, kind, workdir, str(i))) if cfg["render"].get("lift") else "null"
+            render_shot(source, kind, shots[i][1], size, fps, workdir / order[i], i, f"{light},{look(i)}")
         except MediaError as exc:
             log.warning("Plano %d defectuoso: %s", i, str(exc)[-120:].strip())
             library.generated += 1

@@ -40,6 +40,9 @@ Todavía ninguna: hay muy pocos vídeos.
 - 29/12: camisa, pescador, café y hermana (cortos); perro y piso (largos). Se escribieron antes de que hubiera apuestas. La camisa, el pescador y
   la hermana no tienen roce entre dos; si se quedan muy por debajo del vecino, la sospecha del roce gana fuerza.
 
+- **Los largos hasta el 29/12 salieron oscuros y con la voz baja.** El del piso tenía 1 de cada 4 planos casi en negro: heredaba la luz de los
+  antiguos vídeos para dormir. Desde el 30/12 salen claros y al volumen normal. Por eso, lo que aguante la gente en los largos de antes no
+  se puede comparar sin más con los nuevos.
 - **Visto en Studio el 29/12.** El largo del coche: 1 impresión de miniatura y 0 % de clics en casi un día; su única visita vino de un enlace de fuera.
   YouTube casi no lo ha enseñado, así que todavía no se puede juzgar ni su título ni su miniatura. Antes de comparar largos, mirar las impresiones:
   sin unos cientos, la comparación no dice nada. El corto del vecino: el 81,2 % se quedó a verlo y la duración media es 0:49 en un vídeo de 0:47.

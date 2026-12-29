@@ -23,7 +23,7 @@ ENV_OVERRIDES = {
 CHOICES = {
     ("content", "theme"): set(THEMES),
     ("subtitles", "animation"): {"pop", "fade"},
-    ("render", "grade"): {"none", "warm", "night"},
+    ("render", "grade"): {"none", "warm", "night", "clear"},
     ("content", "format"): {"short", "long"},
     ("upload", "privacy_status"): {"private", "unlisted", "public"},
     ("script", "provider"): {"gemini", "claude"},

@@ -344,7 +344,8 @@ theme_settings:
       music_pieces: 9
     voice: {edge_rate: "-14%", edge_pitch: "-14Hz"}
     visuals: {fallback_query: warm sunset light nature, match: {candidates: 6, batch: 12}}
-    music: {loudness_lufs: -34}
+    music: {loudness_lufs: -30}   # la misma distancia con la voz que antes
+    render: {grade: clear, lift: true, loudness_lufs: -14}   # claro y al volumen de YouTube: se ve y se oye en el móvil
   historias:
     content:
       keywords: [historias emotivas, relatos emotivos narrados, historias para reflexionar, historias de vida que emocionan]

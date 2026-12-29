@@ -11,6 +11,8 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
+from PIL import Image, ImageStat
+
 from . import tts, visuals
 from .config import ROOT, video_size
 from .media import MediaError, ffmpeg, probe
@@ -26,6 +28,8 @@ GRADES = {
     "none": "null",
     # Cálido y suave: sombras levantadas, tonos dorados y bordes algo más oscuros.
     "warm": "eq=contrast=0.97:brightness=0.015:saturation=0.9,colorbalance=rs=.03:bs=-.03:rm=.05:bm=-.05:rh=.03:bh=-.04,vignette=PI/5.5",
+    # Como el cálido, pero claro: se ve en el móvil a plena luz. La viñeta apenas se nota.
+    "clear": "eq=contrast=1.02:brightness=0.02:saturation=1.0,colorbalance=rs=.02:bs=-.02:rm=.04:bm=-.04:rh=.02:bh=-.03,vignette=PI/9",
     # Nocturno: más oscuro y apagado, para no molestar con la luz apagada.
     "night": "eq=brightness=-0.07:contrast=0.94:saturation=0.8,colorbalance=rm=.03:bm=.02,vignette=PI/4.5",
 }
@@ -91,6 +95,30 @@ def render_shot(source: Path, kind: str, frames: int, size: tuple[int, int], fps
     offset = round(random.uniform(0, min(spare, 5.0)), 2) if spare > 0 else 0
     ffmpeg("-stream_loop", -1, "-ss", offset, "-i", source, "-vf",
            fit.format(w, h) + f",fps={fps},setsar=1,{look}", *encode)
+
+
+def lift(luma: float, wanted: float = 75.0, most: float = 1.6) -> str:
+    """Filtro que aclara un plano oscuro (luz media de 0 a 255) sin quemar las luces. Los que ya se ven bien no se tocan."""
+    if luma >= wanted:
+        return "null"
+    gamma = math.log(max(luma, 4) / 255) / math.log(wanted / 255)
+    if gamma < 1.12:
+        return f"eq=gamma={gamma:.3f}"
+    # Después se devuelven los negros a su sitio: aclarar sin ellos deja la imagen gris.
+    return f"eq=gamma={min(gamma, most):.3f},curves=all='0/0 0.09/0.035 0.3/0.3 1/1'"
+
+
+def brightness(source: Path, kind: str, workdir: Path, name: str) -> float:
+    """Luz media de una foto o de un instante del vídeo. Si no se puede medir, se da por buena."""
+    sample = workdir / f"luz_{name}.png"
+    try:
+        ffmpeg(*(["-ss", 1] if kind == "video" else []), "-i", source, "-frames:v", 1, "-vf", "scale=160:-2", sample)
+        with Image.open(sample) as image:
+            return ImageStat.Stat(image.convert("L")).mean[0]
+    except (MediaError, OSError):
+        return 255.0
+    finally:
+        sample.unlink(missing_ok=True)
 
 
 def get_music(opts: dict[str, Any], seconds: float, seed: str, workdir: Path) -> Path | None:
