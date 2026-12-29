@@ -1,6 +1,6 @@
 """La cara del canal: banner, descripción, marca de agua, vídeo de portada y lo que no debe verse. Lo lanza el workflow «Cara del canal».
 
-    HACER=cara|portada|ocultar|lista VALOR=... python -m src.brand
+    HACER=cara|portada|ocultar|lista|miniatura VALOR=... python -m src.brand
 """
 from __future__ import annotations
 
@@ -88,6 +88,16 @@ def hide_list(session: Any, playlist: str) -> None:
     log.info("Lista en privado: %s", old["title"])
 
 
+def cover(session: Any, video: str) -> None:
+    """La miniatura guardada en assets/miniaturas con el identificador del vídeo."""
+    file = next((f for f in (ROOT / "assets" / "miniaturas").glob("*.jpg") if f.stem == video), None)
+    if not file:
+        raise ChangeError("No hay miniatura preparada para ese vídeo")
+    session.post(UPLOAD + "thumbnails/set", params={"uploadType": "media", "videoId": video}, data=file.read_bytes(),
+                 headers={"Content-Type": "image/jpeg"}, timeout=120).raise_for_status()
+    log.info("Miniatura cambiada: %s", video)
+
+
 def main() -> int:
     setup_logging()
     action, value = os.environ.get("HACER", ""), os.environ.get("VALOR", "").strip()
@@ -97,8 +107,8 @@ def main() -> int:
             raise ChangeError("Falta el permiso para cambiar el canal")
         if action == "cara":
             face(session)
-        elif action in ("portada", "ocultar", "lista") and value:
-            {"portada": front, "ocultar": lambda s, v: hide(s, v.split()), "lista": hide_list}[action](session, value)
+        elif action in ("portada", "ocultar", "lista", "miniatura") and value:
+            {"portada": front, "ocultar": lambda s, v: hide(s, v.split()), "lista": hide_list, "miniatura": cover}[action](session, value)
         else:
             raise ChangeError("No se entiende qué hacer")
     except (*FAILURES, ChangeError) as exc:

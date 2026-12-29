@@ -6,7 +6,7 @@ on:
     inputs:
       hacer:
         type: choice
-        options: [cara, portada, ocultar, lista]
+        options: [cara, portada, ocultar, lista, miniatura]
         required: true
       valor:
         description: "Identificador del vídeo (varios, separados por espacios, para ocultar) o de la lista"
