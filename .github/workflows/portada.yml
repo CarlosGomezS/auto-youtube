@@ -7,13 +7,18 @@ on:
       escenas:
         description: "Una descripción en inglés por línea (separadas por ||)"
         type: string
-        required: true
+        default: ""
+      turno:
+        description: "Número de un turno ya hecho: solo guarda sus escenas en la rama escenas"
+        type: string
+        default: ""
       semilla:
         type: string
         default: "7"
 
 permissions:
-  contents: read
+  contents: write
+  actions: read
 
 jobs:
   dibujar:
@@ -21,6 +26,7 @@ jobs:
     timeout-minutes: 120
     steps:
       - name: Preparar
+        if: inputs.turno == ''
         run: |
           free -g; nproc; df -h / | tail -1
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc
@@ -33,6 +39,7 @@ jobs:
           B=https://huggingface.co/second-state/FLUX.1-schnell-GGUF/resolve/main
           for f in flux1-schnell-Q4_0.gguf ae.safetensors clip_l.safetensors t5xxl-Q8_0.gguf; do curl -sfL "$B/$f" -o "modelos/$f" || echo "no está $f"; done; ls -la modelos
       - name: Dibujar
+        if: inputs.turno == ''
         env:
           ESCENAS: ${{ inputs.escenas }}
           SEMILLA: ${{ inputs.semilla }}
@@ -50,7 +57,17 @@ jobs:
           P
           ls -la escenas
       - uses: actions/upload-artifact@v4
+        if: inputs.turno == ''
         with:
           name: escenas
           path: escenas
           retention-days: 3
+      - name: Guardar en la rama escenas
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TURNO: ${{ inputs.turno }}
+        run: |
+          if [ -n "$TURNO" ]; then gh run download "${TURNO//[^0-9]/}" -R "$GITHUB_REPOSITORY" -n escenas -D escenas; fi
+          mkdir rama && cp escenas/*.png rama/ && cd rama
+          git init -q -b escenas && git add . && git -c user.name=auto -c user.email=auto@users.noreply.github.com commit -qm "Escenas"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" escenas
