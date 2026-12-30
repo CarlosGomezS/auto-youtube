@@ -1,0 +1,133 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "fiction": true,
+ "topic": "abuelo se presenta cada mañana a su mujer",
+ "original_angle": "Un hombre se presenta cada día a su propia mujer, que ha perdido la memoria, para no asustarla, y ella se vuelve a enamorar de él",
+ "title_variants": [
+  "Por qué mi abuelo se presentaba cada mañana a su propia mujer",
+  "Buenos días, me llamo Julián: cincuenta años casados",
+  "Mi abuela no sabía que aquel señor era su marido"
+ ],
+ "title": "Por qué mi abuelo se presentaba cada mañana a su propia mujer",
+ "description": "Cada mañana, Julián se ponía la pajarita, cogía una margarita y se presentaba a su propia mujer.\n\nUn relato animado sobre un amor de cincuenta años que tuvo que empezar de cero todos los días.\n\n¿Qué harías tú en su lugar?\n#historiasemotivas #abuelos #animación",
+ "tags": [
+  "historias emotivas",
+  "abuelos",
+  "amor verdadero",
+  "animación",
+  "cortometraje animado",
+  "historias de amor",
+  "memoria",
+  "relato corto",
+  "historias que emocionan",
+  "amor para siempre",
+  "historia bonita"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "Cada día, como el primero",
+ "field": "amor de toda la vida",
+ "style": "gesto",
+ "apuesta": "Primer corto con muñecos animados. Texto de Claude. Se quedará y dará «me gusta» mucha más gente que en los de archivo; si no, la animación no compensa por sí sola",
+ "scenes": [
+  {
+   "narration": "Cada mañana, mi abuelo se presentaba a su propia mujer.",
+   "visual_query": "old couple armchair",
+   "clips": [
+    "d:clips-julian/01.mp4"
+   ]
+  },
+  {
+   "narration": "Se peinaba, se ponía pajarita y cogía una margarita.",
+   "visual_query": "man bow tie mirror",
+   "clips": [
+    "d:clips-julian/02.mp4"
+   ]
+  },
+  {
+   "narration": "Buenos días, le decía. Me llamo Julián. ¿Puedo sentarme con usted?",
+   "visual_query": "man offering daisy",
+   "clips": [
+    "d:clips-julian/03.mp4"
+   ]
+  },
+  {
+   "narration": "Llevaban cincuenta años casados, pero mi abuela Carmen había perdido la memoria.",
+   "visual_query": "old couple window",
+   "clips": [
+    "d:clips-julian/04.mp4"
+   ]
+  },
+  {
+   "narration": "No sabía quién era aquel señor tan elegante.",
+   "visual_query": "old woman confused",
+   "clips": [
+    "d:clips-julian/05.mp4"
+   ]
+  },
+  {
+   "narration": "Él le contaba chistes, y ella se reía como una niña.",
+   "visual_query": "old couple laughing",
+   "clips": [
+    "d:clips-julian/06.mp4"
+   ]
+  },
+  {
+   "narration": "Luego mi abuelo salía al pasillo a llorar, para que ella no lo viera.",
+   "visual_query": "old man crying corridor",
+   "clips": [
+    "d:clips-julian/07.mp4"
+   ]
+  },
+  {
+   "narration": "Le pregunté por qué no le decía que era su marido.",
+   "visual_query": "granddaughter grandfather",
+   "clips": [
+    "d:clips-julian/08.mp4"
+   ]
+  },
+  {
+   "narration": "Porque se asusta, me dijo. Prefiero que me conozca otra vez, cada día.",
+   "visual_query": "old man smile tears",
+   "clips": [
+    "d:clips-julian/09.mp4"
+   ]
+  },
+  {
+   "narration": "Un día se puso enfermo y no pudo ir a verla.",
+   "visual_query": "old man sick bed",
+   "clips": [
+    "d:clips-julian/10.mp4"
+   ]
+  },
+  {
+   "narration": "A la mañana siguiente volvió con su margarita y empezó: Buenos días, me llamo...",
+   "visual_query": "old man door flower",
+   "clips": [
+    "d:clips-julian/11.mp4"
+   ]
+  },
+  {
+   "narration": "Julián, dijo ella. Ayer no vino usted. Y lo eché mucho de menos.",
+   "visual_query": "old woman tears smile",
+   "clips": [
+    "d:clips-julian/12.mp4"
+   ]
+  },
+  {
+   "narration": "Mi abuela nunca recordó que aquel hombre era su marido.",
+   "visual_query": "old man happy tears",
+   "clips": [
+    "d:clips-julian/13.mp4"
+   ]
+  },
+  {
+   "narration": "Pero se había vuelto a enamorar de él.",
+   "visual_query": "old couple holding hands",
+   "clips": [
+    "d:clips-julian/14.mp4"
+   ]
+  }
+ ],
+ "cover": "d:dibujos-julian/portada.png"
+}

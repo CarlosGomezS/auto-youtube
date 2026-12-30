@@ -219,7 +219,8 @@ def story_clips(chapters: list[dict[str, Any]], ends: list[float], total: float,
     else:
         match_scenes(build_looker(cfg), library, [*scenes, (chapters[0]["title"], cover_query)], cfg["visuals"]["match"], about)
     cover = workdir / "portada.png"
-    picked = choose_cover(build_looker(cfg), library, [cover_query, " ".join(cover_query.split()[:2])], phrase, about) if about else None
+    animated = bool(names) and all(n and n[0].startswith("d:") for n in names)  # la portada es un dibujo suyo: no se busca foto
+    picked = None if animated else choose_cover(build_looker(cfg), library, [cover_query, " ".join(cover_query.split()[:2])], phrase, about) if about else None
     if picked:
         try:
             download(picked[0].url, cover)
@@ -229,8 +230,8 @@ def story_clips(chapters: list[dict[str, Any]], ends: list[float], total: float,
         except (requests.RequestException, MediaError) as exc:
             log.warning("Foto de portada sin descargar: %s", exc)
             picked = None
-    source, kind = library.get(cover_query, 9999, len(scenes)) if not picked else (cover, "ya")
-    if not picked:
+    if not picked and not animated:
+        source, kind = library.get(cover_query, 9999, len(scenes))
         try:
             ffmpeg(*(["-ss", 1.5] if kind == "video" else []), "-i", source, "-frames:v", 1, cover)
         except MediaError:
