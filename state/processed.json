@@ -1805,6 +1805,82 @@
         "instagram": "6b3541911ce30ac4b7050056",
         "tiktok": "6b3542651ce30ac4b7056bff"
       }
+    },
+    {
+      "video_hash": "25ffe0129301afe55f1b1d4a",
+      "topic_hash": "642d6160e3d4f883d9bbde1f",
+      "source_topic_hash": "642d6160e3d4f883d9bbde1f",
+      "topic": "coche madrugada mueve padre",
+      "status": "uploaded",
+      "youtube_id": "mUVaffIPTIs",
+      "date": "2026-12-30T18:55:38+00:00",
+      "theme": "emotivo",
+      "title": "Por qué mi padre bajaba cada noche en pijama a quitar el coche",
+      "field": "vecinos",
+      "style": "gesto",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "Un hombre baja cada madrugada a quitar su coche de la puerta para que una enfermera que vuelve sola de su turno tenga donde aparcar",
+      "clips": [
+        "pixabay-i1283801",
+        "pixabay-i405876",
+        "pixabay-i7614510",
+        "pixabay-i83952",
+        "pixabay-v5277",
+        "pixabay-v11722",
+        "pixabay-v85404",
+        "pixabay-i2607295",
+        "pixabay-i2754908",
+        "pixabay-v93688",
+        "pixabay-v28767",
+        "pixabay-i1706374"
+      ],
+      "sound": "guitarra y cuerdas",
+      "sketch": [
+        "pijama",
+        "suerte",
+        "vuelto",
+        "enfermera",
+        "volver",
+        "ventana",
+        "dejado",
+        "momento",
+        "segundo",
+        "oscuras",
+        "porque",
+        "volviera",
+        "volvía",
+        "pregunté",
+        "puerta",
+        "bajaba",
+        "aparcó",
+        "guardaba",
+        "minutos",
+        "pequeño",
+        "llevaba",
+        "hospital",
+        "aparcar",
+        "corriendo",
+        "siempre",
+        "lluvia",
+        "andando",
+        "esperara",
+        "vecina",
+        "llegar",
+        "empapado",
+        "aparcado",
+        "madrugada"
+      ],
+      "text": "Cada noche, a las tres de la madrugada, mi padre bajaba en pijama a mover el coche. Lo tenía aparcado en la puerta de casa, en el mejor sitio de la calle. Y se lo llevaba a otra calle, a diez minutos andando. Mi madre decía que se había vuelto loco. Una noche de lluvia lo vi volver empapado, y le pregunté por qué. Mi padre me llevó a la ventana y me pidió que esperara. Al momento llegó un coche pequeño, y aparcó en el sitio que él había dejado libre. Era Lucía, la vecina del segundo, una enfermera que volvía del hospital. Una vez, mi padre la vio llegar sola, corriendo por la calle a oscuras. Había aparcado muy lejos, porque a esas horas no queda sitio. Por eso le guardaba el de la puerta, para que no volviera a andar sola de madrugada. Lucía siempre creyó que tenía suerte para aparcar.",
+      "apuesta": "Texto de Claude, con la norma nueva de claridad y más largo. Se entenderá sin esfuerzo y aguantará más de la mitad; dudo de si 65 segundos son demasiados",
+      "plan": {
+        "youtube": "2026-12-30T18:55:35+00:00",
+        "tiktok": "2026-12-30T18:55:35+00:00",
+        "instagram": "2026-12-30T18:55:35+00:00"
+      },
+      "posts": {
+        "instagram": "6b3553ad1ce30ac4b70ef3d9",
+        "tiktok": "6b3554080ddb17bb3e050ee6"
+      }
     }
   ]
 }
