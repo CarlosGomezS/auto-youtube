@@ -15,6 +15,15 @@ on:
       semilla:
         type: string
         default: "7"
+      forma:
+        type: choice
+        options: [horizontal, vertical]
+        default: horizontal
+      rama:
+        description: "Dónde se guardan"
+        type: choice
+        options: [escenas, dibujos-1, dibujos-2, dibujos-3]
+        default: escenas
 
 permissions:
   contents: write
@@ -43,6 +52,7 @@ jobs:
         env:
           ESCENAS: ${{ inputs.escenas }}
           SEMILLA: ${{ inputs.semilla }}
+          FORMA: ${{ inputs.forma }}
         run: |
           bin=$(find sd -type f \( -name sd -o -name sd-cli \) | head -1); chmod +x "$bin"; export LD_LIBRARY_PATH=$(dirname "$bin")
           python3 - "$bin" <<'P'
@@ -51,7 +61,7 @@ jobs:
               if not scene: continue
               t = time.time()
               r = subprocess.run([sys.argv[1], "--diffusion-model", "modelos/flux1-schnell-Q4_0.gguf", "--vae", "modelos/ae.safetensors", "--clip_l", "modelos/clip_l.safetensors",
-                  "--t5xxl", "modelos/t5xxl-Q8_0.gguf", "-p", scene, "--cfg-scale", "1.0", "--sampling-method", "euler", "--steps", "4", "-W", "1024", "-H", "576",
+                  "--t5xxl", "modelos/t5xxl-Q8_0.gguf", "-p", scene, "--cfg-scale", "1.0", "--sampling-method", "euler", "--steps", "4", *(["-W", "576", "-H", "1024"] if os.environ["FORMA"] == "vertical" else ["-W", "1024", "-H", "576"]),
                   "-s", re.sub(r"\D", "", os.environ["SEMILLA"]) or "7", "-o", f"escenas/{n}.png", "-t", str(os.cpu_count())], capture_output=True, text=True)
               print(n, r.returncode, round(time.time() - t), "s"); print((r.stdout + r.stderr)[-1500:] if r.returncode else "", flush=True)
           P
@@ -66,8 +76,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           TURNO: ${{ inputs.turno }}
+          RAMA: ${{ inputs.rama || 'escenas' }}
         run: |
           if [ -n "$TURNO" ]; then gh run download "${TURNO//[^0-9]/}" -R "$GITHUB_REPOSITORY" -n escenas -D escenas; fi
           mkdir rama && cp escenas/*.png rama/ && cd rama
-          git init -q -b escenas && git add . && git -c user.name=auto -c user.email=auto@users.noreply.github.com commit -qm "Escenas"
-          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" escenas
+          git init -q -b "$RAMA" && git add . && git -c user.name=auto -c user.email=auto@users.noreply.github.com commit -qm "Escenas"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$RAMA"
