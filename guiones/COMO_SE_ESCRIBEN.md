@@ -44,6 +44,20 @@ De los 2 largos, igual: uno con lo mejor que sabemos y otro que pruebe otra cosa
 - Al acabar, releer como alguien que se aburre: ¿en qué frase pasaría al siguiente vídeo? Esa se quita o se cambia por algo que pase.
 - Se lee en voz alta: sin guiones de diálogo, comillas, paréntesis, siglas ni símbolos; los números, en letra.
 
+**Que se entienda a la primera (Carlos, 30/12/2026).** Le gustó más el corto del pastor, escrito por Gemini, que los de Claude de ese día: «hay algunos
+que no tienen sentido». Releídos, el fallo es que dejan demasiado sin decir. Desde ahora, en cada corto:
+
+- Una sola idea, contada en orden: qué hace, qué cree la gente, qué pasa, por qué lo hacía. Sin segundo giro ni broma final que haya que descifrar.
+- El motivo se dice con todas las letras, en una frase que entendería un niño de diez años. Nada de insinuarlo.
+- Siempre se sabe quién habla y de quién. Nada de «el» o «ella» si puede ser otra persona, ni diálogos seguidos sin decir quién contesta.
+- Frases completas. Como mucho dos de menos de cuatro palabras, y nunca seguidas.
+- Prueba final: contar la historia en una sola frase con su porqué. Si no sale, o si hay que explicar algo, se reescribe.
+
+**De los 4 cortos del día, 2 llevan texto de Gemini,** para comparar en igualdad. Se piden con el flujo `guion.yml` (entrada `nota`: que cada frase se
+pueda ver, que se entienda a la primera, lenguaje de la calle); da hasta tres en el registro, en líneas que empiezan por `GUION `. Se elige lo mejor, se
+repite si ninguno sirve, y el texto no se retoca salvo un error claro. Las imágenes se eligen a mano igual que en los demás. En `apuesta` se
+pone «Texto de Gemini» o «Texto de Claude», para medir quién gusta más.
+
 **Corto:** de 90 a 115 palabras, de 9 a 12 frases, una por plano, y la respuesta antes del final. Título de 35 a 70 caracteres; «Por qué…»
 es el que mejor va, pero no en todos. De los 2 del día, 1 a lo seguro y 1 que pruebe algo distinto.
 
