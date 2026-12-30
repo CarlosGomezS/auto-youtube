@@ -31,7 +31,7 @@ Se trabaja en cadena: en cuanto esté el plan de un corto se lanza, y mientras s
 - `dibujo`: en inglés, qué se ve y qué cara pone cada uno, nombrándolos por su aspecto («the old man with the mustard waistcoat»), el lugar y la luz. **Planos cercanos de caras, de
   pecho para arriba, y las manos fuera de plano** («chest up, no hands visible»): la emoción está en la cara, y las manos es lo que se deshace. Los objetos, en un bolsillo o apoyados, no en la mano.
   Boca cerrada («closed-mouth smile»), los dos ojos visibles y diciendo hacia dónde miran. Una o dos personas. Ropa y lugar iguales en escenas seguidas. Sin letras, números ni espejos.
-- `movimiento`: en inglés, expresivo pero pequeño, solo de la cara: mirada que baja, sonrisa que crece, barbilla que tiembla, ojos brillantes, un parpadeo lento, respirar. Nada de hablar, andar, girarse,
+- `movimiento`: en inglés, expresivo pero pequeño, solo de la cara: mirada que baja, sonrisa que crece, barbilla que tiembla, ojos brillantes, respirar. No pedir parpadeos: es lo que peor hace, y alguno sale solo. Nada de hablar, andar, girarse,
   mover las manos o los brazos, coger ni dar cosas.
   Las lágrimas, ya en el dibujo («tears on her cheeks»), no cayendo: el clip va y vuelve, y subirían.
 - **Cortos:** una escena por frase, de 12 a 15.
@@ -56,7 +56,8 @@ Traer la rama (`git clone -q --depth 1 -b RAMA URL carpeta`) y juntar varias en 
 - **Dibujos:** ¿es el mismo personaje (pelo, ropa, edad)?, ¿la cara dice lo que dice la frase?, ¿manos, ojos y número de personas bien?, ¿lugar, hora y ropa cuadran? Un dibujo malo da un clip malo.
 - **Clips:** ocho instantes de cada uno, y las CARAS AMPLIADAS (recorte de cada cara a 300 píxeles o más; en hojas pequeñas los fallos no se ven, y el 30/12 se colaron). Uno por uno:
   ¿las dos pupilas están y miran al mismo sitio, sin ojos en blanco ni bizcos?, ¿la boca y los dientes son normales y no bailan?, ¿las manos no aparecen, desaparecen ni se funden?, ¿sale algo nuevo en el fondo?
-  Con un solo fallo no vale. Si los primeros fotogramas están bien, se puede salvar cortando ahí: `animation.stretch(clip, destino, True, 2.4)` sobre los 14-20 primeros.
+  Con un solo fallo no vale. Si solo fallan unos fotogramas (un párpado a medias, el final), se salva quitándolos:
+  `python -m src.animation retocar clips/007-crudo.mp4 clips/007.mp4 "3 4 26-32"`, y se vuelve a subir la rama con el arreglado.
   Mirar también TODOS los fotogramas seguidos de los ojos en un parpadeo: Carlos vio una pupila transparente que en la hoja no se notaba.
 - Lo que no cuadra se repite con otra semilla o con el texto más sencillo, dos veces como mucho. Si sigue mal, se alarga el clip bueno de la
   escena de al lado para que cubra esa frase. Nunca un dibujo quieto.

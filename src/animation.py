@@ -3,6 +3,7 @@
     python -m src.animation repartir PLAN FASE MAQUINAS [SOLO]      -> matriz para GitHub Actions
     python -m src.animation hacer PLAN FASE PARTE MAQUINAS SEMILLA [SOLO]
     python -m src.animation poner GUION.json PLAN.json              pone los clips del plan en el guion
+    python -m src.animation retocar CRUDO.mp4 DESTINO.mp4 "3 4 20-32"   lo vuelve a montar sin esos fotogramas (contando desde 0)
 
 El plan está en guiones/animacion/NOMBRE.json. Ver guiones/COMO_SE_ANIMA.md.
 """
@@ -128,6 +129,18 @@ def stretch(source: Path, target: Path, vertical: bool, slow: float = 1.6) -> bo
                  "-pix_fmt", "yuv420p", target], f"alargar {target.stem}")
 
 
+def retouch(source: Path, target: Path, drop: str) -> bool:
+    """Un clip bueno con algún fotograma malo (un párpado a medias, una mano que falla al final) se salva quitándolos."""
+    gone = "+".join(f"between(n,{a},{b or a})" for a, _, b in (piece.partition("-") for piece in drop.split()))
+    width, height = (int(v) for v in subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0:s= ", str(source)],
+                                                    capture_output=True, text=True, check=True).stdout.split())
+    clean = target.with_name(f"{target.stem}_limpio.mp4")
+    done = call(["ffmpeg", "-v", "error", "-y", "-i", source, "-vf", f"select='not({gone})',setpts=N/24/TB", "-r", 24, "-c:v", "libx264", "-crf", 10, "-pix_fmt", "yuv420p", clean],
+                f"quitar {drop}") and stretch(clean, target, height > width)
+    clean.unlink(missing_ok=True)
+    return done
+
+
 def animate(plan: dict[str, Any], names: list[str], seed: int, drawings: Path, out: Path) -> None:
     fetch(ANIMATE, Path("modelos"))
     vertical = plan["formato"] == "vertical"
@@ -143,6 +156,7 @@ def animate(plan: dict[str, Any], names: list[str], seed: int, drawings: Path, o
                  "--t5xxl", "modelos/umt5.gguf", "-p", prompt, "-i", start, "--cfg-scale", "1.0", "--sampling-method", "euler", "--steps", 4, "--flow-shift", "5.0",
                  "-W", w, "-H", h, "--video-frames", frames, "--fps", 24, "-s", seed, "-t", os.cpu_count(), "--diffusion-fa", "--vae-tiling", "-o", raw], f"clip {name}"):
             stretch(raw, out / f"{name}.mp4", vertical)
+            call(["ffmpeg", "-v", "error", "-y", "-i", raw, "-c:v", "libx264", "-crf", 12, "-pix_fmt", "yuv420p", out / f"{name}-crudo.mp4"], f"crudo {name}")  # por si hay que retocarlo
 
 
 def place(script: dict[str, Any], plan: dict[str, Any]) -> dict[str, Any]:
@@ -167,6 +181,8 @@ def place(script: dict[str, Any], plan: dict[str, Any]) -> dict[str, Any]:
 
 
 def main(args: list[str]) -> int:
+    if args[0] == "retocar":
+        return 0 if retouch(Path(args[1]), Path(args[2]), args[3]) else 1
     command, path = args[0], Path(args[2] if args[0] == "poner" else args[1])
     plan = json.loads(path.read_text(encoding="utf-8"))
     errors = problems(plan)
