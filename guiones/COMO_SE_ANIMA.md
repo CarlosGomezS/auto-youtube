@@ -1,7 +1,9 @@
 # Cómo se hacen los vídeos con muñecos animados
 
 Decidido por Carlos el 30/12/2026: 4 cortos y 2 largos al día con muñecos, todos con movimiento, también las miniaturas, siempre con el estilo de
-`guiones/ESTILO_DIBUJOS.md`, muy sentimentales y revisados uno a uno. Todo es gratis: dos modelos abiertos en las máquinas de GitHub.
+`guiones/ESTILO_DIBUJOS.md`, muy sentimentales y revisados uno a uno.
+**Reglas suyas:** los personajes cambian en cada historia, pero el tipo de muñeco es siempre el mismo; TODO con movimiento, sin mezclar escenas quietas y animadas; se revisa todo
+antes de que se publique, y si algo falla se retoca solo esa escena, no el vídeo entero. Todo es gratis: dos modelos abiertos en las máquinas de GitHub.
 
 ## El orden de la noche
 
@@ -47,8 +49,8 @@ Traer la rama (`git clone -q --depth 1 -b RAMA URL carpeta`) y juntar varias en 
 
 - **Dibujos:** ¿es el mismo personaje (pelo, ropa, edad)?, ¿la cara dice lo que dice la frase?, ¿manos, ojos y número de personas bien?, ¿lugar, hora y ropa cuadran? Un dibujo malo da un clip malo.
 - **Clips:** cuatro instantes de cada uno. Que la cara no se deforme, que nadie cambie, que no aparezcan cosas ni se derrita la imagen.
-- Lo que no cuadra se repite con otra semilla o con el texto más sencillo, dos veces como mucho. Si sigue mal, se usa el clip bueno de una escena vecina, o el dibujo
-  quieto (`d:dibujos-NOMBRE/007.png`: el programa mueve la cámara).
+- Lo que no cuadra se repite con otra semilla o con el texto más sencillo, dos veces como mucho. Si sigue mal, se alarga el clip bueno de la
+  escena de al lado para que cubra esa frase. Nunca un dibujo quieto.
 
 ## Las portadas
 
@@ -64,12 +66,21 @@ Verlas montadas antes de dar la salida, a tamaño grande y a 320 píxeles, y rep
     python -m src.animation poner guiones/cortos/NOMBRE.json guiones/animacion/NOMBRE.json
     python -m src.workshop comprobar
 
+**Ensayo antes de subir.** Con el guion ya en `main`, se monta sin publicar y se mira entero:
+
+    gh api -X POST repos/CarlosGomezS/auto-youtube/actions/workflows/auto_youtube.yml/dispatches -f ref=main \
+      -F 'inputs[dry_run]=true' -f 'inputs[cuando]=ahora' -f 'inputs[guion]=NOMBRE'        (largos.yml para los largos)
+
+Deja en la rama `revision-short` o `revision-long` hojas con un fotograma cada 3 o 12 segundos, con sus subtítulos, y la portada. Se comprueba que cada imagen cuadra con lo que se dice, y se retoca
+solo la escena que falle. La voz queda guardada: el definitivo no la vuelve a pedir. Van de uno en uno; mientras se monta uno, se revisa el anterior. Cada turno pisa la rama: LEEME.txt dice de cuál es.
+Cuando los seis están bien, `guiones/LISTO`. Y al acabar, un último vistazo a las hojas de cada definitivo: están programados y sin publicar, así que todavía se puede cancelar.
+
 En la descripción, además de «Relato de ficción», queda dicho que los dibujos están hechos con inteligencia artificial.
 
 ## Si algo falla
 
-Que ningún día se quede sin vídeos. A las 6:30 se decide: el corto que no tenga sus clips sale con los dibujos quietos; el largo, con los clips que haya y el resto en dibujos quietos; y si
-tampoco hay dibujos, con fotos de archivo, como antes. Mejor cinco vídeos bien que seis con uno roto.
+El objetivo son las 9:00, pero lo que manda es la hora de salida: el primer corto sale sobre las 13:00 y los largos, a las 18:10 y 21:10. Si algo se retrasa, se termina por la mañana. Nunca se
+rellena con dibujos quietos: antes, menos escenas y cada clip cubriendo más frases. Solo si a las 11:30 un corto (o a las 15:00 un largo) no tiene arreglo, ese vídeo va entero con fotos de archivo, y se dice.
 
 ## Lo aprendido
 

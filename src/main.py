@@ -74,8 +74,11 @@ def choose_and_write(cfg: dict[str, Any], generator: ScriptGenerator | LongScrip
 
 def ready_script(state: StateStore, folder: str = "guiones") -> tuple[Idea, dict[str, Any]] | None:
     """Una historia ya escrita y revisada en guiones/, si queda alguna sin usar. Va antes que las que se inventan solas."""
-    used = {e.get("title") for e in changes.apply(state.entries) if e["status"] != "rejected" and not e.get("cancelled")}
+    used = {e.get("title") for e in changes.apply(state.entries) if e["status"] not in ("rejected", "dry_run") and not e.get("cancelled")}
+    rehearsal = os.environ.get("GUION", "").strip()  # ensayar una concreta, sin subirla
     for path in sorted((ROOT / folder).glob("*.json")):
+        if rehearsal and path.stem != rehearsal:
+            continue
         try:
             script = json.loads(path.read_text(encoding="utf-8"))
         except ValueError as exc:

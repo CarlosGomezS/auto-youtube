@@ -13,6 +13,9 @@ on:
       cuando:
         type: string         # ahora | programado
         default: programado
+      guion:
+        type: string         # ensayar una historia concreta de guiones/ (solo con dry_run)
+        default: ""
 
 permissions:
   contents: write
@@ -27,6 +30,7 @@ jobs:
       DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || vars.DRY_RUN || (secrets.YOUTUBE_REFRESH_TOKEN == '' && 'true' || 'false') }}
       VIDEO_FORMAT: ${{ inputs.format }}
       CUANDO: ${{ inputs.cuando }}
+      GUION: ${{ inputs.dry_run == 'true' && inputs.guion || '' }}
       VOZ: ${{ inputs.format }}
       VOZ_GUARDADA: ${{ github.workspace }}/voz_guardada
     steps:
@@ -95,6 +99,23 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: python -m src.main
+
+      # Fotogramas con sus subtítulos y la portada, para repasarlos a ojo antes de que el vídeo se publique.
+      - name: Hojas de revisión
+        if: always() && steps.turno.outputs.falta == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RAMA: revision-${{ inputs.format }}
+          CADA: ${{ inputs.format == 'short' && '3' || '12' }}
+          HOJA: ${{ inputs.format == 'short' && '180:-2,tile=9x3' || '384:-2,tile=5x6' }}
+        run: |
+          [ -f output/video.mp4 ] || exit 0
+          mkdir hojas; cp output/miniatura.jpg hojas/ || true
+          ffmpeg -v error -i output/video.mp4 -vf "fps=1/$CADA,scale=$HOJA" -q:v 4 hojas/hoja-%02d.jpg
+          cd hojas; echo "turno $GITHUB_RUN_ID, un fotograma cada $CADA s" > LEEME.txt
+          git init -q -b "$RAMA"; git add .; git -c user.name=auto -c user.email=auto@users.noreply.github.com commit -qm "Turno $GITHUB_RUN_ID"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$RAMA"
 
       - name: Guardar la voz grabada    # si hay que rehacerlo, no se gasta cupo otra vez
         if: always() && steps.turno.outputs.falta == 'true'
