@@ -88,3 +88,15 @@ Todavía ninguna. La pista del gesto absurdo tiene seis vídeos a favor, pero se
 - **30/12, la casa en venta (se publicó así, lo decidió Carlos).** Una furgoneta mal aparcada iba con una pareja joven en un banco, y un personaje de la familia, con un
   retrato de estudio en blanco y negro con los hombros al aire. Antes de dar un largo por bueno: nada de retratos de estudio ni de moda, nada en blanco y negro suelto, y si la frase
   nombra un objeto, se ve ese objeto o un sitio neutro, no gente cualquiera.
+
+## Cuántas veces enseña YouTube los largos (impresiones de la miniatura)
+
+Se mira cada día a las 13:12 en Studio → Estadísticas → Cobertura.
+
+| Fecha | Vídeo | Impresiones | Clics | Visualizaciones | De dónde vienen |
+|---|---|---|---|---|---|
+| 30/12 13:14 | O2QDc7WGLoo (piso) | 6 | 16,7 % (1) | 5 | página del canal, Studio, otras |
+| 30/12 13:14 | CgyXhPWPa_w (padre) | 2 | 0 % | 2 | página del canal |
+
+Con tan pocas impresiones el porcentaje de clics no dice nada: YouTube casi no los está enseñando.
+Hasta que pasen de unas 100 impresiones, no sacar conclusiones de la miniatura ni del título.
