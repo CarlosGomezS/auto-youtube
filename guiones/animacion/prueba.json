@@ -1,0 +1,8 @@
+{"nombre": "prueba", "formato": "horizontal",
+ "personajes": {
+  "matilde": "A gentle 74-year-old woman with short curly silver hair, thin grey eyebrows, big green eyes, small round glasses, freckled cheeks, a mustard yellow knitted cardigan over a white blouse.",
+  "andres": "A tired but kind 45-year-old man with messy dark brown hair, thick eyebrows, short stubble, big brown eyes, a dark green wool jumper over a plaid shirt collar."},
+ "portada": {"quien": ["matilde", "andres"], "dibujo": "Wide horizontal scene. On the right side of the frame, very large close-up of the old woman with the mustard cardigan crying silently, face fully visible, looking down; just behind her the man with the dark green jumper looks at her with guilt. Plain dark warm brown wall filling the whole left half, empty."},
+ "escenas": [
+  {"quien": ["matilde"], "dibujo": "The old woman with the mustard cardigan sits alone at a small kitchen table with two plates of soup, looking at the empty chair in front of her, sad hopeful eyes, warm evening lamp light, medium close-up.", "movimiento": "The old woman slowly lowers her eyes to the empty chair and sighs, her eyes fill with tears, steam rises softly from the soup.", "hasta": 2},
+  {"quien": ["matilde", "andres"], "dibujo": "The man with the dark green jumper hugs the old woman with the mustard cardigan in a doorway, both with eyes closed, tears on their cheeks, golden light behind them, close-up.", "movimiento": "They hug each other tighter, she smiles with closed eyes while a tear rolls down, his chin trembles.", "hasta": 4}]}
