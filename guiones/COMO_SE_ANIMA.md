@@ -27,12 +27,14 @@ Se trabaja en cadena: en cuanto esté el plan de un corto se lanza, y mientras s
   personajes («tomas» y «tomasjoven») con los mismos rasgos. Como mucho 3 juntos en una escena; con 2 sale mejor.
 - `modelo` (opcional): de quién se copia el TIPO de muñeco: `{"matilde": "carmen", "andres": "julian"}`. Son `julian` (por defecto), `carmen` y `lucia`, los de `assets/personajes/`. El
   30/12, sin modelo, salieron más realistas, con la cabeza pequeña: no valen. Al mirar el reparto, ponerlos al lado de Julián: misma familia, pero otra persona.
-- `dibujo`: en inglés, qué se ve y qué cara pone cada uno, nombrándolos por su aspecto («the old man with the mustard waistcoat»), el lugar y la luz. Planos
-  cercanos: la emoción está en la cara. Ropa y lugar iguales en escenas seguidas. Sin letras, números, espejos ni manos complicadas.
-- `movimiento`: en inglés, un solo gesto pequeño y la emoción («he lowers his eyes, a tear rolls down his cheek, his chin trembles»). No pedir que hablen, anden ni se den la vuelta.
+- `dibujo`: en inglés, qué se ve y qué cara pone cada uno, nombrándolos por su aspecto («the old man with the mustard waistcoat»), el lugar y la luz. **Planos cercanos de caras, de
+  pecho para arriba, y las manos fuera de plano** («chest up, no hands visible»): la emoción está en la cara, y las manos es lo que se deshace. Los objetos, en un bolsillo o apoyados, no en la mano.
+  Boca cerrada («closed-mouth smile»), los dos ojos visibles y diciendo hacia dónde miran. Una o dos personas. Ropa y lugar iguales en escenas seguidas. Sin letras, números ni espejos.
+- `movimiento`: en inglés, expresivo pero pequeño, solo de la cara: mirada que baja, sonrisa que crece, barbilla que tiembla, lágrima, un parpadeo lento, respirar. Nada de hablar, andar, girarse,
+  mover las manos o los brazos, coger ni dar cosas.
 - **Cortos:** una escena por frase, de 12 a 15.
-- **Largos:** de 80 a 95 escenas. Cada una lleva `"hasta": N`, la última frase que cubre, contando todas las frases del vídeo desde 1. De una a tres frases por
-  escena: que ninguna pase de unos 12 segundos (30 palabras) y las más cortas, en los momentos fuertes. Texto de 2.300 a 2.800 palabras: más largo no da tiempo.
+- **Largos:** de 60 a 70 escenas. Cada una lleva `"hasta": N`, la última frase que cubre, contando todas las frases del vídeo desde 1. De una a tres frases por
+  escena: que ninguna pase de unos 18 segundos (45 palabras) y las más cortas, en los momentos fuertes. Texto de 2.300 a 2.800 palabras: más largo no da tiempo.
 
 ## Los turnos
 
@@ -42,7 +44,7 @@ Se trabaja en cadena: en cuanto esté el plan de un corto se lanza, y mientras s
 - Fases: `reparto`, `dibujos`, `clips`. Resultado: rama `dibujos-NOMBRE` (p-tomas.png, 001.png…, portada.png) y rama `clips-NOMBRE` (001.mp4…, ya alargados).
 - `solo`: lo que se repite («003 011», «portada» o el nombre de un personaje), con otra semilla. Si se cambia el texto, subir antes el plan a `main`.
 - **Nunca más de 14 máquinas a la vez entre todos los turnos.** La cuenta tiene 20 y las comparte con otra app de Carlos que no puede esperar. Contarlas antes de lanzar.
-- Tiempos por pieza: personaje, 11 min; dibujo vertical, 10-11; dibujo horizontal, 7-8; clip horizontal, unos 7; clip vertical, unos 20. Más 3 de preparación por máquina. Cuando
+- Tiempos por pieza: personaje, 11 min; dibujo, unos 15; clip, unos 20 (todo a 704x1280 o 1280x704: por debajo de ese tamaño el modelo deforma ojos, bocas y manos). Más 3 de preparación por máquina. Cuando
   una fase falla en alguna pieza, las demás se guardan igual: mirar cuáles faltan en la rama y pedir solo esas.
 
 ## Revisar: se mira TODO
@@ -50,7 +52,9 @@ Se trabaja en cadena: en cuanto esté el plan de un corto se lanza, y mientras s
 Traer la rama (`git clone -q --depth 1 -b RAMA URL carpeta`) y juntar varias en una hoja para verlas de una vez, a tamaño suficiente para ver las caras.
 
 - **Dibujos:** ¿es el mismo personaje (pelo, ropa, edad)?, ¿la cara dice lo que dice la frase?, ¿manos, ojos y número de personas bien?, ¿lugar, hora y ropa cuadran? Un dibujo malo da un clip malo.
-- **Clips:** cuatro instantes de cada uno. Que la cara no se deforme, que nadie cambie, que no aparezcan cosas ni se derrita la imagen.
+- **Clips:** ocho instantes de cada uno, y las CARAS AMPLIADAS (recorte de cada cara a 300 píxeles o más; en hojas pequeñas los fallos no se ven, y el 30/12 se colaron). Uno por uno:
+  ¿las dos pupilas están y miran al mismo sitio, sin ojos en blanco ni bizcos?, ¿la boca y los dientes son normales y no bailan?, ¿las manos no aparecen, desaparecen ni se funden?, ¿sale algo nuevo en el fondo?
+  Con un solo fallo no vale. Si los primeros fotogramas están bien, se puede salvar cortando ahí: `animation.stretch(clip, destino, True, 2.6)` sobre los 14-20 primeros.
 - Lo que no cuadra se repite con otra semilla o con el texto más sencillo, dos veces como mucho. Si sigue mal, se alarga el clip bueno de la
   escena de al lado para que cubra esa frase. Nunca un dibujo quieto.
 
@@ -87,3 +91,5 @@ rellena con dibujos quietos: antes, menos escenas y cada clip cubriendo más fra
 ## Lo aprendido
 
 - 30/12: «Julián y Carmen», el primero. Los dibujos con referencia mantienen muy bien a cada personaje. Falló uno de 14 (dormido con traje): decir siempre la ropa si no es la de siempre.
+- 30/12, 21:43: Carlos vio Julián y Carmen y le encantan los muñecos, pero no los fallos: ojos que se van, manos que desaparecen, bocas y gestos raros, poca nitidez. Pidió que estén «en todo momento en HD», naturales y
+  expresivos. Causas: animar a 512x896, clips largos (65 fotogramas) y pedir gestos con las manos. Por eso las reglas de arriba.

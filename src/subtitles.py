@@ -48,6 +48,7 @@ def write_subtitles(words: list[Word], cfg: dict[str, Any], size: tuple[int, int
     opts = cfg["subtitles"]
     style = opts[cfg["content"]["format"]]
     highlight, base = _color(opts["highlight_color"]), _color(opts["color"])
+    side = 170 if size[1] > size[0] else 80  # en vertical, los botones de YouTube, TikTok e Instagram tapan el lado derecho
     header = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {size[0]}
@@ -57,7 +58,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Base,{opts['font']},{style['size']},{base},{base},&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,{style['outline']},2,2,80,80,{style['margin_bottom']},1
+Style: Base,{opts['font']},{style['size']},{base},{base},&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,{style['outline']},2,2,{side},{side},{style['margin_bottom']},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
