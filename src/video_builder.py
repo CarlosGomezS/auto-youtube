@@ -92,7 +92,7 @@ def render_shot(source: Path, kind: str, frames: int, size: tuple[int, int], fps
         return
     info = probe(source)
     spare = float(info["format"].get("duration", 0)) - frames / fps - 0.2
-    offset = round(random.uniform(0, min(spare, 5.0)), 2) if spare > 0 else 0
+    offset = round(random.uniform(0, min(spare, 5.0)), 2) if spare > 0 and not source.name.startswith("propio") else 0  # los clips propios, desde el principio
     ffmpeg("-stream_loop", -1, "-ss", offset, "-i", source, "-vf",
            fit.format(w, h) + f",fps={fps},setsar=1,{look}", *encode)
 

@@ -210,7 +210,7 @@ class VisualLibrary:
                     continue
                 self.used.add(asset.uid)
                 self.recent.append(asset.uid)
-                target = self.workdir / f"clip_{index:03d}{'.mp4' if asset.kind == 'video' else '.jpg'}"
+                target = self.workdir / f"{'propio' if asset.uid.startswith('propio') else 'clip'}_{index:03d}{'.mp4' if asset.kind == 'video' else '.jpg'}"
                 try:
                     try:
                         download(asset.url, target)
