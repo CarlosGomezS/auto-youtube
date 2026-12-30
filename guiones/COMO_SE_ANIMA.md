@@ -3,7 +3,8 @@
 Decidido por Carlos el 30/12/2026: 4 cortos y 2 largos al día con muñecos, todos con movimiento, también las miniaturas, siempre con el estilo de
 `guiones/ESTILO_DIBUJOS.md`, muy sentimentales y revisados uno a uno.
 **Reglas suyas:** los personajes cambian en cada historia, pero el tipo de muñeco es siempre el mismo; TODO con movimiento, sin mezclar escenas quietas y animadas; se revisa todo
-antes de que se publique, y si algo falla se retoca solo esa escena, no el vídeo entero. Todo es gratis: dos modelos abiertos en las máquinas de GitHub.
+antes de que se publique, y si algo falla se retoca solo esa escena, no el vídeo entero.
+**Gestos sencillos, lo justo y necesario:** UN gesto por escena (una mirada, una sonrisa, una lágrima, un parpadeo). Boca cerrada, sin movimientos raros, siempre en HD. Ante la duda, menos. Todo es gratis: dos modelos abiertos en las máquinas de GitHub.
 
 ## El orden de la noche
 
