@@ -1,0 +1,95 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "topic": "El taxista y la parada en la panadería",
+ "analysis": {
+  "why_it_worked": "Combina una paradoja cotidiana clara con un acto de gratitud silencioso y de causa-efecto comprensible.",
+  "curiosity_gap": "Plantea por qué un conductor detiene su vehículo cada tarde en una tienda a oscuras sin recoger pasaje.",
+  "pacing": "Presenta el misterio, introduce la vivencia infantil del hijo y remata con la razón lógica y el gesto presente.",
+  "title_structure": "Pregunta intimista sobre el comportamiento del padre con el contexto del lugar."
+ },
+ "fiction": true,
+ "original_angle": "La narración adopta la voz de un hijo que recuerda la infancia en el asiento del copiloto y comprende con los años el valor del favor recibido por su padre.",
+ "title_variants": [
+  "Por qué mi padre aparcaba el taxi en la panadería",
+  "El taxista que paraba cada tarde ante la panadería",
+  "Por qué mi padre abría la puerta del taxi en invierno"
+ ],
+ "title": "Por qué mi padre aparcaba el taxi en la panadería",
+ "description": "El taxista y la panadería: un gesto silencioso cada tarde de invierno.\n\nUna historia sobre la gratitud y los favores que nunca se olvidan.\n\n¿A quién le debes una ayuda de hace años?\n\n#relatos #historias #gratitud",
+ "tags": [
+  "el taxista y la panadería",
+  "taxista panadería",
+  "historias de taxis",
+  "gesto de gratitud",
+  "relatos de vida",
+  "historias emotivas",
+  "recuerdos de infancia",
+  "historias cortas",
+  "relatos en español",
+  "historias para recordar"
+ ],
+ "scenes": [
+  {
+   "narration": "Mi padre aparcaba el taxi cada tarde frente a una panadería a oscuras.",
+   "visual_query": "parked taxi evening street",
+   "clips": [
+    "v29431"
+   ]
+  },
+  {
+   "narration": "Los vecinos decían que esperaba a un cliente o que dormía un rato.",
+   "visual_query": "man sitting inside taxi",
+   "clips": [
+    "v3184"
+   ]
+  },
+  {
+   "narration": "Una tarde de invierno, con ocho años, me dejó ir en su coche.",
+   "visual_query": "child in passenger seat",
+   "clips": [
+    "i3468127"
+   ]
+  },
+  {
+   "narration": "A las seis en punto, la antigua panadera salió a barrer la acera.",
+   "visual_query": "elderly woman sweeping sidewalk",
+   "clips": [
+    "i7494708"
+   ]
+  },
+  {
+   "narration": "Mi padre puso la calefacción al máximo y abrió la portezuela.",
+   "visual_query": "hand pushing car heater",
+   "clips": [
+    "i933417"
+   ]
+  },
+  {
+   "narration": "El aire caliente iba directo a las manos heladas de la mujer.",
+   "visual_query": "open car door sidewalk",
+   "clips": [
+    "i4051469"
+   ]
+  },
+  {
+   "narration": "Ella le había pagado el billete de autobús cuando emigró sin nada.",
+   "visual_query": "old bus ticket hands",
+   "clips": [
+    "v118560"
+   ]
+  },
+  {
+   "narration": "Mi padre ya no conduce, pero hoy he vuelto a esa acera con un pan caliente.",
+   "visual_query": "person holding warm bread",
+   "clips": [
+    "i8364737"
+   ]
+  }
+ ],
+ "thumbnail_prompt": "An old taxi parked on a quiet town street at dusk near a closed bakery, realistic warm atmospheric lighting",
+ "thumbnail_text": "LA PARADA DEL TAXI",
+ "field": "emigrar y volver",
+ "style": "recuerdo",
+ "apuesta": "Texto de Gemini, sin retocar. Se entenderá sin esfuerzo; dudo de si el título es lo bastante raro para que se queden"
+}

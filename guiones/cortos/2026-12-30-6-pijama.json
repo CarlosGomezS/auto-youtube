@@ -1,0 +1,117 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "fiction": true,
+ "topic": "padre que mueve el coche de madrugada",
+ "original_angle": "Un hombre baja cada madrugada a quitar su coche de la puerta para que una enfermera que vuelve sola de su turno tenga donde aparcar",
+ "title_variants": [
+  "Por qué mi padre bajaba cada noche en pijama a quitar el coche",
+  "Mi padre se levantaba a las tres para dejar libre su aparcamiento",
+  "El vecino que movía el coche a las tres de la madrugada"
+ ],
+ "title": "Por qué mi padre bajaba cada noche en pijama a quitar el coche",
+ "description": "Cada noche, a las tres, mi padre bajaba en pijama a llevarse el coche del mejor sitio de la calle.\n\nUn relato sobre un padre madrugador, una vecina que volvía tarde y un hueco siempre libre.\n\n¿Qué vecino ha hecho algo así por ti?\n#padres #vecinos #historiasemotivas",
+ "tags": [
+  "historias emotivas",
+  "relato corto",
+  "padres",
+  "vecinos",
+  "enfermeras",
+  "gestos de bondad",
+  "historias que emocionan",
+  "historia bonita",
+  "turno de noche",
+  "cuidar a los demás"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "En pijama a las tres",
+ "field": "vecinos",
+ "style": "gesto",
+ "apuesta": "Texto de Claude, con la norma nueva de claridad y más largo. Se entenderá sin esfuerzo y aguantará más de la mitad; dudo de si 65 segundos son demasiados",
+ "scenes": [
+  {
+   "narration": "Cada noche, a las tres de la madrugada, mi padre bajaba en pijama a mover el coche.",
+   "visual_query": "car parked street night",
+   "clips": [
+    "i1283801"
+   ]
+  },
+  {
+   "narration": "Lo tenía aparcado en la puerta de casa, en el mejor sitio de la calle.",
+   "visual_query": "parked cars residential street",
+   "clips": [
+    "i405876"
+   ]
+  },
+  {
+   "narration": "Y se lo llevaba a otra calle, a diez minutos andando.",
+   "visual_query": "man driving car night",
+   "clips": [
+    "i7614510"
+   ]
+  },
+  {
+   "narration": "Mi madre decía que se había vuelto loco.",
+   "visual_query": "worried woman window",
+   "clips": [
+    "i83952"
+   ]
+  },
+  {
+   "narration": "Una noche de lluvia lo vi volver empapado, y le pregunté por qué.",
+   "visual_query": "man walking rain night",
+   "clips": [
+    "v5277"
+   ]
+  },
+  {
+   "narration": "Mi padre me llevó a la ventana y me pidió que esperara.",
+   "visual_query": "looking out window night",
+   "clips": [
+    "v11722"
+   ]
+  },
+  {
+   "narration": "Al momento llegó un coche pequeño, y aparcó en el sitio que él había dejado libre.",
+   "visual_query": "car headlights street night",
+   "clips": [
+    "v85404"
+   ]
+  },
+  {
+   "narration": "Era Lucía, la vecina del segundo, una enfermera que volvía del hospital.",
+   "visual_query": "nurse hospital corridor",
+   "clips": [
+    "i2607295"
+   ]
+  },
+  {
+   "narration": "Una vez, mi padre la vio llegar sola, corriendo por la calle a oscuras.",
+   "visual_query": "woman walking alone night street",
+   "clips": [
+    "i2754908"
+   ]
+  },
+  {
+   "narration": "Había aparcado muy lejos, porque a esas horas no queda sitio.",
+   "visual_query": "row parked cars city",
+   "clips": [
+    "v93688"
+   ]
+  },
+  {
+   "narration": "Por eso le guardaba el de la puerta, para que no volviera a andar sola de madrugada.",
+   "visual_query": "street lamp night houses",
+   "clips": [
+    "v28767"
+   ]
+  },
+  {
+   "narration": "Lucía siempre creyó que tenía suerte para aparcar.",
+   "visual_query": "smiling woman driving car",
+   "clips": [
+    "i1706374"
+   ]
+  }
+ ]
+}
