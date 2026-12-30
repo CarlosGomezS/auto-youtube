@@ -1,0 +1,106 @@
+name: Animación
+# Dibuja y anima una historia entera con sus muñecos, repartida entre varias máquinas. Gratis y sin claves. Ver guiones/COMO_SE_ANIMA.md.
+
+on:
+  workflow_dispatch:
+    inputs:
+      plan:
+        description: "Nombre del plan: guiones/animacion/NOMBRE.json"
+        type: string
+        required: true
+      fase:
+        type: choice
+        options: [reparto, dibujos, clips]
+        required: true
+      solo:
+        description: "Repetir solo estos (nombres o números separados por espacios)"
+        type: string
+        default: ""
+      semilla:
+        type: string
+        default: "7"
+      maquinas:
+        description: "Entre todos los turnos a la vez, no más de 14: la cuenta comparte 20 con otras apps"
+        type: string
+        default: "7"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: animacion-${{ inputs.plan }}
+  cancel-in-progress: false
+
+env:
+  PLAN: ${{ inputs.plan }}
+  FASE: ${{ inputs.fase }}
+  SOLO: ${{ inputs.solo }}
+  SEMILLA: ${{ inputs.semilla }}
+  MAQUINAS: ${{ inputs.maquinas }}
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  repartir:
+    runs-on: ubuntu-latest
+    outputs:
+      partes: ${{ steps.r.outputs.partes }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: r
+        run: |
+          [[ "$PLAN" =~ ^[a-z0-9-]+$ && "$MAQUINAS" =~ ^[0-9]+$ && "$SEMILLA" =~ ^[0-9]+$ ]]
+          partes=$(python3 -m src.animation repartir "guiones/animacion/$PLAN.json" "$FASE" "$MAQUINAS" "$SOLO"); echo "partes=$partes" | tee -a "$GITHUB_OUTPUT"
+
+  hacer:
+    needs: repartir
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      max-parallel: 14
+      matrix:
+        parte: ${{ fromJSON(needs.repartir.outputs.partes) }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Preparar
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc
+          if [ "$FASE" = clips ]; then
+            sudo fallocate -l 12G /mnt/extra && sudo chmod 600 /mnt/extra && sudo mkswap /mnt/extra >/dev/null && sudo swapon /mnt/extra || true
+            for i in 1 2 3; do sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && break; sleep 20; done
+          fi
+          url=$(curl -sf -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/repos/leejet/stable-diffusion.cpp/releases/latest | python3 -c "
+          import json,sys
+          a=[x['browser_download_url'] for x in json.load(sys.stdin)['assets']]
+          print(next(u for u in a if 'inux' in u and 'x86_64' in u and not any(k in u.lower() for k in ('cuda','vulkan','rocm'))))")
+          curl -sfL --retry 5 "$url" -o sd.zip; mkdir -p sd anterior; unzip -q sd.zip -d sd
+          if [ "$FASE" != reparto ]; then git clone -q --depth 1 -b "dibujos-$PLAN" "https://github.com/$GITHUB_REPOSITORY" anterior; fi
+      - name: Hacer
+        env:
+          PARTE: ${{ matrix.parte }}
+        run: python3 -m src.animation hacer "guiones/animacion/$PLAN.json" "$FASE" "$PARTE" "$MAQUINAS" "$SEMILLA" "$SOLO"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: parte-${{ matrix.parte }}
+          path: hecho
+          retention-days: 2
+          if-no-files-found: ignore
+
+  juntar:
+    needs: hacer
+    if: always() && needs.repartir.result != 'failure'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          pattern: parte-*
+          path: nuevo
+          merge-multiple: true
+      - name: Guardar en su rama
+        run: |
+          rama=$([ "$FASE" = clips ] && echo "clips-$PLAN" || echo "dibujos-$PLAN")
+          git clone -q --depth 1 -b "$rama" "https://github.com/$GITHUB_REPOSITORY" rama || mkdir rama
+          rm -rf rama/.git; cp nuevo/* rama/; ls -la rama; cd rama
+          git init -q -b "$rama" && git add . && git -c user.name=auto -c user.email=auto@users.noreply.github.com commit -qm "$FASE"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$rama"

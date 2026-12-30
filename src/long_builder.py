@@ -19,7 +19,7 @@ from .media import MediaError, duration, ffmpeg, probe
 from .music_maker import make_music
 from .narrator import Narrator, NarratorUnavailable
 from .subtitles import write_subtitles
-from .thumbnail import build_night_thumbnail, build_story_thumbnail
+from .thumbnail import build_doll_cover, build_night_thumbnail, build_story_thumbnail
 from .tts import Word
 from .video_builder import FONTS, GRADES, BuiltVideo, brightness, fit_shots, lift, plan_shots, render_shot, validate_video
 from .visual_match import build_looker, choose_cover, hand_picked, match_scenes
@@ -195,6 +195,18 @@ def prepare_clips(chapters: list[dict[str, Any]], cover_query: str, cfg: dict[st
     return clips, library, cover
 
 
+def join_own(shots: list[tuple[int, int]], names: list[list[str]]) -> list[tuple[int, int]]:
+    """Una escena animada que cubre varias frases seguidas es un solo plano: si no, volvería a empezar en cada frase."""
+    joined: list[tuple[int, int]] = []
+    for scene, frames in shots:
+        own = names[scene] if scene < len(names) else []
+        if joined and own and own[0].startswith("d:") and names[joined[-1][0]] == own:
+            joined[-1] = (joined[-1][0], joined[-1][1] + frames)
+        else:
+            joined.append((scene, frames))
+    return joined
+
+
 def story_clips(chapters: list[dict[str, Any]], ends: list[float], total: float, cfg: dict[str, Any],
                 cover_query: str, workdir: Path, words: list[Word], about: str = "", phrase: str = "") -> tuple[list[str], visuals.VisualLibrary, Path]:
     """Un plano para cada frase, justo lo que dura la frase. Devuelve los planos en orden."""
@@ -224,7 +236,7 @@ def story_clips(chapters: list[dict[str, Any]], ends: list[float], total: float,
         except MediaError:
             cover.unlink(missing_ok=True)
         source.unlink(missing_ok=True)
-    shots = fit_shots(plan_shots(ends, total, cfg["sleep"]["shot_seconds"], fps), library.chosen, round(9 * fps))
+    shots = join_own(fit_shots(plan_shots(ends, total, cfg["sleep"]["shot_seconds"], fps), library.chosen, round(9 * fps)), names)
     order = [f"p_{i:03d}.mp4" for i in range(len(shots))]
     subtitles = ""
     if words and cfg["subtitles"]["enabled"]:
@@ -334,6 +346,10 @@ def build_long_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, 
     log.info("Descripción: %s", script["description"].replace("\n", " / "))
     if not cover.exists():
         ffmpeg("-ss", 3, "-i", workdir / order[0], "-frames:v", 1, cover)
+    drawing = visuals.own_cover(script, workdir)
+    if drawing:
+        thumbnail = build_doll_cover(drawing, script["thumbnail_text"], FONTS / "Baloo2.ttf", output / "miniatura.jpg")
+        return BuiltVideo(final, thumbnail, final, seconds, sorted(set(library.credits.values())), list(library.credits))
     if sleep.get("novel"):
         thumbnail = build_story_thumbnail(cover, script["thumbnail_text"], FONTS / "CrimsonText-SemiBold.ttf", output / "miniatura.jpg", sleep["label"],
                                           getattr(library, "cover_subject", None))

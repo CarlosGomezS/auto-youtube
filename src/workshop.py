@@ -66,6 +66,8 @@ def check(script: dict[str, Any], form: str) -> list[str]:
         if any(chosen) and (len(chosen) != len(rows) or not all(chosen)):  # o todas, o ninguna: si no, se descolocarían
             errors.append("hay planos sin imagen elegida")
         errors += [f"identificador de imagen raro: {n}" for g in chosen for n in g if not re.fullmatch(r"[vi]\d+|d:[a-z0-9-]+/[a-z0-9-]+\.(png|mp4)", n)]
+        if script.get("cover") and not re.fullmatch(r"d:[a-z0-9-]+/[a-z0-9-]+\.png", script["cover"]):
+            errors.append("cover debe ser el dibujo de la portada: d:dibujos-NOMBRE/portada.png")
         errors += [f"imagen descartada, no se puede usar: {n}" for g in chosen for n in g if n in BANNED]
         return errors
     except (KeyError, TypeError, AttributeError) as exc:

@@ -50,16 +50,16 @@ def caption(script: dict[str, Any], limit: int) -> str:
     return text if len(text) <= limit else text[:limit - 1].rsplit(" ", 1)[0] + "…"
 
 
-def _mutation(channel: str, service: str, asset: str, text: str, due: str = "") -> str:
+def _mutation(channel: str, service: str, asset: str, text: str, due: str = "", cover_ms: int = 1500) -> str:
     # Instagram exige el tipo de publicación; en ambas redes se declara que hay contenido creado con IA.
     metadata = {"instagram": "metadata: { instagram: { type: reel, shouldShareToFeed: true, isAiGenerated: true } }",
                 "tiktok": "metadata: { tiktok: { isAiGenerated: true } }"}[service]
     return ("mutation { createPost(input: { text: %s, channelId: %s, schedulingType: automatic, mode: %s, "
             "needsApproval: false, %s, "
-            "assets: [{ video: { id: %s, metadata: { thumbnailOffset: 1500 } } }] }) "
+            "assets: [{ video: { id: %s, metadata: { thumbnailOffset: %d } } }] }) "
             "{ ... on PostActionSuccess { post { id } } ... on MutationError { message } } }"
             % (json.dumps(text, ensure_ascii=False), json.dumps(channel),
-               f"customScheduled, dueAt: {json.dumps(due)}" if due else "shareNow", metadata, json.dumps(asset)))
+               f"customScheduled, dueAt: {json.dumps(due)}" if due else "shareNow", metadata, json.dumps(asset), cover_ms))
 
 
 def _outcome(key: str, post: str, checks: int = 5) -> tuple[str, str]:
@@ -129,7 +129,7 @@ def share_everywhere(video: Path, script: dict[str, Any], opts: dict[str, Any], 
         asset = _upload(key, organization, video)
         for channel in targets:
             service = channel["service"]
-            mutation = _mutation(channel["id"], service, asset, caption(script, opts["caption_limit"]), (plan or {}).get(service, ""))
+            mutation = _mutation(channel["id"], service, asset, caption(script, opts["caption_limit"]), (plan or {}).get(service, ""), script.get("cover_ms") or 1500)
             result = _query(key, mutation, attempts=1)["createPost"]  # sin reintentos: podría publicarse dos veces
             if result.get("message"):
                 log.warning("%s: %s", service, result["message"])

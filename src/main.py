@@ -156,7 +156,7 @@ def publish(cfg: dict[str, Any], state: StateStore, quota: QuotaTracker, client:
         upload_queue.add(name, form, video, thumbnail if form == "long" else None, body, plan["youtube"])
         lines.append("- YouTube: en la cola, porque hoy no admite más vídeos")
     elif video_id:
-        if form == "long":
+        if form == "long" or script.get("cover_ms"):
             upload_thumbnail(client, video_id, thumbnail, quota)
         lines.append(f"- YouTube: https://youtu.be/{video_id}" + (f" (programado: {moments['youtube']})" if moments.get("youtube") else ""))
     others = [n for n in networks if n in cfg["social"]["services"]]

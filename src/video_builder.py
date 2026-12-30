@@ -18,7 +18,7 @@ from .config import ROOT, video_size
 from .media import MediaError, ffmpeg, probe
 from .music_maker import make_music
 from .subtitles import write_subtitles
-from .thumbnail import build_thumbnail
+from .thumbnail import build_doll_cover, build_thumbnail
 from .visual_match import build_looker, hand_picked, match_scenes
 
 log = logging.getLogger("video")
@@ -93,8 +93,12 @@ def render_shot(source: Path, kind: str, frames: int, size: tuple[int, int], fps
     info = probe(source)
     spare = float(info["format"].get("duration", 0)) - frames / fps - 0.2
     offset = round(random.uniform(0, min(spare, 5.0)), 2) if spare > 0 and not source.name.startswith("propio") else 0  # los clips propios, desde el principio
+    push = ""
+    if source.name.startswith("propio"):  # la cámara se acerca o se aleja muy despacio
+        step = f"on/{max(frames - 1, 1)}"
+        push = f",zoompan=z='{'1+0.07*' + step if index % 2 == 0 else '1.07-0.07*' + step}':x='(iw-iw/zoom)/2':y='(ih-ih/zoom)*0.4':d=1:s={w}x{h}:fps={fps}"
     ffmpeg("-stream_loop", -1, "-ss", offset, "-i", source, "-vf",
-           fit.format(w, h) + f",fps={fps},setsar=1,{look}", *encode)
+           fit.format(w, h) + f",fps={fps}{push},setsar=1,{look}", *encode)
 
 
 def lift(luma: float, wanted: float = 75.0, most: float = 1.6) -> str:
@@ -240,12 +244,22 @@ def build_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, workd
     # La voz ya llega a su volumen final; normalizar la mezcla subiría la música en los silencios.
     finish = f"alimiter=limit=0.84:level=false,apad,atrim=0:{total:.3f}[a]"
     burn = "ass=subtitulos.ass:fontsdir=fonts" if cfg["subtitles"]["enabled"] else "null"
-    fade = f"fade=t=out:st={max(total - 0.8, 0):.3f}:d=0.8" if tail >= 1 else "null"
-    graph = f"[0:v]{GRADES[cfg['render']['grade']]},{burn},{fade},format=yuv420p[v];"
+    # Las historias con muñecos acaban medio segundo en su portada: es el fotograma que TikTok e Instagram enseñan en el perfil.
+    drawing = visuals.own_cover(script, workdir) if form == "short" and tail >= 1.6 else None
+    held = 0.6 if drawing else 0
+    fade = f"fade=t=out:st={max(total - 0.8 - held, 0):.3f}:d={0.5 if held else 0.8}" if tail >= 1 else "null"
+    graph = f"[0:v]{GRADES[cfg['render']['grade']]},{burn},{fade}" + ("[base];[base][{n}:v]overlay=enable='gte(t,%.3f)',format=yuv420p[v];" % (total - held) if held else ",format=yuv420p[v];")
+    if held:
+        build_doll_cover(drawing, script["thumbnail_text"], FONTS / "Baloo2.ttf", output / "miniatura.jpg", vertical=True)
+        script["cover_ms"] = round((total - held / 2) * 1000)
     music = get_music(cfg["music"], total, script.get("title", "") + script["scenes"][0]["narration"], workdir)
     if music:
         log.info("Música de fondo: %s", music.name)
         inputs += ["-stream_loop", -1, "-i", music.resolve()]
+    if held:
+        inputs += ["-loop", 1, "-t", f"{total:.3f}", "-i", (output / "miniatura.jpg").resolve()]
+        graph = graph.replace("{n}", "3" if music else "2")
+    if music:
         graph += (f"[1:a]aformat=channel_layouts=stereo,apad=pad_dur={tail + 1},loudnorm=I={cfg['render']['loudness_lufs']}:TP=-2:LRA=11,aresample=48000,asplit[voz][guia];"
                   f"[2:a]aformat=channel_layouts=stereo,loudnorm=I={cfg['music']['loudness_lufs']}:TP=-3:LRA=15,aresample=48000,"
                   f"atrim=0:{total:.3f},afade=t=in:d=0.5,afade=t=out:st={max(total - 1.5, 0):.3f}:d=1.5[m];"
@@ -263,7 +277,7 @@ def build_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, workd
     # Fotograma limpio, sin subtítulos, para la miniatura.
     frame = workdir / "fotograma.png"
     ffmpeg("-i", segments[min(1, len(segments) - 1)], "-frames:v", 1, frame)
-    thumbnail = build_thumbnail(frame, script["thumbnail_text"], FONTS / "Anton-Regular.ttf", output / "miniatura.jpg")
+    thumbnail = output / "miniatura.jpg" if held else build_thumbnail(frame, script["thumbnail_text"], FONTS / "Anton-Regular.ttf", output / "miniatura.jpg")
     srt = Path(shutil.copy(workdir / "subtitulos.srt", output / "subtitulos.srt"))
     credits = sorted(set(library.credits.values()))
     (output / "creditos.json").write_text(json.dumps(credits, ensure_ascii=False, indent=2), encoding="utf-8")

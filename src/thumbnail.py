@@ -181,3 +181,66 @@ def build_story_thumbnail(photo: Path, text: str, font_path: Path, target: Path,
         if target.stat().st_size < 2_000_000:
             break
     return target
+
+
+def build_doll_cover(drawing: Path, text: str, font_path: Path, target: Path, vertical: bool = False) -> Path:
+    """Portada de las historias con muñecos: el dibujo con sus colores y la frase muy grande; en la última línea, el amarillo del canal.
+
+    En horizontal los personajes van a la derecha y la frase a la izquierda. En vertical, la frase va abajo, dentro del cuadrado que enseña Instagram."""
+    width, height = (1080, 1920) if vertical else SIZE
+    with Image.open(drawing) as source:
+        image = ImageOps.fit(source.convert("RGB"), (width, height), Image.LANCZOS, centering=(.5, .4))
+    image = ImageEnhance.Color(ImageEnhance.Contrast(image).enhance(1.06)).enhance(1.12)
+    veil = Image.new("L", (1, height) if vertical else (width, 1))
+    if vertical:
+        veil.putdata([int(205 * min(1, max(0, (y / height - .5) / .26))) for y in range(height)])
+    else:
+        veil.putdata([int(215 * min(1, max(0, 1 - (x / (width * .6)) ** 2))) for x in range(width)])
+    image = Image.composite(Image.new("RGB", image.size, "#1c1030"), image, veil.resize(image.size))
+
+    def bold(size: int) -> ImageFont.FreeTypeFont:
+        font = ImageFont.truetype(str(font_path), size)
+        font.set_variation_by_axes([800])
+        return font
+
+    draw, words = ImageDraw.Draw(image), text.strip().rstrip(".").split()
+    room, rows, size = (940, 3, 190) if vertical else (650, 3, 170)
+
+    def wrap(font: ImageFont.FreeTypeFont, limit: float) -> list[str]:
+        lines = [""]
+        for word in words:
+            attempt = f"{lines[-1]} {word}".strip()
+            if lines[-1] and draw.textlength(attempt, font=font) > limit:
+                lines.append(word)
+            else:
+                lines[-1] = attempt
+        return lines
+
+    while True:
+        font = bold(size)
+        lines = wrap(font, room)
+        if size <= 70 or (len(lines) <= rows and max(draw.textlength(line, font=font) for line in lines) <= room):
+            break
+        size -= 4
+    for limit in range(room, 200, -20):  # líneas parejas: que no quede una palabra suelta al final
+        tighter = wrap(font, limit)
+        if len(tighter) > len(lines) or max(draw.textlength(line, font=font) for line in tighter) > limit:
+            break
+        lines = tighter
+    step = int(size * .98)
+    middle = height * (.69 if vertical else .5)
+    top = middle - step * (len(lines) - 1) / 2
+    shadow = Image.new("L", image.size, 0)
+    spots = [((width / 2, top + i * step) if vertical else (56, top + i * step), line) for i, line in enumerate(lines)]
+    anchor = "mm" if vertical else "lm"
+    for (x, y), line in spots:
+        ImageDraw.Draw(shadow).text((x, y + 8), line, font=font, fill=230, anchor=anchor)
+    image.paste("#0d0618", (0, 0), shadow.filter(ImageFilter.GaussianBlur(12)))
+    draw = ImageDraw.Draw(image)
+    for i, ((x, y), line) in enumerate(spots):
+        draw.text((x, y), line, font=font, fill="#ffd043" if i == len(spots) - 1 else "#ffffff", anchor=anchor, stroke_width=max(4, size // 26), stroke_fill="#1c1030")
+    for quality in (93, 85, 75):
+        image.save(target, "JPEG", quality=quality)
+        if target.stat().st_size < 2_000_000:
+            break
+    return target

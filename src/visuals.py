@@ -143,6 +143,17 @@ class Offline:
 PROVIDERS = {"pexels": Pexels, "pixabay": Pixabay, "offline": Offline}
 
 
+def own_cover(script: dict[str, Any], workdir: Path) -> Path | None:
+    """El dibujo de la portada, si la historia trae uno. Si no se puede descargar, el vídeo sale con la portada de siempre."""
+    if not script.get("cover"):
+        return None
+    try:
+        return download(f"{OWN}/{script['cover'][2:]}", workdir / "portada_dibujo.png")
+    except Exception as exc:  # noqa: BLE001
+        log.warning("Dibujo de la portada sin descargar: %s", str(exc)[-150:])
+        return None
+
+
 def make_background(target: Path, size: tuple[int, int], seed: str) -> Path:
     """Fondo degradado propio, para cuando no hay ningún clip disponible."""
     rng = random.Random(seed)
