@@ -766,7 +766,7 @@
       "averageTimeWatched": 3.97
     }
   ],
-  "buffer_fecha": "2026-12-30T07:11:49+00:00",
+  "buffer_fecha": "2026-12-30T09:22:09+00:00",
   "dias": {
     "2026-12-27": {
       "youtube": 863,
@@ -786,14 +786,14 @@
       "suscriptores": 2290
     },
     "2026-12-30": {
-      "youtube": 4842,
+      "youtube": 4904,
       "tiktok": 0,
       "instagram": 0,
       "suscriptores": 2300
     }
   },
   "ultimas": {
-    "youtube:8W0HCTJ27X0": 512,
+    "youtube:8W0HCTJ27X0": 510,
     "tiktok:8W0HCTJ27X0": 9,
     "youtube:BDty7O2pdzw": 61,
     "tiktok:BDty7O2pdzw": 2,
@@ -817,7 +817,7 @@
     "youtube:dcN58le8ygs": 0,
     "youtube:ShD3VGZKMe4": 4,
     "youtube:GQDtzd_TfWY": 0,
-    "youtube:krdZJI8Ia7Q": 433,
+    "youtube:krdZJI8Ia7Q": 432,
     "tiktok:krdZJI8Ia7Q": 2,
     "instagram:8W0HCTJ27X0": 106,
     "instagram:BDty7O2pdzw": 4,
@@ -833,11 +833,11 @@
     "youtube:eKWcHKd5VR0": 197,
     "youtube:JHY4L40oAYs": 1134,
     "youtube:iGE87Eiep04": 968,
-    "youtube:Xl_SV3MXMt8": 21063,
+    "youtube:Xl_SV3MXMt8": 21107,
     "youtube:Q9J15kcVeIk": 99,
-    "youtube:flh1QsSgCUk": 945,
-    "youtube:xKTvh_CwdJs": 1832,
-    "youtube:bLvpAyKhOZQ": 444,
+    "youtube:flh1QsSgCUk": 960,
+    "youtube:xKTvh_CwdJs": 1833,
+    "youtube:bLvpAyKhOZQ": 446,
     "youtube:P3O39IgY0fs": 1,
     "tiktok:eKWcHKd5VR0": 70,
     "tiktok:bLvpAyKhOZQ": 1,
@@ -866,7 +866,7 @@
     "youtube:uRmjPX248zk": 381,
     "youtube:I_-xz7Ez2dc": 295
   },
-  "fecha": "2026-12-30T08:40:17+00:00",
+  "fecha": "2026-12-30T09:22:09+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -915,7 +915,8 @@
     "2026-12-30T01": 386.0,
     "2026-12-30T07": 859.0,
     "2026-12-30T08": 113.0,
-    "2026-12-30T09": 188.0
+    "2026-12-30T09": 188.0,
+    "2026-12-30T10": 62.0
   },
   "desconectadas": [],
   "avisados": {},
