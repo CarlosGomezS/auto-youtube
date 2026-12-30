@@ -33,6 +33,14 @@
       "averageTimeWatched": 0
     },
     {
+      "id": "6b344d56929979eff783eb84",
+      "updated": "2026-12-30T00:16:22.749Z",
+      "network": "instagram",
+      "title": "por qué mi madre con ochenta años llamaba al timbre y salía corriendo",
+      "url": "https://www.instagram.com/reel/Dhk92uLMxNZ/",
+      "sent": "2026-12-30T15:25:04.095Z"
+    },
+    {
       "id": "6b3374d5f01cea63a0e98510",
       "updated": "2026-12-30T13:50:22.226Z",
       "network": "instagram",
@@ -825,7 +833,7 @@
       "averageTimeWatched": 3.97
     }
   ],
-  "buffer_fecha": "2026-12-30T14:59:01+00:00",
+  "buffer_fecha": "2026-12-30T17:16:25+00:00",
   "dias": {
     "2026-12-27": {
       "youtube": 863,
@@ -845,7 +853,7 @@
       "suscriptores": 2290
     },
     "2026-12-30": {
-      "youtube": 5786,
+      "youtube": 6552,
       "tiktok": 9,
       "instagram": 80,
       "suscriptores": 2310
@@ -889,14 +897,14 @@
     "instagram:I9HQuVit4zU": 7,
     "instagram:vzzoGOX0yoI": 13,
     "instagram:krdZJI8Ia7Q": 2,
-    "youtube:eKWcHKd5VR0": 203,
+    "youtube:eKWcHKd5VR0": 204,
     "youtube:JHY4L40oAYs": 1169,
-    "youtube:iGE87Eiep04": 972,
-    "youtube:Xl_SV3MXMt8": 21461,
+    "youtube:iGE87Eiep04": 973,
+    "youtube:Xl_SV3MXMt8": 21614,
     "youtube:Q9J15kcVeIk": 101,
     "youtube:flh1QsSgCUk": 1019,
     "youtube:xKTvh_CwdJs": 1839,
-    "youtube:bLvpAyKhOZQ": 457,
+    "youtube:bLvpAyKhOZQ": 458,
     "youtube:P3O39IgY0fs": 1,
     "tiktok:eKWcHKd5VR0": 75,
     "tiktok:bLvpAyKhOZQ": 2,
@@ -917,12 +925,12 @@
     "instagram:xKTvh_CwdJs": 7,
     "instagram:WY5NA8mEEJ0": 9,
     "instagram:GcwD6iIbqnE": 6,
-    "youtube:GcwD6iIbqnE": 3892,
+    "youtube:GcwD6iIbqnE": 4109,
     "youtube:WY5NA8mEEJ0": 246,
     "youtube:O2QDc7WGLoo": 5,
-    "youtube:CgyXhPWPa_w": 2,
+    "youtube:CgyXhPWPa_w": 1,
     "youtube:niha8r0-vHE": 996,
-    "youtube:uRmjPX248zk": 413,
+    "youtube:uRmjPX248zk": 429,
     "youtube:I_-xz7Ez2dc": 297,
     "instagram:niha8r0-vHE": 3,
     "tiktok:niha8r0-vHE": 499,
@@ -931,10 +939,12 @@
     "instagram:uRmjPX248zk": 18,
     "instagram:I_-xz7Ez2dc": 3,
     "tiktok:I_-xz7Ez2dc": 576,
-    "youtube:nmkueKSxwaM": 0,
-    "youtube:awJKQ5OfJ0s": 0
+    "youtube:nmkueKSxwaM": 62,
+    "youtube:awJKQ5OfJ0s": 314,
+    "youtube:0VwUKnq9uJ8": 0,
+    "youtube:_7P_XhnHkvs": 1
   },
-  "fecha": "2026-12-30T15:15:06+00:00",
+  "fecha": "2026-12-30T17:16:25+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -986,7 +996,9 @@
     "2026-12-30T09": 188.0,
     "2026-12-30T10": 62.0,
     "2026-12-30T11": 330.0,
-    "2026-12-30T16": 36.0
+    "2026-12-30T16": 36.0,
+    "2026-12-30T17": 383.0,
+    "2026-12-30T18": 383.0
   },
   "desconectadas": [],
   "avisados": {},
@@ -1151,24 +1163,24 @@
       "dia": "2026-12-29",
       "forma": "long",
       "vistas": 5,
-      "cerrado": false
+      "cerrado": true
     },
     "CgyXhPWPa_w": {
       "dia": "2026-12-29",
       "forma": "long",
       "vistas": 2,
-      "cerrado": false
+      "cerrado": true
     },
     "niha8r0-vHE": {
       "dia": "2026-12-29",
       "forma": "short",
       "vistas": 1498,
-      "cerrado": false
+      "cerrado": true
     },
     "uRmjPX248zk": {
       "dia": "2026-12-29",
       "forma": "short",
-      "vistas": 977,
+      "vistas": 993,
       "cerrado": false
     },
     "I_-xz7Ez2dc": {
@@ -1180,13 +1192,25 @@
     "nmkueKSxwaM": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 0,
+      "vistas": 62,
       "cerrado": false
     },
     "awJKQ5OfJ0s": {
       "dia": "2026-12-30",
       "forma": "short",
+      "vistas": 314,
+      "cerrado": false
+    },
+    "0VwUKnq9uJ8": {
+      "dia": "2026-12-30",
+      "forma": "short",
       "vistas": 0,
+      "cerrado": false
+    },
+    "_7P_XhnHkvs": {
+      "dia": "2026-12-30",
+      "forma": "long",
+      "vistas": 1,
       "cerrado": false
     }
   }
