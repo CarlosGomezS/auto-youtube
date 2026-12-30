@@ -28,5 +28,23 @@
     "descartado": [
       "Se descartan todas las lecciones sobre redes ajenas como TikTok e Instagram, ajustando todo el criterio exclusivamente a datos de YouTube."
     ]
+  },
+  {
+    "fecha": "2026-12-30",
+    "formato": "short",
+    "videos": 16,
+    "nuevo": [
+      "Los datos confirman que empezar con la fórmula 'Por qué' resulta neutro (0,00 en 13 vídeos) si no va acompañado de una paradoja visual fuerte.",
+      "Las historias de objetos guardados en cajones consolidan su tendencia negativa cayendo a -0,36 de ventaja.",
+      "Los títulos largos de más de 10 palabras marcan una diferencia positiva clara frente a los títulos medios de 7 a 10 palabras."
+    ],
+    "confirmado": [
+      "Arrancar con una costumbre extraña a la vista se reafirma como el mecanismo más eficaz (+0,51) frente a descripciones estáticas (-0,35).",
+      "La publicación vespertina entre semana se consolida como la ventana de mayor alcance frente al horario matinal y de fin de semana.",
+      "Los gestos de ayuda silenciosa entre personas distanciadas superan ampliamente a las historias de recuerdos nostálgicos."
+    ],
+    "descartado": [
+      "Descartado que la palabra 'Por qué' garantice por sí sola retención inicial si la primera frase no muestra una acción visual desconcertante."
+    ]
   }
 ]

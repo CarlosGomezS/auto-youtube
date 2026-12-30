@@ -1,53 +1,55 @@
 {
   "short": {
-    "resumen": "Los vídeos que mejor funcionan superan ampliamente la media cuando arrancan con una costumbre extraña a la vista (+0,51) y emplean títulos de más de 10 palabras (+0,42) publicados por la tarde entre semana. El mejor ejemplo es el del vecino que barría la acera (18.728 visitas, nota +2.5), donde un arranque intrigante y un gesto de cuidado silencioso enganchan al espectador. Por el contrario, las historias basadas en un objeto guardado en un cajón (-0,60) y las que arrancan describiendo una escena estática (-0,36) fracasan en el enganche inicial, cayendo drásticamente en la retención.",
+    "resumen": "El rendimiento del canal está polarizado por el tipo de intriga inicial. Los vídeos líderes como 'Por qué mi vecino barría la acera' (+2,50) y 'Por qué mi hermano nunca aró esa linde' (+1,355) triunfan porque abren con una acción física incomprensible entre dos personas en conflicto, logrando un 54,2% de espectadores que no pasan de largo y una retención final de hasta el 82,8%. En contraste, los vídeos con peor nota como el relojero (-2,271) o los folletos de farmacia (-1,843) fracasan en el arranque (apenas un 27-30% se quedan), sufriendo desplomes de hasta el 38% a los 4 segundos cuando el guion se detiene a describir escenas o descubrir objetos estáticos en cajones. En cuanto al impacto emocional, la generosidad silenciosa hacia un rival genera comentarios directos de identificación moral y compartidos, mientras que los romances epistolares no conectan. La apuesta del autor por publicar por la tarde entre semana queda ampliamente validada por los datos.",
     "repetir": [
-      "Arrancar el guion mostrando una costumbre extraña a la vista (+0,51), porque genera intriga visual inmediata y engancha desde el primer segundo.",
-      "Usar títulos largos de más de 10 palabras (+0,42), porque dan el contexto emocional adecuado para despertar curiosidad.",
-      "Publicar por la tarde y entre semana (+0,57 y +0,38), porque es cuando la audiencia de YouTube responde mejor.",
-      "Centrar la historia en padres o vecinos (+0,33 y +0,27), porque genera una fuerte identificación cotidiana.",
-      "Estructurar los relatos sobre un gesto de cuidado silencioso y arrancar con 'Por qué' (+0,28 y +0,13), porque promete la resolución de un enigma."
+      "Arrancar mostrando una costumbre extraña a la vista (+0,51 de ventaja en 5 vídeos) para frenar el paso de largo en los primeros 3 segundos.",
+      "Publicar por la tarde (+0,57 en 6 vídeos) y entre semana (+0,39 en 8 vídeos), franjas con mayor respuesta en YouTube.",
+      "Elegir como protagonistas a padres (+0,33 en 3 vídeos) o vecinos (+0,28 en 3 vídeos) por su alta resonancia cotidiana.",
+      "Plantear la trama sobre una estructura de gesto silencioso (+0,29 en 7 vídeos) donde un acto práctico sustituye al rencor.",
+      "Redactar títulos descriptivos de más de 10 palabras (+0,11 en 5 vídeos) que den el contexto emocional exacto de la intriga."
     ],
     "evitar": [
-      "Centrar la trama en descubrir un objeto guardado en un cajón o libreta (-0,60), porque resulta pasivo y aburre a la audiencia.",
-      "Publicar por la mañana o durante los fines de semana (-0,51 y -0,48), porque muestran una marcada penalización en distribución.",
-      "Iniciar el guion describiendo una escena o ambientación estática (-0,36), porque causa fugas masivas antes del segundo 5.",
-      "Emplear títulos medianos de 7 a 10 palabras (-0,27), porque se quedan cortos en el planteamiento del dilema."
+      "Arrancar describiendo una escena o decorado estático (-0,35 de ventaja en 6 vídeos) porque provoca caídas del 30% al 38% antes del segundo 5.",
+      "Basar el enigma en un objeto guardado en un cajón o cómoda (-0,36 en 3 vídeos) por resultar una revelación pasiva y predecible.",
+      "Publicar por la mañana (-0,51 en 7 vídeos) o durante fines de semana (-0,48 en 8 vídeos) por su menor tracción algorítmica.",
+      "Usar títulos de longitud media de 7 a 10 palabras (-0,14 en 11 vídeos) porque no logran plantear la paradoja con suficiente fuerza."
     ],
     "probar": [
-      "Explorar tramas de lealtad y agradecimiento silencioso con animales cotidianos (nota +1.089 en la historia del perro), dado su alto ratio de interacción.",
-      "Probar historias sobre rencores familiares no hablados expresados a través de gestos prácticos (nota +1.357 en el vídeo del hermano y la linde), aprovechando su alta retención final del 82.8%.",
-      "Adaptar la dinámica de reencuentros emotivos con alta carga afectiva vista en vídeos ajenos de gran rendimiento para Shorts."
+      "Probar historias de gratitud mediadas por animales que cumplen una rutina silenciosa, tras el éxito del perro (+1,086) y la tendencia externa.",
+      "Probar conflictos de lindes o herencias no hablados entre hermanos donde el desenlace sea un cuidado involuntario (+1,355 y 82,8% de retención).",
+      "Probar señales visuales a distancia para acompañar a ancianos solos (como el farol del barquero, +0,77) para potenciar la emoción compartida."
     ],
     "nuevo": [
-      "Los títulos de más de 10 palabras destacan con una ventaja medida de +0,42 frente a los de longitud media.",
-      "La publicación por la tarde se posiciona como la franja horaria más ventajosa (+0,57)."
+      "Los datos confirman que empezar con la fórmula 'Por qué' resulta neutro (0,00 en 13 vídeos) si no va acompañado de una paradoja visual fuerte.",
+      "Las historias de objetos guardados en cajones consolidan su tendencia negativa cayendo a -0,36 de ventaja.",
+      "Los títulos largos de más de 10 palabras marcan una diferencia positiva clara frente a los títulos medios de 7 a 10 palabras."
     ],
     "confirmado": [
-      "Arrancar con una costumbre extraña a la vista se consolida como el factor más fuerte de retención (+0,51).",
-      "El recurso del objeto guardado se ratifica como un patrón perdedor (-0,60).",
-      "Las historias de gestos prácticos y silenciosos funcionan sistemáticamente mejor que las explicaciones nostálgicas."
+      "Arrancar con una costumbre extraña a la vista se reafirma como el mecanismo más eficaz (+0,51) frente a descripciones estáticas (-0,35).",
+      "La publicación vespertina entre semana se consolida como la ventana de mayor alcance frente al horario matinal y de fin de semana.",
+      "Los gestos de ayuda silenciosa entre personas distanciadas superan ampliamente a las historias de recuerdos nostálgicos."
     ],
     "descartado": [
-      "Se descartan todas las lecciones sobre redes ajenas como TikTok e Instagram, ajustando todo el criterio exclusivamente a datos de YouTube."
+      "Descartado que la palabra 'Por qué' garantice por sí sola retención inicial si la primera frase no muestra una acción visual desconcertante."
     ],
     "videos": 16,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   "long": {
-    "resumen": "Sin datos de vídeos propios ni ventajas estadísticas medidas, se dejan vacíos los apartados de repetir, evitar y nuevo. El análisis se apoya en los éxitos de canales ajenos y las decisiones del dueño, identificando un patrón claro en historias de rechazo familiar explícito, sacrificios silenciosos prolongados en el tiempo y decisiones radicales de distanciamiento.",
+    "resumen": "Al no disponer de vídeos propios puntuados ni ventajas estadísticas consolidadas, los apartados de repetir, evitar y nuevo quedan vacíos. El foco se establece a partir del éxito en canales ajenos con formato largo (15 a 40 minutos) y el criterio manual del dueño: funcionan historias centradas en rechazos familiares directos que detonan respuestas tajantes, o secretos de protección económica mantenidos durante años.",
     "repetir": [],
     "evitar": [],
     "probar": [
-      "Abrir con una frase directa de rechazo o exclusión por parte de un familiar cercano para activar rabia e indignación inmediata.",
-      "Estructurar la trama sobre sacrificios en silencio o pagos sostenidos durante años que se descubren al final, como sugiere el criterio del dueño.",
-      "Utilizar la presencia de un objeto cotidiano misterioso (una llave, una maleta sin abrir) para sostener la intriga principal.",
-      "Desarrollar giros donde el desprecio sufriente culmina en un acto firme de desvinculación o modificación de testamento."
+      "Abrir el título y los primeros segundos con una frase textual de desprecio familiar («no vendrás», «la Navidad es solo para nosotros») porque activa indignación inmediata.",
+      "Plantear una paradoja de sacrificio económico silencioso durante años (enviar dinero a espaldas de todos o mantener un piso vacío) porque genera intriga sobre la motivación oculta.",
+      "Cerrar el primer minuto con una represalia moral o legal definitiva (cambiar el testamento, cancelar una boda financiada, marcharse) porque promete justicia al espectador.",
+      "Introducir un objeto doméstico retenido durante décadas (una maleta empacada, una llave antigua) para sostener el suspense del porqué durante el desarrollo largo.",
+      "Estructurar la historia en torno a la revelación de una traición descubierta por casualidad (una llamada escuchada a escondidas) porque acelera el punto de no retorno sin recurrir a violencia."
     ],
     "nuevo": [],
     "confirmado": [],
     "descartado": [],
     "videos": 0,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   }
 }
