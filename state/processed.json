@@ -1733,6 +1733,78 @@
         "instagram": "6b3450cfee76f8b08e3892db",
         "tiktok": "6b3450cf57756705bf836ec6"
       }
+    },
+    {
+      "video_hash": "753a3a41a36c232ae73d5d57",
+      "topic_hash": "75b2c31204467edf39cff4a5",
+      "source_topic_hash": "75b2c31204467edf39cff4a5",
+      "topic": "abandonada choza leno",
+      "status": "uploaded",
+      "youtube_id": "5qLboNVWVs4",
+      "date": "2026-12-30T17:38:22+00:00",
+      "theme": "emotivo",
+      "title": "Por qué el pastor llevaba madera seca a un refugio roto",
+      "field": "la montaña y el campo",
+      "style": "dos_vidas",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "El sentido de la costumbre no se explica mediante notas ni objetos ocultos, sino a través del uso directo de la leña para salvar a un desconocido en peligro.",
+      "clips": [
+        "pixabay-v53262",
+        "pixabay-i4656384",
+        "pixabay-v42694",
+        "pixabay-i3163292",
+        "pixabay-v205617",
+        "pixabay-i2080138",
+        "pixabay-i540835",
+        "pixabay-v144313",
+        "pixabay-i427506",
+        "pixabay-i7816726"
+      ],
+      "sound": "arpa y chelo",
+      "sketch": [
+        "puerto",
+        "cobijo",
+        "forestal",
+        "tronco",
+        "encontró",
+        "salvan",
+        "madera",
+        "abandonadas",
+        "entendía",
+        "cumbre",
+        "decían",
+        "hombres",
+        "cabeza",
+        "abuelo",
+        "ruinas",
+        "resguardado",
+        "vecinos",
+        "conocer",
+        "pesadísimo",
+        "congelados",
+        "cargando",
+        "tormenta",
+        "llegar",
+        "amanecer",
+        "llevar",
+        "nochevieja",
+        "pastor",
+        "perdió",
+        "montaña",
+        "resistir",
+        "encender"
+      ],
+      "text": "Mi abuelo subía a la montaña cargando un leño pesadísimo. Lo ataba bajo la viga rota de una choza sin techo. Los vecinos decían que al viejo pastor se le había ido la cabeza. Nadie entendía para qué llevar madera seca a unas ruinas abandonadas. En Nochevieja cayó sobre el puerto una tormenta de nieve feroz. Un joven forestal se perdió en la cumbre con los pies congelados. Buscó cobijo en la choza y encontró aquel tronco resguardado del hielo. Pudo encender fuego y resistir el frío hasta el amanecer. Hay hombres que salvan vidas sin llegar a conocer jamás a nadie.",
+      "apuesta": "Prueba con texto íntegro de Gemini. Se quedarán si el leño a cuestas y la choza sin techo bastan para preguntarse por qué; dudo de la última frase, que es una moraleja",
+      "plan": {
+        "youtube": "2026-12-30T17:38:19+00:00",
+        "tiktok": "2026-12-30T17:38:19+00:00",
+        "instagram": "2026-12-30T17:38:19+00:00"
+      },
+      "posts": {
+        "instagram": "6b3541911ce30ac4b7050056",
+        "tiktok": "6b3542651ce30ac4b7056bff"
+      }
     }
   ]
 }
