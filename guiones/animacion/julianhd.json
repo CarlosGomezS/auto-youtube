@@ -1,0 +1,115 @@
+{
+ "nombre": "julianhd",
+ "formato": "vertical",
+ "personajes": {
+  "julian": "A 78-year-old man with neat grey side-parted hair, thick grey eyebrows, big ears, navy suit, white shirt and red bow tie.",
+  "carmen": "A 76-year-old woman with white hair in a high bun, rosy cheeks, pearl earrings, lilac knitted cardigan over a cream blouse.",
+  "lucia": "A 24-year-old woman with long auburn hair, big sad eyes and a light blue knitted turtleneck sweater."
+ },
+ "escenas": [
+  {
+   "quien": [
+    "julian",
+    "carmen"
+   ],
+   "dibujo": "Close-up of the old man with the navy suit and red bow tie and the old woman with the lilac cardigan face to face in profile three-quarter view, chest up, warm living room by a bright window, he looks at her with love and a shy smile, she looks at him with polite curiosity. No hands visible.",
+   "movimiento": "The old man smiles shyly and tenderly at the old woman, she tilts her head slightly with curiosity, one slow blink."
+  },
+  {
+   "quien": [
+    "julian"
+   ],
+   "dibujo": "Close-up portrait of the old man with the navy suit and red bow tie, chest up, in a sunny bedroom, combed hair, hopeful nervous closed-mouth smile, looking slightly to the side, a white daisy in his jacket pocket. No hands visible.",
+   "movimiento": "The old man takes a deep nervous breath, raises his eyebrows and smiles hopefully with his mouth closed, one slow blink."
+  },
+  {
+   "quien": [
+    "julian",
+    "carmen"
+   ],
+   "dibujo": "Over-the-shoulder close-up: the old man with the navy suit and red bow tie faces us, chest up, smiling gently with closed mouth and humble loving eyes, a white daisy in his jacket pocket; the back of the white hair of the old woman with the lilac cardigan out of focus in the foreground. Cozy living room. No hands visible.",
+   "movimiento": "The old man bows his head slightly and smiles warmly with his mouth closed, one slow blink, full of love."
+  },
+  {
+   "quien": [
+    "julian",
+    "carmen"
+   ],
+   "dibujo": "Close-up of the old woman with the lilac cardigan looking lost out of the window with sad empty eyes, soft window light on her face, and the old man with the navy suit and red bow tie beside her, slightly behind, looking at her with sadness and love. Chest up, no hands visible.",
+   "movimiento": "The old woman breathes softly with a lost look, the old man behind her lowers his eyes sadly, his chin trembles."
+  },
+  {
+   "quien": [
+    "carmen"
+   ],
+   "dibujo": "Close-up portrait of the old woman with the lilac cardigan, chest up, confused and curious expression, eyebrows slightly raised, closed mouth, looking at someone out of frame, armchair, bright window. No hands visible.",
+   "movimiento": "The old woman frowns gently, puzzled, tilts her head a little, one slow blink."
+  },
+  {
+   "quien": [
+    "julian",
+    "carmen"
+   ],
+   "dibujo": "Close-up of the old man with the navy suit and red bow tie and the old woman with the lilac cardigan side by side on a sofa laughing happily together, cheeks touching, eyes closed with joy, big smiles, sunny living room. Chest up, no hands visible.",
+   "movimiento": "They laugh softly together with their eyes closed, their shoulders and heads shake gently with joy."
+  },
+  {
+   "quien": [
+    "julian"
+   ],
+   "dibujo": "Close-up of the old man with the navy suit and red bow tie alone in a dim blue corridor, leaning his forehead on the wall, eyes closed, tears on his cheeks, closed trembling mouth, chest up. No hands visible.",
+   "movimiento": "The old man cries silently with his eyes closed, his chin trembles, a tear slides down his cheek, his chest rises and falls."
+  },
+  {
+   "quien": [
+    "lucia",
+    "julian"
+   ],
+   "dibujo": "Close-up in a corridor: the young woman with long auburn hair and a light blue sweater looks at the old man with the navy suit and red bow tie with worried teary eyes, he looks down with a sad tender face. Chest up, closed mouths, no hands visible.",
+   "movimiento": "The young woman looks at him with teary eyes, the old man breathes slowly and looks down, one slow blink."
+  },
+  {
+   "quien": [
+    "julian"
+   ],
+   "dibujo": "Close-up portrait of the old man with the navy suit and red bow tie, chest up, tears in his eyes and a tender closed-mouth smile, soft warm light, simple beige wall. No hands visible.",
+   "movimiento": "The old man smiles tenderly with his mouth closed, his eyes shine, one slow blink, a tear slides down his cheek."
+  },
+  {
+   "quien": [
+    "julian"
+   ],
+   "dibujo": "Close-up of the old man lying in bed, head on a white pillow, wearing blue striped pyjamas instead of the suit, no bow tie, tired sad open eyes looking at a white daisy in a glass on the bedside table, grey morning light, blanket up to his chest. No hands visible.",
+   "movimiento": "The sick old man breathes slowly under the blanket, his sad eyes stay on the flower, one slow blink."
+  },
+  {
+   "quien": [
+    "julian"
+   ],
+   "dibujo": "Close-up of the old man with the navy suit and red bow tie standing in a sunlit doorway, chest up, nervous hopeful face, closed mouth, a white daisy in his jacket pocket, warm backlight. No hands visible.",
+   "movimiento": "The old man swallows nervously, takes a small breath and raises his eyebrows with hope, one slow blink."
+  },
+  {
+   "quien": [
+    "carmen"
+   ],
+   "dibujo": "Close-up portrait of the old woman with the lilac cardigan, chest up, eyes shining with tears, tender smile with closed mouth, looking straight at us as if she recognizes someone, golden light. No hands visible.",
+   "movimiento": "The old woman smiles more and more with her mouth closed, her eyes fill with tears, a tear slides down her cheek, one slow blink."
+  },
+  {
+   "quien": [
+    "julian"
+   ],
+   "dibujo": "Close-up portrait of the old man with the navy suit and red bow tie, chest up, deeply moved, tears on his cheeks, bittersweet closed-mouth smile, eyes full of love, golden light. No hands visible.",
+   "movimiento": "The old man holds back his tears, his chin trembles, then he smiles softly with his mouth closed, a tear slides down his cheek."
+  },
+  {
+   "quien": [
+    "julian",
+    "carmen"
+   ],
+   "dibujo": "Close-up of the old man with the navy suit and red bow tie and the old woman with the lilac cardigan with their foreheads together, eyes closed, peaceful happy smiles, a white daisy in her hair, golden window light. Chest up, no hands visible.",
+   "movimiento": "They breathe softly with their foreheads together and their eyes closed, their smiles grow slowly, a tear slides down her cheek."
+  }
+ ]
+}

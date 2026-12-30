@@ -22,9 +22,11 @@ PHASES = ("reparto", "dibujos", "clips")
 CAST = ("Warm handcrafted 3D animated film still. Same type of doll as the reference image: identical art style and proportions, oversized round head, small short body, "
         "very large round glossy eyes, big soft round nose, chubby rosy cheeks, felt skin, wool textures, soft morning light, plain light beige background, vertical composition, "
         "front view, waist up, no text. But a completely different character, with a different face, hair and clothes: ")
-SCENE = (" Same warm handcrafted 3D animated film style as the reference, wool and felt textures, cinematic soft light, shallow depth of field, "
-         "{shape} composition, no text.")
-MOVE = ("Warm handcrafted 3D animated film. ", " Subtle, natural, slow motion of faces, eyes and hands, consistent characters, static camera, soft cinematic light.")
+SCENE = (" Same warm handcrafted 3D animated film style and same characters as the reference, wool and felt textures, both eyes clearly visible, aligned and looking the same way, "
+         "sharp focus on the faces, very high detail, cinematic soft light, {shape} composition, no text.")
+MOVE = ("Warm handcrafted 3D animated film, high detail. ", " Expressive faces with small, slow, natural movements. Mouths stay closed, nobody speaks. Eyes keep looking the same way. "
+        "Hands and arms stay still. Nothing new appears. Consistent characters, static camera.")
+SIZE = {"vertical": (704, 1280), "horizontal": (1280, 704)}  # el tamaño para el que está hecho el modelo: por debajo, ojos, bocas y manos se deforman
 HF = "https://huggingface.co"
 DRAW = {"klein.gguf": f"{HF}/unsloth/FLUX.2-klein-4B-GGUF/resolve/main/flux-2-klein-4b-Q4_K_M.gguf",
         "vae.safetensors": f"{HF}/Comfy-Org/vae-text-encorder-for-flux-klein-4b/resolve/main/split_files/vae/flux2-vae.safetensors",
@@ -103,7 +105,7 @@ def call(args: list[Any], label: str) -> bool:
 def draw(plan: dict[str, Any], names: list[str], phase: str, seed: int, cast: Path, out: Path) -> None:
     fetch(DRAW, Path("modelos"))
     shape = "vertical" if phase == "reparto" else plan["formato"]
-    w, h = (576, 1024) if shape == "vertical" else (1024, 576)
+    w, h = (576, 1024) if phase == "reparto" else SIZE[shape]
     for name in names:
         if phase == "reparto":
             prompt, refs, target = CAST + plan["personajes"][name], ["-r", ROOT / "assets" / "personajes" / (plan.get("modelo", {}).get(name, "julian") + ".png")], out / f"p-{name}.png"
@@ -127,8 +129,8 @@ def stretch(source: Path, target: Path, vertical: bool, slow: float = 1.7) -> bo
 def animate(plan: dict[str, Any], names: list[str], seed: int, drawings: Path, out: Path) -> None:
     fetch(ANIMATE, Path("modelos"))
     vertical = plan["formato"] == "vertical"
-    w, h = (512, 896) if vertical else (832, 480)
-    frames = int(plan.get("fotogramas") or (65 if vertical else 33))
+    w, h = SIZE[plan["formato"]]
+    frames = int(plan.get("fotogramas") or 33)  # corto: los fallos salen hacia el final de los clips largos
     for name in names:
         start, raw = Path("inicio.png"), Path("clip.avi")
         raw.unlink(missing_ok=True)
