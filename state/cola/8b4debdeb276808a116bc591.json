@@ -1,0 +1,36 @@
+{
+  "name": "8b4debdeb276808a116bc591",
+  "form": "long",
+  "file": "https://api.github.com/repos/CarlosGomezS/auto-youtube/releases/assets/970471797",
+  "thumb": "https://api.github.com/repos/CarlosGomezS/auto-youtube/releases/assets/970475011",
+  "body": {
+    "snippet": {
+      "title": "Su hijo le pidió que no fuera a la boda, y ella cocinaba el banquete",
+      "description": "Su hijo le pidió que no fuera a la boda. Lo que él no sabía es que ella era la cocinera del banquete.\n\nUna historia con humor y mucha verdad sobre una madre que siempre quería tener razón, un padre que también, y un plato de patatas.\n\n¿Hizo bien en callárselo?\n\nCapítulos\n00:00 Mejor no vengas\n01:15 La última palabra\n03:14 Ciento dieciocho\n05:03 La víspera\n06:40 El extractor\n08:24 Junto a los cubos\n10:29 Una hora\n12:19 Dos sillas\n14:21 El sitio de cada uno\n17:04 Los domingos malos\n\nRelato de ficción. Guion, voz y algunas imágenes creados con ayuda de inteligencia artificial.\n\n#boda #madresehijos #historiasemotivas",
+      "tags": [
+        "historias emotivas",
+        "relatos narrados",
+        "madres e hijos",
+        "boda",
+        "historia de familia",
+        "padres separados",
+        "cocinera",
+        "perdón",
+        "historias para reflexionar",
+        "relato corto",
+        "audiolibro en español",
+        "historias con humor"
+      ],
+      "categoryId": "27",
+      "defaultLanguage": "es",
+      "defaultAudioLanguage": "es"
+    },
+    "status": {
+      "privacyStatus": "private",
+      "publishAt": "2026-12-30T20:10:00+00:00",
+      "selfDeclaredMadeForKids": false,
+      "containsSyntheticMedia": true
+    }
+  },
+  "when": "2026-12-30T20:10:00+00:00"
+}
