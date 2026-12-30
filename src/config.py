@@ -89,8 +89,8 @@ def validate(cfg: dict[str, Any]) -> None:
     days_min, days_max = cfg["outliers"]["min_age_days"], cfg["outliers"]["max_age_days"]
     if not 0 <= days_min < days_max:
         raise ConfigError("outliers.min_age_days debe ser menor que outliers.max_age_days")
-    if cfg["content"]["format"] == "short" and cfg["content"]["target_seconds"]["short"] >= 60:
-        raise ConfigError("content.target_seconds.short debe ser menor de 60")
+    if cfg["content"]["format"] == "short" and cfg["content"]["target_seconds"]["short"] >= 88:
+        raise ConfigError("content.target_seconds.short debe ser menor de 88")
 
 
 def video_size(cfg: dict[str, Any]) -> tuple[int, int]:

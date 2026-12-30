@@ -33,7 +33,7 @@ GRADES = {
     # Nocturno: más oscuro y apagado, para no molestar con la luz apagada.
     "night": "eq=brightness=-0.07:contrast=0.94:saturation=0.8,colorbalance=rm=.03:bm=.02,vignette=PI/4.5",
 }
-SHORT_LIMIT = 59.0  # margen para que YouTube nunca lea 60 s o más
+SHORT_LIMIT = 88.0  # YouTube admite Shorts de hasta 3 minutos; 90 s es lo seguro en las tres redes
 
 
 @dataclass
@@ -178,7 +178,7 @@ def validate_video(path: Path, size: tuple[int, int], expected: float, limit: fl
 
 def build_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, workdir: Path,
                 narration: tts.Narration | None = None) -> BuiltVideo:
-    """Con `narration` se usa una voz ya grabada, sin límite de un minuto."""
+    """Con `narration` se usa una voz ya grabada, sin límite de duración."""
     output.mkdir(parents=True, exist_ok=True)
     workdir.mkdir(parents=True, exist_ok=True)
     size, fps = video_size(cfg), cfg["render"]["fps"]

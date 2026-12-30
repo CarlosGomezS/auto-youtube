@@ -50,7 +50,7 @@ def check(script: dict[str, Any], form: str) -> list[str]:
         base = {"suitable": True, "unsuitable_reason": "", "fiction": True, "thumbnail_prompt": "", "analysis": dict.fromkeys(("why_it_worked", "curiosity_gap", "pacing", "title_structure"), ""),
                 **{k: script[k] for k in ("topic", "original_angle", "title_variants", "title", "description", "tags", "thumbnail_text")},
                 "scenes": [{"narration": t, "visual_query": q} for t, q in rows]}
-        low, high = (80, 120) if form == "short" else (2300, 5600)
+        low, high = (80, 155) if form == "short" else (2300, 5600)
         errors = validate_script(base, min_words=low, max_words=high, spanish=form == "short")
         if script.get("fiction") is not True:
             errors.append("fiction debe ser true")

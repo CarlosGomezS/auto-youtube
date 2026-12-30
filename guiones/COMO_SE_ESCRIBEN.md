@@ -58,7 +58,8 @@ pueda ver, que se entienda a la primera, lenguaje de la calle); da hasta tres en
 repite si ninguno sirve, y el texto no se retoca salvo un error claro. Las imágenes se eligen a mano igual que en los demás. En `apuesta` se
 pone «Texto de Gemini» o «Texto de Claude», para medir quién gusta más.
 
-**Corto:** de 90 a 115 palabras, de 9 a 12 frases, una por plano, y la respuesta antes del final. Título de 35 a 70 caracteres; «Por qué…»
+**Corto:** de 90 a 150 palabras (de 50 a 80 segundos), una frase por plano. Que dure lo que necesite la historia para entenderse, ni más ni menos: no se
+recorta el porqué, y tampoco se alarga con frases que no cuentan nada. El motivo empieza a verse a los dos tercios, y la respuesta antes del final. Título de 35 a 70 caracteres; «Por qué…»
 es el que mejor va, pero no en todos. De los 2 del día, 1 a lo seguro y 1 que pruebe algo distinto.
 
 **Para que alguien pulse un largo.** Un corto le sale a la gente; un largo hay que elegirlo, así que el título y la miniatura son la mitad del
