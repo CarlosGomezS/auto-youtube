@@ -1,0 +1,77 @@
+name: Muñecos
+# Dibuja escenas con los personajes del canal, siempre iguales, a partir de su dibujo de referencia. FLUX.2 klein 4B (licencia Apache 2.0): gratis y sin claves.
+
+on:
+  workflow_dispatch:
+    inputs:
+      escenas:
+        description: "Una descripción en inglés por escena, separadas por ||"
+        type: string
+        required: true
+      personajes:
+        description: "Nombres de assets/personajes separados por espacios, p. ej. abuelo nieta"
+        type: string
+        default: "abuelo"
+      salida:
+        description: "Se guarda en la rama munecos-NOMBRE"
+        type: string
+        default: "prueba"
+      semilla:
+        type: string
+        default: "7"
+
+permissions:
+  contents: write
+
+jobs:
+  dibujar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      ESCENAS: ${{ inputs.escenas }}
+      PERSONAJES: ${{ inputs.personajes }}
+      SALIDA: ${{ inputs.salida }}
+      SEMILLA: ${{ inputs.semilla }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Preparar
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc
+          url=$(curl -sf -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/repos/leejet/stable-diffusion.cpp/releases/latest | python3 -c "
+          import json,sys
+          a=[x['browser_download_url'] for x in json.load(sys.stdin)['assets']]
+          print(next(u for u in a if 'inux' in u and 'x86_64' in u and not any(k in u.lower() for k in ('cuda','vulkan','rocm'))))")
+          mkdir -p sd modelos escenas; curl -sL "$url" -o sd.zip; unzip -q sd.zip -d sd
+          bajar() { python3 - "$1" "$2" "$3" <<'P'
+          import json, re, subprocess, sys, urllib.request
+          repo, pattern, out = sys.argv[1:]
+          names = [s["rfilename"] for s in json.load(urllib.request.urlopen(f"https://huggingface.co/api/models/{repo}"))["siblings"]]
+          name = next((n for n in names if re.search(pattern, n)), None) or sys.exit(f"{repo}: {names}"); print(repo, name, flush=True)
+          subprocess.run(["curl", "-sfL", f"https://huggingface.co/{repo}/resolve/main/{name}", "-o", out], check=True)
+          P
+          }
+          bajar unsloth/FLUX.2-klein-4B-GGUF 'Q4_K_M\.gguf$' modelos/klein.gguf
+          bajar Comfy-Org/vae-text-encorder-for-flux-klein-4b 'flux2-vae\.safetensors$' modelos/vae.safetensors
+          bajar unsloth/Qwen3-4B-GGUF 'Qwen3-4B-Q4_K_M\.gguf$' modelos/qwen.gguf
+          ls -la modelos
+      - name: Dibujar
+        run: |
+          bin=$(find sd -type f \( -name sd -o -name sd-cli \) | head -1); chmod +x "$bin"; export LD_LIBRARY_PATH=$(dirname "$bin")
+          python3 - "$bin" <<'P'
+          import os, re, subprocess, sys, time
+          refs = [f"assets/personajes/{n}.png" for n in os.environ["PERSONAJES"].split() if re.fullmatch(r"[a-z0-9-]+", n)]
+          for n, scene in enumerate(s.strip() for s in os.environ["ESCENAS"].split("||")):
+              if not scene: continue
+              t = time.time()
+              r = subprocess.run([sys.argv[1], "--diffusion-model", "modelos/klein.gguf", "--vae", "modelos/vae.safetensors", "--llm", "modelos/qwen.gguf", "-p", scene,
+                  *[x for ref in refs for x in ("-r", ref)], "--cfg-scale", "1.0", "--sampling-method", "euler", "--steps", "4", "-W", "576", "-H", "1024", "--diffusion-fa",
+                  "-s", re.sub(r"\D", "", os.environ["SEMILLA"]) or "7", "-o", f"escenas/{n}.png", "-t", str(os.cpu_count())], capture_output=True, text=True)
+              print(n, r.returncode, round(time.time() - t), "s"); print((r.stdout + r.stderr)[-2500:] if r.returncode else "", flush=True)
+          P
+          ls -la escenas; ls escenas/*.png
+      - name: Guardar en su rama
+        run: |
+          [[ "$SALIDA" =~ ^[a-z0-9-]+$ ]]
+          mkdir /tmp/rama && cp escenas/*.png /tmp/rama/ && cd /tmp/rama && git init -q -b "munecos-$SALIDA" && git add . && git -c user.name=auto -c user.email=auto@users.noreply.github.com commit -qm "Muñecos"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "munecos-$SALIDA"
