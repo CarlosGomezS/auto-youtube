@@ -38,8 +38,8 @@ Se trabaja en cadena: en cuanto esté el plan de un corto se lanza, y mientras s
   mover las manos o los brazos, coger ni dar cosas.
   Las lágrimas, ya en el dibujo («tears on her cheeks»), no cayendo: el clip va y vuelve, y subirían.
 - **Cortos:** una escena por frase, de 12 a 15.
-- **Largos:** de 60 a 70 escenas. Cada una lleva `"hasta": N`, la última frase que cubre, contando todas las frases del vídeo desde 1. De una a tres frases por
-  escena: que ninguna pase de unos 18 segundos (45 palabras) y las más cortas, en los momentos fuertes. Texto de 2.300 a 2.800 palabras: más largo no da tiempo.
+- **Largos:** de 50 a 60 escenas. Cada una lleva `"hasta": N`, la última frase que cubre, contando todas las frases del vídeo desde 1. De una a tres frases por
+  escena: que ninguna pase de unos 20 segundos (50 palabras) y las más cortas, en los momentos fuertes. Texto de 2.300 a 2.800 palabras: más largo no da tiempo.
 
 ## Los turnos
 
@@ -49,7 +49,7 @@ Se trabaja en cadena: en cuanto esté el plan de un corto se lanza, y mientras s
 - Fases: `reparto`, `dibujos`, `clips`. Resultado: rama `dibujos-NOMBRE` (p-tomas.png, 001.png…, portada.png) y rama `clips-NOMBRE` (001.mp4…, ya alargados).
 - `solo`: lo que se repite («003 011», «portada» o el nombre de un personaje), con otra semilla. Si se cambia el texto, subir antes el plan a `main`.
 - **Nunca más de 14 máquinas a la vez entre todos los turnos.** La cuenta tiene 20 y las comparte con otra app de Carlos que no puede esperar. Contarlas antes de lanzar.
-- Tiempos por pieza: personaje, 11 min; dibujo, unos 15; clip, unos 20 (todo a 704x1280 o 1280x704: por debajo de ese tamaño el modelo deforma ojos, bocas y manos). Más 3 de preparación por máquina. Cuando
+- Tiempos por pieza: personaje, 11 min; dibujo, 10-11; clip, unos 28 con la mejora de nitidez (se anima a 704x1280 o 1280x704: por debajo de ese tamaño el modelo deforma ojos, bocas y manos). Más 3 de preparación por máquina. Cuando
   una fase falla en alguna pieza, las demás se guardan igual: mirar cuáles faltan en la rama y pedir solo esas.
 
 ## Revisar: se mira TODO
@@ -64,6 +64,9 @@ Traer la rama (`git clone -q --depth 1 -b RAMA URL carpeta`) y juntar varias en 
   Mirar también TODOS los fotogramas seguidos de los ojos en un parpadeo: Carlos vio una pupila transparente que en la hoja no se notaba.
 - Lo que no cuadra se repite con otra semilla o con el texto más sencillo, dos veces como mucho. Si sigue mal, se alarga el clip bueno de la
   escena de al lado para que cubra esa frase. Nunca un dibujo quieto.
+
+**Cuentas de la noche:** 4 cortos (unas 52 escenas) son unas 3 h con 14 máquinas; los 2 largos (unas 110), unas 5 h más. Por eso los cortos van primero y los largos acaban por la mañana: salen a las 18:10 y a las 21:10.
+Todo debe estar programado a las 15:00 como muy tarde.
 
 ## Las portadas
 

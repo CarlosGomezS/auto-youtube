@@ -108,7 +108,7 @@ def call(args: list[Any], label: str) -> bool:
 def draw(plan: dict[str, Any], names: list[str], phase: str, seed: int, cast: Path, out: Path) -> None:
     fetch(DRAW, Path("modelos"))
     shape = "vertical" if phase == "reparto" else plan["formato"]
-    w, h = (576, 1024) if phase == "reparto" else SIZE[shape]
+    w, h = (576, 1024) if shape == "vertical" else (1024, 576)  # más grande tarda el doble y en el clip no se nota
     for name in names:
         if phase == "reparto":
             prompt, refs, target = CAST + plan["personajes"][name], ["-r", ROOT / "assets" / "personajes" / (plan.get("modelo", {}).get(name, "julian") + ".png")], out / f"p-{name}.png"
