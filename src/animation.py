@@ -132,8 +132,8 @@ def stretch(source: Path, target: Path, vertical: bool, slow: float = 1.6) -> bo
 def retouch(source: Path, target: Path, drop: str) -> bool:
     """Un clip bueno con algún fotograma malo (un párpado a medias, una mano que falla al final) se salva quitándolos."""
     gone = "+".join(f"between(n,{a},{b or a})" for a, _, b in (piece.partition("-") for piece in drop.split()))
-    width, height = (int(v) for v in subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0:s= ", str(source)],
-                                                    capture_output=True, text=True, check=True).stdout.split())
+    width, height = (int(v) for v in subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(source)],
+                                                    capture_output=True, text=True, check=True).stdout.strip().split(","))
     clean = target.with_name(f"{target.stem}_limpio.mp4")
     done = call(["ffmpeg", "-v", "error", "-y", "-i", source, "-vf", f"select='not({gone})',setpts=N/24/TB", "-r", 24, "-c:v", "libx264", "-crf", 10, "-pix_fmt", "yuv420p", clean],
                 f"quitar {drop}") and stretch(clean, target, height > width)

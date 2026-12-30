@@ -48,3 +48,12 @@ def test_cover_is_drawn_and_used(tmp_path):
     for vertical, size in ((True, (1080, 1920)), (False, (1280, 720))):
         with Image.open(build_doll_cover(tmp_path / "d.png", "Cada día, por primera vez", FONTS / "Baloo2.ttf", tmp_path / "p.jpg", vertical)) as image:
             assert image.size == size
+
+
+def test_retouch_drops_bad_frames(tmp_path):
+    import subprocess
+    source, target = tmp_path / "c.mp4", tmp_path / "f.mp4"
+    subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "testsrc=s=96x160:r=24:d=1", str(source)], check=True)
+    assert animation.retouch(source, target, "3 4 20-23")
+    seconds = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(target)], capture_output=True, text=True).stdout)
+    assert abs(seconds - 18 * 2 * 1.6 / 24) < 0.1
