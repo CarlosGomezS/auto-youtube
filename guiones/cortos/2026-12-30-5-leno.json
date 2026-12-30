@@ -1,0 +1,114 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "topic": "El leño en la choza abandonada",
+ "analysis": {
+  "why_it_worked": "Muestra una acción física extraña e incomprensible a simple vista que cobra sentido salvador durante una nevada mortal.",
+  "curiosity_gap": "Descubrir la razón por la que un anciano gasta sus últimas fuerzas en subir leña a una choza en ruinas.",
+  "pacing": "Comienza planteando el hábito absurdo, introduce el peligro inminente con la ventisca y resuelve con el fuego salvador.",
+  "title_structure": "Título interrogativo descriptivo con contraste entre el esfuerzo físico y el lugar abandonado."
+ },
+ "fiction": true,
+ "original_angle": "El sentido de la costumbre no se explica mediante notas ni objetos ocultos, sino a través del uso directo de la leña para salvar a un desconocido en peligro.",
+ "title_variants": [
+  "Por qué el pastor llevaba madera seca a un refugio roto",
+  "El viejo leño que esperaba en la choza abandonada",
+  "Por qué mi abuelo subía un leño pesado a la montaña"
+ ],
+ "title": "Por qué el pastor llevaba madera seca a un refugio roto",
+ "description": "El pastor subía cada semana con un leño pesado a una choza sin techo. Una historia de cuidado silencioso en los días de frío. ¿A quién te ha recordado este gesto tan humano?\n#relatos #historiasbonitas #historiasdevida",
+ "tags": [
+  "madera seca refugio",
+  "historia del pastor",
+  "relatos conmovedores",
+  "cuidados silenciosos",
+  "historias de invierno",
+  "relatos cortometraje",
+  "historias de montaña",
+  "abuelos y solidaridad",
+  "relatos en español",
+  "emoción y gratitud"
+ ],
+ "scenes": [
+  {
+   "narration": "Mi abuelo subía a la montaña cargando un leño pesadísimo.",
+   "visual_query": "old man carrying log",
+   "clips": [
+    "v53262"
+   ]
+  },
+  {
+   "narration": "Lo ataba bajo la viga rota de una choza sin techo.",
+   "visual_query": "ruined stone hut mountain",
+   "clips": [
+    "i4656384"
+   ]
+  },
+  {
+   "narration": "Los vecinos decían que al viejo pastor se le había ido la cabeza.",
+   "visual_query": "old men talking village",
+   "clips": [
+    "v42694"
+   ]
+  },
+  {
+   "narration": "Nadie entendía para qué llevar madera seca a unas ruinas abandonadas.",
+   "visual_query": "firewood pile hut",
+   "clips": [
+    "i3163292"
+   ]
+  },
+  {
+   "narration": "En Nochevieja cayó sobre el puerto una tormenta de nieve feroz.",
+   "visual_query": "snowstorm mountain night",
+   "clips": [
+    "v205617"
+   ]
+  },
+  {
+   "narration": "Un joven forestal se perdió en la cumbre con los pies congelados.",
+   "visual_query": "man walking snowstorm",
+   "clips": [
+    "i2080138"
+   ]
+  },
+  {
+   "narration": "Buscó cobijo en la choza y encontró aquel tronco resguardado del hielo.",
+   "visual_query": "lighting campfire hands",
+   "clips": [
+    "i540835"
+   ]
+  },
+  {
+   "narration": "Pudo encender fuego y resistir el frío hasta el amanecer.",
+   "visual_query": "campfire night cabin",
+   "clips": [
+    "v144313",
+    "i427506"
+   ]
+  },
+  {
+   "narration": "Hay hombres que salvan vidas sin llegar a conocer jamás a nadie.",
+   "visual_query": "old shepherd mountain",
+   "clips": [
+    "i7816726"
+   ]
+  }
+ ],
+ "thumbnail_prompt": "An elderly shepherd walking on a snowy mountain path carrying a heavy wooden log towards a ruined stone shelter, blue twilight cold light, moody cinematic atmosphere.",
+ "thumbnail_text": "EL LEÑO DEL PASTOR",
+ "visual_queries": [
+  "old man carrying heavy wood",
+  "wooden beam ruined cabin",
+  "old men talking outside",
+  "dry firewood cabin snow",
+  "snow blizzard mountain road",
+  "man walking blizzard snow",
+  "hands lighting firewood match",
+  "fireplace fire inside cabin",
+  "warm fire window snow"
+ ],
+ "field": "la montaña y el campo",
+ "style": "dos_vidas",
+ "apuesta": "Prueba con texto íntegro de Gemini. Se quedarán si el leño a cuestas y la choza sin techo bastan para preguntarse por qué; dudo de la última frase, que es una moraleja"
+}
