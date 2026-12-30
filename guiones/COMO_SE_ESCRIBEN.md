@@ -51,6 +51,8 @@ que no tienen sentido». Releídos, el fallo es que dejan demasiado sin decir. D
 - El motivo se dice con todas las letras, en una frase que entendería un niño de diez años. Nada de insinuarlo.
 - Siempre se sabe quién habla y de quién. Nada de «el» o «ella» si puede ser otra persona, ni diálogos seguidos sin decir quién contesta.
 - Frases completas. Como mucho dos de menos de cuatro palabras, y nunca seguidas.
+- **Entre corto y claro, gana claro** (Carlos: «del tamaño que tengas que hacerlos, pero que expliquen la idea bien»). Vale para los de Claude y los de Gemini.
+- Antes de darlo por bueno, releerlo sin mirar el título y responder: ¿quién es quién?, ¿qué hace?, ¿por qué? Si una respuesta no está dicha en el texto, falta una frase.
 - Prueba final: contar la historia en una sola frase con su porqué. Si no sale, o si hay que explicar algo, se reescribe.
 
 **De los 4 cortos del día, 2 llevan texto de Gemini,** para comparar en igualdad. Se piden con el flujo `guion.yml` (entrada `nota`: que cada frase se
