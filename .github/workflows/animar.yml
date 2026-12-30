@@ -53,7 +53,7 @@ jobs:
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc
           sudo fallocate -l 12G /mnt/extra && sudo chmod 600 /mnt/extra && sudo mkswap /mnt/extra >/dev/null && sudo swapon /mnt/extra || true
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          url=$(curl -s https://api.github.com/repos/leejet/stable-diffusion.cpp/releases/latest | python3 -c "
+          url=$(curl -sf -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/repos/leejet/stable-diffusion.cpp/releases/latest | python3 -c "
           import json,sys
           a=[x['browser_download_url'] for x in json.load(sys.stdin)['assets']]
           print(next(u for u in a if 'inux' in u and 'x86_64' in u and not any(k in u.lower() for k in ('cuda','vulkan','rocm'))))")
@@ -69,6 +69,8 @@ jobs:
           bajar hum-ma/Wan2.2-TI2V-5B-Turbo-GGUF 'Q4_K_M\.gguf$' modelos/wan.gguf
           bajar city96/umt5-xxl-encoder-gguf 'Q5_K_M\.gguf$' modelos/umt5.gguf
           bajar QuantStack/Wan2.2-TI2V-5B-GGUF '^VAE/.*\.safetensors$' modelos/vae.safetensors
+          git clone -q --depth 1 https://github.com/madebyollin/taehv tae && ls tae tae/safetensors || true
+          f=$(find tae -name 'taew2_2*.safetensors' | head -1); [ -n "$f" ] && cp "$f" modelos/tae.safetensors
           ls -la modelos
       - name: Dibujo de partida
         if: inputs.dibujo != ''
@@ -80,9 +82,12 @@ jobs:
         run: |
           bin=$(find sd -type f \( -name sd -o -name sd-cli \) | head -1); chmod +x "$bin"; export LD_LIBRARY_PATH=$(dirname "$bin")
           extra=(); [ -f inicio.png ] && extra=(-i inicio.png)
+          "$bin" --help 2>&1 | grep -iE -A2 "tae|vae" | head -40
+          # El decodificador ligero (TAEHV, licencia MIT): el normal tarda horas sin tarjeta gráfica.
+          [ -f modelos/tae.safetensors ] && extra+=(--tae modelos/tae.safetensors)
           time "$bin" -M vid_gen --diffusion-model modelos/wan.gguf --vae modelos/vae.safetensors --t5xxl modelos/umt5.gguf -p "$ESCENA" "${extra[@]}" \
             --cfg-scale 1.0 --sampling-method euler --steps 4 --flow-shift 5.0 -W "$((ANCHO+0))" -H "$((ALTO+0))" --video-frames "$((FOTOGRAMAS+0))" --fps 24 \
-            -s "$((SEMILLA+0))" -t "$(nproc)" --diffusion-fa --vae-tiling -v -o clip/clip.avi 2>&1 | tr '\r' '\n' | grep -v '^ *$' | tail -60
+            -s "$((SEMILLA+0))" -t "$(nproc)" --diffusion-fa --vae-tiling -v -o clip/clip.avi 2>&1 | tr '\r' '\n' | grep -E "INFO|WARN|ERROR|s/it|rror" | grep -vE "loading tensors" 
           ls -la clip; f=$(find clip -type f | head -1); ffmpeg -v error -y -i "$f" -c:v libx264 -crf 16 -pix_fmt yuv420p clip.mp4; ffprobe -v error -show_entries stream=width,height,nb_frames,duration -of default clip.mp4
       - name: Guardar en su rama
         run: |
