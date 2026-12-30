@@ -16,6 +16,7 @@ from .media import MediaError, download, ffmpeg, request
 
 log = logging.getLogger("visuales")
 
+OWN = "https://raw.githubusercontent.com/CarlosGomezS/auto-youtube"
 MAX_CLIP_BYTES = 80_000_000  # los 4K largos pesan demasiado para usar 3 segundos
 
 
@@ -98,7 +99,9 @@ class Pixabay:
         return [h for h in request("GET", url, params=params).json().get("hits", []) if is_real(h)]
 
     def by_id(self, name: str) -> Asset | None:
-        """Un plano concreto, elegido a mano: v123 (vídeo) o i123 (foto)."""
+        """Un plano concreto, elegido a mano: v123 (vídeo), i123 (foto) o d:rama/archivo (dibujo o clip propio, guardado en una rama de este repo)."""
+        if name.startswith("d:"):
+            return Asset(f"propio-{name[2:].replace('/', '-').rsplit('.', 1)[0]}", f"{OWN}/{name[2:]}", "video" if name.endswith(".mp4") else "image", "", "", "dibujo propio")
         for hit in request("GET", f"https://pixabay.com/api/{'videos/' if name[0] == 'v' else ''}", params={"key": self.key, "id": name[1:]}).json().get("hits", []):
             if name[0] == "i":
                 return Asset(f"pixabay-{name}", hit["largeImageURL"], "image", hit["user"], hit["pageURL"], hit.get("tags", ""), backup=spare_url(hit))
@@ -218,7 +221,8 @@ class VisualLibrary:
                 except (requests.RequestException, MediaError) as exc:
                     log.warning("Descarga fallida de %s: %s", asset.uid, exc)
                     continue
-                self.credits[asset.uid] = f"{asset.author} ({asset.page})"
+                if asset.page:
+                    self.credits[asset.uid] = f"{asset.author} ({asset.page})"
                 return target, "image" if asset.kind == "image" else "video"
         self.generated += 1
         return make_background(self.workdir / f"clip_{index:03d}.png", self.size, f"{query}{index}"), "image"
