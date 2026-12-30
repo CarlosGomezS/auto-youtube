@@ -19,8 +19,9 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
 PHASES = ("reparto", "dibujos", "clips")
-CAST = ("Warm handcrafted 3D animated film still, original stylized character with soft rounded proportions, wool and fabric textures, soft morning light, "
-        "plain light beige background, vertical composition, front view, waist up, no text. ")
+CAST = ("Warm handcrafted 3D animated film still. Same type of doll as the reference image: identical art style and proportions, oversized round head, small short body, "
+        "very large round glossy eyes, big soft round nose, chubby rosy cheeks, felt skin, wool textures, soft morning light, plain light beige background, vertical composition, "
+        "front view, waist up, no text. But a completely different character, with a different face, hair and clothes: ")
 SCENE = (" Same warm handcrafted 3D animated film style as the reference, wool and felt textures, cinematic soft light, shallow depth of field, "
          "{shape} composition, no text.")
 MOVE = ("Warm handcrafted 3D animated film. ", " Subtle, natural, slow motion of faces, eyes and hands, consistent characters, static camera, soft cinematic light.")
@@ -43,6 +44,7 @@ def problems(plan: dict[str, Any]) -> list[str]:
         errors.append("formato debe ser vertical u horizontal")
     cast = plan.get("personajes") or {}
     errors += [f"personaje mal escrito: {n}" for n, text in cast.items() if not re.fullmatch(r"[a-z0-9]+", n) or len(text) < 40]
+    errors += [f"modelo desconocido: {m}" for m in (plan.get("modelo") or {}).values() if not (ROOT / "assets" / "personajes" / f"{m}.png").exists()]
     if not plan.get("escenas"):
         errors.append("faltan las escenas")
     cover = plan.get("portada") or {}
@@ -104,7 +106,7 @@ def draw(plan: dict[str, Any], names: list[str], phase: str, seed: int, cast: Pa
     w, h = (576, 1024) if shape == "vertical" else (1024, 576)
     for name in names:
         if phase == "reparto":
-            prompt, refs, target = CAST + plan["personajes"][name], [], out / f"p-{name}.png"
+            prompt, refs, target = CAST + plan["personajes"][name], ["-r", ROOT / "assets" / "personajes" / (plan.get("modelo", {}).get(name, "julian") + ".png")], out / f"p-{name}.png"
         else:
             scene = plan["portada"] if name == "portada" else plan["escenas"][int(name) - 1]
             prompt, target = scene["dibujo"] + SCENE.format(shape=shape), out / f"{name}.png"

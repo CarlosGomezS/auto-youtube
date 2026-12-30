@@ -25,6 +25,8 @@ Se trabaja en cadena: en cuanto esté el plan de un corto se lanza, y mientras s
 - `nombre`: minúsculas, números y guiones, igual que el guion. `formato`: vertical (cortos) u horizontal (largos).
 - `personajes`: nombre corto en minúsculas sin tildes, y en inglés edad, pelo, cejas, ojos, un rasgo y una prenda de color distinta para cada uno. Si alguien sale con dos edades, son dos
   personajes («tomas» y «tomasjoven») con los mismos rasgos. Como mucho 3 juntos en una escena; con 2 sale mejor.
+- `modelo` (opcional): de quién se copia el TIPO de muñeco: `{"matilde": "carmen", "andres": "julian"}`. Son `julian` (por defecto), `carmen` y `lucia`, los de `assets/personajes/`. El
+  30/12, sin modelo, salieron más realistas, con la cabeza pequeña: no valen. Al mirar el reparto, ponerlos al lado de Julián: misma familia, pero otra persona.
 - `dibujo`: en inglés, qué se ve y qué cara pone cada uno, nombrándolos por su aspecto («the old man with the mustard waistcoat»), el lugar y la luz. Planos
   cercanos: la emoción está en la cara. Ropa y lugar iguales en escenas seguidas. Sin letras, números, espejos ni manos complicadas.
 - `movimiento`: en inglés, un solo gesto pequeño y la emoción («he lowers his eyes, a tear rolls down his cheek, his chin trembles»). No pedir que hablen, anden ni se den la vuelta.
@@ -40,7 +42,7 @@ Se trabaja en cadena: en cuanto esté el plan de un corto se lanza, y mientras s
 - Fases: `reparto`, `dibujos`, `clips`. Resultado: rama `dibujos-NOMBRE` (p-tomas.png, 001.png…, portada.png) y rama `clips-NOMBRE` (001.mp4…, ya alargados).
 - `solo`: lo que se repite («003 011», «portada» o el nombre de un personaje), con otra semilla. Si se cambia el texto, subir antes el plan a `main`.
 - **Nunca más de 14 máquinas a la vez entre todos los turnos.** La cuenta tiene 20 y las comparte con otra app de Carlos que no puede esperar. Contarlas antes de lanzar.
-- Tiempos por pieza: personaje, 6 min; dibujo vertical, 10-11; dibujo horizontal, 7-8; clip horizontal, unos 7; clip vertical, unos 20. Más 3 de preparación por máquina. Cuando
+- Tiempos por pieza: personaje, 11 min; dibujo vertical, 10-11; dibujo horizontal, 7-8; clip horizontal, unos 7; clip vertical, unos 20. Más 3 de preparación por máquina. Cuando
   una fase falla en alguna pieza, las demás se guardan igual: mirar cuáles faltan en la rama y pedir solo esas.
 
 ## Revisar: se mira TODO
