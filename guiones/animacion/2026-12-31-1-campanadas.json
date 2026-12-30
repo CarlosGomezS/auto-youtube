@@ -1,0 +1,139 @@
+{
+ "nombre": "2026-12-31-1-campanadas",
+ "formato": "vertical",
+ "personajes": {
+  "abuelo": "A cheerful 75-year-old man with a bald top and fluffy white hair on the sides, bushy white eyebrows, round thin glasses, warm brown eyes, a mustard yellow wool waistcoat over a white shirt.",
+  "madre": "A 43-year-old woman with dark brown hair in a low ponytail, thin dark eyebrows, tired kind brown eyes, small freckles, a moss green wool coat over a cream jumper.",
+  "nino": "A 10-year-old boy with messy short black hair, thick black eyebrows, big dark eyes, a gap in his freckles, a bright red knitted jumper.",
+  "vecina": "A nosy 60-year-old woman with short curly orange hair, thin arched eyebrows, green eyes, a purple quilted dressing gown.",
+  "madremayor": "A 65-year-old woman with dark grey hair in a low ponytail, thin eyebrows, kind brown eyes, small freckles, a moss green knitted cardigan over a cream blouse."
+ },
+ "modelo": {
+  "abuelo": "julian",
+  "madre": "lucia",
+  "nino": "lucia",
+  "vecina": "carmen",
+  "madremayor": "carmen"
+ },
+ "portada": {
+  "quien": [
+   "abuelo",
+   "madremayor"
+  ],
+  "dibujo": "The old grandfather with the mustard waistcoat and the older woman with the green cardigan with their cheeks together, very large faces in the upper half of the frame, both moved, happy tears on her cheeks, he smiles tenderly looking at her, dark warm New Year's Eve living room with tiny golden lights out of focus. Close-up, no hands visible."
+ },
+ "escenas": [
+  {
+   "quien": [
+    "abuelo"
+   ],
+   "dibujo": "The old grandfather with the mustard waistcoat wearing a small shiny golden paper party hat, big proud closed-mouth smile, looking straight at us, festive living room with golden lights, orange sunset light in the window behind him Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old grandfather with the mustard waistcoat smiles proudly and happily.",
+   "hasta": 1
+  },
+  {
+   "quien": [
+    "madre",
+    "abuelo",
+    "nino"
+   ],
+   "dibujo": "The woman with the green coat, the old grandfather with the mustard waistcoat and the boy with the red jumper side by side behind a table with small bowls of green grapes in front of them, all looking at us with soft smiles, festive living room, warm light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They smile softly and breathe gently.",
+   "hasta": 2
+  },
+  {
+   "quien": [
+    "abuelo"
+   ],
+   "dibujo": "The old grandfather with the mustard waistcoat with a mischievous joyful smile and wide bright eyes, a big shiny metal saucepan on the table in front of him, festive living room with golden lights Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old grandfather with the mustard waistcoat smiles more and more, eyes bright with joy.",
+   "hasta": 3
+  },
+  {
+   "quien": [
+    "vecina"
+   ],
+   "dibujo": "The neighbour with the purple dressing gown at her open window at dusk, one eyebrow raised, disapproving puzzled face, looking to the side Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The neighbour with the purple dressing gown frowns slightly, puzzled.",
+   "hasta": 4
+  },
+  {
+   "quien": [
+    "nino",
+    "abuelo"
+   ],
+   "dibujo": "The boy with the red jumper looks up with an annoyed confused face at the old grandfather with the mustard waistcoat, who looks back at him calmly with tender eyes, festive living room Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The boy looks at him confused, the old man smiles gently.",
+   "hasta": 5
+  },
+  {
+   "quien": [
+    "abuelo",
+    "madre"
+   ],
+   "dibujo": "The old grandfather with the mustard waistcoat in the foreground looks sideways with sad love; behind him the woman with the green coat by the front door, looking down, tired face, evening light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man looks at her sadly and breathes slowly.",
+   "hasta": 6
+  },
+  {
+   "quien": [
+    "madre"
+   ],
+   "dibujo": "The woman with the green coat wearing a white baker apron and a white baker cap instead of the coat, flour on her cheeks, tired eyes, alone in a small bakery at night with loaves of bread on shelves and orange oven glow, looking down Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The woman with the green coat breathes slowly, tired, and lowers her eyes.",
+   "hasta": 7
+  },
+  {
+   "quien": [
+    "abuelo",
+    "nino"
+   ],
+   "dibujo": "The old grandfather with the mustard waistcoat looks down at the boy with the red jumper with shining teary eyes and a sad tender face, the boy looks up at him with surprise, dim living room with golden lights Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man looks tenderly at the boy, his eyes shine.",
+   "hasta": 8
+  },
+  {
+   "quien": [
+    "abuelo"
+   ],
+   "dibujo": "The old grandfather with the mustard waistcoat looking straight at us, tears in his eyes, tender sad closed-mouth smile, soft lamp light, plain warm wall Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old grandfather with the mustard waistcoat smiles tenderly, his chin trembles slightly.",
+   "hasta": 9
+  },
+  {
+   "quien": [
+    "madre",
+    "abuelo",
+    "nino"
+   ],
+   "dibujo": "The woman with the green coat in the middle, between the old grandfather with the mustard waistcoat and the boy with the red jumper, their heads leaning together, happy peaceful smiles, golden sunset light in the window behind Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They smile and breathe softly with their heads together.",
+   "hasta": 10
+  },
+  {
+   "quien": [
+    "madremayor"
+   ],
+   "dibujo": "The older woman with the green cardigan on a sofa at night, looking to the side with wide shining eyes full of wonder, soft blue and golden light on her face, dark window with distant coloured fireworks out of focus Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The older woman with the green cardigan opens her eyes a little more, moved.",
+   "hasta": 11
+  },
+  {
+   "quien": [
+    "madremayor"
+   ],
+   "dibujo": "The older woman with the green cardigan crying with happiness, tears on her cheeks, trembling closed-mouth smile, a small bowl of green grapes on the table in front of her, night living room with golden lights Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The older woman with the green cardigan cries softly, her chin trembles, she smiles.",
+   "hasta": 12
+  },
+  {
+   "quien": [
+    "abuelo",
+    "madremayor"
+   ],
+   "dibujo": "The old grandfather with the mustard waistcoat and the older woman with the green cardigan cheek to cheek in a tender embrace, eyes closed, tears on their cheeks, peaceful smiles, golden lights of New Year's Eve behind them Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They breathe softly together with their eyes closed, smiling.",
+   "hasta": 13
+  }
+ ]
+}
