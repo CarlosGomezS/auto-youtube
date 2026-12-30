@@ -97,6 +97,14 @@
       "sent": "2026-12-30T17:52:06.203Z"
     },
     {
+      "id": "6b3450cfee76f8b08e3892db",
+      "updated": "2026-12-30T00:31:11.021Z",
+      "network": "instagram",
+      "title": "mi abuelo se sabía todas las respuestas y suspendió once veces el examen",
+      "url": "https://www.instagram.com/reel/Dhlmoa4u7OQ/",
+      "sent": "2026-12-30T21:21:07.698Z"
+    },
+    {
       "id": "6b3450cf57756705bf836ec6",
       "updated": "2026-12-30T00:31:11.432Z",
       "network": "tiktok",
@@ -977,7 +985,7 @@
       "averageTimeWatched": 3.97
     }
   ],
-  "buffer_fecha": "2026-12-30T21:15:07+00:00",
+  "buffer_fecha": "2026-12-30T23:32:36+00:00",
   "dias": {
     "2026-12-27": {
       "youtube": 863,
@@ -1001,6 +1009,12 @@
       "tiktok": 9,
       "instagram": 80,
       "suscriptores": 2320
+    },
+    "2026-12-31": {
+      "youtube": 455,
+      "tiktok": 0,
+      "instagram": 0,
+      "suscriptores": 2320
     }
   },
   "ultimas": {
@@ -1009,9 +1023,9 @@
     "youtube:BDty7O2pdzw": 61,
     "tiktok:BDty7O2pdzw": 2,
     "tiktok:K79R4Rd5qxE": 404,
-    "youtube:RO8H-y46srs": 64,
+    "youtube:RO8H-y46srs": 63,
     "tiktok:RO8H-y46srs": 2,
-    "youtube:AUsOnP5aQng": 1408,
+    "youtube:AUsOnP5aQng": 1406,
     "tiktok:AUsOnP5aQng": 832,
     "youtube:YlHgsBNRkts": 836,
     "tiktok:YlHgsBNRkts": 736,
@@ -1042,12 +1056,12 @@
     "instagram:vzzoGOX0yoI": 13,
     "instagram:krdZJI8Ia7Q": 2,
     "youtube:eKWcHKd5VR0": 210,
-    "youtube:JHY4L40oAYs": 1208,
+    "youtube:JHY4L40oAYs": 1209,
     "youtube:iGE87Eiep04": 973,
-    "youtube:Xl_SV3MXMt8": 21852,
+    "youtube:Xl_SV3MXMt8": 21857,
     "youtube:Q9J15kcVeIk": 101,
     "youtube:flh1QsSgCUk": 1019,
-    "youtube:xKTvh_CwdJs": 1846,
+    "youtube:xKTvh_CwdJs": 1845,
     "youtube:bLvpAyKhOZQ": 468,
     "youtube:P3O39IgY0fs": 1,
     "tiktok:eKWcHKd5VR0": 75,
@@ -1069,13 +1083,13 @@
     "instagram:xKTvh_CwdJs": 7,
     "instagram:WY5NA8mEEJ0": 9,
     "instagram:GcwD6iIbqnE": 6,
-    "youtube:GcwD6iIbqnE": 4280,
+    "youtube:GcwD6iIbqnE": 4313,
     "youtube:WY5NA8mEEJ0": 251,
     "youtube:O2QDc7WGLoo": 5,
     "youtube:CgyXhPWPa_w": 1,
     "youtube:niha8r0-vHE": 993,
     "youtube:uRmjPX248zk": 431,
-    "youtube:I_-xz7Ez2dc": 297,
+    "youtube:I_-xz7Ez2dc": 299,
     "instagram:niha8r0-vHE": 3,
     "tiktok:niha8r0-vHE": 499,
     "tiktok:GcwD6iIbqnE": 57,
@@ -1083,18 +1097,18 @@
     "instagram:uRmjPX248zk": 18,
     "instagram:I_-xz7Ez2dc": 3,
     "tiktok:I_-xz7Ez2dc": 576,
-    "youtube:nmkueKSxwaM": 233,
-    "youtube:awJKQ5OfJ0s": 1005,
-    "youtube:0VwUKnq9uJ8": 4,
+    "youtube:nmkueKSxwaM": 292,
+    "youtube:awJKQ5OfJ0s": 1006,
+    "youtube:0VwUKnq9uJ8": 12,
     "youtube:_7P_XhnHkvs": 3,
-    "youtube:5qLboNVWVs4": 236,
-    "youtube:mUVaffIPTIs": 1117,
-    "youtube:YNSKhtWpV_4": 174,
-    "youtube:S2ZvW42b-mA": 122,
+    "youtube:5qLboNVWVs4": 272,
+    "youtube:mUVaffIPTIs": 1331,
+    "youtube:YNSKhtWpV_4": 204,
+    "youtube:S2ZvW42b-mA": 188,
     "youtube:zpOJPJ2pdyk": 2,
     "youtube:vD4FSlgEsqQ": 1
   },
-  "fecha": "2026-12-30T22:56:41+00:00",
+  "fecha": "2026-12-30T23:32:36+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -1152,7 +1166,8 @@
     "2026-12-30T20": 744.0,
     "2026-12-30T21": 386.0,
     "2026-12-30T22": 1232.0,
-    "2026-12-30T23": 585.0
+    "2026-12-30T23": 585.0,
+    "2026-12-31T00": 455.0
   },
   "desconectadas": [],
   "avisados": {},
@@ -1346,19 +1361,19 @@
     "nmkueKSxwaM": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 233,
+      "vistas": 292,
       "cerrado": false
     },
     "awJKQ5OfJ0s": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 1005,
+      "vistas": 1006,
       "cerrado": false
     },
     "0VwUKnq9uJ8": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 4,
+      "vistas": 12,
       "cerrado": false
     },
     "_7P_XhnHkvs": {
@@ -1370,25 +1385,25 @@
     "5qLboNVWVs4": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 236,
+      "vistas": 272,
       "cerrado": false
     },
     "mUVaffIPTIs": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 1117,
+      "vistas": 1331,
       "cerrado": false
     },
     "YNSKhtWpV_4": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 174,
+      "vistas": 204,
       "cerrado": false
     },
     "S2ZvW42b-mA": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 122,
+      "vistas": 188,
       "cerrado": false
     },
     "zpOJPJ2pdyk": {
