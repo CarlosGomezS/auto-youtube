@@ -82,3 +82,9 @@ Todavía ninguna. La pista del gesto absurdo tiene seis vídeos a favor, pero se
 
 - «Empezar con una pregunta hace que funcione»: los folletos de farmacia también empezaban con una y no arrancaron.
 - «Lo que engancha es que dos lleven años sin hablarse»: el pescador va muy bien sin eso y los impresores, con eso, no. Queda como ayuda, no como causa.
+
+## Fallos de imagen que no hay que repetir
+
+- **30/12, la casa en venta (se publicó así, lo decidió Carlos).** Una furgoneta mal aparcada iba con una pareja joven en un banco, y un personaje de la familia, con un
+  retrato de estudio en blanco y negro con los hombros al aire. Antes de dar un largo por bueno: nada de retratos de estudio ni de moda, nada en blanco y negro suelto, y si la frase
+  nombra un objeto, se ve ese objeto o un sitio neutro, no gente cualquiera.
