@@ -57,41 +57,41 @@
       "text": "El abuelo jamás aprendió a encuadrar bien una sola foto. En cada cumpleaños, sacaba retratos movidos, torcidos y oscuros. De niños nos burlábamos al ver las copias en la mesa. En ninguna salíamos enteros; faltaba una frente o media sonrisa. Él las guardaba en una caja de latón con un cariño misterioso. Decía que eran perfectas, exactamente como las había vivido. Años después, al vaciar su armario, apareció aquella vieja cámara. Entre la funda había una pequeña nota escrita a lápiz. Jamás miraba por el visor. Disparaba apoyando el objetivo en su pecho para mirarnos fijamente a los ojos. Prefería una foto borrosa a perderse un segundo de nuestra alegría real.",
       "networks": {
         "youtube": {
-          "days": 2.7,
-          "views": 510,
+          "days": 3.7,
+          "views": 515,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-27T07:10:39Z",
           "public": true,
           "url": "https://youtu.be/8W0HCTJ27X0",
           "watch": 24,
-          "mark": 0.001
+          "mark": -0.036
         },
         "tiktok": {
-          "days": 2.3,
+          "days": 3.3,
           "views": 9,
           "sent": "2026-12-27T15:58:18.297Z",
-          "updated": "2026-12-29T11:07:44.309Z",
+          "updated": "2026-12-30T10:12:25.911Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724013380633120033",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 10.67,
-          "mark": -0.614
+          "mark": -1.101
         },
         "instagram": {
-          "days": 2.3,
+          "days": 3.3,
           "views": 106,
           "sent": "2026-12-27T15:56:02.625Z",
-          "updated": "2026-12-29T13:50:12.121Z",
+          "updated": "2026-12-30T13:50:22.242Z",
           "url": "https://www.instagram.com/reel/DhdTDGJOwso/",
           "likes": 1,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 3.66,
-          "mark": 1.176
+          "mark": 1.067
         }
       },
       "style": "relato",
@@ -99,7 +99,7 @@
       "sound": null,
       "retencion": {
         "media_s": 24,
-        "porcentaje": 48.1,
+        "porcentaje": 48.0,
         "suscriptores": 1,
         "pasan_del_arranque": 91,
         "mitad_s": 9.0,
@@ -133,7 +133,7 @@
           0.31,
           0.28
         ],
-        "se_quedan": 35.6,
+        "se_quedan": 35.5,
         "compartidos": 1
       },
       "rasgos": {
@@ -146,7 +146,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": 0.001
+      "score": -0.036
     },
     {
       "id": "BDty7O2pdzw",
@@ -161,49 +161,49 @@
       "text": "Tras las fiestas, ordenando la cómoda de mi madre, encontré un sobre olvidado. Estaba lleno de billetes usados, doblados con paciencia durante años. Me extrañó ver tanto dinero guardado en el fondo, sin motivo aparente. Ella siempre ajustaba las cuentas del mes y nunca compraba nada para sí misma. Abrí una pequeña libreta que acompañaba a los billetes. Cada fecha anotada correspondía a una urgencia de sus hijos o nietos. No era dinero para caprichos, sino su colchón para rescatarnos sin avisar. Su mayor riqueza nunca fue lo que guardó, sino lo que estuvo dispuesta a dar.",
       "networks": {
         "youtube": {
-          "days": 2.7,
+          "days": 3.7,
           "views": 61,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-27T07:15:44Z",
           "public": true,
           "url": "https://youtu.be/BDty7O2pdzw",
-          "watch": 37,
-          "mark": -2.08
+          "watch": 39,
+          "mark": -2.157
         },
         "tiktok": {
-          "days": 2.3,
+          "days": 3.3,
           "views": 2,
           "sent": "2026-12-27T16:19:43.665Z",
-          "updated": "2026-12-29T11:07:44.309Z",
+          "updated": "2026-12-30T10:12:25.911Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724018913763265831",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 2.93,
-          "mark": -1.72
+          "mark": -2.207
         },
         "instagram": {
-          "days": 2.3,
+          "days": 3.3,
           "views": 4,
           "sent": "2026-12-27T16:17:45.681Z",
-          "updated": "2026-12-29T13:50:12.131Z",
+          "updated": "2026-12-30T13:50:22.221Z",
           "url": "https://www.instagram.com/reel/DhdVV_6NrrH/",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 5.71,
-          "mark": -0.164
+          "mark": -0.309
         }
       },
       "style": "objeto",
       "field": "madres y padres",
       "sound": null,
       "retencion": {
-        "media_s": 37,
-        "porcentaje": 81.2,
+        "media_s": 39,
+        "porcentaje": 86.3,
         "suscriptores": 0,
         "pasan_del_arranque": 88,
         "mitad_s": 40.5,
@@ -237,7 +237,7 @@
           0.48,
           0.4
         ],
-        "se_quedan": 34.5,
+        "se_quedan": 32.8,
         "compartidos": 0
       },
       "rasgos": {
@@ -250,7 +250,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -2.08
+      "score": -2.157
     },
     {
       "id": "K79R4Rd5qxE",
@@ -265,30 +265,30 @@
       "text": "En el fondo del desván encontré la vieja hucha de hojalata que creía perdida. Sonaba pesada, llena de aquellas monedas antiguas que ya no sirven para comprar nada. Las volqué sobre la mesa de madera con una sonrisa llena de nostalgia. Entre el metal apareció una nota doblada con la letra temblorosa de mi abuelo. Decía que cada una de esas monedas equivalía al paquete de tabaco que decidió no comprar. Durante años me regalaba dulces mientras él se negaba su propio vicio en silencio. Aquel dinero nunca fue una gran fortuna. Era el peso exacto de alguien que ya estaba pagando mi mañana.",
       "networks": {
         "tiktok": {
-          "days": 2.4,
+          "days": 3.3,
           "views": 404,
           "sent": "2026-12-27T15:31:11.555Z",
-          "updated": "2026-12-29T11:07:44.309Z",
+          "updated": "2026-12-30T10:12:25.911Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724006558975266081",
           "likes": 2,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 2.75,
-          "mark": 1.89
+          "mark": 1.273
         },
         "instagram": {
-          "days": 2.4,
+          "days": 3.3,
           "views": 6,
           "sent": "2026-12-27T15:29:50.680Z",
-          "updated": "2026-12-29T13:50:12.115Z",
+          "updated": "2026-12-30T13:50:22.197Z",
           "url": "https://www.instagram.com/reel/DhdQDLTBA8t/",
           "likes": 1,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 4.27,
-          "mark": -0.176
+          "mark": -0.321
         }
       },
       "style": "recuerdo",
@@ -319,49 +319,49 @@
       "text": "El viejo relojero apagó la luz dejando sus relojes cinco minutos adelantados. El barrio entero pensó que al anciano se le había ido la cabeza. Nadie entendía por qué adelantaba las manecillas antes de cerrar para siempre. En la pared aún colgaba el horario de los autobuses de la mañana. Cada día, los vecinos corrían al trabajo mirando de reojo ese escaparate. Creían que era tarde, apretaban el paso, y siempre llegaban a tiempo. Él nunca dijo nada. Solo les regalaba cinco minutos cada mañana. A veces, el mayor acto de amor es silencioso y lleva cuerda.",
       "networks": {
         "youtube": {
-          "days": 2.6,
+          "days": 3.6,
           "views": 64,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-27T08:40:59Z",
           "public": true,
           "url": "https://youtu.be/RO8H-y46srs",
-          "watch": 19,
-          "mark": -2.271
+          "watch": 23,
+          "mark": -2.231
         },
         "tiktok": {
-          "days": 2.3,
+          "days": 3.3,
           "views": 2,
           "sent": "2026-12-27T16:29:38.329Z",
-          "updated": "2026-12-29T11:07:44.309Z",
+          "updated": "2026-12-30T10:12:25.911Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724021463757458727",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 1.51,
-          "mark": -2.051
+          "mark": -2.5
         },
         "instagram": {
-          "days": 2.3,
+          "days": 3.3,
           "views": 6,
           "sent": "2026-12-27T16:27:23.718Z",
-          "updated": "2026-12-29T13:50:12.132Z",
+          "updated": "2026-12-30T13:50:22.256Z",
           "url": "https://www.instagram.com/reel/DhdWeKIpNLR/",
           "likes": 1,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 5.01,
-          "mark": -0.096
+          "mark": -0.241
         }
       },
       "style": "gesto",
       "field": "trabajo y barrio",
       "sound": "piano y cuerdas",
       "retencion": {
-        "media_s": 19,
-        "porcentaje": 48.5,
+        "media_s": 23,
+        "porcentaje": 56.4,
         "suscriptores": 1,
         "pasan_del_arranque": 95,
         "mitad_s": 11.9,
@@ -395,7 +395,7 @@
           0.15,
           0.15
         ],
-        "se_quedan": 27.6,
+        "se_quedan": 28.4,
         "compartidos": 0
       },
       "rasgos": {
@@ -408,7 +408,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -2.271
+      "score": -2.231
     },
     {
       "id": "AUsOnP5aQng",
@@ -423,40 +423,40 @@
       "text": "¿Por qué mi hermano mayor dejó esa franja de tierra sin sembrar? Llevábamos veinte años sin cruzarnos ni una sola palabra. Nos separamos tras repartir el viejo campo familiar. Yo creía que era puro orgullo de los dos. Hoy, al preparar la tierra antes de Nochevieja, miré mejor. Aquella linde intacta era el paso exacto hacia el abrevadero. Él la dejó libre para que mis ovejas pudieran beber. Caminé hasta su puerta con el corazón en un puño. Él solo me abrió y dijo que ya refrescaba. A veces el rencor calla, pero el cuidado permanece.",
       "networks": {
         "youtube": {
-          "days": 2.6,
-          "views": 1395,
-          "likes": 29,
+          "days": 3.6,
+          "views": 1408,
+          "likes": 30,
           "comments": 0,
           "sent": "2026-12-27T08:46:51Z",
           "public": true,
           "url": "https://youtu.be/AUsOnP5aQng",
           "watch": 32,
-          "mark": 1.355
+          "mark": 1.323
         },
         "instagram": {
-          "days": 2.4,
+          "days": 3.3,
           "views": 13,
           "sent": "2026-12-27T15:18:24.282Z",
-          "updated": "2026-12-29T13:50:12.111Z",
+          "updated": "2026-12-30T13:50:22.230Z",
           "url": "https://www.instagram.com/reel/DhdOiSPhHsy/",
           "likes": 2,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 23.02,
-          "mark": 1.03
+          "mark": 0.884
         },
         "tiktok": {
-          "days": 2.4,
+          "days": 3.4,
           "views": 832,
           "sent": "2026-12-27T14:24:43.310Z",
-          "updated": "2026-12-29T11:07:44.309Z",
+          "updated": "2026-12-30T10:12:25.911Z",
           "url": "https://tiktok.com/@unminparasentir/video/7723989269114522919",
           "likes": 15,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 15.52,
+          "watch": 15.57,
           "mark": 2.5
         }
       },
@@ -465,7 +465,7 @@
       "sound": "guitarra y cuerdas",
       "retencion": {
         "media_s": 32,
-        "porcentaje": 82.8,
+        "porcentaje": 83.6,
         "suscriptores": 2,
         "pasan_del_arranque": 90,
         "mitad_s": 27.7,
@@ -499,7 +499,7 @@
           0.44,
           0.39
         ],
-        "se_quedan": 54.2,
+        "se_quedan": 54.0,
         "compartidos": 3
       },
       "rasgos": {
@@ -512,7 +512,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": 1.355
+      "score": 1.323
     },
     {
       "id": "YlHgsBNRkts",
@@ -527,34 +527,34 @@
       "text": "Cada noche de invierno, Manuel desviaba el último autobús dos minutos. Entraba en una calleja a oscuras y encendía un segundo las luces largas. Ningún pasajero bajaba allí jamás, ni había parada. Para los vecinos, era solo un motor encendido a medianoche. Pero en la segunda planta, una anciana esperaba en penumbra. Con su vista cansada, ya no alcanzaba a ver el reloj. Cuando la luz amarilla cruzaba el techo, ella sonreía satisfecha. Sabía que el último viaje había pasado sin novedad y ya podía descansar. A veces, velar por alguien cabe en un destello.",
       "networks": {
         "youtube": {
-          "days": 2.6,
-          "views": 833,
-          "likes": 11,
+          "days": 3.6,
+          "views": 836,
+          "likes": 12,
           "comments": 0,
           "sent": "2026-12-27T08:52:21Z",
           "public": true,
           "url": "https://youtu.be/YlHgsBNRkts",
           "watch": 23,
-          "mark": 0.539
+          "mark": 0.504
         },
         "instagram": {
-          "days": 2.4,
+          "days": 3.4,
           "views": 3,
           "sent": "2026-12-27T15:04:56.266Z",
-          "updated": "2026-12-29T13:50:12.114Z",
+          "updated": "2026-12-30T13:50:22.222Z",
           "url": "https://www.instagram.com/reel/DhdNE0MhWik/",
           "likes": 2,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 3.77,
-          "mark": -0.446
+          "mark": -0.591
         },
         "tiktok": {
-          "days": 2.4,
+          "days": 3.4,
           "views": 736,
           "sent": "2026-12-27T14:11:37.535Z",
-          "updated": "2026-12-29T11:07:44.309Z",
+          "updated": "2026-12-30T10:12:25.911Z",
           "url": "https://tiktok.com/@unminparasentir/video/7723985880431578401",
           "likes": 22,
           "shares": 0,
@@ -569,7 +569,7 @@
       "sound": "caja de música",
       "retencion": {
         "media_s": 23,
-        "porcentaje": 54.6,
+        "porcentaje": 53.9,
         "suscriptores": 2,
         "pasan_del_arranque": 91,
         "mitad_s": 10.8,
@@ -603,7 +603,7 @@
           0.27,
           0.23
         ],
-        "se_quedan": 44.4,
+        "se_quedan": 43.8,
         "compartidos": 0
       },
       "rasgos": {
@@ -616,7 +616,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": 0.539
+      "score": 0.504
     },
     {
       "id": "qVoxK0-q4x8",
@@ -675,49 +675,49 @@
       "text": "Hoy se han abrazado en la plaza tras treinta años de silencio. Entre sus dedos temblorosos sostenían una carta con un sello gastado. Ayer, al mover un estante de la estafeta, el cartero encontró ese sobre. Llevaba tres décadas escondido en una grieta del suelo. En aquellas líneas, ella le pedía que no subiera a aquel tren. Durante años, los dos creyeron que el otro prefirió callar. Una simple carta perdida guardaba la verdad que los separó. Hay miradas que no envejecen cuando el perdón llega a tiempo.",
       "networks": {
         "youtube": {
-          "days": 2.6,
+          "days": 3.5,
           "views": 134,
           "likes": 3,
           "comments": 0,
           "sent": "2026-12-27T10:40:13Z",
           "public": true,
           "url": "https://youtu.be/EAH4DHJD0tY",
-          "watch": 30,
-          "mark": -0.795
+          "watch": 29,
+          "mark": -0.855
         },
         "instagram": {
-          "days": 2.4,
+          "days": 3.3,
           "views": 7,
           "sent": "2026-12-27T15:13:51.313Z",
-          "updated": "2026-12-29T13:50:12.112Z",
+          "updated": "2026-12-30T13:50:22.211Z",
           "url": "https://www.instagram.com/reel/DhdOKqHhf1M/",
           "likes": 1,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 2.49,
-          "mark": -0.385
+          "mark": -0.53
         },
         "tiktok": {
-          "days": 2.4,
+          "days": 3.4,
           "views": 733,
           "sent": "2026-12-27T14:18:58.801Z",
-          "updated": "2026-12-29T11:07:44.309Z",
+          "updated": "2026-12-30T10:12:25.911Z",
           "url": "https://tiktok.com/@unminparasentir/video/7723987791956331815",
           "likes": 9,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 4.39,
-          "mark": 2.5
+          "mark": 2.191
         }
       },
       "style": "reencuentro",
       "field": "amor que llega",
       "sound": "arpa y chelo",
       "retencion": {
-        "media_s": 30,
-        "porcentaje": 64.5,
+        "media_s": 29,
+        "porcentaje": 61.6,
         "suscriptores": 1,
         "pasan_del_arranque": 96,
         "mitad_s": 17.3,
@@ -751,7 +751,7 @@
           0.33,
           0.27
         ],
-        "se_quedan": 50.8,
+        "se_quedan": 50.7,
         "compartidos": 0
       },
       "rasgos": {
@@ -764,7 +764,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -0.795
+      "score": -0.855
     },
     {
       "id": "FaxDopQprBo",
@@ -779,49 +779,49 @@
       "text": "¿Por qué mi madre guardaba cada folleto de la farmacia en una caja? Al vaciar sus cajones aparecieron cuadernos con renglones muy torcidos. Eran letras infantiles firmadas con su nombre, con pulso tembloroso. Pensé que eran tareas perdidas de cuando éramos pequeños. Pero la fecha de la última libreta era de hace unos meses. De mayor, había aprendido a juntar las vocales despacio. Lo hacía a escondidas, sentada en la cocina, con una lupa. Nunca nos leyó cuentos porque a ella nadie le enseñó a leer. Ahora entiendo por qué sonreía tanto cuando le regalábamos libros. Quería descifrar el mundo para leernos la vida en voz alta.",
       "networks": {
         "youtube": {
-          "days": 2.6,
+          "days": 3.5,
           "views": 68,
           "likes": 2,
           "comments": 0,
           "sent": "2026-12-27T10:55:07Z",
           "public": true,
           "url": "https://youtu.be/FaxDopQprBo",
-          "watch": 29,
-          "mark": -1.843
+          "watch": 31,
+          "mark": -1.87
         },
         "tiktok": {
-          "days": 2.3,
+          "days": 3.3,
           "views": 23,
           "sent": "2026-12-27T16:09:39.402Z",
-          "updated": "2026-12-29T11:07:44.309Z",
+          "updated": "2026-12-30T10:12:25.911Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724016151352708385",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 2.49,
-          "mark": -0.789
+          "mark": -1.277
         },
         "instagram": {
-          "days": 2.3,
+          "days": 3.3,
           "views": 12,
           "sent": "2026-12-27T16:07:37.673Z",
-          "updated": "2026-12-29T13:50:12.124Z",
+          "updated": "2026-12-30T13:50:22.240Z",
           "url": "https://www.instagram.com/reel/DhdULQ7PAsR/",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 9.8,
-          "mark": 0.558
+          "mark": 0.413
         }
       },
       "style": "reflexion",
       "field": "madres e hijos",
       "sound": "piano y chelo",
       "retencion": {
-        "media_s": 29,
-        "porcentaje": 50.1,
+        "media_s": 31,
+        "porcentaje": 52.6,
         "suscriptores": 0,
         "pasan_del_arranque": 92,
         "mitad_s": 13.0,
@@ -855,7 +855,7 @@
           0.25,
           0.25
         ],
-        "se_quedan": 30.3,
+        "se_quedan": 30.9,
         "compartidos": 0
       },
       "rasgos": {
@@ -868,7 +868,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -1.843
+      "score": -1.87
     },
     {
       "id": "I9HQuVit4zU",
@@ -883,41 +883,41 @@
       "text": "Mi padre guardaba billetes de tren gastados en el fondo de la cartera. Todos estaban caducados desde hacía años. Ninguno servía ya para viajar a ninguna parte. Me extrañó ver tantos papeles inútiles. Hasta que miré la fecha exacta del último cartón. Coincidía con el día de aquella función escolar. Yo creí que él no había podido venir por trabajo. Pero allí estaba su asiento pagado, en la última fila. Viajó horas solo para verme actuar sin que yo le viera. Nunca me dijo que estuvo allí. Solo guardó el billete para recordar que nunca me dejó solo.",
       "networks": {
         "youtube": {
-          "days": 2.5,
-          "views": 364,
+          "days": 3.5,
+          "views": 365,
           "likes": 10,
           "comments": 0,
           "sent": "2026-12-27T11:04:32Z",
           "public": true,
           "url": "https://youtu.be/I9HQuVit4zU",
           "watch": 32,
-          "mark": -0.16
+          "mark": -0.199
         },
         "tiktok": {
-          "days": 2.4,
+          "days": 3.3,
           "views": 731,
           "sent": "2026-12-27T15:24:49.310Z",
-          "updated": "2026-12-29T11:07:44.309Z",
+          "updated": "2026-12-30T10:12:25.911Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724004746834611489",
           "likes": 15,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 3.02,
-          "mark": 2.5
+          "mark": 2.08
         },
         "instagram": {
-          "days": 2.4,
+          "days": 3.3,
           "views": 7,
           "sent": "2026-12-27T15:22:55.005Z",
-          "updated": "2026-12-29T13:50:12.107Z",
+          "updated": "2026-12-30T13:50:22.220Z",
           "url": "https://www.instagram.com/reel/DhdPQRSusjR/",
           "likes": 1,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 5.7,
-          "mark": 0.029
+          "mark": -0.116
         }
       },
       "style": "historia",
@@ -925,7 +925,7 @@
       "sound": "celesta y cuerdas",
       "retencion": {
         "media_s": 32,
-        "porcentaje": 71.2,
+        "porcentaje": 70.2,
         "suscriptores": 0,
         "pasan_del_arranque": 86,
         "mitad_s": 17.5,
@@ -959,7 +959,7 @@
           0.38,
           0.36
         ],
-        "se_quedan": 45.3,
+        "se_quedan": 45.4,
         "compartidos": 0
       },
       "rasgos": {
@@ -972,7 +972,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": -0.16
+      "score": -0.199
     },
     {
       "id": "vzzoGOX0yoI",
@@ -987,7 +987,7 @@
       "text": "Yo creía que aquellos guantes de lana colgados del farol eran un despiste. Cada fin de año, mientras el pueblo entero brindaba, mi quitanieves limpiaba la plaza. El frío cortaba la cara y mis manos apenas respondían al volante. Aun así, junto a la bombilla, siempre aparecía un par limpio y seco. Hasta que una medianoche vi una luz encendida en la antigua relojería. El viejo relojero me miraba tiritar desde su mesa de trabajo. Él tejía cada par pensando en mis manos durante la helada. Hay quien cuida de los demás sin hacer ningún ruido.",
       "networks": {
         "youtube": {
-          "days": 2.5,
+          "days": 3.5,
           "views": 40,
           "likes": 0,
           "comments": 0,
@@ -995,33 +995,33 @@
           "public": true,
           "url": "https://youtu.be/vzzoGOX0yoI",
           "watch": 17,
-          "mark": -2.437
+          "mark": -2.5
         },
         "instagram": {
-          "days": 2.4,
-          "views": 11,
+          "days": 3.4,
+          "views": 13,
           "sent": "2026-12-27T14:56:02.369Z",
-          "updated": "2026-12-29T13:50:12.130Z",
+          "updated": "2026-12-30T13:50:22.207Z",
           "url": "https://www.instagram.com/reel/DhdMLbGufHW/",
           "likes": 1,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 6.59,
-          "mark": 0.313
+          "watch": 6,
+          "mark": 0.212
         },
         "tiktok": {
-          "days": 2.5,
+          "days": 3.4,
           "views": 722,
           "sent": "2026-12-27T13:15:22.944Z",
-          "updated": "2026-12-29T11:07:44.309Z",
+          "updated": "2026-12-30T10:12:25.911Z",
           "url": "https://tiktok.com/@unminparasentir/video/7723971386414271777",
           "likes": 11,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 3.97,
-          "mark": 2.5
+          "mark": 2.157
         }
       },
       "style": "carta",
@@ -1042,7 +1042,7 @@
         "hora": "a mediodía",
         "dia": "en fin de semana"
       },
-      "score": -2.437
+      "score": -2.5
     },
     {
       "id": "krdZJI8Ia7Q",
@@ -1064,45 +1064,85 @@
       "text": "En la imprenta, Andrés y Julián llevaban veinte años sin hablarse. Trabajaban enfrentados, separados por el ruido tenue del taller. Todos los libros salían con un margen en blanco extrañamente ancho. El nuevo aprendiz creía que era una torpe manía de ancianos. Cuando Andrés se jubiló, el joven fue a corregir la máquina. Al mover las guías, descubrió las manchas sobre la mesa. Ese hueco libre permitía a Julián apoyar su mano zurda. Veinte años de silencio protegiendo el trabajo del otro.",
       "networks": {
         "youtube": {
-          "days": 1.5,
-          "views": 428,
+          "days": 2.5,
+          "views": 434,
           "likes": 4,
           "comments": 0,
           "sent": "2026-12-28T12:10:23Z",
           "public": true,
           "url": "https://youtu.be/krdZJI8Ia7Q",
-          "mark": -0.129
+          "watch": 50,
+          "mark": 0.078
         },
         "tiktok": {
-          "days": 1.5,
+          "days": 2.5,
           "views": 2,
           "sent": "2026-12-28T12:02:38.664Z",
-          "updated": "2026-12-29T11:07:44.309Z",
+          "updated": "2026-12-30T10:12:25.911Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724323802695437601",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 4.63,
-          "mark": -1.491
+          "mark": -1.978
         },
         "instagram": {
-          "days": 1.5,
+          "days": 2.5,
           "views": 2,
           "sent": "2026-12-28T12:21:01.357Z",
-          "updated": "2026-12-29T13:50:12.133Z",
+          "updated": "2026-12-30T13:50:22.203Z",
           "url": "https://www.instagram.com/reel/DhffPWSRRwg/",
           "likes": 1,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 1.55,
-          "mark": -0.97
+          "mark": -1.116
         }
       },
       "style": "relato",
       "field": "compañeros de trabajo",
       "sound": "piano y cuerdas",
+      "retencion": {
+        "media_s": 50,
+        "porcentaje": 104.0,
+        "suscriptores": 1,
+        "pasan_del_arranque": 86,
+        "mitad_s": 34.3,
+        "caida_s": 4.9,
+        "caida": 17,
+        "frase": "Andrés y Julián llevaban veinte años sin hablarse. Trabajaban enfrentados, separados por el ruido",
+        "curva": [
+          1.0,
+          0.91,
+          0.83,
+          0.72,
+          0.67,
+          0.62,
+          0.58,
+          0.57,
+          0.56,
+          0.55,
+          0.55,
+          0.53,
+          0.52,
+          0.52,
+          0.52,
+          0.51,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.49,
+          0.49,
+          0.48,
+          0.47,
+          0.47
+        ],
+        "se_quedan": 36.7,
+        "compartidos": 0
+      },
       "rasgos": {
         "titulo": "nombra a una persona o un objeto",
         "titulo_largo": "título de 7 a 10 palabras",
@@ -1113,7 +1153,7 @@
         "hora": "a mediodía",
         "dia": "entre semana"
       },
-      "score": -0.129
+      "score": 0.078
     },
     {
       "id": "eKWcHKd5VR0",
@@ -1135,45 +1175,85 @@
       "text": "Guardo dos billetes sin nombre para el último tren de la costa. Los pasajeros creen que es una manía de jubilado nostálgico. Cada viernes dejo dos camelias frescas en la ventanilla. El vagón avanza despacio entre los campos helados. En la tercera parada sube ella con su abrigo gris. Perdió la voz hace años, pero su mirada aún me busca. Se sienta a mi lado y roza las flores con los dedos. Las camelias le dicen en silencio que volvemos a viajar juntos. El verdadero cariño nunca necesita palabras para hacerse entender.",
       "networks": {
         "youtube": {
-          "days": 1.4,
-          "views": 167,
-          "likes": 8,
+          "days": 2.4,
+          "views": 210,
+          "likes": 9,
           "comments": 0,
           "sent": "2026-12-28T14:10:17Z",
           "public": true,
           "url": "https://youtu.be/eKWcHKd5VR0",
-          "mark": -0.761
+          "watch": 36,
+          "mark": -0.683
         },
         "tiktok": {
-          "days": 1.4,
-          "views": 70,
+          "days": 2.4,
+          "views": 75,
           "sent": "2026-12-28T14:03:16.517Z",
-          "updated": "2026-12-29T11:07:44.309Z",
+          "updated": "2026-12-30T10:12:25.911Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724354907637075239",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 3.43,
-          "mark": 0.256
+          "watch": 3.47,
+          "mark": -0.295
         },
         "instagram": {
-          "days": 1.4,
+          "days": 2.4,
           "views": 2,
           "sent": "2026-12-28T14:21:12.016Z",
-          "updated": "2026-12-29T13:50:12.109Z",
+          "updated": "2026-12-30T13:50:22.224Z",
           "url": "https://www.instagram.com/reel/Dhfs-a5BfdG/",
           "likes": 1,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 1.74,
-          "mark": -0.912
+          "mark": -1.058
         }
       },
       "style": "objeto",
       "field": "amor en la madurez",
       "sound": "guitarra y cuerdas",
+      "retencion": {
+        "media_s": 36,
+        "porcentaje": 78.5,
+        "suscriptores": 0,
+        "pasan_del_arranque": 88,
+        "mitad_s": 18.4,
+        "caida_s": 4.1,
+        "caida": 21,
+        "frase": "sin nombre para el último tren de la costa. Los pasajeros creen que es",
+        "curva": [
+          1.0,
+          0.93,
+          0.88,
+          0.79,
+          0.66,
+          0.63,
+          0.61,
+          0.57,
+          0.57,
+          0.53,
+          0.49,
+          0.48,
+          0.46,
+          0.45,
+          0.45,
+          0.45,
+          0.44,
+          0.43,
+          0.43,
+          0.41,
+          0.41,
+          0.4,
+          0.4,
+          0.4,
+          0.4
+        ],
+        "se_quedan": 38.7,
+        "compartidos": 0
+      },
       "rasgos": {
         "titulo": "empieza por «Por qué»",
         "titulo_largo": "título de 7 a 10 palabras",
@@ -1184,7 +1264,7 @@
         "hora": "a mediodía",
         "dia": "entre semana"
       },
-      "score": -0.761
+      "score": -0.683
     },
     {
       "id": "bLvpAyKhOZQ",
@@ -1206,30 +1286,30 @@
       "text": "De niño, iba con mi padre en el taxi cada madrugada. A las tres, él siempre dejaba una manzanilla tibia en urgencias. Yo creía que buscaba trato de favor para sus clientes nocturnos. Pero aquel coche nunca esperaba pasaje en la puerta del hospital. Mucho tiempo después, comprendí lo que pasó la noche en que nací. Los médicos salvaron a mi madre mientras él aguardaba helado fuera. Nadie en ese pasillo descansó hasta que salimos adelante. Aquella taza era su forma callada de cuidar a quien nos salvó.",
       "networks": {
         "instagram": {
-          "days": 1.3,
-          "views": 5,
+          "days": 2.2,
+          "views": 6,
           "sent": "2026-12-28T17:31:54.675Z",
-          "updated": "2026-12-29T13:50:12.105Z",
+          "updated": "2026-12-30T13:50:22.228Z",
           "url": "https://www.instagram.com/reel/DhgCZosJl3H/",
           "likes": 1,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 20.91,
-          "mark": 0.554
+          "watch": 15.89,
+          "mark": 0.336
         },
         "tiktok": {
-          "days": 1.3,
-          "views": 1,
+          "days": 2.3,
+          "views": 2,
           "sent": "2026-12-28T17:04:07.870Z",
-          "updated": "2026-12-29T11:07:44.309Z",
+          "updated": "2026-12-30T10:12:25.911Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724401603087781153",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 4.67,
-          "mark": -1.574
+          "watch": 2.44,
+          "mark": -2.299
         }
       },
       "style": null,
@@ -1267,45 +1347,85 @@
       "text": "Un perro que no era mío me acompañaba a casa cada noche. Yo salía del hospital de madrugada, y allí estaba, sentado en la puerta. Caminaba a mi lado, sin pedirme nada. Al llegar a mi portal, se daba la vuelta y se iba. Pensé que tenía hambre. Le puse comida, y ni la tocó. Así que un día lo seguí yo a él. Entró en casa de un anciano al que yo había cuidado en el hospital. Me dijo: yo ya no puedo andar para darte las gracias. Por eso lo mando a él. Ahora, cada noche, volvemos los dos más despacio.",
       "networks": {
         "youtube": {
-          "days": 1.4,
-          "views": 1072,
-          "likes": 57,
+          "days": 2.3,
+          "views": 1208,
+          "likes": 63,
           "comments": 2,
           "sent": "2026-12-28T15:07:06Z",
           "public": true,
           "url": "https://youtu.be/JHY4L40oAYs",
-          "mark": 1.086
+          "watch": 54,
+          "mark": 1.611
         },
         "tiktok": {
-          "days": 1.4,
-          "views": 225,
+          "days": 2.3,
+          "views": 226,
           "sent": "2026-12-28T15:12:03.718Z",
-          "updated": "2026-12-29T11:07:44.309Z",
+          "updated": "2026-12-30T10:12:25.911Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724372544458886439",
           "likes": 14,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 12.86,
-          "mark": 2.489
+          "watch": 12.82,
+          "mark": 1.873
         },
         "instagram": {
-          "days": 1.4,
-          "views": 224,
+          "days": 2.3,
+          "views": 231,
           "sent": "2026-12-28T15:18:02.620Z",
-          "updated": "2026-12-29T13:50:12.117Z",
+          "updated": "2026-12-30T13:50:22.209Z",
           "url": "https://www.instagram.com/reel/Dhfy5OXTfvJ/",
-          "likes": 27,
+          "likes": 28,
           "shares": 1,
           "saves": 3,
           "comments": 0,
-          "watch": 25.08,
+          "watch": 25.45,
           "mark": 2.5
         }
       },
       "style": "gesto",
       "field": "animales y gratitud",
       "sound": "caja de música",
+      "retencion": {
+        "media_s": 54,
+        "porcentaje": 93.5,
+        "suscriptores": 5,
+        "pasan_del_arranque": 84,
+        "mitad_s": 32.5,
+        "caida_s": 3.5,
+        "caida": 19,
+        "frase": "perro que no era mío me acompañaba a casa cada noche. Yo salía del",
+        "curva": [
+          1.0,
+          0.87,
+          0.76,
+          0.67,
+          0.63,
+          0.6,
+          0.57,
+          0.55,
+          0.54,
+          0.53,
+          0.52,
+          0.52,
+          0.51,
+          0.51,
+          0.5,
+          0.49,
+          0.49,
+          0.49,
+          0.49,
+          0.49,
+          0.48,
+          0.48,
+          0.48,
+          0.47,
+          0.46
+        ],
+        "se_quedan": 44.3,
+        "compartidos": 0
+      },
       "rasgos": {
         "titulo": "empieza por «Por qué»",
         "titulo_largo": "título de más de 10 palabras",
@@ -1316,7 +1436,7 @@
         "hora": "por la tarde",
         "dia": "entre semana"
       },
-      "score": 1.086
+      "score": 1.611
     },
     {
       "id": "iGE87Eiep04",
@@ -1338,45 +1458,85 @@
       "text": "Mi padre me enseñó a jugar al ajedrez, y no me ganó nunca. Perdía cada domingo, en la mesa de la cocina. Se rascaba la cabeza, movía mal la reina y se rendía. Yo crecí convencido de que era malísimo. Cuando faltó, abrí su armario y encontré once copas. Había sido campeón de ajedrez. Y no me lo dijo jamás. Al lado, una libreta con todas nuestras partidas. Y debajo de cada derrota, la misma frase: hoy ha sonreído. Ayer jugué con mi hijo. Lo tenía ganado en dos jugadas. Moví mal la reina, y me rendí.",
       "networks": {
         "youtube": {
-          "days": 1.4,
-          "views": 949,
-          "likes": 20,
+          "days": 2.3,
+          "views": 973,
+          "likes": 21,
           "comments": 2,
           "sent": "2026-12-28T15:42:41Z",
           "public": true,
           "url": "https://youtu.be/iGE87Eiep04",
-          "mark": 0.805
+          "watch": 32,
+          "mark": 0.931
         },
         "instagram": {
-          "days": 1.4,
-          "views": 209,
+          "days": 2.3,
+          "views": 266,
           "sent": "2026-12-28T15:45:49.403Z",
-          "updated": "2026-12-29T13:50:12.110Z",
+          "updated": "2026-12-30T13:50:22.244Z",
           "url": "https://www.instagram.com/reel/Dhf2qlZqkdH/",
-          "likes": 17,
+          "likes": 20,
           "shares": 0,
-          "saves": 2,
+          "saves": 3,
           "comments": 0,
-          "watch": 19.45,
+          "watch": 19.75,
           "mark": 2.5
         },
         "tiktok": {
-          "days": 1.4,
+          "days": 2.3,
           "views": 65,
           "sent": "2026-12-28T15:46:28.935Z",
-          "updated": "2026-12-29T11:07:44.309Z",
+          "updated": "2026-12-30T10:12:25.911Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724381400161439015",
           "likes": 1,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 9.45,
-          "mark": 0.931
+          "mark": 0.314
         }
       },
       "style": "gesto",
       "field": "padres e hijos",
       "sound": "piano y coro",
+      "retencion": {
+        "media_s": 32,
+        "porcentaje": 59.7,
+        "suscriptores": 3,
+        "pasan_del_arranque": 90,
+        "mitad_s": 11.9,
+        "caida_s": 4.3,
+        "caida": 26,
+        "frase": "me enseñó a jugar al ajedrez, y no me ganó nunca. Perdía cada domingo,",
+        "curva": [
+          1.0,
+          0.9,
+          0.84,
+          0.71,
+          0.6,
+          0.52,
+          0.46,
+          0.44,
+          0.41,
+          0.4,
+          0.39,
+          0.39,
+          0.38,
+          0.37,
+          0.37,
+          0.36,
+          0.35,
+          0.35,
+          0.34,
+          0.34,
+          0.32,
+          0.31,
+          0.31,
+          0.31,
+          0.29
+        ],
+        "se_quedan": 43.0,
+        "compartidos": 0
+      },
       "rasgos": {
         "titulo": "empieza por «Por qué»",
         "titulo_largo": "título de 7 a 10 palabras",
@@ -1387,7 +1547,7 @@
         "hora": "por la tarde",
         "dia": "entre semana"
       },
-      "score": 0.805
+      "score": 0.931
     },
     {
       "id": "Xl_SV3MXMt8",
@@ -1409,45 +1569,84 @@
       "text": "Mi vecino barría cada mañana una acera que no era suya. Era la de Ramón, y llevaban nueve años sin hablarse. En el barrio decían que lo hacía para provocarlo. En otoño quitaba las hojas. En invierno, el hielo. Ramón lo miraba desde la ventana y corría la cortina. Un día le pregunté por qué seguía haciéndolo. Señaló un bastón apoyado en la puerta de enfrente. Se cayó ahí una vez, me dijo. Y yo estaba enfadado, pero lo vi. Esta mañana había dos cafés en el escalón. Se puede estar enfadado con alguien y no querer que se caiga.",
       "networks": {
         "youtube": {
-          "days": 1.4,
-          "views": 18964,
-          "likes": 454,
+          "days": 2.3,
+          "views": 21857,
+          "likes": 484,
           "comments": 8,
           "sent": "2026-12-28T15:42:41Z",
           "public": true,
           "url": "https://youtu.be/Xl_SV3MXMt8",
+          "watch": 54,
           "mark": 2.5
         },
         "instagram": {
-          "days": 1.4,
+          "days": 2.3,
           "views": 6,
           "sent": "2026-12-28T15:45:47.613Z",
-          "updated": "2026-12-29T13:50:12.118Z",
+          "updated": "2026-12-30T13:50:22.200Z",
           "url": "https://www.instagram.com/reel/Dhf2qdFNsCV/",
           "likes": 1,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 21.27,
-          "mark": 0.627
+          "mark": 0.482
         },
         "tiktok": {
-          "days": 1.4,
+          "days": 2.3,
           "views": 0,
           "sent": "2026-12-28T15:46:30.327Z",
-          "updated": "2026-12-29T11:07:44.309Z",
+          "updated": "2026-12-30T10:12:25.911Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724381428003114273",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 0,
-          "mark": -1.686
+          "mark": -2.054
         }
       },
       "style": "gesto",
       "field": "vecinos enfadados",
       "sound": "arpa y chelo",
+      "retencion": {
+        "media_s": 54,
+        "porcentaje": 116.3,
+        "suscriptores": 18,
+        "pasan_del_arranque": 80,
+        "caida_s": 3.3,
+        "caida": 11,
+        "frase": "barría cada mañana una acera que no era suya. Era la de Ramón, y",
+        "curva": [
+          1.0,
+          0.87,
+          0.77,
+          0.72,
+          0.68,
+          0.65,
+          0.63,
+          0.61,
+          0.59,
+          0.58,
+          0.57,
+          0.56,
+          0.56,
+          0.55,
+          0.55,
+          0.55,
+          0.55,
+          0.54,
+          0.54,
+          0.54,
+          0.54,
+          0.53,
+          0.53,
+          0.53,
+          0.52
+        ],
+        "se_quedan": 51.0,
+        "compartidos": 3
+      },
       "rasgos": {
         "titulo": "empieza por «Por qué»",
         "titulo_largo": "título de más de 10 palabras",
@@ -1480,45 +1679,84 @@
       "text": "Cada tarde de enero, mi vecina tocaba el piano con la ventana abierta. Nevaba, y ella tocaba con los guantes puestos. Siempre la misma canción, a las seis en punto. Los vecinos se quejaban del frío en la escalera. Yo subí a pedirle que cerrara. Me llevó a la ventana y señaló un banco de la plaza. Allí había un hombre mayor, solo, con su gorro de lana. Es mi marido, me dijo. Ya no se acuerda de mi nombre. Pero cuando oye esta canción, sonríe. Desde aquel día, nadie volvió a quejarse a las seis.",
       "networks": {
         "youtube": {
-          "days": 1.4,
-          "views": 88,
+          "days": 2.3,
+          "views": 101,
           "likes": 4,
           "comments": 0,
           "sent": "2026-12-28T15:42:46Z",
           "public": true,
           "url": "https://youtu.be/Q9J15kcVeIk",
-          "mark": -1.363
+          "watch": 78,
+          "mark": -1.193
         },
         "tiktok": {
-          "days": 1.4,
+          "days": 2.3,
           "views": 0,
           "sent": "2026-12-28T15:46:32.815Z",
-          "updated": "2026-12-29T11:07:44.309Z",
+          "updated": "2026-12-30T10:12:25.911Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724381414447205671",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 0,
-          "mark": -1.686
+          "mark": -2.054
         },
         "instagram": {
-          "days": 1.4,
-          "views": 22,
+          "days": 2.3,
+          "views": 23,
           "sent": "2026-12-28T15:45:47.088Z",
-          "updated": "2026-12-29T13:50:12.119Z",
+          "updated": "2026-12-30T13:50:22.205Z",
           "url": "https://www.instagram.com/reel/Dhf2qX7vl5G/",
           "likes": 1,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 15.07,
-          "mark": 1.148
+          "watch": 14.97,
+          "mark": 1.03
         }
       },
       "style": "gesto",
       "field": "amor en la vejez",
       "sound": "piano y chelo",
+      "retencion": {
+        "media_s": 78,
+        "porcentaje": 143.0,
+        "suscriptores": 0,
+        "pasan_del_arranque": 88,
+        "caida_s": 3.3,
+        "caida": 19,
+        "frase": "Cada tarde de enero, mi vecina tocaba el piano con la ventana abierta. Nevaba,",
+        "curva": [
+          1.0,
+          0.9,
+          0.76,
+          0.69,
+          0.69,
+          0.71,
+          0.67,
+          0.64,
+          0.62,
+          0.62,
+          0.62,
+          0.62,
+          0.62,
+          0.62,
+          0.62,
+          0.62,
+          0.62,
+          0.62,
+          0.62,
+          0.62,
+          0.62,
+          0.62,
+          0.6,
+          0.6,
+          0.57
+        ],
+        "se_quedan": 27.9,
+        "compartidos": 0
+      },
       "rasgos": {
         "titulo": "empieza por «Por qué»",
         "titulo_largo": "título de más de 10 palabras",
@@ -1529,7 +1767,7 @@
         "hora": "por la tarde",
         "dia": "entre semana"
       },
-      "score": -1.363
+      "score": -1.193
     },
     {
       "id": "flh1QsSgCUk",
@@ -1551,45 +1789,85 @@
       "text": "Cada amanecer, un barquero cruzaba el lago sin llevar a nadie. Remaba hasta la otra orilla, esperaba un minuto y volvía. En el pueblo decían que había perdido la cabeza. Un día me subí con él. Había niebla, y no dijo ni una palabra. Al llegar, levantó un farol y lo movió tres veces. En una casa de la ladera se encendió una luz. Es mi hermana, me dijo. Desde que enviudó, no quiere ver a nadie. No me abre la puerta. Pero cada mañana me contesta. Y volvimos remando, despacio. Hay personas a las que, durante un tiempo, solo se las puede querer desde la orilla.",
       "networks": {
         "youtube": {
-          "days": 1.4,
-          "views": 936,
-          "likes": 21,
+          "days": 2.3,
+          "views": 1019,
+          "likes": 23,
           "comments": 0,
           "sent": "2026-12-28T15:43:00Z",
           "public": true,
           "url": "https://youtu.be/flh1QsSgCUk",
-          "mark": 0.77
+          "watch": 49,
+          "mark": 0.991
         },
         "tiktok": {
-          "days": 1.4,
-          "views": 0,
+          "days": 2.3,
+          "views": 1,
           "sent": "2026-12-28T15:47:06.642Z",
-          "updated": "2026-12-29T11:07:44.309Z",
+          "updated": "2026-12-30T10:12:25.911Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724381568168480039",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 0,
-          "mark": -1.686
+          "watch": 8.58,
+          "mark": -1.757
         },
         "instagram": {
-          "days": 1.4,
-          "views": 6,
+          "days": 2.3,
+          "views": 8,
           "sent": "2026-12-28T15:46:22.624Z",
-          "updated": "2026-12-29T13:50:12.128Z",
+          "updated": "2026-12-30T13:50:22.216Z",
           "url": "https://www.instagram.com/reel/Dhf2vSmAwtr/",
           "likes": 1,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 4.54,
-          "mark": -0.145
+          "watch": 4.3,
+          "mark": -0.2
         }
       },
       "style": "gesto",
       "field": "hermanos",
       "sound": "celesta y cuerdas",
+      "retencion": {
+        "media_s": 49,
+        "porcentaje": 95.8,
+        "suscriptores": 1,
+        "pasan_del_arranque": 80,
+        "mitad_s": 43.7,
+        "caida_s": 3.1,
+        "caida": 15,
+        "frase": "amanecer, un barquero cruzaba el lago sin llevar a nadie. Remaba hasta la otra",
+        "curva": [
+          1.0,
+          0.84,
+          0.73,
+          0.66,
+          0.62,
+          0.6,
+          0.59,
+          0.58,
+          0.57,
+          0.56,
+          0.55,
+          0.55,
+          0.54,
+          0.54,
+          0.54,
+          0.53,
+          0.53,
+          0.52,
+          0.51,
+          0.51,
+          0.51,
+          0.49,
+          0.48,
+          0.48,
+          0.45
+        ],
+        "se_quedan": 38.4,
+        "compartidos": 0
+      },
       "rasgos": {
         "titulo": "empieza por «Por qué»",
         "titulo_largo": "título de más de 10 palabras",
@@ -1600,7 +1878,7 @@
         "hora": "por la tarde",
         "dia": "entre semana"
       },
-      "score": 0.77
+      "score": 0.991
     },
     {
       "id": "xKTvh_CwdJs",
@@ -1622,45 +1900,85 @@
       "text": "El jardinero del parque regaba cada día un árbol seco. Llevaba tres años sin una sola hoja. La gente se reía al pasar. Él llenaba la regadera y volvía a empezar. Le pregunté si no veía que aquello no servía de nada. Me señaló a una niña que jugaba en el parque. Lo plantó con su padre, me dijo. Y su padre ya no está. Mientras me vea regarlo, seguirá viniendo a jugar. En abril, al pie del tronco, salió un brote verde. Lo había plantado él, una noche, sin decírselo a nadie.",
       "networks": {
         "youtube": {
-          "days": 1.4,
-          "views": 1779,
-          "likes": 29,
+          "days": 2.3,
+          "views": 1846,
+          "likes": 30,
           "comments": 0,
           "sent": "2026-12-28T15:42:56Z",
           "public": true,
           "url": "https://youtu.be/xKTvh_CwdJs",
-          "mark": 1.355
+          "watch": 44,
+          "mark": 1.543
         },
         "instagram": {
-          "days": 1.4,
-          "views": 4,
+          "days": 2.3,
+          "views": 7,
           "sent": "2026-12-28T15:46:38.762Z",
-          "updated": "2026-12-29T13:50:12.123Z",
+          "updated": "2026-12-30T13:50:22.229Z",
           "url": "https://www.instagram.com/reel/Dhf2xmYpS5z/",
           "likes": 1,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 1.79,
-          "mark": -0.744
+          "watch": 1.59,
+          "mark": -0.754
         },
         "tiktok": {
-          "days": 1.4,
-          "views": 0,
+          "days": 2.3,
+          "views": 1,
           "sent": "2026-12-28T15:47:06.517Z",
-          "updated": "2026-12-29T11:07:44.309Z",
+          "updated": "2026-12-30T10:12:25.911Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724381581380455713",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 0,
-          "mark": -1.686
+          "watch": 0.88,
+          "mark": -2.5
         }
       },
       "style": "gesto",
       "field": "gestos de desconocidos",
       "sound": "guitarra y coro",
+      "retencion": {
+        "media_s": 44,
+        "porcentaje": 93.7,
+        "suscriptores": 2,
+        "pasan_del_arranque": 80,
+        "mitad_s": 19.7,
+        "caida_s": 3.4,
+        "caida": 15,
+        "frase": "jardinero del parque regaba cada día un árbol seco. Llevaba tres años sin una",
+        "curva": [
+          1.0,
+          0.87,
+          0.77,
+          0.69,
+          0.64,
+          0.59,
+          0.56,
+          0.54,
+          0.52,
+          0.51,
+          0.5,
+          0.49,
+          0.48,
+          0.47,
+          0.47,
+          0.47,
+          0.47,
+          0.46,
+          0.46,
+          0.45,
+          0.45,
+          0.45,
+          0.44,
+          0.44,
+          0.44
+        ],
+        "se_quedan": 42.6,
+        "compartidos": 0
+      },
       "rasgos": {
         "titulo": "empieza por «Por qué»",
         "titulo_largo": "título de 7 a 10 palabras",
@@ -1671,7 +1989,7 @@
         "hora": "por la tarde",
         "dia": "entre semana"
       },
-      "score": 1.355
+      "score": 1.543
     },
     {
       "id": "WY5NA8mEEJ0",
@@ -1693,30 +2011,30 @@
       "text": "Cada mañana, el caballo de mi abuelo se paraba en seco ante la misma verja. Mi abuelo no tiraba de las riendas. Esperaba. Un minuto entero, con sol o con lluvia. Allí no había nadie. Solo una casa cerrada. Le pregunté por qué no lo obligaba a seguir. Ahí vivía Rosa, me dijo. Le dio de comer cada día, durante veinte años. Rosa ya no estaba, pero nadie había podido explicárselo al caballo. Así que mi abuelo empezó a llevar una manzana en el bolsillo. Se bajaba, abría la verja, y se la daba él. Hay esperas que no se corrigen. Se acompañan.",
       "networks": {
         "tiktok": {
-          "days": 1.2,
+          "days": 2.2,
           "views": 71,
           "sent": "2026-12-28T18:27:20.522Z",
-          "updated": "2026-12-29T11:07:44.309Z",
+          "updated": "2026-12-30T10:12:25.911Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724422880548654375",
           "likes": 2,
           "shares": 0,
           "saves": 0,
           "comments": 0,
           "watch": 8.4,
-          "mark": 1.051
+          "mark": 0.434
         },
         "instagram": {
-          "days": 1.2,
-          "views": 8,
+          "days": 2.2,
+          "views": 9,
           "sent": "2026-12-28T18:25:20.900Z",
-          "updated": "2026-12-29T13:50:12.120Z",
+          "updated": "2026-12-30T13:50:22.201Z",
           "url": "https://www.instagram.com/reel/DhgI7QZzqpx/",
           "likes": 0,
           "shares": 0,
           "saves": 1,
           "comments": 0,
-          "watch": 24.88,
-          "mark": 0.823
+          "watch": 20.89,
+          "mark": 0.645
         }
       },
       "style": "gesto",
@@ -1751,28 +2069,30 @@
       "text": "Cada lunes, mi abuela tendía una camisa que no era de nadie. Blanca, de hombre, siempre limpia. La lavaba, la tendía y la volvía a guardar. Las vecinas decían que estaba perdiendo la cabeza. Un lunes la recogí yo antes de tiempo, y me riñó. Déjala hasta las doce, me dijo. A las doce la mira. A las doce, un anciano salió al balcón de enfrente y levantó la mano. Los dos vivimos solos, me explicó. Es nuestra manera de decir: sigo aquí. El lunes que ella faltó, tendí yo la camisa. Y a las doce, él levantó la mano.",
       "networks": {
         "instagram": {
-          "days": 0.3,
-          "views": null,
+          "days": 1.2,
+          "views": 3,
           "sent": "2026-12-29T17:32:45.180Z",
-          "updated": "2026-12-29T08:10:43.317Z",
+          "updated": "2026-12-30T13:50:22.218Z",
           "url": "https://www.instagram.com/reel/DhinkJai1nk/",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 0
+          "watch": 8.38,
+          "mark": -0.192
         },
         "tiktok": {
-          "days": 0.3,
-          "views": null,
+          "days": 1.2,
+          "views": 499,
           "sent": "2026-12-29T18:05:08.481Z",
-          "updated": "2026-12-29T08:10:43.816Z",
+          "updated": "2026-12-30T10:12:25.910Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724788226145144103",
-          "likes": 0,
+          "likes": 5,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 0
+          "watch": 9.42,
+          "mark": 2.168
         }
       },
       "style": "gesto",
@@ -1810,28 +2130,30 @@
       "text": "Un pescador devolvía al mar cada pez que sacaba. Todos, uno a uno, durante horas. En el puerto se reían de él. Llegaba al amanecer y se iba con el cubo vacío. Un día le pregunté qué sentido tenía. Me señaló una silla plegable, vacía, al lado de la suya. Ahí pescaba mi hijo, me dijo. Ahora vive muy lejos. A las nueve me llama, y le cuento lo que ha picado. En ese momento sonó el teléfono. Hoy uno enorme, le dijo sonriendo. Y soltó el pez, muy despacio.",
       "networks": {
         "tiktok": {
-          "days": 0.5,
-          "views": null,
+          "days": 1.4,
+          "views": 57,
           "sent": "2026-12-29T13:03:14.165Z",
-          "updated": "2026-12-29T08:38:32.121Z",
+          "updated": "2026-12-30T10:12:25.910Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724710541050072359",
-          "likes": 0,
+          "likes": 1,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 0
+          "watch": 14.07,
+          "mark": 0.421
         },
         "instagram": {
-          "days": 0.5,
-          "views": 0,
+          "days": 1.5,
+          "views": 6,
           "sent": "2026-12-29T12:21:06.948Z",
-          "updated": "2026-12-29T13:50:12.094Z",
+          "updated": "2026-12-30T13:50:22.238Z",
           "url": "https://www.instagram.com/reel/DhiEB9rs7Eh/",
           "likes": 1,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 0
+          "watch": 11.11,
+          "mark": 0.157
         }
       },
       "style": "gesto",
@@ -1869,28 +2191,30 @@
       "text": "¿Qué harías si un desconocido te pagara el café cada mañana? A mí me pasó durante un año entero. El camarero solo me decía: ya está pagado. Yo me había quedado sin trabajo, y era lo único caliente del día. Cuando por fin encontré empleo, quise darle las gracias. Pregunté quién era. El camarero siguió secando un vaso. No era nadie, me dijo. Te invitaba yo. Si te lo llego a decir, no habrías vuelto. Ahora, cada mañana, dejo pagado un café de más. Y cuando alguien pregunta, él contesta: un desconocido.",
       "networks": {
         "tiktok": {
-          "days": 0.2,
-          "views": null,
+          "days": 1.1,
+          "views": 546,
           "sent": "2026-12-29T20:04:30.493Z",
-          "updated": "2026-12-29T08:47:13.253Z",
+          "updated": "2026-12-30T10:12:25.910Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724818847240391969",
-          "likes": 0,
+          "likes": 6,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 0
+          "watch": 6.83,
+          "mark": 2.107
         },
         "instagram": {
-          "days": 0.2,
-          "views": null,
+          "days": 1.2,
+          "views": 18,
           "sent": "2026-12-29T19:21:21.122Z",
-          "updated": "2026-12-29T08:47:12.856Z",
+          "updated": "2026-12-30T13:50:22.214Z",
           "url": "https://www.instagram.com/reel/Dhi0HhAPwys/",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 0
+          "watch": 9.24,
+          "mark": 0.624
         }
       },
       "style": "gesto",
@@ -1928,28 +2252,30 @@
       "text": "Cada año, mi hermana llegaba la última en la carrera del pueblo. Y era la más rápida. Yo la veía entrenar al amanecer. Pero en la carrera trotaba despacio, casi andando. En la meta, algunos se reían de ella. Un año corrí a su lado y lo entendí. Delante iba un hombre mayor, a punto de rendirse. Ella no lo adelantaba. Solo dejaba que oyera sus pasos. En mi primera carrera llegué la última, me dijo. Ya no quedaba nadie en la meta. Desde entonces, el último puesto es mío. Yo no supe guardar el secreto. Este año le falló la rodilla, y siguió cojeando. Al mirar atrás, vio a medio pueblo trotando despacio. Nadie quería adelantarla.",
       "networks": {
         "instagram": {
-          "days": 0.1,
-          "views": null,
+          "days": 1.1,
+          "views": 3,
           "sent": "2026-12-29T21:21:09.951Z",
-          "updated": "2026-12-29T08:52:37.028Z",
+          "updated": "2026-12-30T13:50:22.226Z",
           "url": "https://www.instagram.com/reel/DhjB2maJwR_/",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 0
+          "watch": 11.07,
+          "mark": -0.052
         },
         "tiktok": {
-          "days": 0.1,
-          "views": null,
+          "days": 1.1,
+          "views": 576,
           "sent": "2026-12-29T22:03:57.222Z",
-          "updated": "2026-12-29T08:52:37.252Z",
+          "updated": "2026-12-30T10:12:25.910Z",
           "url": "https://tiktok.com/@unminparasentir/video/7724849801140915489",
-          "likes": 0,
+          "likes": 5,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 0
+          "watch": 13.48,
+          "mark": 2.471
         }
       },
       "style": "gesto",
@@ -1962,6 +2288,540 @@
         "arranque": "una costumbre extraña",
         "duracion": "más de 45 segundos",
         "protagonista": "hermanos",
+        "hora": "por la noche",
+        "dia": "entre semana"
+      },
+      "score": null
+    },
+    {
+      "id": "nmkueKSxwaM",
+      "plan": {
+        "youtube": "2026-12-30T13:10:00+00:00",
+        "tiktok": "2026-12-30T14:00:00+00:00",
+        "instagram": "2026-12-30T15:20:00+00:00"
+      },
+      "posts": {
+        "instagram": "6b344d56929979eff783eb84",
+        "tiktok": "6b344d572a68e87cc698976e"
+      },
+      "youtube_id": "nmkueKSxwaM",
+      "title": "Por qué mi madre, con ochenta años, llamaba al timbre y salía corriendo",
+      "theme": "emotivo",
+      "cancelled": false,
+      "like": null,
+      "apuesta": "De los cuatro, el que más visitas tendrá a los dos días: el gesto es absurdo, se ve en el título y además hay un enfado entre dos. Si gana otro sin enfado, el enfado no hacía falta",
+      "date": "2026-12-30T00:16:20+00:00",
+      "text": "Mi madre, con ochenta años, llamaba al timbre de la vecina y salía corriendo. Bueno, corriendo. Se escondía en el rellano, muerta de risa. La vecina era Encarna. No se hablaban desde una reunión de escalera. Tardaba un mundo en abrir, y se la oía gritar por todo el portal. Mamá, que ya no tienes edad, le dije. Ella dejó de reírse. Desde que enviudó no se levanta del sillón. Y el médico le ha mandado andar. Por mí no lo hará. Por reñirme, son doce pasos de ida y doce de vuelta. Ayer sonó nuestro timbre. Mi madre abrió, y no había nadie. Solo se oía, en la escalera, a Encarna aguantándose la risa.",
+      "networks": {
+        "youtube": {
+          "days": 0.5,
+          "views": 233,
+          "likes": 11,
+          "comments": 0,
+          "sent": "2026-12-30T13:10:33Z",
+          "public": true,
+          "url": "https://youtu.be/nmkueKSxwaM"
+        },
+        "tiktok": {
+          "days": 0.4,
+          "views": null,
+          "sent": "2026-12-30T14:04:12.549Z",
+          "updated": "2026-12-30T00:16:24.155Z",
+          "url": "https://tiktok.com/@unminparasentir/video/7725097279597694241",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        },
+        "instagram": {
+          "days": 0.3,
+          "views": null,
+          "sent": "2026-12-30T15:25:04.095Z",
+          "updated": "2026-12-30T00:16:22.749Z",
+          "url": "https://www.instagram.com/reel/Dhk92uLMxNZ/",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        }
+      },
+      "style": "gesto",
+      "field": "vecinos",
+      "sound": "piano y coro",
+      "rasgos": {
+        "titulo": "empieza por «Por qué»",
+        "titulo_largo": "título de más de 10 palabras",
+        "mecanismo": "alguien hace algo raro a la vista",
+        "arranque": "un recuerdo en primera persona",
+        "duracion": "de 35 a 45 segundos",
+        "protagonista": "madres",
+        "hora": "a mediodía",
+        "dia": "entre semana"
+      },
+      "score": null
+    },
+    {
+      "id": "awJKQ5OfJ0s",
+      "plan": {
+        "youtube": "2026-12-30T15:10:00+00:00",
+        "tiktok": "2026-12-30T18:00:00+00:00",
+        "instagram": "2026-12-30T17:20:00+00:00"
+      },
+      "posts": {
+        "instagram": "6b344e6783506ddadd002a34",
+        "tiktok": "6b344e68131484acae3e54cf"
+      },
+      "youtube_id": "awJKQ5OfJ0s",
+      "title": "Por qué el barbero le cortaba el pelo cada viernes a un hombre calvo",
+      "theme": "emotivo",
+      "cancelled": false,
+      "like": null,
+      "apuesta": "Se quedarán en la primera frase porque la contradicción se ve entera, y es el que más me gusta por visita tendrá de los cuatro, por el final con esperanza",
+      "date": "2026-12-30T00:20:52+00:00",
+      "text": "Cada viernes, el barbero le cortaba el pelo a un hombre calvo. Calvo del todo. Ni un pelo en la cabeza. Le ponía la capa y abría las tijeras en el aire. Veinte minutos. Los que esperaban se miraban unos a otros. Un día le pregunté si encima le cobraba. Claro, me dijo. Si no le cobro, sabrá que me da pena. Lleva treinta años viniendo. El tratamiento le ha quitado el pelo. Los viernes no se los voy a quitar yo. En mayo, el hombre se sentó y no dijo nada. Le había salido una pelusa blanca, como de pollito. Al barbero le temblaban las tijeras. Ahora sí, le dijo. Ahora no te me muevas.",
+      "networks": {
+        "youtube": {
+          "days": 0.5,
+          "views": 1006,
+          "likes": 13,
+          "comments": 0,
+          "sent": "2026-12-30T15:10:31Z",
+          "public": true,
+          "url": "https://youtu.be/awJKQ5OfJ0s"
+        },
+        "tiktok": {
+          "days": 0.2,
+          "views": null,
+          "sent": "2026-12-30T18:05:17.171Z",
+          "updated": "2026-12-30T00:20:56.187Z",
+          "url": "https://tiktok.com/@unminparasentir/video/7725159347302436129",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        },
+        "instagram": {
+          "days": 0.2,
+          "views": null,
+          "sent": "2026-12-30T17:37:05.345Z",
+          "updated": "2026-12-30T00:20:55.701Z",
+          "url": "https://www.instagram.com/reel/DhlMYJvhFGH/",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        }
+      },
+      "style": "gesto",
+      "field": "compañeros de trabajo",
+      "sound": "guitarra y cuerdas",
+      "rasgos": {
+        "titulo": "empieza por «Por qué»",
+        "titulo_largo": "título de más de 10 palabras",
+        "mecanismo": "alguien hace algo raro a la vista",
+        "arranque": "una escena",
+        "duracion": "más de 45 segundos",
+        "protagonista": "otras personas",
+        "hora": "por la tarde",
+        "dia": "entre semana"
+      },
+      "score": null
+    },
+    {
+      "id": "0VwUKnq9uJ8",
+      "plan": {
+        "youtube": "2026-12-30T17:10:00+00:00",
+        "tiktok": "2026-12-30T20:00:00+00:00",
+        "instagram": "2026-12-30T19:20:00+00:00"
+      },
+      "posts": {
+        "instagram": "6b344f9d57756705bf82ee3f",
+        "tiktok": "6b344f9e57756705bf82ee78"
+      },
+      "youtube_id": "0VwUKnq9uJ8",
+      "title": "Por qué el cartero le llevaba cada mañana una carta a un perro",
+      "theme": "emotivo",
+      "cancelled": false,
+      "like": null,
+      "apuesta": "Tendrá más me gusta por visita que el del timbre, como pasó con los otros dos de animales (el perro y el caballo); dudo de si el título es lo bastante raro para que se queden",
+      "date": "2026-12-30T00:26:03+00:00",
+      "text": "Cada mañana, el cartero le entregaba una carta a un perro. El perro la cogía con los dientes, muy serio, y entraba en casa. En el pueblo lo contaban como un chiste. Un verano hice la ruta con él, y vi los sobres. No llevaban sello. Los escribía él, por la noche. Dos líneas. Ya hay higos. Ha parido la vaca de Benito. Ahí vive Aurora, me dijo. Hace once años que no le escribe nadie. Si se la doy yo, pensará que es lástima. Al perro se la coge. Un lunes, el perro no quiso el sobre. Ya traía uno en la boca. Era para el cartero. Dentro ponía: cuénteme más de la vaca.",
+      "networks": {
+        "youtube": {
+          "days": 0.5,
+          "views": 10,
+          "likes": 0,
+          "comments": 0,
+          "sent": "2026-12-30T17:10:36Z",
+          "public": true,
+          "url": "https://youtu.be/0VwUKnq9uJ8"
+        },
+        "tiktok": {
+          "days": 0.1,
+          "views": null,
+          "sent": "2026-12-30T20:05:19.024Z",
+          "updated": "2026-12-30T00:26:06.257Z",
+          "url": "https://tiktok.com/@unminparasentir/video/7725190221683346727",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        },
+        "instagram": {
+          "days": 0.2,
+          "views": null,
+          "sent": "2026-12-30T19:21:13.811Z",
+          "updated": "2026-12-30T00:26:05.969Z",
+          "url": "https://www.instagram.com/reel/DhlY6TYqExp/",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        }
+      },
+      "style": "gesto",
+      "field": "animales fieles",
+      "sound": "arpa y chelo",
+      "rasgos": {
+        "titulo": "empieza por «Por qué»",
+        "titulo_largo": "título de más de 10 palabras",
+        "mecanismo": "alguien hace algo raro a la vista",
+        "arranque": "una costumbre extraña",
+        "duracion": "de 35 a 45 segundos",
+        "protagonista": "animales",
+        "hora": "por la tarde",
+        "dia": "entre semana"
+      },
+      "score": null
+    },
+    {
+      "id": "S2ZvW42b-mA",
+      "plan": {
+        "youtube": "2026-12-30T20:10:00+00:00",
+        "tiktok": "2026-12-30T12:00:00+00:00",
+        "instagram": "2026-12-30T21:20:00+00:00"
+      },
+      "posts": {
+        "instagram": "6b3450cfee76f8b08e3892db",
+        "tiktok": "6b3450cf57756705bf836ec6"
+      },
+      "youtube_id": "S2ZvW42b-mA",
+      "title": "Mi abuelo se sabía todas las respuestas y suspendió once veces el examen",
+      "theme": "emotivo",
+      "cancelled": false,
+      "like": null,
+      "apuesta": "Experimento. El título no empieza por «Por qué», pero enseña una contradicción clara. Si a los dos días anda cerca de los otros tres, el «Por qué» no hace falta. Prueba también humor y amor, así que si falla no se sabrá del todo la causa",
+      "date": "2026-12-30T00:31:05+00:00",
+      "text": "Mi abuelo se sabía todas las respuestas, y suspendió el examen once veces. El teórico de conducir, con setenta y cuatro años. Yo le preguntaba en casa, y no fallaba ni una. Pero volvía de la autoescuela con otro suspenso. Y silbando. Fui a hablar con el profesor. Falla siempre cuatro, me dijo. Las justas para suspender. Entonces señaló la mesa de al lado. Ahí se sienta Teresa. También lleva once. También falla cuatro. Los dos se sabían el libro de memoria. Lo que no sabían era cómo quedar en otro sitio. El doce de mayo aprobaron juntos. Coche no se han comprado. Van andando a todas partes, del brazo y muy despacio.",
+      "networks": {
+        "instagram": {
+          "days": 0.1,
+          "views": null,
+          "sent": "2026-12-30T21:21:07.698Z",
+          "updated": "2026-12-30T00:31:11.021Z",
+          "url": "https://www.instagram.com/reel/Dhlmoa4u7OQ/",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        },
+        "tiktok": {
+          "days": 0.5,
+          "views": null,
+          "sent": "2026-12-30T12:04:48.995Z",
+          "updated": "2026-12-30T00:31:11.432Z",
+          "url": "https://tiktok.com/@unminparasentir/video/7725066354260299041",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        }
+      },
+      "style": "gesto",
+      "field": "amor en la madurez",
+      "sound": "piano y coro",
+      "rasgos": {
+        "titulo": "nombra a una persona o un objeto",
+        "titulo_largo": "título de más de 10 palabras",
+        "mecanismo": "otra cosa",
+        "arranque": "una costumbre extraña",
+        "duracion": "de 35 a 45 segundos",
+        "protagonista": "abuelos",
+        "hora": "a mediodía",
+        "dia": "entre semana"
+      },
+      "score": null
+    },
+    {
+      "id": "5qLboNVWVs4",
+      "plan": {
+        "youtube": "2026-12-30T17:38:19+00:00",
+        "tiktok": "2026-12-30T17:38:19+00:00",
+        "instagram": "2026-12-30T17:38:19+00:00"
+      },
+      "posts": {
+        "instagram": "6b3541911ce30ac4b7050056",
+        "tiktok": "6b3542651ce30ac4b7056bff"
+      },
+      "youtube_id": "5qLboNVWVs4",
+      "title": "Por qué el pastor llevaba madera seca a un refugio roto",
+      "theme": "emotivo",
+      "cancelled": false,
+      "like": null,
+      "apuesta": "Prueba con texto íntegro de Gemini. Se quedarán si el leño a cuestas y la choza sin techo bastan para preguntarse por qué; dudo de la última frase, que es una moraleja",
+      "date": "2026-12-30T17:38:22+00:00",
+      "text": "Mi abuelo subía a la montaña cargando un leño pesadísimo. Lo ataba bajo la viga rota de una choza sin techo. Los vecinos decían que al viejo pastor se le había ido la cabeza. Nadie entendía para qué llevar madera seca a unas ruinas abandonadas. En Nochevieja cayó sobre el puerto una tormenta de nieve feroz. Un joven forestal se perdió en la cumbre con los pies congelados. Buscó cobijo en la choza y encontró aquel tronco resguardado del hielo. Pudo encender fuego y resistir el frío hasta el amanecer. Hay hombres que salvan vidas sin llegar a conocer jamás a nadie.",
+      "networks": {
+        "youtube": {
+          "days": 0.5,
+          "views": 271,
+          "likes": 9,
+          "comments": 0,
+          "sent": "2026-12-30T17:38:48Z",
+          "public": true,
+          "url": "https://youtu.be/5qLboNVWVs4"
+        },
+        "tiktok": {
+          "days": 0.2,
+          "views": null,
+          "sent": "2026-12-30T17:43:40.031Z",
+          "updated": "2026-12-30T17:41:57.245Z",
+          "url": "https://tiktok.com/@unminparasentir/video/7725153809277668647",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        },
+        "instagram": {
+          "days": 0.2,
+          "views": null,
+          "sent": "2026-12-30T17:52:06.203Z",
+          "updated": "2026-12-30T17:38:25.507Z",
+          "url": "https://www.instagram.com/reel/DhlONVBhDzk/",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        }
+      },
+      "style": "dos_vidas",
+      "field": "la montaña y el campo",
+      "sound": "arpa y chelo",
+      "rasgos": {
+        "titulo": "empieza por «Por qué»",
+        "titulo_largo": "título de más de 10 palabras",
+        "mecanismo": "alguien hace algo raro a la vista",
+        "arranque": "un recuerdo en primera persona",
+        "duracion": "de 35 a 45 segundos",
+        "protagonista": "abuelos",
+        "hora": "por la tarde",
+        "dia": "entre semana"
+      },
+      "score": null
+    },
+    {
+      "id": "mUVaffIPTIs",
+      "plan": {
+        "youtube": "2026-12-30T18:55:35+00:00",
+        "tiktok": "2026-12-30T18:55:35+00:00",
+        "instagram": "2026-12-30T18:55:35+00:00"
+      },
+      "posts": {
+        "instagram": "6b3553ad1ce30ac4b70ef3d9",
+        "tiktok": "6b3554080ddb17bb3e050ee6"
+      },
+      "youtube_id": "mUVaffIPTIs",
+      "title": "Por qué mi padre bajaba cada noche en pijama a quitar el coche",
+      "theme": "emotivo",
+      "cancelled": false,
+      "like": null,
+      "apuesta": "Texto de Claude, con la norma nueva de claridad y más largo. Se entenderá sin esfuerzo y aguantará más de la mitad; dudo de si 65 segundos son demasiados",
+      "date": "2026-12-30T18:55:38+00:00",
+      "text": "Cada noche, a las tres de la madrugada, mi padre bajaba en pijama a mover el coche. Lo tenía aparcado en la puerta de casa, en el mejor sitio de la calle. Y se lo llevaba a otra calle, a diez minutos andando. Mi madre decía que se había vuelto loco. Una noche de lluvia lo vi volver empapado, y le pregunté por qué. Mi padre me llevó a la ventana y me pidió que esperara. Al momento llegó un coche pequeño, y aparcó en el sitio que él había dejado libre. Era Lucía, la vecina del segundo, una enfermera que volvía del hospital. Una vez, mi padre la vio llegar sola, corriendo por la calle a oscuras. Había aparcado muy lejos, porque a esas horas no queda sitio. Por eso le guardaba el de la puerta, para que no volviera a andar sola de madrugada. Lucía siempre creyó que tenía suerte para aparcar.",
+      "networks": {
+        "youtube": {
+          "days": 0.5,
+          "views": 1313,
+          "likes": 53,
+          "comments": 1,
+          "sent": "2026-12-30T18:56:01Z",
+          "public": true,
+          "url": "https://youtu.be/mUVaffIPTIs"
+        },
+        "tiktok": {
+          "days": 0.2,
+          "views": null,
+          "sent": "2026-12-30T18:58:54.970Z",
+          "updated": "2026-12-30T18:57:12.449Z",
+          "url": "https://tiktok.com/@unminparasentir/video/7725173193786412327",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        },
+        "instagram": {
+          "days": 0.2,
+          "views": null,
+          "sent": "2026-12-30T18:56:40.437Z",
+          "updated": "2026-12-30T18:55:41.458Z",
+          "url": "https://www.instagram.com/reel/DhlWGkXOUmL/",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        }
+      },
+      "style": "gesto",
+      "field": "vecinos",
+      "sound": "guitarra y cuerdas",
+      "rasgos": {
+        "titulo": "empieza por «Por qué»",
+        "titulo_largo": "título de más de 10 palabras",
+        "mecanismo": "alguien hace algo raro a la vista",
+        "arranque": "una costumbre extraña",
+        "duracion": "más de 45 segundos",
+        "protagonista": "padres",
+        "hora": "por la tarde",
+        "dia": "entre semana"
+      },
+      "score": null
+    },
+    {
+      "id": "YNSKhtWpV_4",
+      "plan": {
+        "youtube": "2026-12-30T19:05:07+00:00",
+        "tiktok": "2026-12-30T19:05:07+00:00",
+        "instagram": "2026-12-30T19:05:07+00:00"
+      },
+      "posts": {
+        "instagram": "6b3555e76fcef7f14c201f0b",
+        "tiktok": "6b3556bb897ea29066aa8799"
+      },
+      "youtube_id": "YNSKhtWpV_4",
+      "title": "Por qué mi padre aparcaba el taxi en la panadería",
+      "theme": "emotivo",
+      "cancelled": false,
+      "like": null,
+      "apuesta": "Texto de Gemini, sin retocar. Se entenderá sin esfuerzo; dudo de si el título es lo bastante raro para que se queden",
+      "date": "2026-12-30T19:05:09+00:00",
+      "text": "Mi padre aparcaba el taxi cada tarde frente a una panadería a oscuras. Los vecinos decían que esperaba a un cliente o que dormía un rato. Una tarde de invierno, con ocho años, me dejó ir en su coche. A las seis en punto, la antigua panadera salió a barrer la acera. Mi padre puso la calefacción al máximo y abrió la portezuela. El aire caliente iba directo a las manos heladas de la mujer. Ella le había pagado el billete de autobús cuando emigró sin nada. Mi padre ya no conduce, pero hoy he vuelto a esa acera con un pan caliente.",
+      "networks": {
+        "youtube": {
+          "days": 0.5,
+          "views": 202,
+          "likes": 9,
+          "comments": 0,
+          "sent": "2026-12-30T19:05:28Z",
+          "public": true,
+          "url": "https://youtu.be/YNSKhtWpV_4"
+        },
+        "tiktok": {
+          "days": 0.2,
+          "views": null,
+          "sent": "2026-12-30T19:10:26.381Z",
+          "updated": "2026-12-30T19:08:43.503Z",
+          "url": "https://tiktok.com/@unminparasentir/video/7725176151957703975",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        },
+        "instagram": {
+          "days": 0.2,
+          "views": null,
+          "sent": "2026-12-30T19:10:28.844Z",
+          "updated": "2026-12-30T19:05:11.891Z",
+          "url": "https://www.instagram.com/reel/DhlXcTPAiPO/",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        }
+      },
+      "style": "recuerdo",
+      "field": "emigrar y volver",
+      "sound": "piano y coro",
+      "rasgos": {
+        "titulo": "empieza por «Por qué»",
+        "titulo_largo": "título de 7 a 10 palabras",
+        "mecanismo": "alguien hace algo raro a la vista",
+        "arranque": "una costumbre extraña",
+        "duracion": "de 35 a 45 segundos",
+        "protagonista": "padres",
+        "hora": "por la noche",
+        "dia": "entre semana"
+      },
+      "score": null
+    },
+    {
+      "id": "zpOJPJ2pdyk",
+      "plan": {
+        "youtube": "2026-12-30T20:38:54+00:00",
+        "tiktok": "2026-12-30T20:38:54+00:00",
+        "instagram": "2026-12-30T20:38:54+00:00"
+      },
+      "posts": {
+        "instagram": "6b356be6066df54c82b397d8",
+        "tiktok": "6b356c41066df54c82b3ccf1"
+      },
+      "youtube_id": "zpOJPJ2pdyk",
+      "title": "Por qué mi abuelo se presentaba cada mañana a su propia mujer",
+      "theme": "emotivo",
+      "cancelled": false,
+      "like": null,
+      "apuesta": "Primer corto con muñecos animados. Texto de Claude. Se quedará y dará «me gusta» mucha más gente que en los de archivo; si no, la animación no compensa por sí sola",
+      "date": "2026-12-30T20:38:57+00:00",
+      "text": "Cada mañana, mi abuelo se presentaba a su propia mujer. Se peinaba, se ponía pajarita y cogía una margarita. Buenos días, le decía. Me llamo Julián. ¿Puedo sentarme con usted? Llevaban cincuenta años casados, pero mi abuela Carmen había perdido la memoria. No sabía quién era aquel señor tan elegante. Él le contaba chistes, y ella se reía como una niña. Luego mi abuelo salía al pasillo a llorar, para que ella no lo viera. Le pregunté por qué no le decía que era su marido. Porque se asusta, me dijo. Prefiero que me conozca otra vez, cada día. Un día se puso enfermo y no pudo ir a verla. A la mañana siguiente volvió con su margarita y empezó: Buenos días, me llamo... Julián, dijo ella. Ayer no vino usted. Y lo eché mucho de menos. Mi abuela nunca recordó que aquel hombre era su marido. Pero se había vuelto a enamorar de él.",
+      "networks": {
+        "tiktok": {
+          "days": 0.1,
+          "views": null,
+          "sent": "2026-12-30T20:42:16.146Z",
+          "updated": "2026-12-30T20:40:33.406Z",
+          "url": "https://tiktok.com/@unminparasentir/video/7725199837204991265",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        },
+        "instagram": {
+          "days": 0.1,
+          "views": null,
+          "sent": "2026-12-30T20:40:00.614Z",
+          "updated": "2026-12-30T20:39:02.481Z",
+          "url": "https://www.instagram.com/reel/Dhlh7lqB4vc/",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        }
+      },
+      "style": "gesto",
+      "field": "amor de toda la vida",
+      "sound": "arpa y chelo",
+      "rasgos": {
+        "titulo": "empieza por «Por qué»",
+        "titulo_largo": "título de más de 10 palabras",
+        "mecanismo": "alguien hace algo raro a la vista",
+        "arranque": "una costumbre extraña",
+        "duracion": "más de 45 segundos",
+        "protagonista": "abuelos",
         "hora": "por la noche",
         "dia": "entre semana"
       },
@@ -2213,13 +3073,14 @@
       "text": "El perro de Tomás se escapa cada tarde a las cinco. Tomás está en el hospital, sin habla. Cómo era su padre, y la pregunta que en su casa no se hacía: por qué cojeaba su madre. Andrés sigue al perro hasta una casa baja, donde lo espera un hombre ciego. Ramón cuenta que un hombre lo visita desde hace nueve años y nunca le ha dicho una palabra. Una foto recortada. Consuelo revela que su padre tenía un hermano. El accidente, la pierna de su madre y la promesa que ella le pidió. Ramón siempre supo quién era. Su hermano le hablaba al perro. Andrés se niega a llevarlo al hospital, hasta que sabe quién hacía los bollos. Los dos hermanos se encuentran en el jardín del hospital. La primera palabra de su padre.",
       "networks": {
         "youtube": {
-          "days": 0.5,
+          "days": 1.3,
           "views": 1,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-29T15:20:02Z",
           "public": true,
-          "url": "https://youtu.be/CgyXhPWPa_w"
+          "url": "https://youtu.be/CgyXhPWPa_w",
+          "mark": 0.0
         }
       },
       "style": "secreto",
@@ -2234,6 +3095,72 @@
         "protagonista": "padres",
         "hora": "por la tarde",
         "dia": "entre semana"
+      },
+      "score": 0.0
+    },
+    {
+      "id": "_7P_XhnHkvs",
+      "plan": {
+        "youtube": "2026-12-30T17:10:00+00:00"
+      },
+      "posts": {},
+      "youtube_id": "_7P_XhnHkvs",
+      "title": "Volví del hospital y mi casa estaba en venta. Pedí cita para verla",
+      "theme": "novela",
+      "cancelled": false,
+      "like": null,
+      "apuesta": "Más clics que los largos de misterio amable, porque el título ya es una escena, una injusticia y una decisión en dos frases, y lo cuenta el propio padre; dudo de si YouTube lo enseñará a bastante gente para saberlo",
+      "titulos": [
+        "Volví del hospital y mi casa estaba en venta. Pedí cita para verla",
+        "Mi hijo puso en venta mi casa sin decírmelo, y fui a verla como comprador",
+        "«Él todavía no lo sabe»: lo que oí al visitar mi propia casa en venta"
+      ],
+      "date": "2026-12-30T00:38:56+00:00",
+      "text": "Eladio vuelve del hospital un día antes y encuentra su casa en venta. Nerea le enseña su propia casa y le dice que el dueño todavía no lo sabe. La casa cuesta más del doble de lo normal, y el hijo la encarece cada semana. Eladio duerme en una pensión a doscientos metros de su cama y llama a su hija. Una fuga destapa a Eladio delante de Nerea y de una pareja. La hija cuenta la noche de las once horas en el suelo y le recuerda sus mentiras. Chema admite que subía el precio, y Eladio le abre la puerta del cuarto cerrado. Chema vive a escondidas en la casa, y Eladio descubre su parte de culpa. Eladio decide él mismo qué hacer con la casa. Eladio se muda a un bajo pequeño, y la casa lo sigue llamando.",
+      "networks": {},
+      "style": "secreto",
+      "field": "adiós a una casa",
+      "sound": "guitarra y cuerdas",
+      "rasgos": {
+        "titulo": "otro comienzo",
+        "titulo_largo": "título de más de 10 palabras",
+        "mecanismo": "alguien hace algo raro a la vista",
+        "arranque": "una escena",
+        "duracion": "más de 45 segundos",
+        "protagonista": "hijos"
+      },
+      "score": null
+    },
+    {
+      "id": "vD4FSlgEsqQ",
+      "plan": {
+        "youtube": "2026-12-30T20:10:00+00:00"
+      },
+      "posts": {},
+      "youtube_id": "vD4FSlgEsqQ",
+      "title": "Su hijo le pidió que no fuera a la boda, y ella cocinaba el banquete",
+      "theme": "novela",
+      "cancelled": false,
+      "like": null,
+      "apuesta": "Experimento. Tercera persona, humor y casi todo en un solo día, frente al padre que cuenta su propia injusticia en primera persona. Si a los siete días tiene más clics que el de la casa, la ironía del título pesa más que la injusticia",
+      "titulos": [
+        "Su hijo le pidió que no fuera a la boda, y ella cocinaba el banquete",
+        "«Mejor no vengas, mamá»: lo que hizo la cocinera el día de la boda",
+        "No la invitó a su boda, y ella le hizo la comida a los ciento veinte"
+      ],
+      "date": "2026-12-30T08:38:19+00:00",
+      "text": "Rubén le pide a su madre que no vaya a su boda, y ella calla dónde trabaja. Por qué Rubén teme juntar a sus padres. La novia trae una nota con un plato que solo Nieves sabe hacer. Santi descubre quién es ella mientras pelan patatas. Nieves oye la boda de su hijo desde la cocina. Nieves encuentra a Fermín fuera, vestido de traje, y él tampoco está invitado. Los dos trabajan juntos en la cocina y descubren dónde estaba Rubén el día de la comunión. El plato llega al novio, y Nieves ve los dos sitios guardados. Rubén entra en la cocina, y los tres se dicen la verdad. Rubén cuenta por qué pidió aquel plato, y un domingo cocina él.",
+      "networks": {},
+      "style": "segunda_oportunidad",
+      "field": "madres e hijos",
+      "sound": "caja de música",
+      "rasgos": {
+        "titulo": "nombra a una persona o un objeto",
+        "titulo_largo": "título de más de 10 palabras",
+        "mecanismo": "otra cosa",
+        "arranque": "una escena",
+        "duracion": "más de 45 segundos",
+        "protagonista": "hijos"
       },
       "score": null
     }

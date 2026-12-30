@@ -1,30 +1,36 @@
-# Informe del 2026-12-30
+# Informe del 2026-12-31
 
 ## Shorts
 
 | Tipo | Publicados | Con datos | Mediana de vistas |
 |---|---|---|---|
-| emotivo | 17 | 9 | 134 |
+| emotivo | 23 | 17 | 434 |
 
 | Vídeo | Tipo | Días | Vistas | Desde ayer | Me gusta |
 |---|---|---|---|---|---|
-| [Por qué mi vecino barría la acera de quien no le hablaba](https://youtu.be/Xl_SV3MXMt8) | emotivo | 1.3 | 18728 | +15736 | 450 |
-| [Por qué el jardinero regaba cada día un árbol seco](https://youtu.be/xKTvh_CwdJs) | emotivo | 1.3 | 1761 | +571 | 29 |
-| [Por qué mi hermano nunca aró esa linde](https://youtu.be/AUsOnP5aQng) | emotivo | 2.6 | 1398 | +17 | 29 |
-| [Por qué un perro que no era mío me acompañaba a casa](https://youtu.be/JHY4L40oAYs) | emotivo | 1.3 | 1076 | +376 | 57 |
-| [Por qué mi padre nunca me ganó al ajedrez](https://youtu.be/iGE87Eiep04) | emotivo | 1.3 | 949 | +89 | 20 |
-| [Por qué el barquero cruzaba el lago sin llevar a nadie](https://youtu.be/flh1QsSgCUk) | emotivo | 1.3 | 936 | +299 | 21 |
-| [Por qué el autobús de medianoche cambiaba su ruta](https://youtu.be/YlHgsBNRkts) | emotivo | 2.6 | 833 | +44 | 11 |
-| [El secreto tras las fotos borrosas del abuelo](https://youtu.be/8W0HCTJ27X0) | emotivo | 2.7 | 510 | +7 | 11 |
-| [El margen que dos impresores guardaban sin hablar](https://youtu.be/krdZJI8Ia7Q) | emotivo | 1.5 | 428 | +122 | 4 |
-| [Por qué mi padre guardaba billetes de tren caducados](https://youtu.be/I9HQuVit4zU) | emotivo | 2.5 | 364 | +10 | 10 |
-| [Por qué el viejo revisor reserva dos asientos](https://youtu.be/eKWcHKd5VR0) | emotivo | 1.4 | 167 | +50 | 7 |
-| [La carta de amor que tardó treinta años en llegar](https://youtu.be/EAH4DHJD0tY) | emotivo | 2.5 | 134 | +4 | 3 |
-| [Por qué mi vecina tocaba el piano con la ventana abierta en enero](https://youtu.be/Q9J15kcVeIk) | emotivo | 1.3 | 82 | +30 | 4 |
-| [por qué mi madre guardaba folletos de farmacia](https://youtu.be/FaxDopQprBo) | emotivo | 2.5 | 68 | +1 | 2 |
-| [Por qué el viejo relojero atrasaba las horas](https://youtu.be/RO8H-y46srs) | emotivo | 2.6 | 64 | +3 | 1 |
-| [Lo que mi madre guardaba en el fondo del cajón](https://youtu.be/BDty7O2pdzw) | emotivo | 2.7 | 61 | +6 | 0 |
-| [Por qué aparecían guantes de lana en aquel viejo farol](https://youtu.be/vzzoGOX0yoI) | emotivo | 2.5 | 40 | +3 | 0 |
+| [Por qué mi vecino barría la acera de quien no le hablaba](https://youtu.be/Xl_SV3MXMt8) | emotivo | 2.3 | 21857 | +2893 | 484 |
+| [Por qué el jardinero regaba cada día un árbol seco](https://youtu.be/xKTvh_CwdJs) | emotivo | 2.3 | 1846 | +67 | 30 |
+| [Por qué mi hermano nunca aró esa linde](https://youtu.be/AUsOnP5aQng) | emotivo | 3.6 | 1408 | +13 | 30 |
+| [Por qué mi padre bajaba cada noche en pijama a quitar el coche](https://youtu.be/mUVaffIPTIs) | emotivo | 0.5 | 1313 | +1313 | 53 |
+| [Por qué un perro que no era mío me acompañaba a casa](https://youtu.be/JHY4L40oAYs) | emotivo | 2.3 | 1208 | +136 | 63 |
+| [Por qué el barquero cruzaba el lago sin llevar a nadie](https://youtu.be/flh1QsSgCUk) | emotivo | 2.3 | 1019 | +83 | 23 |
+| [Por qué el barbero le cortaba el pelo cada viernes a un hombre calvo](https://youtu.be/awJKQ5OfJ0s) | emotivo | 0.5 | 1006 | +1006 | 13 |
+| [Por qué mi padre nunca me ganó al ajedrez](https://youtu.be/iGE87Eiep04) | emotivo | 2.3 | 973 | +24 | 21 |
+| [Por qué el autobús de medianoche cambiaba su ruta](https://youtu.be/YlHgsBNRkts) | emotivo | 3.6 | 836 | +3 | 12 |
+| [El secreto tras las fotos borrosas del abuelo](https://youtu.be/8W0HCTJ27X0) | emotivo | 3.7 | 515 | +5 | 11 |
+| [El margen que dos impresores guardaban sin hablar](https://youtu.be/krdZJI8Ia7Q) | emotivo | 2.5 | 434 | +6 | 4 |
+| [Por qué mi padre guardaba billetes de tren caducados](https://youtu.be/I9HQuVit4zU) | emotivo | 3.5 | 365 | +1 | 10 |
+| [Por qué el pastor llevaba madera seca a un refugio roto](https://youtu.be/5qLboNVWVs4) | emotivo | 0.5 | 271 | +271 | 9 |
+| [Por qué mi madre, con ochenta años, llamaba al timbre y salía corriendo](https://youtu.be/nmkueKSxwaM) | emotivo | 0.5 | 233 | +233 | 11 |
+| [Por qué el viejo revisor reserva dos asientos](https://youtu.be/eKWcHKd5VR0) | emotivo | 2.4 | 210 | +43 | 9 |
+| [Por qué mi padre aparcaba el taxi en la panadería](https://youtu.be/YNSKhtWpV_4) | emotivo | 0.5 | 202 | +202 | 9 |
+| [La carta de amor que tardó treinta años en llegar](https://youtu.be/EAH4DHJD0tY) | emotivo | 3.5 | 134 | +0 | 3 |
+| [Por qué mi vecina tocaba el piano con la ventana abierta en enero](https://youtu.be/Q9J15kcVeIk) | emotivo | 2.3 | 101 | +13 | 4 |
+| [por qué mi madre guardaba folletos de farmacia](https://youtu.be/FaxDopQprBo) | emotivo | 3.5 | 68 | +0 | 2 |
+| [Por qué el viejo relojero atrasaba las horas](https://youtu.be/RO8H-y46srs) | emotivo | 3.6 | 64 | +0 | 1 |
+| [Por qué mi madre no gastaba ni un céntimo en ella misma](https://youtu.be/BDty7O2pdzw) | emotivo | 3.7 | 61 | +0 | 0 |
+| [Por qué el viejo relojero tejía guantes mientras el pueblo brindaba](https://youtu.be/vzzoGOX0yoI) | emotivo | 3.5 | 40 | +0 | 0 |
+| [Por qué el cartero le llevaba cada mañana una carta a un perro](https://youtu.be/0VwUKnq9uJ8) | emotivo | 0.5 | 10 | +10 | 0 |
 
 ## Vídeos largos
 
@@ -34,45 +40,48 @@
 
 | Vídeo | Tipo | Días | Vistas | Desde ayer | Me gusta |
 |---|---|---|---|---|---|
-| [Mi padre visitó nueve años a un hombre sin decirle quién era](https://youtu.be/CgyXhPWPa_w) | novela | 0.5 | 1 | +1 | 0 |
+| [Mi padre visitó nueve años a un hombre sin decirle quién era](https://youtu.be/CgyXhPWPa_w) | novela | 1.3 | 1 | +0 | 0 |
 
 ## Aprendizaje: Shorts
 
 | Vídeo | YouTube | TikTok | Instagram | Nota (0 = normal) |
 |---|---|---|---|---|
-| Por qué mi vecino barría la acera de quien no le hablaba | 18728 | 0 | 6 | 2.5 |
-| Por qué mi hermano nunca aró esa linde | 1398 | 832 | 13 | 1.357 |
-| Por qué el jardinero regaba cada día un árbol seco | 1761 | 0 | 4 | 1.347 |
-| Por qué un perro que no era mío me acompañaba a casa | 1076 | 225 | 224 | 1.089 |
-| Por qué mi padre nunca me ganó al ajedrez | 949 | 65 | 209 | 0.805 |
-| Por qué el barquero cruzaba el lago sin llevar a nadie | 936 | 0 | 6 | 0.77 |
-| Por qué el autobús de medianoche cambiaba su ruta | 833 | 736 | 3 | 0.539 |
-| El secreto tras las fotos borrosas del abuelo | 510 | 9 | 106 | 0.001 |
-| El margen que dos impresores guardaban sin hablar | 428 | 2 | 2 | -0.129 |
-| Por qué mi padre guardaba billetes de tren caducados | 364 | 731 | 7 | -0.16 |
-| Por qué el viejo revisor reserva dos asientos | 167 | 70 | 2 | -0.788 |
-| La carta de amor que tardó treinta años en llegar | 134 | 733 | 7 | -0.795 |
-| Por qué mi vecina tocaba el piano con la ventana abierta en enero | 82 | 0 | 22 | -1.411 |
-| por qué mi madre guardaba folletos de farmacia | 68 | 23 | 12 | -1.843 |
-| Lo que mi madre guardaba en el fondo del cajón | 61 | 2 | 4 | -2.08 |
-| Por qué el viejo relojero atrasaba las horas | 64 | 2 | 6 | -2.271 |
-| Por qué aparecían guantes de lana en aquel viejo farol | 40 | 722 | 11 | -2.437 |
+| Por qué mi vecino barría la acera de quien no le hablaba | 21857 | 0 | 6 | 2.5 |
+| Por qué un perro que no era mío me acompañaba a casa | 1208 | 226 | 231 | 1.611 |
+| Por qué el jardinero regaba cada día un árbol seco | 1846 | 1 | 7 | 1.543 |
+| Por qué mi hermano nunca aró esa linde | 1408 | 832 | 13 | 1.323 |
+| Por qué el barquero cruzaba el lago sin llevar a nadie | 1019 | 1 | 8 | 0.991 |
+| Por qué mi padre nunca me ganó al ajedrez | 973 | 65 | 266 | 0.931 |
+| Por qué el autobús de medianoche cambiaba su ruta | 836 | 736 | 3 | 0.504 |
+| El margen que dos impresores guardaban sin hablar | 434 | 2 | 2 | 0.078 |
+| El secreto tras las fotos borrosas del abuelo | 515 | 9 | 106 | -0.036 |
+| Por qué mi padre guardaba billetes de tren caducados | 365 | 731 | 7 | -0.199 |
+| Por qué el viejo revisor reserva dos asientos | 210 | 75 | 2 | -0.683 |
+| La carta de amor que tardó treinta años en llegar | 134 | 733 | 7 | -0.855 |
+| Por qué mi vecina tocaba el piano con la ventana abierta en enero | 101 | 0 | 23 | -1.193 |
+| por qué mi madre guardaba folletos de farmacia | 68 | 23 | 12 | -1.87 |
+| Por qué mi madre no gastaba ni un céntimo en ella misma | 61 | 2 | 4 | -2.157 |
+| Por qué el viejo relojero atrasaba las horas | 64 | 2 | 6 | -2.231 |
+| Por qué el viejo relojero tejía guantes mientras el pueblo brindaba | 40 | 722 | 13 | -2.5 |
 |  | · | · | · | pronto |
 | ¿Y si las señales del espacio son un planeta gritando? | · | · | · | pronto |
 | Lo que mi abuelo guardaba en aquella vieja hucha | · | 404 | 6 | pronto |
 | ¿Cómo arreglar un tornillo pasado en madera? | · | · | · | pronto |
 | Por qué el viejo abrigo de papá sigue en el recibidor | · | · | · | pronto |
-| Por qué mi padre dejaba una manzanilla en urgencias | · | 1 | 5 | pronto |
-| Por qué el caballo de mi abuelo se paraba siempre en la misma verja | · | 71 | 8 | pronto |
-| Por qué mi abuela tendía cada lunes una camisa que no era de nadie | · | · | · | pronto |
-| Por qué el pescador devolvía al mar todo lo que pescaba | · | · | 0 | pronto |
-| Un desconocido me pagaba el café cada mañana | · | · | · | pronto |
-| Por qué mi hermana llegaba siempre la última a la meta | · | · | · | pronto |
+| Por qué mi padre dejaba una manzanilla en urgencias | · | 2 | 6 | pronto |
+| Por qué el caballo de mi abuelo se paraba siempre en la misma verja | · | 71 | 9 | pronto |
+| Por qué mi abuela tendía cada lunes una camisa que no era de nadie | · | 499 | 3 | pronto |
+| Por qué el pescador devolvía al mar todo lo que pescaba | · | 57 | 6 | pronto |
+| Un desconocido me pagaba el café cada mañana | · | 546 | 18 | pronto |
+| Por qué mi hermana llegaba siempre la última a la meta | · | 576 | 3 | pronto |
+| Por qué mi madre, con ochenta años, llamaba al timbre y salía corriendo | 233 | · | · | pronto |
+| Por qué el barbero le cortaba el pelo cada viernes a un hombre calvo | 1006 | · | · | pronto |
 
 ## Aprendizaje: Vídeos largos
 
 | Vídeo | YouTube | TikTok | Instagram | Nota (0 = normal) |
 |---|---|---|---|---|
+| Mi padre visitó nueve años a un hombre sin decirle quién era | 1 | · | · | 0.0 |
 | Noche tras la muralla medieval · Historia para dormir | · | · | · | pronto |
 | Historias emotivas: nueve vidas que cambiaron en silencio | · | · | · | pronto |
 | Historias emotivas: nueve relatos sobre el calor que alguien dejó encendido | · | · | · | pronto |
@@ -82,36 +91,38 @@
 | Cada sábado lavaba un coche que no arrancaba, y su hija no sabía por qué | · | · | · | pronto |
 | Cada sábado lavaba un coche que no arrancaba, y su hija no sabía por qué | · | · | · | pronto |
 | Le dijo a su hijo que no volviera, y pagó doce años un piso vacío por si volvía | · | · | · | pronto |
-| Mi padre visitó nueve años a un hombre sin decirle quién era | 1 | · | · | pronto |
+| Volví del hospital y mi casa estaba en venta. Pedí cita para verla | · | · | · | pronto |
+| Su hijo le pidió que no fuera a la boda, y ella cocinaba el banquete | · | · | · | pronto |
 
 ### Lecciones para los Shorts (16 vídeos con datos)
 
-Los vídeos que mejor funcionan superan ampliamente la media cuando arrancan con una costumbre extraña a la vista (+0,51) y emplean títulos de más de 10 palabras (+0,42) publicados por la tarde entre semana. El mejor ejemplo es el del vecino que barría la acera (18.728 visitas, nota +2.5), donde un arranque intrigante y un gesto de cuidado silencioso enganchan al espectador. Por el contrario, las historias basadas en un objeto guardado en un cajón (-0,60) y las que arrancan describiendo una escena estática (-0,36) fracasan en el enganche inicial, cayendo drásticamente en la retención.
+El análisis de los 16 vídeos confirma que los mejores resultados provienen de abrir con una costumbre extraña a la vista entre personas distanciadas, como en 'Por qué mi vecino barría la acera' (+2,5, con 51% de enganche inicial y 116,3% de retención). Por el contrario, los vídeos que dependen de objetos guardados en cajones o notas encontradas ('Por qué el viejo relojero atrasaba las horas' con -2,231 o folletos de farmacia con -1,87) sufren caídas drásticas en los primeros 4 segundos (perdiendo hasta el 38% del público) al plantear arranques pasivos. Las métricas muestran que los gestos activos y los compartidos validan la conexión emocional, mientras que la publicación por la tarde entre semana se consolida como la ventana con mejor tracción en YouTube.
 
 **Repetir**
 
-- Arrancar el guion mostrando una costumbre extraña a la vista (+0,51), porque genera intriga visual inmediata y engancha desde el primer segundo.
-- Usar títulos largos de más de 10 palabras (+0,42), porque dan el contexto emocional adecuado para despertar curiosidad.
-- Publicar por la tarde y entre semana (+0,57 y +0,38), porque es cuando la audiencia de YouTube responde mejor.
-- Centrar la historia en padres o vecinos (+0,33 y +0,27), porque genera una fuerte identificación cotidiana.
-- Estructurar los relatos sobre un gesto de cuidado silencioso y arrancar con 'Por qué' (+0,28 y +0,13), porque promete la resolución de un enigma.
+- Publicar los vídeos por la tarde (ventaja +0,71 en 6 vídeos) porque es el horario de mayor tracción algorítmica.
+- Arrancar mostrando una costumbre extraña a la vista (ventaja +0,62 en 5 vídeos) para captar la atención en los primeros 3 segundos.
+- Publicar entre semana (ventaja +0,53 en 8 vídeos) dado que los fines de semana registran un menor consumo.
+- Emplear la estructura de gesto silencioso (ventaja +0,42 en 7 vídeos) donde un acto práctico sustituye al conflicto.
+- Usar títulos de más de 10 palabras (ventaja +0,22 en 5 vídeos) porque exponen con mayor claridad la premisa emocional.
 
 **Evitar**
 
-- Centrar la trama en descubrir un objeto guardado en un cajón o libreta (-0,60), porque resulta pasivo y aburre a la audiencia.
-- Publicar por la mañana o durante los fines de semana (-0,51 y -0,48), porque muestran una marcada penalización en distribución.
-- Iniciar el guion describiendo una escena o ambientación estática (-0,36), porque causa fugas masivas antes del segundo 5.
-- Emplear títulos medianos de 7 a 10 palabras (-0,27), porque se quedan cortos en el planteamiento del dilema.
+- Publicar por las mañanas (desventaja -0,53 en 7 vídeos) debido a la baja respuesta de audiencia.
+- Publicar en fin de semana (desventaja -0,50 en 8 vídeos) por la acusada caída en reproducciones.
+- Centrar el enigma en un objeto guardado en un cajón o sobre (desventaja -0,33 en 3 vídeos) por generar un desarrollo narrativo pasivo.
+- Iniciar el vídeo describiendo una escena estática (desventaja -0,30 en 6 vídeos) ya que provoca abandonos masivos antes del segundo 5.
+- Usar títulos de 7 a 10 palabras (desventaja -0,11 en 11 vídeos) al no sintetizar con suficiente fuerza la paradoja.
 
 **Probar**
 
-- Explorar tramas de lealtad y agradecimiento silencioso con animales cotidianos (nota +1.089 en la historia del perro), dado su alto ratio de interacción.
-- Probar historias sobre rencores familiares no hablados expresados a través de gestos prácticos (nota +1.357 en el vídeo del hermano y la linde), aprovechando su alta retención final del 82.8%.
-- Adaptar la dinámica de reencuentros emotivos con alta carga afectiva vista en vídeos ajenos de gran rendimiento para Shorts.
+- Historias con animales que realizan una rutina de gratitud silenciosa hacia enfermos o ancianos, apoyado en el éxito del perro (+1,61).
+- Conflictos entre hermanos donde el desenlace sea un cuidado invisible de la propiedad o linde, tras el dato de la linde intacta (+1,32).
+- Señales visuales o nocturnas a distancia para acompañar a familiares aislados, tras el rendimiento del barquero (+0,99).
 
 ### Lecciones para los Vídeos largos (0 vídeos con datos)
 
-Sin datos de vídeos propios ni ventajas estadísticas medidas, se dejan vacíos los apartados de repetir, evitar y nuevo. El análisis se apoya en los éxitos de canales ajenos y las decisiones del dueño, identificando un patrón claro en historias de rechazo familiar explícito, sacrificios silenciosos prolongados en el tiempo y decisiones radicales de distanciamiento.
+Al no disponer de datos de rendimiento ni ventajas estadísticas de vídeos propios, las secciones de repetir, evitar y nuevo permanecen vacías. El análisis se apoya en las tendencias de vídeos ajenos con formato largo y en el criterio del dueño: destacan los relatos de desprecio familiar explícito que provocan una firme respuesta moral, junto con misterios de apoyo o gasto económico sostenido durante años.
 
 **Repetir**
 
@@ -121,8 +132,9 @@ Sin datos de vídeos propios ni ventajas estadísticas medidas, se dejan vacíos
 
 **Probar**
 
-- Abrir con una frase directa de rechazo o exclusión por parte de un familiar cercano para activar rabia e indignación inmediata.
-- Estructurar la trama sobre sacrificios en silencio o pagos sostenidos durante años que se descubren al final, como sugiere el criterio del dueño.
-- Utilizar la presencia de un objeto cotidiano misterioso (una llave, una maleta sin abrir) para sostener la intriga principal.
-- Desarrollar giros donde el desprecio sufriente culmina en un acto firme de desvinculación o modificación de testamento.
+- Abrir el título y arranque con una frase textual de rechazo familiar tajante porque activa una fuerte indignación inicial.
+- Plantear una paradoja de sacrificio o gasto económico secreto prolongado durante años porque despierta intriga sobre la verdadera intención del personaje.
+- Introducir el descubrimiento de una traición mediante una conversación escuchada a escondidas porque impulsa la trama sin recurrir a escenas violentas.
+- Establecer en el primer minuto una consecuencia irreversible como modificar un testamento o vender la casa porque promete una compensación justa al espectador.
+- Emplear la presencia de un objeto doméstico retenido por décadas porque ayuda a mantener el interés en formatos de larga duración.
 

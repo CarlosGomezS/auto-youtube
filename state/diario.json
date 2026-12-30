@@ -34,17 +34,17 @@
     "formato": "short",
     "videos": 16,
     "nuevo": [
-      "Los datos confirman que empezar con la fórmula 'Por qué' resulta neutro (0,00 en 13 vídeos) si no va acompañado de una paradoja visual fuerte.",
-      "Las historias de objetos guardados en cajones consolidan su tendencia negativa cayendo a -0,36 de ventaja.",
-      "Los títulos largos de más de 10 palabras marcan una diferencia positiva clara frente a los títulos medios de 7 a 10 palabras."
+      "La franja horaria de la tarde consolida su ventaja (+0,71) como la más efectiva para publicar.",
+      "El arranque con una costumbre extraña incrementa su ventaja a +0,62 respecto a narraciones descriptivas.",
+      "El mecanismo de descubrir un objeto guardado confirma su tendencia negativa con -0,33 de ventaja."
     ],
     "confirmado": [
-      "Arrancar con una costumbre extraña a la vista se reafirma como el mecanismo más eficaz (+0,51) frente a descripciones estáticas (-0,35).",
-      "La publicación vespertina entre semana se consolida como la ventana de mayor alcance frente al horario matinal y de fin de semana.",
-      "Los gestos de ayuda silenciosa entre personas distanciadas superan ampliamente a las historias de recuerdos nostálgicos."
+      "Publicar entre semana supera de forma consistente al fin de semana.",
+      "Las historias basadas en gestos prácticos entre personas distanciadas rinden mejor que los recuerdos pasivos.",
+      "Los títulos largos de más de 10 palabras captan mejor el interés que los de longitud media."
     ],
     "descartado": [
-      "Descartado que la palabra 'Por qué' garantice por sí sola retención inicial si la primera frase no muestra una acción visual desconcertante."
+      "Descartado que usar la fórmula 'Por qué' en el título asegure retención si el inicio no contiene una acción desconcertante."
     ]
   }
 ]
