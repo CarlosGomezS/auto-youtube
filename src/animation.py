@@ -24,7 +24,7 @@ CAST = ("Warm handcrafted 3D animated film still. Same type of doll as the refer
         "front view, waist up, no text. But a completely different character, with a different face, hair and clothes: ")
 SCENE = (" Same warm handcrafted 3D animated film style and same characters as the reference, wool and felt textures, both eyes clearly visible, aligned and looking the same way, "
          "sharp focus on the faces, very high detail, cinematic soft light, {shape} composition, no text.")
-MOVE = ("Warm handcrafted 3D animated film, high detail. ", " Expressive faces with small, slow, natural movements. Mouths stay closed, nobody speaks. Eyes keep looking the same way. "
+MOVE = ("Warm handcrafted 3D animated film, high detail. ", " Expressive faces with small, slow, natural movements. Everyone is silent, lips together. Eyes keep looking the same way. "
         "Hands and arms stay still. Nothing new appears. Consistent characters, static camera.")
 SIZE = {"vertical": (704, 1280), "horizontal": (1280, 704)}  # el tamaño para el que está hecho el modelo: por debajo, ojos, bocas y manos se deforman
 HF = "https://huggingface.co"
@@ -117,12 +117,14 @@ def draw(plan: dict[str, Any], names: list[str], phase: str, seed: int, cast: Pa
               "--sampling-method", "euler", "--steps", 4, "-W", w, "-H", h, "--diffusion-fa", "-s", seed, "-o", target, "-t", os.cpu_count()], f"{phase} {name}")
 
 
-def stretch(source: Path, target: Path, vertical: bool, slow: float = 1.7) -> bool:
-    """Ida y vuelta y más lento: dura lo que haga falta sin que se note el corte, y al tamaño del vídeo."""
+def stretch(source: Path, target: Path, vertical: bool, slow: float = 1.6) -> bool:
+    """Ida y vuelta y más lento (a 15 imágenes por segundo, como la animación con muñecos de verdad), al tamaño del vídeo.
+
+    Sin inventar imágenes intermedias: en los parpadeos fundían el párpado con la pupila y el ojo se veía transparente."""
     size = "1080:1920" if vertical else "1920:1080"
-    graph = (f"[0:v]split[a][b];[b]reverse[r];[a][r]concat=n=2,setpts={slow}*PTS,minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:vsbmc=1,"
-             f"scale={size}:force_original_aspect_ratio=increase:flags=lanczos,crop={size},unsharp=5:5:0.5[v]")
-    return call(["ffmpeg", "-v", "error", "-y", "-i", source, "-filter_complex", graph, "-map", "[v]", "-an", "-c:v", "libx264", "-crf", 19, "-preset", "medium",
+    graph = (f"[0:v]split[a][b];[b]reverse[r];[a][r]concat=n=2,setpts={slow}*PTS,fps=30,"
+             f"scale={size}:force_original_aspect_ratio=increase:flags=lanczos,crop={size},unsharp=5:5:0.4[v]")
+    return call(["ffmpeg", "-v", "error", "-y", "-i", source, "-filter_complex", graph, "-map", "[v]", "-an", "-c:v", "libx264", "-crf", 17, "-preset", "medium",
                  "-pix_fmt", "yuv420p", target], f"alargar {target.stem}")
 
 
