@@ -1,5 +1,9 @@
 # Cómo se escriben las historias a mano
 
+> **Desde la noche del 30/12/2026 todos los vídeos van con muñecos animados** (Carlos): 4 cortos y 2 largos, miniaturas incluidas. Aquí está cómo se escriben;
+> cómo se dibujan y se animan, en `guiones/COMO_SE_ANIMA.md`, que sustituye a los apartados «Las imágenes», «La miniatura del largo» y «La escena de la miniatura».
+> Las fotos de archivo quedan solo como plan B.
+
 Las historias de `guiones/*.json` (largos) y `guiones/cortos/*.json` (cortos) se usan antes que nada, por orden de nombre. Si no hay, o si
 una está mal, las escribe Gemini ese día sin que nadie haga nada. Cada una se usa una sola vez. El canal se llama «Un Minuto para Sentir».
 
@@ -204,5 +208,5 @@ Subir a `main` cada historia en cuanto esté lista, sin esperar a tenerlas todas
 ## 6. Dar la salida
 
 Cuando esté todo subido, y nunca antes, escribir la fecha y la hora en `guiones/LISTO` y subirlo a `main`. Ese cambio pone en marcha a la
-vez los cortos y los largos, uno detrás de otro, hasta completar el día. Si nadie da la salida, el programa empieza solo a partir de las 4:00
-con lo que haya, y Gemini escribe lo que falte. El objetivo es tener todos los vídeos del día creados y programados a las 5:00.
+vez los cortos y los largos, uno detrás de otro, hasta completar el día. Si nadie da la salida, el programa empieza solo a partir de las 9:17
+(los largos, a las 10:37) con lo que haya, y Gemini escribe lo que falte. El objetivo es tener todos los vídeos del día creados, programados y revisados a las 9:00.

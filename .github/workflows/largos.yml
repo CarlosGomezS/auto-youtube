@@ -3,7 +3,6 @@ name: Vídeos largos
 on:
   schedule:
     # Igual que los Shorts: solo trabaja si falta algún largo de los que pide ajustes.json.
-    - cron: "7,37 3-8 * * *"
     - cron: "37 9-20 * * *"
   push:                     # Claude ha terminado de escribir las historias de la noche
     branches: [main]

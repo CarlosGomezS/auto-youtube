@@ -4,9 +4,9 @@ on:
   schedule:
     # Mira cada hora si falta crear algún vídeo de los que pide ajustes.json; si no, termina en segundos.
     # Todo se crea de madrugada, con el cupo de voz que se renovó a las 09:00 del día anterior, y queda programado para su mejor
-    # hora. Estos turnos (desde las 04:00 en España en invierno) son la red de seguridad por si no llega el aviso de guiones/LISTO.
-    - cron: "3,17,42 3-6 * * *"
-    - cron: "17 7-20 * * *"
+    # hora. Estos turnos (desde las 09:17 en España en invierno) son la red de seguridad por si no llega el aviso de guiones/LISTO.
+    # No empiezan antes porque dibujar y animar los muñecos ocupa toda la noche.
+    - cron: "17 8-20 * * *"
   push:                     # Claude ha terminado de escribir las historias de la noche
     branches: [main]
     paths: ["guiones/LISTO"]
