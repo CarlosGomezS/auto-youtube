@@ -1881,6 +1881,71 @@
         "instagram": "6b3553ad1ce30ac4b70ef3d9",
         "tiktok": "6b3554080ddb17bb3e050ee6"
       }
+    },
+    {
+      "video_hash": "751c88db34b4f9bef2b1deff",
+      "topic_hash": "e98e6984b297a40ca8266849",
+      "source_topic_hash": "e98e6984b297a40ca8266849",
+      "topic": "panaderia parada taxista",
+      "status": "uploaded",
+      "youtube_id": "YNSKhtWpV_4",
+      "date": "2026-12-30T19:05:09+00:00",
+      "theme": "emotivo",
+      "title": "Por qué mi padre aparcaba el taxi en la panadería",
+      "field": "emigrar y volver",
+      "style": "recuerdo",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "La narración adopta la voz de un hijo que recuerda la infancia en el asiento del copiloto y comprende con los años el valor del favor recibido por su padre.",
+      "clips": [
+        "pixabay-v29431",
+        "pixabay-v3184",
+        "pixabay-i3468127",
+        "pixabay-i7494708",
+        "pixabay-i933417",
+        "pixabay-i4051469",
+        "pixabay-v118560",
+        "pixabay-i8364737"
+      ],
+      "sound": "piano y coro",
+      "sketch": [
+        "frente",
+        "aparcaba",
+        "emigró",
+        "vuelto",
+        "panadería",
+        "oscuras",
+        "decían",
+        "máximo",
+        "cliente",
+        "caliente",
+        "esperaba",
+        "pagado",
+        "directo",
+        "panadera",
+        "barrer",
+        "antigua",
+        "vecinos",
+        "portezuela",
+        "calefacción",
+        "invierno",
+        "billete",
+        "conduce",
+        "cuando",
+        "autobús",
+        "dormía",
+        "heladas"
+      ],
+      "text": "Mi padre aparcaba el taxi cada tarde frente a una panadería a oscuras. Los vecinos decían que esperaba a un cliente o que dormía un rato. Una tarde de invierno, con ocho años, me dejó ir en su coche. A las seis en punto, la antigua panadera salió a barrer la acera. Mi padre puso la calefacción al máximo y abrió la portezuela. El aire caliente iba directo a las manos heladas de la mujer. Ella le había pagado el billete de autobús cuando emigró sin nada. Mi padre ya no conduce, pero hoy he vuelto a esa acera con un pan caliente.",
+      "apuesta": "Texto de Gemini, sin retocar. Se entenderá sin esfuerzo; dudo de si el título es lo bastante raro para que se queden",
+      "plan": {
+        "youtube": "2026-12-30T19:05:07+00:00",
+        "tiktok": "2026-12-30T19:05:07+00:00",
+        "instagram": "2026-12-30T19:05:07+00:00"
+      },
+      "posts": {
+        "instagram": "6b3555e76fcef7f14c201f0b",
+        "tiktok": "6b3556bb897ea29066aa8799"
+      }
     }
   ]
 }
