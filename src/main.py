@@ -296,7 +296,7 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     lines += [f"- Ángulo propio: {script['original_angle']}", f"- Duración: {built.seconds:.1f} s"]
     details = {"theme": cfg["content"]["theme"], "title": script["title"], "field": idea.field_name, "style": style, "voice": voice,
                "twist": script["original_angle"][:300], "clips": built.clips, "sound": sound,
-               **({"order": order["id"]} if order else {}), **({"like": order["like"]} if source else {})}
+               **({"order": order["id"]} if order else {"order": "extra"} if script.get("extra") else {}), **({"like": order["like"]} if source else {})}
     details |= story_details(script, form)
     if script.get("apuesta"):
         details["apuesta"] = script["apuesta"]

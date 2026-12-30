@@ -57,3 +57,12 @@ def test_retouch_drops_bad_frames(tmp_path):
     assert animation.retouch(source, target, "3 4 20-23")
     seconds = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(target)], capture_output=True, text=True).stdout)
     assert abs(seconds - 18 * 2 * 1.6 / 24) < 0.1
+
+
+def test_smooth_keeps_only_the_first_frames(tmp_path):
+    import subprocess
+    source, target = tmp_path / "c.mp4", tmp_path / "f.mp4"
+    subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "testsrc=s=96x160:r=24:d=1", str(source)], check=True)
+    assert animation.main(["suavizar", str(source), str(target), "9"]) == 0
+    size = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=width,height:format=duration", "-of", "csv=p=0", str(target)], capture_output=True, text=True).stdout.split()
+    assert size[0] == "1080,1920" and 2.8 < float(size[1]) < 3.8

@@ -61,6 +61,9 @@ Traer la rama (`git clone -q --depth 1 -b RAMA URL carpeta`) y juntar varias en 
   ¿las dos pupilas están y miran al mismo sitio, sin ojos en blanco ni bizcos?, ¿la boca y los dientes son normales y no bailan?, ¿las manos no aparecen, desaparecen ni se funden?, ¿sale algo nuevo en el fondo?
   Con un solo fallo no vale. Si solo fallan unos fotogramas (un párpado a medias, el final), se salva quitándolos:
   `python -m src.animation retocar clips/007-crudo.mp4 clips/007.mp4 "3 4 26-32"`, y se vuelve a subir la rama con el arreglado.
+  **El arreglo que mejor queda (Julián y Carmen, 31/12):** casi todos los clips empiezan perfectos y abren la boca a partir del fotograma 9 o 10. Mirar los 12 primeros uno a uno, contar los que
+  salen antes de que abra la boca o empiece a parpadear, y `python -m src.animation suavizar clips/005-crudo.mp4 clips/005.mp4 8`. Queda callado, natural y fluido, y no hay que repetir nada: bastan 5.
+  En Julián se arreglaron así 8 de 14. Los que están bien enteros (risas, miradas) se dejan como están.
   Mirar también TODOS los fotogramas seguidos de los ojos en un parpadeo: Carlos vio una pupila transparente que en la hoja no se notaba.
 - Lo que no cuadra se repite con otra semilla o con el texto más sencillo, dos veces como mucho. Si sigue mal, se alarga el clip bueno de la
   escena de al lado para que cubra esa frase. Nunca un dibujo quieto.
@@ -95,7 +98,7 @@ En la descripción, además de «Relato de ficción», queda dicho que los dibuj
 
 ## Si algo falla
 
-El objetivo son las 9:00, pero lo que manda es la hora de salida: el primer corto sale sobre las 13:00 y los largos, a las 18:10 y 21:10. Si algo se retrasa, se termina por la mañana. Nunca se
+El objetivo son las 9:00, pero lo que manda es la hora de salida (si nadie da la salida, el programa empieza solo a las 11:17 con los cortos y a las 14:37 con los largos, y lo que falte lo inventa Gemini con fotos: hay que ir por delante): el primer corto sale sobre las 13:00 y los largos, a las 18:10 y 21:10. Si algo se retrasa, se termina por la mañana. Nunca se
 rellena con dibujos quietos: antes, menos escenas y cada clip cubriendo más frases. Solo si a las 11:30 un corto (o a las 15:00 un largo) no tiene arreglo, ese vídeo va entero con fotos de archivo, y se dice.
 
 ## Lo aprendido

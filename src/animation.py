@@ -6,6 +6,7 @@
     python -m src.animation retocar CRUDO.mp4 DESTINO.mp4 "3 4 20-32"   lo vuelve a montar sin esos fotogramas (contando desde 0)
 
 El plan está en guiones/animacion/NOMBRE.json. Ver guiones/COMO_SE_ANIMA.md.
+    python -m src.animation suavizar CRUDO.mp4 DESTINO.mp4 9       se queda con los 9 primeros, muy lentos y fluidos: el arreglo que mejor queda
 """
 from __future__ import annotations
 
@@ -134,13 +135,31 @@ def stretch(source: Path, target: Path, vertical: bool, slow: float = 1.6) -> bo
 def retouch(source: Path, target: Path, drop: str) -> bool:
     """Un clip bueno con algún fotograma malo (un párpado a medias, una mano que falla al final) se salva quitándolos."""
     gone = "+".join(f"between(n,{a},{b or a})" for a, _, b in (piece.partition("-") for piece in drop.split()))
-    width, height = (int(v) for v in subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(source)],
-                                                    capture_output=True, text=True, check=True).stdout.strip().split(","))
     clean = target.with_name(f"{target.stem}_limpio.mp4")
     done = call(["ffmpeg", "-v", "error", "-y", "-i", source, "-vf", f"select='not({gone})',setpts=N/24/TB", "-r", 24, "-c:v", "libx264", "-crf", 10, "-pix_fmt", "yuv420p", clean],
-                f"quitar {drop}") and stretch(clean, target, height > width)
+                f"quitar {drop}") and stretch(clean, target, target_size(source))
     clean.unlink(missing_ok=True)
     return done
+
+
+def smooth(source: Path, target: Path, first: int) -> bool:
+    """Los primeros fotogramas de un clip (antes de que abra la boca o parpadee), ida y vuelta en unos 3,5 segundos y fluidos.
+
+    Aquí sí se crean imágenes intermedias: con un movimiento tan pequeño no se nota, siempre que no haya un parpadeo dentro."""
+    vertical = target_size(source)
+    size = "1080:1920" if vertical else "1920:1080"
+    slow = max(1.6, 3.5 * 24 / (2 * first))
+    graph = (f"[0:v]select='lt(n,{first})',setpts=N/24/TB,split[a][b];[b]reverse[r];[a][r]concat=n=2,setpts={slow:.2f}*PTS,"
+             f"minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:vsbmc=1,scale={size}:force_original_aspect_ratio=increase:flags=lanczos,crop={size}[v]")
+    return call(["ffmpeg", "-v", "error", "-y", "-i", source, "-filter_complex", graph, "-map", "[v]", "-an", "-c:v", "libx264", "-crf", 17, "-pix_fmt", "yuv420p", target],
+                f"suavizar {target.stem}")
+
+
+def target_size(source: Path) -> bool:
+    """Si el clip es vertical."""
+    width, height = (int(v) for v in subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(source)],
+                                                    capture_output=True, text=True, check=True).stdout.strip().split(",")[:2])
+    return height > width
 
 
 def animate(plan: dict[str, Any], names: list[str], seed: int, drawings: Path, out: Path) -> None:
@@ -185,6 +204,8 @@ def place(script: dict[str, Any], plan: dict[str, Any]) -> dict[str, Any]:
 
 
 def main(args: list[str]) -> int:
+    if args[0] == "suavizar":
+        return 0 if smooth(Path(args[1]), Path(args[2]), int(args[3])) else 1
     if args[0] == "retocar":
         return 0 if retouch(Path(args[1]), Path(args[2]), args[3]) else 1
     command, path = args[0], Path(args[2] if args[0] == "poner" else args[1])
