@@ -18,6 +18,8 @@ import time
 from pathlib import Path
 from typing import Any
 
+from .sharpen import MODEL_URL
+
 ROOT = Path(__file__).resolve().parent.parent
 PHASES = ("reparto", "dibujos", "clips")
 CAST = ("Warm handcrafted 3D animated film still. Same type of doll as the reference image: identical art style and proportions, oversized round head, small short body, "
@@ -142,7 +144,7 @@ def retouch(source: Path, target: Path, drop: str) -> bool:
 
 
 def animate(plan: dict[str, Any], names: list[str], seed: int, drawings: Path, out: Path) -> None:
-    fetch(ANIMATE, Path("modelos"))
+    fetch({**ANIMATE, "nitidez.pth": MODEL_URL}, Path("modelos"))
     vertical = plan["formato"] == "vertical"
     w, h = SIZE[plan["formato"]]
     frames = int(plan.get("fotogramas") or 33)  # corto: los fallos salen hacia el final de los clips largos
@@ -155,8 +157,10 @@ def animate(plan: dict[str, Any], names: list[str], seed: int, drawings: Path, o
         if call([program(), "-M", "vid_gen", "--diffusion-model", "modelos/wan.gguf", "--vae", "modelos/vae.safetensors", "--tae", "modelos/tae.safetensors",
                  "--t5xxl", "modelos/umt5.gguf", "-p", prompt, "-i", start, "--cfg-scale", "1.0", "--sampling-method", "euler", "--steps", 4, "--flow-shift", "5.0",
                  "-W", w, "-H", h, "--video-frames", frames, "--fps", 24, "-s", seed, "-t", os.cpu_count(), "--diffusion-fa", "--vae-tiling", "-o", raw], f"clip {name}"):
-            stretch(raw, out / f"{name}.mp4", vertical)
-            call(["ffmpeg", "-v", "error", "-y", "-i", raw, "-c:v", "libx264", "-crf", 12, "-pix_fmt", "yuv420p", out / f"{name}-crudo.mp4"], f"crudo {name}")  # por si hay que retocarlo
+            clean = out / f"{name}-crudo.mp4"  # se guarda por si hay que retocarlo
+            if not call([sys.executable, "-m", "src.sharpen", raw, clean, "modelos/nitidez.pth"], f"nitidez {name}"):
+                call(["ffmpeg", "-v", "error", "-y", "-i", raw, "-c:v", "libx264", "-crf", 12, "-pix_fmt", "yuv420p", clean], f"crudo {name}")
+            stretch(clean, out / f"{name}.mp4", vertical)
 
 
 def place(script: dict[str, Any], plan: dict[str, Any]) -> dict[str, Any]:
