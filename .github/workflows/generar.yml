@@ -55,6 +55,8 @@ jobs:
 
       - name: Pruebas unitarias
         if: steps.turno.outputs.falta == 'true'
+        env:
+          GUION: ""   # las pruebas no dependen de la historia que se ensaya
         run: python -m pytest -q
 
       - name: Aprender de las visitas antes de escribir
