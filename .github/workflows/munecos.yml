@@ -60,9 +60,12 @@ jobs:
           bin=$(find sd -type f \( -name sd -o -name sd-cli \) | head -1); chmod +x "$bin"; export LD_LIBRARY_PATH=$(dirname "$bin")
           python3 - "$bin" <<'P'
           import os, re, subprocess, sys, time
-          refs = [f"assets/personajes/{n}.png" for n in os.environ["PERSONAJES"].split() if re.fullmatch(r"[a-z0-9-]+", n)]
           for n, scene in enumerate(s.strip() for s in os.environ["ESCENAS"].split("||")):
               if not scene: continue
+              own = re.match(r"\[([a-z0-9 -]*)\]\s*", scene)  # «[julian carmen] …»: quién sale en esta escena
+              names = own.group(1).split() if own else os.environ["PERSONAJES"].split()
+              scene = scene[own.end():] if own else scene
+              refs = [f for f in (f"assets/personajes/{n}.png" for n in names if re.fullmatch(r"[a-z0-9-]+", n)) if os.path.exists(f)]
               t = time.time()
               r = subprocess.run([sys.argv[1], "--diffusion-model", "modelos/klein.gguf", "--vae", "modelos/vae.safetensors", "--llm", "modelos/qwen.gguf", "-p", scene,
                   *[x for ref in refs for x in ("-r", ref)], "--cfg-scale", "1.0", "--sampling-method", "euler", "--steps", "4", "-W", "576", "-H", "1024", "--diffusion-fa",
