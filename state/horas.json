@@ -2,321 +2,321 @@
   "short": {
     "youtube": {
       "9": {
-        "valor": -0.104,
+        "valor": -0.121,
         "partida": 0.05,
-        "audiencia": -0.089,
-        "resultado": -0.064,
+        "audiencia": -0.093,
+        "resultado": -0.078,
         "videos": 3
       },
       "10": {
-        "valor": -0.111,
+        "valor": -0.122,
         "partida": 0.05,
-        "audiencia": -0.093,
-        "resultado": -0.068,
+        "audiencia": -0.096,
+        "resultado": -0.076,
         "videos": 0
       },
       "11": {
-        "valor": -0.229,
+        "valor": -0.244,
         "partida": 0.1,
-        "audiencia": -0.114,
-        "resultado": -0.215,
+        "audiencia": -0.117,
+        "resultado": -0.228,
         "videos": 2
       },
       "12": {
-        "valor": -0.078,
+        "valor": -0.089,
         "partida": 0.2,
-        "audiencia": -0.066,
-        "resultado": -0.212,
+        "audiencia": -0.069,
+        "resultado": -0.22,
         "videos": 2
       },
       "13": {
-        "valor": 0.297,
+        "valor": 0.301,
         "partida": 0.45,
-        "audiencia": -0.136,
-        "resultado": -0.017,
+        "audiencia": -0.14,
+        "resultado": -0.01,
         "videos": 1
       },
       "14": {
-        "valor": 0.499,
+        "valor": 0.497,
         "partida": 0.45,
-        "audiencia": -0.078,
-        "resultado": 0.127,
+        "audiencia": -0.081,
+        "resultado": 0.128,
         "videos": 1
       },
       "15": {
-        "valor": 0.506,
+        "valor": 0.507,
         "partida": 0.3,
-        "audiencia": 0.095,
-        "resultado": 0.111,
+        "audiencia": 0.092,
+        "resultado": 0.115,
         "videos": 1
       },
       "16": {
-        "valor": 0.54,
+        "valor": 0.565,
         "partida": 0.25,
-        "audiencia": 0.063,
-        "resultado": 0.227,
+        "audiencia": 0.059,
+        "resultado": 0.256,
         "videos": 7
       },
       "17": {
-        "valor": 0.627,
+        "valor": 0.642,
         "partida": 0.4,
-        "audiencia": 0.105,
-        "resultado": 0.122,
+        "audiencia": 0.101,
+        "resultado": 0.141,
         "videos": 0
       },
       "18": {
-        "valor": 0.911,
+        "valor": 0.921,
         "partida": 0.65,
-        "audiencia": 0.212,
-        "resultado": 0.049,
+        "audiencia": 0.208,
+        "resultado": 0.063,
         "videos": 2
       },
       "19": {
-        "valor": 0.812,
+        "valor": 0.813,
         "partida": 0.6,
-        "audiencia": 0.211,
-        "resultado": 0.001,
+        "audiencia": 0.207,
+        "resultado": 0.006,
         "videos": 2
       },
       "20": {
-        "valor": 0.733,
+        "valor": 0.729,
         "partida": 0.6,
-        "audiencia": 0.14,
+        "audiencia": 0.136,
         "resultado": -0.007,
         "videos": 0
       },
       "21": {
-        "valor": 0.709,
+        "valor": 0.738,
         "partida": 0.65,
-        "audiencia": 0.059,
+        "audiencia": 0.088,
         "resultado": 0.0,
         "videos": 0
       },
       "22": {
-        "valor": 0.456,
+        "valor": 0.485,
         "partida": 0.4,
-        "audiencia": 0.056,
+        "audiencia": 0.085,
         "resultado": 0.0,
         "videos": 0
       },
       "23": {
-        "valor": 0.185,
+        "valor": 0.181,
         "partida": 0.1,
-        "audiencia": 0.085,
+        "audiencia": 0.081,
         "resultado": 0.0,
         "videos": 0
       }
     },
     "tiktok": {
       "9": {
-        "valor": -0.039,
-        "partida": 0.05,
-        "audiencia": -0.089,
-        "resultado": 0.0,
-        "videos": 0
-      },
-      "10": {
         "valor": -0.043,
         "partida": 0.05,
         "audiencia": -0.093,
         "resultado": 0.0,
         "videos": 0
       },
+      "10": {
+        "valor": -0.046,
+        "partida": 0.05,
+        "audiencia": -0.096,
+        "resultado": 0.0,
+        "videos": 0
+      },
       "11": {
-        "valor": -0.014,
+        "valor": -0.017,
         "partida": 0.1,
-        "audiencia": -0.114,
+        "audiencia": -0.117,
         "resultado": 0.0,
         "videos": 0
       },
       "12": {
-        "valor": 0.089,
+        "valor": 0.082,
         "partida": 0.2,
-        "audiencia": -0.066,
-        "resultado": -0.045,
+        "audiencia": -0.069,
+        "resultado": -0.048,
         "videos": 0
       },
       "13": {
-        "valor": 0.262,
+        "valor": 0.242,
         "partida": 0.45,
-        "audiencia": -0.136,
-        "resultado": -0.051,
+        "audiencia": -0.14,
+        "resultado": -0.069,
         "videos": 1
       },
       "14": {
-        "valor": 0.644,
+        "valor": 0.611,
         "partida": 0.45,
-        "audiencia": -0.078,
-        "resultado": 0.272,
+        "audiencia": -0.081,
+        "resultado": 0.242,
         "videos": 2
       },
       "15": {
-        "valor": 0.728,
+        "valor": 0.686,
         "partida": 0.3,
-        "audiencia": 0.095,
-        "resultado": 0.333,
+        "audiencia": 0.092,
+        "resultado": 0.294,
         "videos": 4
       },
       "16": {
-        "valor": 0.224,
+        "valor": 0.168,
         "partida": 0.25,
-        "audiencia": 0.063,
-        "resultado": -0.089,
+        "audiencia": 0.059,
+        "resultado": -0.142,
         "videos": 9
       },
       "17": {
-        "valor": 0.147,
+        "valor": 0.103,
         "partida": 0.4,
-        "audiencia": 0.105,
-        "resultado": -0.358,
+        "audiencia": 0.101,
+        "resultado": -0.398,
         "videos": 3
       },
       "18": {
-        "valor": 0.678,
+        "valor": 0.65,
         "partida": 0.65,
-        "audiencia": 0.212,
-        "resultado": -0.184,
+        "audiencia": 0.208,
+        "resultado": -0.208,
         "videos": 1
       },
       "19": {
-        "valor": 0.945,
+        "valor": 0.917,
         "partida": 0.6,
-        "audiencia": 0.211,
-        "resultado": 0.134,
+        "audiencia": 0.207,
+        "resultado": 0.11,
         "videos": 2
       },
       "20": {
-        "valor": 0.862,
+        "valor": 0.846,
         "partida": 0.6,
-        "audiencia": 0.14,
-        "resultado": 0.122,
+        "audiencia": 0.136,
+        "resultado": 0.11,
         "videos": 0
       },
       "21": {
-        "valor": 0.861,
+        "valor": 0.879,
         "partida": 0.65,
-        "audiencia": 0.059,
-        "resultado": 0.152,
+        "audiencia": 0.088,
+        "resultado": 0.14,
         "videos": 1
       },
       "22": {
-        "valor": 0.511,
+        "valor": 0.594,
         "partida": 0.4,
-        "audiencia": 0.056,
-        "resultado": 0.056,
+        "audiencia": 0.085,
+        "resultado": 0.109,
         "videos": 0
       },
       "23": {
-        "valor": 0.185,
+        "valor": 0.346,
         "partida": 0.1,
-        "audiencia": 0.085,
-        "resultado": 0.0,
-        "videos": 0
+        "audiencia": 0.081,
+        "resultado": 0.165,
+        "videos": 1
       }
     },
     "instagram": {
       "9": {
-        "valor": -0.039,
-        "partida": 0.05,
-        "audiencia": -0.089,
-        "resultado": 0.0,
-        "videos": 0
-      },
-      "10": {
         "valor": -0.043,
         "partida": 0.05,
         "audiencia": -0.093,
         "resultado": 0.0,
         "videos": 0
       },
+      "10": {
+        "valor": -0.046,
+        "partida": 0.05,
+        "audiencia": -0.096,
+        "resultado": 0.0,
+        "videos": 0
+      },
       "11": {
-        "valor": -0.014,
+        "valor": -0.017,
         "partida": 0.1,
-        "audiencia": -0.114,
+        "audiencia": -0.117,
         "resultado": 0.0,
         "videos": 0
       },
       "12": {
-        "valor": 0.111,
+        "valor": 0.108,
         "partida": 0.2,
-        "audiencia": -0.066,
+        "audiencia": -0.069,
         "resultado": -0.023,
         "videos": 0
       },
       "13": {
-        "valor": 0.254,
+        "valor": 0.25,
         "partida": 0.45,
-        "audiencia": -0.136,
+        "audiencia": -0.14,
         "resultado": -0.06,
         "videos": 2
       },
       "14": {
-        "valor": 0.331,
+        "valor": 0.328,
         "partida": 0.45,
-        "audiencia": -0.078,
+        "audiencia": -0.081,
         "resultado": -0.041,
         "videos": 0
       },
       "15": {
-        "valor": 0.457,
+        "valor": 0.453,
         "partida": 0.3,
-        "audiencia": 0.095,
+        "audiencia": 0.092,
         "resultado": 0.061,
         "videos": 2
       },
       "16": {
-        "valor": 0.515,
+        "valor": 0.511,
         "partida": 0.25,
-        "audiencia": 0.063,
+        "audiencia": 0.059,
         "resultado": 0.202,
         "videos": 12
       },
       "17": {
-        "valor": 0.596,
+        "valor": 0.592,
         "partida": 0.4,
-        "audiencia": 0.105,
+        "audiencia": 0.101,
         "resultado": 0.091,
         "videos": 3
       },
       "18": {
-        "valor": 0.88,
+        "valor": 0.876,
         "partida": 0.65,
-        "audiencia": 0.212,
+        "audiencia": 0.208,
         "resultado": 0.018,
         "videos": 2
       },
       "19": {
-        "valor": 0.868,
+        "valor": 0.864,
         "partida": 0.6,
-        "audiencia": 0.211,
+        "audiencia": 0.207,
         "resultado": 0.057,
         "videos": 1
       },
       "20": {
-        "valor": 0.795,
+        "valor": 0.792,
         "partida": 0.6,
-        "audiencia": 0.14,
+        "audiencia": 0.136,
         "resultado": 0.055,
         "videos": 1
       },
       "21": {
-        "valor": 0.723,
+        "valor": 0.752,
         "partida": 0.65,
-        "audiencia": 0.059,
+        "audiencia": 0.088,
         "resultado": 0.014,
         "videos": 0
       },
       "22": {
-        "valor": 0.452,
+        "valor": 0.482,
         "partida": 0.4,
-        "audiencia": 0.056,
+        "audiencia": 0.085,
         "resultado": -0.003,
         "videos": 1
       },
       "23": {
-        "valor": 0.184,
+        "valor": 0.18,
         "partida": 0.1,
-        "audiencia": 0.085,
+        "audiencia": 0.081,
         "resultado": -0.001,
         "videos": 0
       }
@@ -325,107 +325,107 @@
   "long": {
     "youtube": {
       "9": {
-        "valor": -0.039,
-        "partida": 0.05,
-        "audiencia": -0.089,
-        "resultado": 0.0,
-        "videos": 0
-      },
-      "10": {
         "valor": -0.043,
         "partida": 0.05,
         "audiencia": -0.093,
         "resultado": 0.0,
         "videos": 0
       },
+      "10": {
+        "valor": -0.046,
+        "partida": 0.05,
+        "audiencia": -0.096,
+        "resultado": 0.0,
+        "videos": 0
+      },
       "11": {
-        "valor": -0.014,
+        "valor": -0.017,
         "partida": 0.1,
-        "audiencia": -0.114,
+        "audiencia": -0.117,
         "resultado": 0.0,
         "videos": 0
       },
       "12": {
-        "valor": 0.134,
+        "valor": 0.131,
         "partida": 0.2,
-        "audiencia": -0.066,
+        "audiencia": -0.069,
         "resultado": 0.0,
         "videos": 0
       },
       "13": {
-        "valor": 0.314,
+        "valor": 0.31,
         "partida": 0.45,
-        "audiencia": -0.136,
+        "audiencia": -0.14,
         "resultado": 0.0,
         "videos": 0
       },
       "14": {
-        "valor": 0.372,
+        "valor": 0.369,
         "partida": 0.45,
-        "audiencia": -0.078,
+        "audiencia": -0.081,
         "resultado": 0.0,
         "videos": 0
       },
       "15": {
-        "valor": 0.395,
+        "valor": 0.391,
         "partida": 0.3,
-        "audiencia": 0.095,
+        "audiencia": 0.092,
         "resultado": -0.001,
         "videos": 0
       },
       "16": {
-        "valor": 0.312,
+        "valor": 0.308,
         "partida": 0.25,
-        "audiencia": 0.063,
+        "audiencia": 0.059,
         "resultado": -0.002,
         "videos": 2
       },
       "17": {
-        "valor": 0.504,
+        "valor": 0.501,
         "partida": 0.4,
-        "audiencia": 0.105,
+        "audiencia": 0.101,
         "resultado": -0.001,
         "videos": 0
       },
       "18": {
-        "valor": 0.862,
+        "valor": 0.858,
         "partida": 0.65,
-        "audiencia": 0.212,
+        "audiencia": 0.208,
         "resultado": 0.0,
         "videos": 0
       },
       "19": {
-        "valor": 0.811,
+        "valor": 0.807,
         "partida": 0.6,
-        "audiencia": 0.211,
+        "audiencia": 0.207,
         "resultado": 0.0,
         "videos": 0
       },
       "20": {
-        "valor": 0.74,
+        "valor": 0.736,
         "partida": 0.6,
-        "audiencia": 0.14,
+        "audiencia": 0.136,
         "resultado": 0.0,
         "videos": 0
       },
       "21": {
-        "valor": 0.709,
+        "valor": 0.738,
         "partida": 0.65,
-        "audiencia": 0.059,
+        "audiencia": 0.088,
         "resultado": 0.0,
         "videos": 0
       },
       "22": {
-        "valor": 0.456,
+        "valor": 0.485,
         "partida": 0.4,
-        "audiencia": 0.056,
+        "audiencia": 0.085,
         "resultado": 0.0,
         "videos": 0
       },
       "23": {
-        "valor": 0.185,
+        "valor": 0.181,
         "partida": 0.1,
-        "audiencia": 0.085,
+        "audiencia": 0.081,
         "resultado": 0.0,
         "videos": 0
       }
