@@ -240,7 +240,10 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     memory = StoryMemory([ROOT / p for p in cfg["state"]["memory_files"]])
     generator.memory = memory
     source = find_video(order["like"]) if order and order["like"] else None
-    written = ready_script(state, "guiones" if form == "long" else "guiones/cortos") if not order else None
+    only_text = os.environ.get("SOLO_GUION") == "true"  # Gemini escribe varias y se elige una: ni voz, ni vídeo, ni subida
+    if only_text and os.environ.get("NOTA", "").strip():
+        generator.lessons = {**(generator.lessons or {}), "indicaciones_del_dueño_del_canal": os.environ["NOTA"].strip()[:600]}
+    written = ready_script(state, "guiones" if form == "long" else "guiones/cortos") if not order and not only_text else None
     if written:
         ideas, style = [], written[1].pop("style", style)
         if form == "short":
@@ -253,6 +256,12 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     else:
         ideas = select_ideas(generator.llm, cfg, candidates, signals, state,
                              [r for r in results if r["tipo"] == cfg["content"]["theme"]][:25], memory, learned, generator.lessons, decided["excluded"])
+    if only_text:
+        for idea in ideas[:3]:
+            found = choose_and_write(cfg, generator, [idea], state, style, memory)
+            if found:
+                print("GUION " + json.dumps({**found[1], "field": found[0].field_name, "style": style}, ensure_ascii=False), flush=True)
+        return 0
     chosen = written or choose_and_write(cfg, generator, ideas, state, style, memory)
     if not chosen:
         if order:
