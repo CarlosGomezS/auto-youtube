@@ -5,7 +5,8 @@
     "porque": "Cambia el foco del objeto inanimado en la calle a la persona que realiza un gesto extraño durante la fiesta.",
     "fecha": "2026-12-29T23:54:15+00:00",
     "visitas_antes": 40,
-    "ritmo_antes": 15.9
+    "ritmo_antes": 15.9,
+    "visitas_despues": 0
   },
   "BDty7O2pdzw": {
     "antes": "Lo que mi madre guardaba en el fondo del cajón",
@@ -13,6 +14,23 @@
     "porque": "Cambia el enfoque pasivo de encontrar un objeto por una costumbre visible que genera curiosidad.",
     "fecha": "2026-12-29T23:54:15+00:00",
     "visitas_antes": 61,
-    "ritmo_antes": 22.8
+    "ritmo_antes": 22.8,
+    "visitas_despues": 0
+  },
+  "RO8H-y46srs": {
+    "antes": "Por qué el viejo relojero atrasaba las horas",
+    "despues": "Por qué el relojero adelantaba los relojes de su escaparate cada noche",
+    "porque": "Pasa de una imprecisión general sobre atrasar el tiempo a mostrar una costumbre extraña y concreta en su escaparate.",
+    "fecha": "2026-12-30T23:58:10+00:00",
+    "visitas_antes": 63,
+    "ritmo_antes": 17.4
+  },
+  "FaxDopQprBo": {
+    "antes": "por qué mi madre guardaba folletos de farmacia",
+    "despues": "Por qué mi madre copiaba letras torcidas a escondidas con una lupa",
+    "porque": "Cambia el enigma pasivo de un objeto guardado por una acción extraña y visual sin desvelar el desenlace.",
+    "fecha": "2026-12-30T23:58:10+00:00",
+    "visitas_antes": 68,
+    "ritmo_antes": 19.3
   }
 }
