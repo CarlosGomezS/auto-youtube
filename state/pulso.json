@@ -845,14 +845,14 @@
       "suscriptores": 2290
     },
     "2026-12-30": {
-      "youtube": 5753,
+      "youtube": 5786,
       "tiktok": 9,
       "instagram": 80,
       "suscriptores": 2310
     }
   },
   "ultimas": {
-    "youtube:8W0HCTJ27X0": 512,
+    "youtube:8W0HCTJ27X0": 514,
     "tiktok:8W0HCTJ27X0": 9,
     "youtube:BDty7O2pdzw": 61,
     "tiktok:BDty7O2pdzw": 2,
@@ -876,7 +876,7 @@
     "youtube:dcN58le8ygs": 0,
     "youtube:ShD3VGZKMe4": 4,
     "youtube:GQDtzd_TfWY": 0,
-    "youtube:krdZJI8Ia7Q": 433,
+    "youtube:krdZJI8Ia7Q": 434,
     "tiktok:krdZJI8Ia7Q": 2,
     "instagram:8W0HCTJ27X0": 106,
     "instagram:BDty7O2pdzw": 4,
@@ -889,14 +889,14 @@
     "instagram:I9HQuVit4zU": 7,
     "instagram:vzzoGOX0yoI": 13,
     "instagram:krdZJI8Ia7Q": 2,
-    "youtube:eKWcHKd5VR0": 201,
+    "youtube:eKWcHKd5VR0": 203,
     "youtube:JHY4L40oAYs": 1169,
-    "youtube:iGE87Eiep04": 973,
-    "youtube:Xl_SV3MXMt8": 21442,
+    "youtube:iGE87Eiep04": 972,
+    "youtube:Xl_SV3MXMt8": 21461,
     "youtube:Q9J15kcVeIk": 101,
-    "youtube:flh1QsSgCUk": 1014,
+    "youtube:flh1QsSgCUk": 1019,
     "youtube:xKTvh_CwdJs": 1839,
-    "youtube:bLvpAyKhOZQ": 456,
+    "youtube:bLvpAyKhOZQ": 457,
     "youtube:P3O39IgY0fs": 1,
     "tiktok:eKWcHKd5VR0": 75,
     "tiktok:bLvpAyKhOZQ": 2,
@@ -922,7 +922,7 @@
     "youtube:O2QDc7WGLoo": 5,
     "youtube:CgyXhPWPa_w": 2,
     "youtube:niha8r0-vHE": 996,
-    "youtube:uRmjPX248zk": 410,
+    "youtube:uRmjPX248zk": 413,
     "youtube:I_-xz7Ez2dc": 297,
     "instagram:niha8r0-vHE": 3,
     "tiktok:niha8r0-vHE": 499,
@@ -931,9 +931,10 @@
     "instagram:uRmjPX248zk": 18,
     "instagram:I_-xz7Ez2dc": 3,
     "tiktok:I_-xz7Ez2dc": 576,
-    "youtube:nmkueKSxwaM": 1
+    "youtube:nmkueKSxwaM": 0,
+    "youtube:awJKQ5OfJ0s": 0
   },
-  "fecha": "2026-12-30T15:02:54+00:00",
+  "fecha": "2026-12-30T15:15:06+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -985,7 +986,7 @@
     "2026-12-30T09": 188.0,
     "2026-12-30T10": 62.0,
     "2026-12-30T11": 330.0,
-    "2026-12-30T16": 3.0
+    "2026-12-30T16": 36.0
   },
   "desconectadas": [],
   "avisados": {},
@@ -1167,7 +1168,7 @@
     "uRmjPX248zk": {
       "dia": "2026-12-29",
       "forma": "short",
-      "vistas": 974,
+      "vistas": 977,
       "cerrado": false
     },
     "I_-xz7Ez2dc": {
@@ -1179,7 +1180,13 @@
     "nmkueKSxwaM": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 1,
+      "vistas": 0,
+      "cerrado": false
+    },
+    "awJKQ5OfJ0s": {
+      "dia": "2026-12-30",
+      "forma": "short",
+      "vistas": 0,
       "cerrado": false
     }
   }
