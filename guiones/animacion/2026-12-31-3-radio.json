@@ -1,0 +1,23 @@
+{
+ "nombre": "2026-12-31-3-radio",
+ "formato": "vertical",
+ "personajes": {
+  "abuelo": "A 72-year-old man with a very short white crew cut, a short white goatee, bushy white eyebrows, light blue eyes, a burnt orange checked flannel shirt with dark grey braces.",
+  "abuela": "A 70-year-old woman with silver hair in a braided crown around her head, thin grey eyebrows, mischievous hazel eyes, dimples, a lilac flowered apron over a pink blouse.",
+  "nino": "A 9-year-old boy with straight blond bowl-cut hair, blond eyebrows, big blue eyes, freckles, a bottle green knitted jumper.",
+  "nietomayor": "A 27-year-old man with short tousled blond hair, blond eyebrows, blue eyes, light blond stubble, smooth young skin, a bottle green knitted jumper."
+ },
+ "modelo": {
+  "abuelo": "julian",
+  "abuela": "carmen",
+  "nino": "lucia",
+  "nietomayor": "julian"
+ },
+ "escenas": [
+  {
+   "quien": [],
+   "dibujo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "movimiento": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  }
+ ]
+}

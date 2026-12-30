@@ -1,0 +1,25 @@
+{
+ "nombre": "2026-12-31-4-pizarra",
+ "formato": "vertical",
+ "personajes": {
+  "maestra": "A sweet 48-year-old woman with chestnut hair in a loose messy bun, thin chestnut eyebrows, round red glasses, green eyes, a coral pink knitted cardigan over a white blouse.",
+  "nino": "A shy 7-year-old boy with straight dark brown hair with a long fringe, thin dark eyebrows, very big sad dark brown eyes, a navy blue and white striped knitted jumper.",
+  "companero": "A cheeky 7-year-old boy with curly ginger hair, ginger eyebrows, green eyes, many freckles, a bright yellow polo shirt.",
+  "maestro": "A 36-year-old man with dark brown hair with a side fringe, a short dark brown beard, dark brown eyes, a navy blue knitted cardigan over a white shirt.",
+  "alumna": "A shy 7-year-old girl with brown skin, black curly hair in two puffy buns, very big black eyes, a purple knitted jumper."
+ },
+ "modelo": {
+  "maestra": "carmen",
+  "nino": "lucia",
+  "companero": "lucia",
+  "maestro": "julian",
+  "alumna": "lucia"
+ },
+ "escenas": [
+  {
+   "quien": [],
+   "dibujo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "movimiento": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  }
+ ]
+}
