@@ -1,7 +1,7 @@
 # Cuaderno de lo aprendido
 
 Lo pone al día Claude cada noche, antes de escribir (ver COMO_SE_ESCRIBEN.md). Sospecha: 1 o 2 vídeos. Pista: de 3 a 5. Regla: 6 o más, sin
-contraejemplos claros. Última puesta al día: 30/12/2026, con 25 cortos y 2 largos de historias que tienen visitas.
+contraejemplos claros. Última puesta al día: 30/12/2026, con 24 cortos y 2 largos de historias que tienen visitas.
 
 ## En una frase
 
@@ -54,6 +54,17 @@ Todavía ninguna. La pista del gesto absurdo tiene seis vídeos a favor, pero se
 
 ## Apuestas pendientes de comprobar
 
+- **30/12, corto del timbre** (la madre de ochenta años que llama y se esconde). Será el más visto de los cuatro, porque lleva gesto absurdo y enfado. Si gana
+  otro sin enfado, el enfado no hacía falta.
+- **30/12, corto del barbero** (le corta el pelo a un hombre calvo). La contradicción cabe entera en el título: se quedará a verlo más gente que el 54 % del hermano, y
+  gustará mucho por visita.
+- **30/12, corto del cartero** (le lleva cartas a un perro). Más me gusta por visita que el del timbre, como el perro y el caballo.
+- **30/12, corto del abuelo que suspendía. Es el experimento:** sin «Por qué» en el título. Si a los dos días anda cerca de los otros tres, el «Por qué» no hace falta. Lleva
+  también humor y amor, así que, si falla, no se sabrá del todo la causa.
+- **30/12, largo de la casa en venta.** Lo mejor que sabemos: un padre cuenta en primera persona una injusticia y lo que decidió. Se compara por el porcentaje de clics con el
+  perro y el piso, y solo si los tres pasan de 300 impresiones.
+- **30/12, largo de la cocinera de la boda. Es el experimento:** en tercera persona, con humor y casi todo en un solo día. Si a los siete días tiene más clics que el de la casa,
+  la ironía del título pesa más que la injusticia.
 - **29/12, los largos del perro y del piso.** Llevaban ocho horas y 1 visita cada uno. Con más de 300 impresiones, mirar el porcentaje de clics.
 
 ## Para tener en cuenta

@@ -32,43 +32,73 @@
  "scenes": [
   {
    "narration": "Mi madre, con ochenta años, llamaba al timbre de la vecina y salía corriendo.",
-   "visual_query": "finger pressing doorbell"
+   "visual_query": "finger pressing doorbell",
+   "clips": [
+    "i326561"
+   ]
   },
   {
    "narration": "Bueno, corriendo. Se escondía en el rellano, muerta de risa.",
-   "visual_query": "old woman laughing"
+   "visual_query": "old woman laughing",
+   "clips": [
+    "i4117523"
+   ]
   },
   {
    "narration": "La vecina era Encarna. No se hablaban desde una reunión de escalera.",
-   "visual_query": "apartment building stairs"
+   "visual_query": "apartment building stairs",
+   "clips": [
+    "v115100"
+   ]
   },
   {
    "narration": "Tardaba un mundo en abrir, y se la oía gritar por todo el portal.",
-   "visual_query": "old wooden apartment door"
+   "visual_query": "old wooden apartment door",
+   "clips": [
+    "v114254"
+   ]
   },
   {
    "narration": "Mamá, que ya no tienes edad, le dije.",
-   "visual_query": "adult son elderly mother talking"
+   "visual_query": "adult son elderly mother talking",
+   "clips": [
+    "i4344711"
+   ]
   },
   {
    "narration": "Ella dejó de reírse.",
-   "visual_query": "serious elderly woman face"
+   "visual_query": "serious elderly woman face",
+   "clips": [
+    "i441405"
+   ]
   },
   {
    "narration": "Desde que enviudó no se levanta del sillón. Y el médico le ha mandado andar.",
-   "visual_query": "elderly woman armchair window"
+   "visual_query": "elderly woman armchair window",
+   "clips": [
+    "i3974502"
+   ]
   },
   {
    "narration": "Por mí no lo hará. Por reñirme, son doce pasos de ida y doce de vuelta.",
-   "visual_query": "elderly person walking hallway cane"
+   "visual_query": "elderly person walking hallway cane",
+   "clips": [
+    "v20837"
+   ]
   },
   {
    "narration": "Ayer sonó nuestro timbre. Mi madre abrió, y no había nadie.",
-   "visual_query": "open door empty hallway"
+   "visual_query": "open door empty hallway",
+   "clips": [
+    "i3036579"
+   ]
   },
   {
    "narration": "Solo se oía, en la escalera, a Encarna aguantándose la risa.",
-   "visual_query": "elderly woman smiling happy"
+   "visual_query": "elderly woman smiling happy",
+   "clips": [
+    "i1280445"
+   ]
   }
  ]
 }

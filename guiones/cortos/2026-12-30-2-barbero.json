@@ -32,43 +32,73 @@
  "scenes": [
   {
    "narration": "Cada viernes, el barbero le cortaba el pelo a un hombre calvo.",
-   "visual_query": "barber shop haircut man"
+   "visual_query": "barber shop haircut man",
+   "clips": [
+    "v129477"
+   ]
   },
   {
    "narration": "Calvo del todo. Ni un pelo en la cabeza.",
-   "visual_query": "bald man back head"
+   "visual_query": "bald man back head",
+   "clips": [
+    "v130298"
+   ]
   },
   {
    "narration": "Le ponía la capa y abría las tijeras en el aire. Veinte minutos.",
-   "visual_query": "barber scissors comb"
+   "visual_query": "barber scissors comb",
+   "clips": [
+    "v378911"
+   ]
   },
   {
    "narration": "Los que esperaban se miraban unos a otros.",
-   "visual_query": "men waiting barbershop"
+   "visual_query": "men waiting barbershop",
+   "clips": [
+    "i1612726"
+   ]
   },
   {
    "narration": "Un día le pregunté si encima le cobraba.",
-   "visual_query": "barber shop interior mirror"
+   "visual_query": "barber shop interior mirror",
+   "clips": [
+    "i4218899"
+   ]
   },
   {
    "narration": "Claro, me dijo. Si no le cobro, sabrá que me da pena.",
-   "visual_query": "barber portrait serious"
+   "visual_query": "barber portrait serious",
+   "clips": [
+    "i1005464"
+   ]
   },
   {
    "narration": "Lleva treinta años viniendo. El tratamiento le ha quitado el pelo. Los viernes no se los voy a quitar yo.",
-   "visual_query": "empty barber chair window"
+   "visual_query": "empty barber chair window",
+   "clips": [
+    "v29917"
+   ]
   },
   {
    "narration": "En mayo, el hombre se sentó y no dijo nada.",
-   "visual_query": "spring street trees sunlight"
+   "visual_query": "spring street trees sunlight",
+   "clips": [
+    "v117689"
+   ]
   },
   {
    "narration": "Le había salido una pelusa blanca, como de pollito.",
-   "visual_query": "white short hair head"
+   "visual_query": "white short hair head",
+   "clips": [
+    "v265501"
+   ]
   },
   {
    "narration": "Al barbero le temblaban las tijeras. Ahora sí, le dijo. Ahora no te me muevas.",
-   "visual_query": "barber hands scissors closeup"
+   "visual_query": "barber hands scissors closeup",
+   "clips": [
+    "i834280"
+   ]
   }
  ]
 }

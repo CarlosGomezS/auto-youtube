@@ -32,47 +32,82 @@
  "scenes": [
   {
    "narration": "Cada mañana, el cartero le entregaba una carta a un perro.",
-   "visual_query": "dog waiting gate"
+   "visual_query": "dog waiting gate",
+   "clips": [
+    "i2858271"
+   ]
   },
   {
    "narration": "El perro la cogía con los dientes, muy serio, y entraba en casa.",
-   "visual_query": "dog carrying mouth"
+   "visual_query": "dog carrying mouth",
+   "clips": [
+    "i361525"
+   ]
   },
   {
    "narration": "En el pueblo lo contaban como un chiste.",
-   "visual_query": "people laughing village cafe"
+   "visual_query": "people laughing village cafe",
+   "clips": [
+    "i4298285"
+   ]
   },
   {
    "narration": "Un verano hice la ruta con él, y vi los sobres. No llevaban sello.",
-   "visual_query": "envelope hands"
+   "visual_query": "envelope hands",
+   "clips": [
+    "i4095909"
+   ]
   },
   {
    "narration": "Los escribía él, por la noche. Dos líneas.",
-   "visual_query": "man writing letter table lamp"
+   "visual_query": "man writing letter table lamp",
+   "clips": [
+    "v100344"
+   ]
   },
   {
    "narration": "Ya hay higos. Ha parido la vaca de Benito.",
-   "visual_query": "cow calf meadow"
+   "visual_query": "cow calf meadow",
+   "clips": [
+    "v129720",
+    "v109115"
+   ]
   },
   {
    "narration": "Ahí vive Aurora, me dijo. Hace once años que no le escribe nadie.",
-   "visual_query": "old village house door"
+   "visual_query": "old village house door",
+   "clips": [
+    "i2351778"
+   ]
   },
   {
    "narration": "Si se la doy yo, pensará que es lástima. Al perro se la coge.",
-   "visual_query": "elderly woman dog petting"
+   "visual_query": "elderly woman dog petting",
+   "clips": [
+    "i953872"
+   ]
   },
   {
    "narration": "Un lunes, el perro no quiso el sobre.",
-   "visual_query": "dog sitting looking up"
+   "visual_query": "dog sitting looking up",
+   "clips": [
+    "i6961236"
+   ]
   },
   {
    "narration": "Ya traía uno en la boca.",
-   "visual_query": "dog face closeup outdoors"
+   "visual_query": "dog face closeup outdoors",
+   "clips": [
+    "i1598147"
+   ]
   },
   {
    "narration": "Era para el cartero. Dentro ponía: cuénteme más de la vaca.",
-   "visual_query": "reading letter smiling man"
+   "visual_query": "reading letter smiling man",
+   "clips": [
+    "i1390463",
+    "i1029077"
+   ]
   }
  ]
 }

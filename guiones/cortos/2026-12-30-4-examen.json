@@ -32,47 +32,80 @@
  "scenes": [
   {
    "narration": "Mi abuelo se sabía todas las respuestas, y suspendió el examen once veces.",
-   "visual_query": "elderly man glasses writing"
+   "visual_query": "elderly man glasses writing",
+   "clips": [
+    "i1835599"
+   ]
   },
   {
    "narration": "El teórico de conducir, con setenta y cuatro años.",
-   "visual_query": "driving school car"
+   "visual_query": "driving school car",
+   "clips": [
+    "i1184126"
+   ]
   },
   {
    "narration": "Yo le preguntaba en casa, y no fallaba ni una.",
-   "visual_query": "grandfather grandson table"
+   "visual_query": "grandfather grandson table",
+   "clips": [
+    "i1722569"
+   ]
   },
   {
    "narration": "Pero volvía de la autoescuela con otro suspenso. Y silbando.",
-   "visual_query": "old man walking smiling street"
+   "visual_query": "old man walking smiling street",
+   "clips": [
+    "v6019"
+   ]
   },
   {
    "narration": "Fui a hablar con el profesor.",
-   "visual_query": "classroom desks empty"
+   "visual_query": "classroom desks empty",
+   "clips": [
+    "i2181920"
+   ]
   },
   {
    "narration": "Falla siempre cuatro, me dijo. Las justas para suspender.",
-   "visual_query": "exam paper pencil"
+   "visual_query": "exam paper pencil",
+   "clips": [
+    "i3653346"
+   ]
   },
   {
    "narration": "Entonces señaló la mesa de al lado.",
-   "visual_query": "two chairs classroom window"
+   "visual_query": "two chairs classroom window",
+   "clips": [
+    "i2787754"
+   ]
   },
   {
    "narration": "Ahí se sienta Teresa. También lleva once. También falla cuatro.",
-   "visual_query": "elegant senior woman smiling"
+   "visual_query": "elegant senior woman smiling",
+   "clips": [
+    "i1559369"
+   ]
   },
   {
    "narration": "Los dos se sabían el libro de memoria. Lo que no sabían era cómo quedar en otro sitio.",
-   "visual_query": "senior couple shy talking"
+   "visual_query": "senior couple shy talking",
+   "clips": [
+    "i7390179"
+   ]
   },
   {
    "narration": "El doce de mayo aprobaron juntos.",
-   "visual_query": "senior couple laughing"
+   "visual_query": "senior couple laughing",
+   "clips": [
+    "i6475809"
+   ]
   },
   {
    "narration": "Coche no se han comprado. Van andando a todas partes, del brazo y muy despacio.",
-   "visual_query": "elderly couple walking arm in arm"
+   "visual_query": "elderly couple walking arm in arm",
+   "clips": [
+    "i6602926"
+   ]
   }
  ]
 }
