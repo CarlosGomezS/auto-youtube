@@ -1,0 +1,1120 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "fiction": true,
+ "topic": "hija presenta a su padre como el señor que limpia",
+ "original_angle": "Un limpiador jubilado al que su hija presenta como el señor que limpia le pasa la factura cada lunes, hasta que descubre que fue él quien le enseñó a esconderlo",
+ "title_variants": [
+  "Mi hija dijo que yo era el señor que limpia. El lunes le pasé la factura",
+  "«Es el señor que limpia»: así me presentó mi hija delante de su jefa",
+  "Mi hija negó que yo fuera su padre, y volví cada lunes con la fregona"
+ ],
+ "title": "Mi hija dijo que yo era el señor que limpia. El lunes le pasé la factura",
+ "description": "Era la noche más importante de su hija. Había invitados, y él apareció con la chaqueta de trabajo. Es el señor que limpia, dijo ella. Él no la corrigió: cogió la fregona, y el lunes volvió con una factura.\n\nUna historia animada sobre un padre orgulloso, una hija con miedo y algo que los dos llevaban treinta años sin decirse.\n\n¿Tú qué habrías hecho aquella noche?\n#padreseHijas #familia #historiasemotivas",
+ "tags": [
+  "historias emotivas",
+  "relatos narrados",
+  "padres e hijas",
+  "historia de familia",
+  "orgullo",
+  "perdón",
+  "dignidad",
+  "abuelos y nietos",
+  "historias para reflexionar",
+  "relato animado",
+  "animación",
+  "historia completa"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "«Es el que limpia»",
+ "field": "padres e hijas",
+ "style": "secreto",
+ "apuesta": "Lo mejor que sabemos: un padre cuenta en primera persona una injusticia, con la frase exacta, y una decisión que no se espera. Con muñecos y cara grande en la miniatura, más porcentaje de clics que el de la casa en venta, si los dos pasan de 300 impresiones",
+ "thumbnail_query": "sad elderly man portrait",
+ "protagonist_look": "elderly man blue work jacket",
+ "world": "Amador, 68 años, narrador, limpiador jubilado, viudo, orgulloso y con humor. Silvia, 41 años, su hija, arquitecta. Mateo, 9 años, su nieto. Gonzalo, 44 años, marido de Silvia. Elvira, 72 años, dueña del estudio donde trabaja Silvia. Una ciudad de Castilla, de octubre a marzo",
+ "footer": "Relato de ficción. Guion, voz y algunas imágenes creados con ayuda de inteligencia artificial.",
+ "chapters": [
+  {
+   "title": "El señor que limpia",
+   "summary": "Silvia presenta a su padre como el señor que limpia, y Amador no la corrige.",
+   "paragraphs": [
+    "Mi hija me miró a los ojos, delante de siete invitados, y dijo que yo era el señor que limpia.",
+    "No dijo es mi padre. Dijo: es el señor que limpia, que ya se iba.",
+    "Yo llevaba puesta la chaqueta de trabajo, y en la mano una fuente de croquetas que había hecho para mi nieto.",
+    "Las croquetas todavía quemaban.",
+    "Pude decir la verdad. Pude dar media vuelta. Y lo que hice fue entrar en la cocina, coger la fregona y ponerme a fregar.",
+    "No porque me lo mandaran. Porque me dolía tanto que necesitaba tener las manos ocupadas.",
+    "El lunes, a las nueve en punto, volví a esa casa con una factura.",
+    "Con su fecha, su concepto y su total, como las facturas de verdad.",
+    "Voy a contar por qué lo hice, y también por qué estuve a punto de perder a mi hija por tener razón.",
+    "Porque en esta historia hay una pregunta que tardé meses en hacerme: ¿quién le había enseñado a ella a decir aquello?",
+    "Y la respuesta no me gustó nada."
+   ],
+   "visual_queries": [
+    "old man portrait",
+    "young woman portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait"
+   ],
+   "pauses": [
+    "long",
+    "",
+    "short",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "long",
+    "",
+    ""
+   ],
+   "clips": [
+    [
+     "d:clips-2026-12-31-1-factura/001.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/002.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/003.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/003.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/004.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/004.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/005.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/005.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/005.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/007.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/007.mp4"
+    ]
+   ]
+  },
+  {
+   "title": "Los portales",
+   "summary": "Quién es Amador, y lo que su hija ha conseguido.",
+   "paragraphs": [
+    "Me llamo Amador, tengo sesenta y ocho años, y he limpiado toda mi vida.",
+    "Portales, oficinas, una estación de autobuses y, durante seis años, un colegio.",
+    "He fregado más metros que un barco, y nunca me ha parecido poca cosa.",
+    "Sé cuánto tarda en secarse una escalera en enero, y sé que la gente no mira a la cara a quien lleva un cubo.",
+    "No es maldad. Es que un cubo te vuelve transparente.",
+    "Mi mujer murió cuando Silvia tenía ocho años, y nos quedamos los dos solos.",
+    "En casa se cenaba tarde, se planchaba mal y se hablaba mucho.",
+    "Le aprendí a hacer trenzas con un cordel atado a una silla.",
+    "Las primeras le duraban hasta la esquina. Las últimas aguantaban un día entero de recreo.",
+    "Silvia salió lista. De esas niñas que terminan los deberes y piden más.",
+    "Con nueve años me dibujó un portal con ascensor, para que yo no subiera el cubo a pulso.",
+    "Estudió Arquitectura con una beca y con mis horas extra, y el día que le dieron el título lloré tanto que un señor me ofreció su pañuelo.",
+    "Le dije que se me había metido algo en el ojo. En los dos.",
+    "Se casó con Gonzalo, que es un buen hombre, y me dieron un nieto, Mateo, que ahora tiene nueve años.",
+    "Yo iba a su casa los domingos. Nunca avisaba, porque nunca había hecho falta.",
+    "Llevaba yo el postre, discutíamos por el fútbol y me echaba la siesta en su sofá."
+   ],
+   "visual_queries": [
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "young woman portrait",
+    "young woman portrait"
+   ],
+   "pauses": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "short",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "clips": [
+    [
+     "d:clips-2026-12-31-1-factura/007.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/009.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/009.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/010.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/010.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/011.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/011.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/012.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/012.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/013.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/013.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/014.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/014.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/015.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/016.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/016.mp4"
+    ]
+   ]
+  },
+  {
+   "title": "La noche de las croquetas",
+   "summary": "Lo que pasó aquel sábado de octubre.",
+   "paragraphs": [
+    "Aquel sábado de octubre no era domingo, y ese fue mi error.",
+    "Los sábados no me esperaba nadie.",
+    "Había estado ayudando a un vecino a fregar el portal, por eso iba con la chaqueta azul.",
+    "Mateo me había pedido croquetas por teléfono, y pensé en dejárselas en la puerta y marcharme.",
+    "Un minuto. Ese era todo mi plan.",
+    "Pero me abrió una señora con unas gafas enormes y un collar azul, que no me conocía de nada.",
+    "Olía a colonia cara, y me sonrió como se sonríe a alguien que se ha equivocado de piso.",
+    "Era doña Elvira, la dueña del estudio donde trabaja mi hija. Aquella noche iban a decidir si la hacían socia.",
+    "Silvia llevaba once años trabajando para llegar a esa cena, y yo no sabía nada.",
+    "Doña Elvira se volvió hacia dentro y preguntó, muy amable: ¿Y este señor quién es?",
+    "Mi hija apareció en el pasillo. Me vio la chaqueta. Me vio los zapatos mojados. Y vio a todos sus invitados mirando.",
+    "Conozco esa cara. Es la que ponía de pequeña cuando se le caía un vaso.",
+    "Y fue entonces cuando lo dijo, bajito, mirando al suelo.",
+    "Detrás de ella estaba mi nieto, en pijama, con la boca abierta.",
+    "Fue lo único que de verdad no pude soportar.",
+    "Fregué aquella cocina como si fuera la de un palacio, mientras al otro lado de la puerta se oían las copas y las risas.",
+    "En un momento entró Gonzalo, blanco como la pared, y me dijo: Amador, por Dios, deje eso. Yo le contesté que no se pisa lo fregado.",
+    "Al irme, dejé las croquetas en el horno, para que no se enfriaran.",
+    "Se puede estar muy enfadado y no querer que nadie cene frío."
+   ],
+   "visual_queries": [
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "old woman portrait",
+    "old woman portrait",
+    "old woman portrait",
+    "old woman portrait",
+    "old woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait"
+   ],
+   "pauses": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "long",
+    "short",
+    "",
+    "",
+    "",
+    "long",
+    ""
+   ],
+   "clips": [
+    [
+     "d:clips-2026-12-31-1-factura/017.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/017.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/017.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/018.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/018.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/019.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/019.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/020.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/020.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/020.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/022.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/022.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/023.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/024.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/024.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/025.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/025.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/026.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/026.mp4"
+    ]
+   ]
+  },
+  {
+   "title": "La factura",
+   "summary": "Amador vuelve el lunes con una factura y empieza a tratar de usted a su hija.",
+   "paragraphs": [
+    "El domingo no fui a comer. Silvia me llamó cuatro veces, y no lo cogí.",
+    "A la quinta llamada, desconecté el teléfono y me sentí importante.",
+    "Yo estaba en la mesa de mi cocina, con un cuaderno de cuadros, haciendo cuentas.",
+    "Nunca había hecho una factura. Siempre me habían pagado lo que les parecía.",
+    "Limpieza de cocina en noche de cena, dos horas. Total, veinticuatro euros.",
+    "Las croquetas no las cobré. Las croquetas eran un regalo, y eso lo puse también, para que doliera.",
+    "El lunes toqué el timbre. Buenos días, señora, le dije a mi hija. Vengo a cobrar lo del sábado.",
+    "Llevaba el cuello de la camisa planchado y la voz de un notario.",
+    "Papá, por favor, me dijo. No me hagas esto.",
+    "Fue un momento, me entró miedo, te lo iba a explicar.",
+    "Usted perdone, le contesté, pero yo aquí soy el señor que limpia. Y el señor que limpia cobra.",
+    "Me pagó. Le temblaba la barbilla, pero me pagó. Y yo le dije: hasta el lunes que viene.",
+    "Y volví. Todos los lunes de octubre, y todos los de noviembre, con mi cubo y mi chaqueta azul.",
+    "Llovía, y yo volvía. Tenía fiebre, y yo volvía.",
+    "Le dejaba los cristales que no se veían. Le decía señora. Le preguntaba si deseaba algo más.",
+    "Y mi hija, que dirige obras con cuarenta hombres, se escondía en su propio baño.",
+    "Gonzalo me seguía por la casa pidiéndome perdón en voz baja, y yo le mandaba levantar los pies.",
+    "Un día me ofreció un café. Le pregunté si iba incluido en el precio.",
+    "Os parecerá gracioso. A mí también me lo parecía. Me sentía el hombre más digno del mundo.",
+    "El orgullo abriga mucho, pero solo al principio."
+   ],
+   "visual_queries": [
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "old man portrait",
+    "young woman portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait"
+   ],
+   "pauses": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "short",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "long",
+    ""
+   ],
+   "clips": [
+    [
+     "d:clips-2026-12-31-1-factura/027.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/027.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/028.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/028.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/028.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/028.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/029.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/029.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/029.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/029.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/031.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/031.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/033.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/033.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/034.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/034.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/034.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/034.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/035.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/035.mp4"
+    ]
+   ]
+  },
+  {
+   "title": "Lo que aprendió Mateo",
+   "summary": "El niño repite la mentira, y a Amador deja de hacerle gracia.",
+   "paragraphs": [
+    "Hasta que un lunes de diciembre fui a buscar a Mateo al colegio.",
+    "Gonzalo tenía una reunión, Silvia estaba en una obra, y yo era el único libre.",
+    "Es el mismo colegio donde yo había fregado durante seis años. Y donde había estudiado su madre.",
+    "Han pintado la fachada, pero la puerta sigue chirriando igual.",
+    "Mateo salió con un amigo. El amigo me miró la chaqueta y le preguntó quién era yo.",
+    "Una pregunta normal, de las que se contestan sin pensar.",
+    "Y mi nieto, que me quiere con locura, bajó la cabeza y dijo: es el señor que limpia en mi casa.",
+    "No lo dijo con mala intención. Lo dijo como quien se sabe la lección.",
+    "Hicimos todo el camino callados. En el semáforo, me tiró de la manga.",
+    "Yo buscaba algo que decir, y no me salía nada.",
+    "Abuelo, me dijo, ¿lo he dicho bien? Es lo que dijo mamá. Y es lo que dices tú cada lunes.",
+    "Se me cayó toda la dignidad al suelo, allí mismo, en el paso de cebra.",
+    "El semáforo se puso en verde, y luego en rojo, y nosotros seguíamos allí.",
+    "Yo creía que le estaba dando una lección a mi hija, y se la estaba dando a un niño de nueve años.",
+    "Le estaba enseñando que un abuelo con chaqueta azul es algo que hay que explicar.",
+    "Colgué la chaqueta y no pegué ojo en toda la noche."
+   ],
+   "visual_queries": [
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait"
+   ],
+   "pauses": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "long",
+    "",
+    "",
+    "",
+    "",
+    "long",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "clips": [
+    [
+     "d:clips-2026-12-31-1-factura/036.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/036.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/036.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/036.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/038.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/038.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/039.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/039.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/040.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/040.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/040.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/041.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/041.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/041.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/043.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/043.mp4"
+    ]
+   ]
+  },
+  {
+   "title": "Aquí no soy tu padre",
+   "summary": "Silvia le recuerda quién fue el primero que mintió.",
+   "paragraphs": [
+    "La noche siguiente fui a casa de Silvia sin cubo y sin factura.",
+    "Me abrió ella, y por la cara que traía yo, no me preguntó nada. Puso agua a calentar.",
+    "Le conté lo de Mateo. Le dije: mira lo que has hecho. Le ha salido igual que a ti.",
+    "Todavía quería ganar, fijaos si soy terco.",
+    "Y entonces mi hija, que llevaba dos meses aguantando mis lunes, se levantó de la silla.",
+    "¿Y a mí quién me lo enseñó, papá?, me dijo. ¿Ya no te acuerdas del colegio?",
+    "Y me quedé con la taza a medio camino, porque de pronto me acordé de todo.",
+    "Silvia tenía once años cuando me dieron el puesto de limpiador en su colegio.",
+    "Ella estaba contentísima. Iba a ver a su padre todos los días, en el recreo.",
+    "Se lo había contado hasta a la panadera.",
+    "Y el primer día, antes de entrar, me agaché y le dije una cosa.",
+    "Me pareció la cosa más sensata del mundo.",
+    "Aquí dentro no me saludes, hija. Aquí yo no soy tu padre. Aquí soy el señor que limpia.",
+    "Lo hice por ella. Yo sabía cómo son los niños, y no quería que nadie se riera de mi hija por mi culpa.",
+    "A mí de niño me llamaban el hijo de la fregona, y sé cómo se vuelve a casa después de eso.",
+    "Estuvo tres años cruzándose conmigo por el pasillo sin decirme ni buenos días. Obedeciendo.",
+    "Yo le dejaba un caramelo en la repisa de los percheros, y ella lo cogía cuando no miraba nadie.",
+    "La frase que me rompió el corazón delante de siete invitados me la había inventado yo.",
+    "Mi hija solo la había guardado treinta años."
+   ],
+   "visual_queries": [
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "old man portrait",
+    "old man portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "old man portrait",
+    "old man portrait"
+   ],
+   "pauses": [
+    "",
+    "",
+    "short",
+    "",
+    "",
+    "long",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "long",
+    "",
+    "",
+    "short",
+    "",
+    "",
+    ""
+   ],
+   "clips": [
+    [
+     "d:clips-2026-12-31-1-factura/044.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/044.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/045.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/045.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/047.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/047.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/047.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/049.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/049.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/049.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/050.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/050.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/050.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/051.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/051.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/052.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/052.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/053.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/053.mp4"
+    ]
+   ]
+  },
+  {
+   "title": "El suelo mojado",
+   "summary": "Lo que Silvia no le había contado a nadie, y lo que él sí vio.",
+   "paragraphs": [
+    "Silvia se sentó otra vez, y me contó lo que no le había contado a nadie.",
+    "Un día de lluvia, yo resbalé en el pasillo con el cubo, delante de toda su clase.",
+    "El agua llegó hasta la puerta de la clase de sexto.",
+    "Los niños se rieron. Y ella se quedó quieta, con su bata de rayas, sin ayudarme.",
+    "Un niño preguntó si aquel señor era de su familia, y ella dijo que no.",
+    "Llevo treinta años viéndote en el suelo, papá, me dijo. Y el sábado te volví a dejar allí.",
+    "Me entró el mismo miedo que entonces, y dije las mismas palabras.",
+    "Yo me quedé mirando el hule de la mesa, porque aquello también lo sabía.",
+    "La había visto. Desde el suelo, entre las piernas de los niños, le vi la cara a mi hija.",
+    "Era la única que no se reía. Estaba llorando sin hacer ruido.",
+    "Y nunca le dije que la había visto. Me callé treinta años para no avergonzarla.",
+    "Aquella noche cenamos sopa, hablamos del tiempo y la acosté más pronto que nunca.",
+    "Fíjate qué familia. Uno callaba para no hacer daño, y la otra creía que callaba porque no se lo perdonaba.",
+    "Le dije: hija, tenías once años y hacías lo que te había mandado tu padre. No había nada que perdonar.",
+    "El que tenía que pedir perdón era el de la fregona.",
+    "Aquella noche nos abrazamos por primera vez desde octubre. Pero el lunes siguiente todavía quedaba una mentira en pie.",
+    "Rompí la factura que llevaba en el bolsillo, porque sí, llevaba una en el bolsillo."
+   ],
+   "visual_queries": [
+    "young woman portrait",
+    "old man portrait",
+    "old man portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "old man portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait"
+   ],
+   "pauses": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "long",
+    "",
+    "",
+    "",
+    "",
+    "short",
+    "",
+    "",
+    "long",
+    "",
+    "",
+    ""
+   ],
+   "clips": [
+    [
+     "d:clips-2026-12-31-1-factura/053.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/055.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/055.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/056.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/056.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/057.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/057.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/057.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/059.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/059.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/060.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/060.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/062.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/062.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/062.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/063.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/063.mp4"
+    ]
+   ]
+  },
+  {
+   "title": "La señora de las gafas",
+   "summary": "Doña Elvira llama a Amador, y resulta que sabía la verdad desde el primer minuto.",
+   "paragraphs": [
+    "Doña Elvira seguía creyendo que yo era el que limpia, y a Silvia la habían hecho socia.",
+    "Silvia quería contárselo, pero cada día que pasaba le costaba más.",
+    "O eso pensábamos. En enero me llamó por teléfono y me preguntó si podía pasarme por su despacho.",
+    "Fui con mi chaqueta azul. Pensé que quería contratarme.",
+    "Iba pensando en qué precio decirle.",
+    "Siéntese, Amador, me dijo. Yo no le había dicho cómo me llamaba.",
+    "Y tampoco me había sentado nunca en una silla tan blanca.",
+    "Aquella noche, me explicó, usted estaba de pie justo debajo de la foto de la boda de su hija. Y en la foto está usted, llorando como una magdalena.",
+    "Lo había sabido desde el primer minuto, y no había dicho nada.",
+    "Ni a Silvia ni a nadie. Pero el contrato de socia seguía en su cajón, sin firmar.",
+    "Le pregunté por qué. Se ajustó las gafas, miró por la ventana y tardó un rato.",
+    "Mi madre fregaba escaleras, me dijo. Y yo contaba en la universidad que era una señora que venía a ayudarnos.",
+    "Una vez vino a traerme un abrigo, y le di las gracias como se las das a una desconocida.",
+    "Nunca encontré el momento de arreglarlo, y un día ya no estaba. A su hija todavía le queda tiempo, y yo no quería quitárselo.",
+    "Dígale que firmo cuando ella quiera, me dijo. Pero que antes arregle lo importante."
+   ],
+   "visual_queries": [
+    "young woman portrait",
+    "young woman portrait",
+    "old man portrait",
+    "old woman portrait",
+    "old woman portrait",
+    "old woman portrait",
+    "old woman portrait",
+    "old man portrait",
+    "old woman portrait",
+    "old woman portrait",
+    "old woman portrait",
+    "old woman portrait",
+    "old woman portrait",
+    "old woman portrait",
+    "old woman portrait"
+   ],
+   "pauses": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "short",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "long",
+    ""
+   ],
+   "clips": [
+    [
+     "d:clips-2026-12-31-1-factura/064.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/064.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/064.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/066.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/066.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/066.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/066.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/067.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/068.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/068.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/069.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/069.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/069.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/070.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/070.mp4"
+    ]
+   ]
+  },
+  {
+   "title": "El día de los oficios",
+   "summary": "Mateo tiene que llevar a alguien al colegio, y elige.",
+   "paragraphs": [
+    "En marzo, en el colegio de Mateo celebraron el día de los oficios. Cada niño llevaba a alguien de su familia.",
+    "Mateo tardó una semana en contarnos a quién había elegido.",
+    "Había un piloto, una dentista y un señor que hacía videojuegos, y Mateo me había elegido a mí.",
+    "Fui con la chaqueta azul recién planchada, y les conté cuánto tarda en secarse un pasillo en invierno.",
+    "También les enseñé a escurrir una fregona, y se pelearon por probar.",
+    "Una niña me preguntó si me daba vergüenza limpiar lo que ensuciaban otros.",
+    "La maestra se puso colorada, pero a mí me pareció la mejor pregunta de la mañana.",
+    "Le dije que vergüenza, ninguna. Que lo único que me había dado vergüenza en la vida era haberme escondido.",
+    "Al terminar salimos todos al pasillo. El mismo pasillo. Padres, maestras, niños. Y doña Elvira, que había venido con mi hija.",
+    "El suelo estaba recién fregado, y yo, por costumbre, fui pegado a la pared.",
+    "Silvia estaba al fondo, junto a los percheros. Me vio venir y se puso muy seria.",
+    "Cruzó el pasillo entero, delante de todo el mundo, hasta que la tuve enfrente.",
+    "Yo pensé que venía a decirme que llevaba mal puesto el cuello.",
+    "Y lo dijo alto, para que se oyera hasta en el patio. Buenos días, papá.",
+    "Tres años enteros había tardado aquel saludo, y otros treinta más. Y yo, que tengo respuesta para todo, no supe qué decir.",
+    "Mateo se volvió hacia su amigo, el de aquel lunes, y le dijo muy tranquilo: ese es mi abuelo."
+   ],
+   "visual_queries": [
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old woman portrait",
+    "old woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "old man portrait",
+    "young woman portrait"
+   ],
+   "pauses": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "short",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "long",
+    "",
+    "long"
+   ],
+   "clips": [
+    [
+     "d:clips-2026-12-31-1-factura/071.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/071.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/071.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/073.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/073.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/074.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/074.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/074.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/075.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/075.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/077.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/077.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/077.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/078.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/079.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/080.mp4"
+    ]
+   ]
+  },
+  {
+   "title": "La última factura",
+   "summary": "Silvia le pasa la cuenta a su padre, y él la paga a plazos.",
+   "paragraphs": [
+    "El lunes siguiente, a las nueve en punto, sonó el timbre de mi casa.",
+    "Era mi hija, con un cubo en la mano y un papel doblado. Buenos días, señor, me dijo. Vengo a cobrar.",
+    "Era una factura en papel de cuadros, con su letra de arquitecta. Decía: tres años de buenos días sin dar. Total, quinientos veinticinco.",
+    "Le dije que era muchísimo, que yo tenía una pensión pequeña. Y ella me contestó que podíamos ir a plazos.",
+    "Me puso delante el cuaderno, y firmamos los dos.",
+    "Así que ahora, cada mañana, a las ocho, me suena el teléfono. Son diez segundos. Buenos días, papá. Buenos días, hija.",
+    "El dinero que le cobré aquel otoño lo guardé en un bote, y con él pagué las gafas de bucear de Mateo.",
+    "A Mateo le hemos hecho una chaqueta azul igual que la mía. Le llega por las rodillas, y se la pone para hacer croquetas conmigo.",
+    "Dice que da suerte, y puede que tenga razón.",
+    "Los domingos vuelvo a ir a su casa sin avisar, y muchas veces está allí doña Elvira, repitiendo plato.",
+    "Y cuando llaman a la puerta y alguien pregunta quién es ese señor, mi hija ya no espera a que termine la pregunta."
+   ],
+   "visual_queries": [
+    "old man portrait",
+    "young woman portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "old man portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "young woman portrait",
+    "old woman portrait",
+    "young woman portrait"
+   ],
+   "pauses": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "short",
+    "",
+    "",
+    "",
+    "",
+    "long"
+   ],
+   "clips": [
+    [
+     "d:clips-2026-12-31-1-factura/082.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/082.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/083.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/084.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/084.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/085.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/087.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/087.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/087.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/089.mp4"
+    ],
+    [
+     "d:clips-2026-12-31-1-factura/089.mp4"
+    ]
+   ]
+  }
+ ],
+ "cover": "d:dibujos-2026-12-31-1-factura/portada.png"
+}
