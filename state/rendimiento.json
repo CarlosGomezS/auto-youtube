@@ -265,7 +265,7 @@
       "text": "En el fondo del desván encontré la vieja hucha de hojalata que creía perdida. Sonaba pesada, llena de aquellas monedas antiguas que ya no sirven para comprar nada. Las volqué sobre la mesa de madera con una sonrisa llena de nostalgia. Entre el metal apareció una nota doblada con la letra temblorosa de mi abuelo. Decía que cada una de esas monedas equivalía al paquete de tabaco que decidió no comprar. Durante años me regalaba dulces mientras él se negaba su propio vicio en silencio. Aquel dinero nunca fue una gran fortuna. Era el peso exacto de alguien que ya estaba pagando mi mañana.",
       "networks": {
         "tiktok": {
-          "days": 3.3,
+          "days": 3.4,
           "views": 404,
           "sent": "2026-12-27T15:31:11.555Z",
           "updated": "2026-12-30T10:12:25.911Z",
@@ -278,7 +278,7 @@
           "mark": 1.273
         },
         "instagram": {
-          "days": 3.3,
+          "days": 3.4,
           "views": 6,
           "sent": "2026-12-27T15:29:50.680Z",
           "updated": "2026-12-30T13:50:22.197Z",
@@ -311,7 +311,7 @@
       "plan": {},
       "posts": {},
       "youtube_id": "RO8H-y46srs",
-      "title": "Por qué el viejo relojero atrasaba las horas",
+      "title": "Por qué el relojero adelantaba los relojes de su escaparate cada noche",
       "theme": "emotivo",
       "cancelled": false,
       "like": null,
@@ -320,14 +320,14 @@
       "networks": {
         "youtube": {
           "days": 3.6,
-          "views": 64,
+          "views": 63,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-27T08:40:59Z",
           "public": true,
           "url": "https://youtu.be/RO8H-y46srs",
           "watch": 23,
-          "mark": -2.231
+          "mark": -2.242
         },
         "tiktok": {
           "days": 3.3,
@@ -400,7 +400,7 @@
       },
       "rasgos": {
         "titulo": "empieza por «Por qué»",
-        "titulo_largo": "título de 7 a 10 palabras",
+        "titulo_largo": "título de más de 10 palabras",
         "mecanismo": "alguien hace algo raro a la vista",
         "arranque": "una escena",
         "duracion": "de 35 a 45 segundos",
@@ -408,7 +408,7 @@
         "hora": "por la mañana",
         "dia": "en fin de semana"
       },
-      "score": -2.231
+      "score": -2.242
     },
     {
       "id": "AUsOnP5aQng",
@@ -675,7 +675,7 @@
       "text": "Hoy se han abrazado en la plaza tras treinta años de silencio. Entre sus dedos temblorosos sostenían una carta con un sello gastado. Ayer, al mover un estante de la estafeta, el cartero encontró ese sobre. Llevaba tres décadas escondido en una grieta del suelo. En aquellas líneas, ella le pedía que no subiera a aquel tren. Durante años, los dos creyeron que el otro prefirió callar. Una simple carta perdida guardaba la verdad que los separó. Hay miradas que no envejecen cuando el perdón llega a tiempo.",
       "networks": {
         "youtube": {
-          "days": 3.5,
+          "days": 3.6,
           "views": 134,
           "likes": 3,
           "comments": 0,
@@ -771,7 +771,7 @@
       "plan": {},
       "posts": {},
       "youtube_id": "FaxDopQprBo",
-      "title": "por qué mi madre guardaba folletos de farmacia",
+      "title": "Por qué mi madre copiaba letras torcidas a escondidas con una lupa",
       "theme": "emotivo",
       "cancelled": false,
       "like": null,
@@ -860,7 +860,7 @@
       },
       "rasgos": {
         "titulo": "empieza por «Por qué»",
-        "titulo_largo": "título de 7 a 10 palabras",
+        "titulo_largo": "título de más de 10 palabras",
         "mecanismo": "un objeto guardado",
         "arranque": "una pregunta",
         "duracion": "de 35 a 45 segundos",
@@ -1348,14 +1348,14 @@
       "networks": {
         "youtube": {
           "days": 2.4,
-          "views": 1209,
+          "views": 1208,
           "likes": 63,
           "comments": 2,
           "sent": "2026-12-28T15:07:06Z",
           "public": true,
           "url": "https://youtu.be/JHY4L40oAYs",
           "watch": 54,
-          "mark": 1.612
+          "mark": 1.611
         },
         "tiktok": {
           "days": 2.4,
@@ -1436,7 +1436,7 @@
         "hora": "por la tarde",
         "dia": "entre semana"
       },
-      "score": 1.612
+      "score": 1.611
     },
     {
       "id": "iGE87Eiep04",
@@ -1901,14 +1901,14 @@
       "networks": {
         "youtube": {
           "days": 2.3,
-          "views": 1846,
+          "views": 1845,
           "likes": 30,
           "comments": 0,
           "sent": "2026-12-28T15:42:56Z",
           "public": true,
           "url": "https://youtu.be/xKTvh_CwdJs",
           "watch": 44,
-          "mark": 1.543
+          "mark": 1.542
         },
         "instagram": {
           "days": 2.3,
@@ -1989,7 +1989,7 @@
         "hora": "por la tarde",
         "dia": "entre semana"
       },
-      "score": 1.543
+      "score": 1.542
     },
     {
       "id": "WY5NA8mEEJ0",
@@ -2315,8 +2315,8 @@
       "networks": {
         "youtube": {
           "days": 0.5,
-          "views": 292,
-          "likes": 12,
+          "views": 255,
+          "likes": 11,
           "comments": 0,
           "sent": "2026-12-30T13:10:33Z",
           "public": true,
@@ -2384,7 +2384,7 @@
       "networks": {
         "youtube": {
           "days": 0.5,
-          "views": 1026,
+          "views": 1031,
           "likes": 14,
           "comments": 0,
           "sent": "2026-12-30T15:10:31Z",
@@ -2582,7 +2582,7 @@
       "networks": {
         "youtube": {
           "days": 0.5,
-          "views": 287,
+          "views": 291,
           "likes": 9,
           "comments": 0,
           "sent": "2026-12-30T17:38:48Z",
@@ -2602,7 +2602,7 @@
           "watch": 0
         },
         "instagram": {
-          "days": 0.2,
+          "days": 0.3,
           "views": null,
           "sent": "2026-12-30T17:52:06.203Z",
           "updated": "2026-12-30T17:38:25.507Z",
@@ -2651,8 +2651,8 @@
       "networks": {
         "youtube": {
           "days": 0.5,
-          "views": 1399,
-          "likes": 56,
+          "views": 1437,
+          "likes": 59,
           "comments": 1,
           "sent": "2026-12-30T18:56:01Z",
           "public": true,
@@ -2720,7 +2720,7 @@
       "networks": {
         "youtube": {
           "days": 0.5,
-          "views": 216,
+          "views": 220,
           "likes": 9,
           "comments": 0,
           "sent": "2026-12-30T19:05:28Z",

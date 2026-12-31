@@ -1,55 +1,57 @@
 {
   "short": {
-    "resumen": "El gran éxito de 'Por qué mi vecino barría la acera' (+2,5 y 21.857 visitas) demuestra que el formato triunfa cuando combina un enganche alto (51% se quedan), retención masiva (116% de porcentaje) y resonancia emocional (18 suscriptores y comentarios espontáneos sobre perdón vecinal). La clave del éxito es abrir con una acción física extraña y visible entre personas distanciadas, donde el enigma se resuelve con un cuidado práctico e involuntario. En cambio, los peores vídeos ('relojero' con -2,231 o 'folletos de farmacia' con -1,87) fallan en el arranque (apenas 28-30% se quedan) al basarse en escenas estáticas o descubrir papeles en cajones, provocando fugas del 38% en el segundo 4. Ojo al criterio del dueño: canceló 'lavaba un coche que no arrancaba', cuando ese mecanismo de hábito raro visible es exactamente el que mejor funciona según los datos.",
+    "resumen": "El análisis de los 16 vídeos confirma que el éxito absoluto del canal se concentra en los Shorts publicados por la tarde y entre semana, con una ventaja clara en la estructura de gesto (+0,41). Los mejores vídeos abren con una costumbre extraña y visible (ventaja +0,62), logrando que más del 50% de la audiencia supere el arranque. En contraste, las historias basadas en objetos estáticos encontrados en cajones o armarios sufren abandonos masivos en los primeros segundos. La interacción del público en comentarios demuestra una altísima sensibilidad hacia la protección discreta entre personas distanciadas.",
     "repetir": [
-      "Publicar por la tarde (ventaja +0,71 en 6 vídeos) porque concentra la mayor tracción de audiencia en la plataforma.",
-      "Arrancar mostrando una costumbre física desconcertante a la vista (ventaja +0,62 en 5 vídeos) para frenar la fuga antes del segundo 3.",
-      "Publicar entre semana (ventaja +0,53 en 8 vídeos) porque el rendimiento cae drásticamente durante el fin de semana.",
-      "Estructurar la historia en torno a un gesto silencioso de cuidado (ventaja +0,42 en 7 vídeos) en lugar de explicaciones verbales.",
-      "Utilizar como protagonistas a padres (+0,38 en 3 vídeos) o vecinos (+0,30 en 3 vídeos) porque activan una identificación afectiva inmediata."
+      "Publicar por la tarde para maximizar la tracción inicial de audiencia en la plataforma.",
+      "Arrancar el Short mostrando una costumbre física desconcertante y extraña a la vista.",
+      "Publicar exclusivamente entre semana para evitar la fuerte caída de rendimiento del fin de semana.",
+      "Estructurar la trama sobre un gesto silencioso de cuidado práctico en lugar de explicaciones.",
+      "Utilizar a padres o vecinos como protagonistas para acelerar la identificación afectiva."
     ],
     "evitar": [
-      "Publicar por la mañana (desventaja -0,53 en 7 vídeos) al registrar la menor retención y distribución inicial.",
-      "Publicar en fin de semana (desventaja -0,50 en 8 vídeos) debido al bajo consumo de estas historias.",
-      "Basar la intriga en un objeto guardado en cajones o armarios (desventaja -0,33 en 3 vídeos) por provocar desarrollos lentos y pasivos.",
-      "Abrir describiendo una escena contemplativa (desventaja -0,30 en 6 vídeos) porque el espectador desliza en los primeros 4 segundos.",
-      "Emplear títulos de longitud media de 7 a 10 palabras (desventaja -0,11 en 11 vídeos) al no sintetizar con fuerza el conflicto."
+      "Publicar por la mañana debido a su baja retención y distribución inicial.",
+      "Publicar durante los fines de semana por el escaso consumo de este formato.",
+      "Basar el nudo o la intriga en un objeto guardado en cajones o armarios.",
+      "Abrir el vídeo describiendo una escena contemplativa estática.",
+      "Superar los diez palabras en los títulos para mantener el gancho directo."
     ],
     "probar": [
-      "Rutina de un animal doméstico que visita a un vecino vulnerable en silencio, apoyado en el buen resultado del perro (+1,61) y la tendencia externa.",
-      "Conflicto entre hermanos donde uno cede en secreto una franja de tierra o recurso para auxiliar al otro, tras la efectividad de la linde (+1,32).",
-      "Señales luminosas nocturnas a distancia para velar por un familiar que se niega a abrir la puerta, siguiendo la pauta del barquero (+0,99).",
-      "Pagar o conservar en secreto un espacio o servicio para un hijo distanciado, validando los títulos manuales propuestos por el dueño."
+      "Una rutina animal nocturna que vigila en silencio a una persona vulnerable tras el éxito de los perros y vecinos.",
+      "Un conflicto prolongado entre hermanos donde uno deja un recurso libre en secreto.",
+      "Señales visuales nocturnas a distancia para comprobar que un familiar solitario se encuentra bien.",
+      "Pagar o reservar un servicio en secreto para un familiar que no desea ver a nadie."
     ],
     "nuevo": [
-      "Los protagonistas cotidianos (padres y vecinos) consolidan ventajas claras (+0,38 y +0,30) frente a oficios aislados.",
-      "El público en comentarios reacciona con empatía extrema ante la protección mutua entre personas que no se dirigen la palabra.",
-      "La tasa de suscripción se multiplica cuando el gesto protege la dignidad del otro sin buscar reconciliación formal."
+      "Los vecinos y padres como protagonistas consolidan ventajas de rendimiento muy superiores a otros roles.",
+      "El público deja comentarios muy participativos cuando el protagonista cuida a alguien con quien está enfadado.",
+      "La retención se dispara cuando el misterio inicial se enmarca en una acción en exteriores y no en interior."
     ],
     "confirmado": [
-      "Publicar por la tarde entre semana supera de forma consistente a cualquier otra franja horaria.",
-      "Arrancar con una costumbre extraña retiene mucho más público que abrir describiendo una escena estática.",
-      "El descubrimiento de objetos viejos en muebles provoca caídas críticas de retención en los primeros cuatro segundos."
+      "Publicar por la tarde entre semana supera de forma consistente al resto de franjas horarias.",
+      "Arrancar con una costumbre extraña y visible retiene mucho más público que abrir con escenas estáticas.",
+      "El descubrimiento de objetos viejos en muebles provoca fugas críticas de audiencia al inicio."
     ],
     "descartado": [
-      "Descartado que empezar el título por 'Por qué' garantice retención si la primera frase no muestra una acción física desconcertante."
+      "Descartado que cualquier título que empiece por 'Por qué' funcione por sí solo si la acción inicial es lenta."
     ],
     "videos": 16,
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   "long": {
-    "resumen": "Al no disponer aún de vídeos propios puntuados ni ventajas estadísticas calculadas, no se pueden extraer patrones concluyentes del canal. Las pautas actuales se sustentan exclusivamente en la observación de vídeos ajenos de alto rendimiento y en las decisiones de formato del autor, enfocadas en relatos largos de drama familiar e intriga sostenida.",
+    "resumen": "No hay vídeos propios puntuados ni ventajas estadísticas para analizar el rendimiento interno del canal. El análisis se apoya en los patrones de los vídeos ajenos más virales y en las decisiones del propietario sobre tramas de intriga familiar duradera.",
     "repetir": [],
     "evitar": [],
     "probar": [
-      "Iniciar los relatos con una frase directa de rechazo familiar para capturar la atención inmediata del espectador.",
-      "Presentar un misterio basado en sacrificios económicos prolongados en secreto para generar curiosidad.",
-      "Incluir decisiones drásticas como la venta de una propiedad para prometer un giro de consecuencias inevitables."
+      "Plantear en el título un secreto o sacrificio mantenido durante años para generar intriga sobre el motivo real.",
+      "Iniciar la narración con un rechazo o humillación directa entre familiares para provocar indignación inmediata.",
+      "Introducir un giro donde la persona traicionada ejecuta una respuesta económica drástica e irreversible.",
+      "Presentar a un personaje vulnerable que oculta una posición o patrimonio desconocido por sus agresores.",
+      "Centrar el misterio en un objeto o propiedad guardada durante décadas por un anciano que revela una verdad emotiva."
     ],
     "nuevo": [],
     "confirmado": [],
     "descartado": [],
     "videos": 0,
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   }
 }
