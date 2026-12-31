@@ -47,11 +47,18 @@ def moved(plan: dict[str, str], pending: list[str], wanted: datetime, now: datet
     return result
 
 
+def without_dead_links(description: str, deleted: set[str]) -> str:
+    """Quita las líneas que enlazan a vídeos ya borrados."""
+    kept = [line for line in description.split("\n") if not any(f"youtu.be/{v}" in line for v in deleted)]
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(kept)).strip()
+
+
 def youtube_body(current: dict[str, Any], action: str, title: str, when: str) -> tuple[str, dict[str, Any]]:
     """(partes, cuerpo). YouTube borra lo que no se le devuelve: por eso se parte de lo que ya hay."""
     if action == "titulo":
         snippet = {k: current["snippet"][k] for k in ("description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage")
                    if k in current["snippet"]}
+        snippet["description"] = without_dead_links(snippet.get("description", ""), {v for v, c in changes.load().items() if c.get("deleted")})
         return "snippet", {"id": current["id"], "snippet": {**snippet, "title": title}}
     status = {k: current["status"][k] for k in WRITABLE if k in current["status"]}
     status["privacyStatus"] = "private"

@@ -15,3 +15,8 @@ def test_each_video_keeps_its_own_title(monkeypatch):
 
 def test_nothing_is_deleted_if_a_title_is_missing(monkeypatch):
     assert _run(monkeypatch, "aaaaaaaaaaa bbbbbbbbbbb", "Uno") == (1, [])
+
+
+def test_links_to_deleted_videos_are_removed():
+    text = "Hola\n\n▶ Una larga https://youtu.be/aaaaaaaaaaa\n\nhttps://youtu.be/ccccccccccc\n\n#abuelos"
+    assert manage.without_dead_links(text, {"aaaaaaaaaaa"}) == "Hola\n\nhttps://youtu.be/ccccccccccc\n\n#abuelos"

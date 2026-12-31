@@ -130,3 +130,5 @@ rellena con dibujos quietos: antes, menos escenas y cada clip cubriendo más fra
 - 31/12: con dos planes de 89 y 84 escenas, los largos no caben en la noche. De 50 a 60 como mucho.
 - 31/12: con 17 fotogramas en vez de 33, las dos escenas de prueba salieron enteras bien, con la boca cerrada, y en 13 minutos. Es lo normal desde ahora, sin poner nada en el plan.
 - 31/12: en «La factura», la gente del fondo de la escena 2 sale con cara de persona real, no de muñeco. En `dibujo` no poner gente de fondo («no other people»), o decir que son muñecos iguales.
+
+**31/12/2026, borrado a petición de Carlos:** en YouTube ya no queda ningún vídeo de fotos (35 borrados, 4 de ellos largos). No se enlazan ni se citan en descripciones, pantallas finales, comentarios ni comunidad, y sus historias no se repiten.

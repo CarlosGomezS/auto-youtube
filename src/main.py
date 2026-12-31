@@ -80,7 +80,7 @@ def all_dolls(script: dict[str, Any]) -> bool:
 
 def ready_script(state: StateStore, folder: str = "guiones", only_dolls: bool = False) -> tuple[Idea, dict[str, Any]] | None:
     """Una historia ya escrita y revisada en guiones/, si queda alguna sin usar. Va antes que las que se inventan solas."""
-    used = {e.get("title") for e in changes.apply(state.entries) if e["status"] not in ("rejected", "dry_run") and not e.get("cancelled")}
+    used = {e.get("title") for e in changes.apply(state.entries) if e["status"] not in ("rejected", "dry_run") and (e.get("deleted") or not e.get("cancelled"))}
     rehearsal = os.environ.get("GUION", "").strip()  # ensayar una concreta, sin subirla
     for path in sorted((ROOT / folder).glob("*.json")):
         if rehearsal and path.stem != rehearsal:
@@ -132,7 +132,7 @@ def point_to_long(description: str, entries: list[dict[str, Any]], moment: str) 
     at = datetime.fromisoformat(moment) if moment else datetime.now(timezone.utc)
     ready = []
     for entry in entries:
-        if entry.get("status") != "uploaded" or not entry.get("youtube_id"):
+        if entry.get("status") != "uploaded" or not entry.get("youtube_id") or entry.get("cancelled"):
             continue
         out = datetime.fromisoformat((entry.get("plan") or {}).get("youtube") or entry["date"])
         if at - timedelta(days=7) <= out <= at:
