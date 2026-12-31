@@ -30,9 +30,6 @@ directamente, sin preguntarle.
 10. **Solo muñecos** (Carlos, 31/12): ni un vídeo con fotos, pase lo que pase. Si no da tiempo o se acaba el uso, ese día no sale y ya está. El programa ya no publica nada que no sea entero de clips
     animados, así que el «plan B con fotos» que se menciona más abajo ya no existe.
 
-**31/12, 12:15. AVISO para cualquier otra sesión:** Carlos ha pedido 3 cortos más HOY (`2026-12-31-5-vecina`, `6-zapato`, `7-tele`). Los lleva la sesión del chat: no tocarlos. Tienen prioridad de máquinas sobre
-los largos, que salen mañana: no lanzar para los largos más de 3 máquinas a la vez hasta que estos 3 estén publicados. Son un extra: no cuentan para los 4 del día 1.
-
 ## El orden de la noche
 
 1. Escribir la historia y montar su guion (`COMO_SE_ESCRIBEN.md`, apartados 1 a 3).
@@ -141,3 +138,7 @@ rellena con dibujos quietos: antes, menos escenas y cada clip cubriendo más fra
 - 31/12: «con los ojos cerrados» casi nunca se cumple: el muñeco los abre a mitad. Quedarse con los primeros fotogramas.
 - 31/12: gente de fondo o un plano pegado a una pared: a mitad del clip se cuela una cara por el lado. Pedir «no other people».
 - 31/12: un clip recortado a menos de 3 fotogramas sale vacío, y el montaje pone un fondo de color. Comprobar siempre que cada clip definitivo dura lo suyo, y buscar «defectuoso» en el registro del ensayo.
+- 31/12 (tarde): 3 cortos extra (vecina, tele, zapato), unas 6 h con las máquinas lentas (dibujo 12-20 min, clip 30-37). Lo que más ahorra: revisar los clips A CUERPO ENTERO, no solo la cara (las manos
+  aparecen por abajo hacia el fotograma 7-12), y recortar con `unavez` antes de que abran la boca o salgan las manos: 7 fotogramas buenos bastan. Tarda 5 min por clip y se hace uno detrás de otro mientras acaban los demás.
+  «laughing», «wide smile» y «happy tears» sacan dientes y gotas por la cara: pedir «small tender smile, lips gently sealed». El azul de noche tiñe la piel: pedir «natural skin». Perros: salen muy bien.
+  Guardar los recortes en otra carpeta: al volver a traer la rama se pisan. Si una máquina va lenta, lanzar lo que falta en un plan copiado y cortar el turno viejo: lo ya hecho se guarda.
