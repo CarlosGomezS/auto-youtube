@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-30T21:15:07+00:00",
+  "fecha": "2026-12-31T05:05:54+00:00",
   "permisos": {
     "subir": true,
     "cambiar": true,
@@ -11,8 +11,8 @@
       "media_s": 24,
       "porcentaje": 48.0,
       "suscriptores": 1,
-      "visitas": 519,
-      "se_quedan": 35.5,
+      "visitas": 516,
+      "se_quedan": 35.7,
       "compartidos": 1,
       "pasan_del_arranque": 91,
       "mitad_s": 9.0,
@@ -709,13 +709,14 @@
       "curva_visitas": 68
     }
   },
-  "visitas_shorts_90": 16790,
-  "horas_todas": 902.1,
+  "visitas_shorts_90": 16781,
+  "horas_todas": 899.7,
   "horas_dia": {
     "2026-12-27": 0.0,
     "2026-12-28": 0.0,
     "2026-12-29": 0.0,
-    "2026-12-30": 0.0
+    "2026-12-30": 0.0,
+    "2026-12-31": 0.0
   },
   "horas": 0.0
 }
