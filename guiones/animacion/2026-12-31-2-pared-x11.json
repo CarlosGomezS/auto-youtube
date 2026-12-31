@@ -1,0 +1,727 @@
+{
+ "nombre": "2026-12-31-2-pared-x11",
+ "formato": "horizontal",
+ "personajes": {
+  "remedios": "A thin 74-year-old woman with grey hair in a low bun, thin dark grey eyebrows, serious dark brown eyes, long face, a dark red knitted wool shawl over a grey dress.",
+  "candela": "A chubby 70-year-old woman with short curly white hair, light eyebrows, lively dark brown eyes, round face, a turquoise knitted cardigan over a white blouse.",
+  "noa": "A 29-year-old woman with short wavy copper hair, copper eyebrows, green eyes, freckles, denim dungarees over a green and white striped jumper.",
+  "fermin": "A 77-year-old man with a beige flat cap, big white moustache, bushy white eyebrows, small blue eyes, a brown corduroy jacket over a cream shirt.",
+  "remediosjoven": "A thin 55-year-old woman with dark brown hair with some grey strands in a low bun, thin eyebrows, serious dark brown eyes, long face, a dark red knitted wool shawl over a black dress.",
+  "candelajoven": "A chubby 51-year-old woman with short curly dark brown hair, lively dark brown eyes, round face, a turquoise wool coat over a black jumper.",
+  "madre": "A very old 89-year-old woman with thin long white hair in a side braid, very wrinkled sweet face, dark brown eyes, a white nightgown with small embroidered flowers."
+ },
+ "modelo": {
+  "remedios": "carmen",
+  "candela": "carmen",
+  "noa": "lucia",
+  "fermin": "julian",
+  "remediosjoven": "carmen",
+  "candelajoven": "carmen",
+  "madre": "carmen"
+ },
+ "portada": {
+  "quien": [
+   "remedios",
+   "candela"
+  ],
+  "dibujo": "Wide horizontal scene. On the right side of the frame, very large close-up of the old woman with the dark red shawl, face fully visible, sad teary eyes, closed mouth, her cheek near a rough white wall; at the far right behind the wall edge the old woman with the turquoise cardigan, also sad, looking the other way. Plain dark warm brown wall filling the whole left half, empty. No hands visible."
+ },
+ "escenas": [
+  {
+   "quien": [
+    "remedios"
+   ],
+   "dibujo": "The old woman with the dark red shawl in front of a rough white plastered wall inside an old stone house, serious hard face, looking at us Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the dark red shawl breathes slowly, serious. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 1
+  },
+  {
+   "quien": [
+    "remedios"
+   ],
+   "dibujo": "The old woman with the dark red shawl alone at a wooden table with one bowl of soup in front of her, lonely sad face, old kitchen, evening lamp light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the dark red shawl lowers her eyes, lonely. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 4
+  },
+  {
+   "quien": [
+    "remedios"
+   ],
+   "dibujo": "The old woman with the dark red shawl at night very close to a rough white wall, her face near it, expectant fragile eyes, soft candle light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the dark red shawl looks at the wall, expectant. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 5
+  },
+  {
+   "quien": [
+    "remedios"
+   ],
+   "dibujo": "The old woman with the dark red shawl with her ear against a rough white wall, eyes looking to the side, listening, hopeful face, night lamp light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the dark red shawl listens, breathing softly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 6
+  },
+  {
+   "quien": [
+    "remedios"
+   ],
+   "dibujo": "The old woman with the dark red shawl in a dim room at night, disappointed sad face, looking down, blue moonlight Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the dark red shawl lowers her eyes, disappointed. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 8
+  },
+  {
+   "quien": [
+    "noa"
+   ],
+   "dibujo": "The young woman with the denim dungarees in an old stone house, puzzled curious face, one eyebrow raised, looking to the side, warm light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young woman with the denim dungarees frowns slightly, curious. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 9
+  },
+  {
+   "quien": [
+    "noa"
+   ],
+   "dibujo": "The young woman with the denim dungarees looking up at an old wooden ceiling with beams, surprised attentive face, wet stain on the ceiling behind Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young woman with the denim dungarees looks up, attentive. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 11
+  },
+  {
+   "quien": [
+    "fermin"
+   ],
+   "dibujo": "The old man with the beige flat cap in a snowy stone mountain village, wool scarf, calm smile, looking at us Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the beige flat cap breathes the cold air, smiling slightly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 13
+  },
+  {
+   "quien": [
+    "remediosjoven",
+    "madre"
+   ],
+   "dibujo": "The woman with the brown bun and the dark red shawl and the very old mother with the white nightgown side by side by a fireplace, tender tired smiles, old stone house Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They smile softly by the fire. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 15
+  },
+  {
+   "quien": [
+    "candelajoven"
+   ],
+   "dibujo": "The woman with the dark curly hair and the turquoise coat at a small village bus stop in summer light, joyful smile, a suitcase beside her Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The woman with the dark curly hair and the turquoise coat smiles joyfully. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 16
+  },
+  {
+   "quien": [
+    "remediosjoven",
+    "candelajoven"
+   ],
+   "dibujo": "The woman with the brown bun and the dark red shawl and the woman with the dark curly hair and the turquoise coat face to face in an old kitchen, funny annoyed faces, both frowning Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They frown at each other, holding back a smile. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 18
+  },
+  {
+   "quien": [
+    "remediosjoven",
+    "madre"
+   ],
+   "dibujo": "The very old mother with the white nightgown lying in bed with her head on a white pillow, eyes closed, peaceful; beside her the woman with the brown bun and the dark red shawl watches her, exhausted and worried, lamp light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They sleep peacefully or hug with their eyes gently closed. The eyes stay closed from beginning to end, eyelids down, lips pressed together, only slow deep breathing.",
+   "hasta": 20
+  },
+  {
+   "quien": [
+    "candelajoven"
+   ],
+   "dibujo": "The woman with the dark curly hair and the turquoise coat in a snowy village street, devastated wide eyes full of tears, looking up, grey morning light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The woman with the dark curly hair and the turquoise coat breathes in, her eyes fill with tears. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 22
+  },
+  {
+   "quien": [
+    "remediosjoven"
+   ],
+   "dibujo": "The woman with the brown bun and the dark red shawl at the door of a stone house in winter, exhausted hard face, tired dark brown eyes, looking straight at us Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The woman with the brown bun and the dark red shawl stays hard, her chin trembles slightly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 23
+  },
+  {
+   "quien": [
+    "candelajoven",
+    "remediosjoven"
+   ],
+   "dibujo": "The woman with the dark curly hair and the turquoise coat looks deeply hurt with tears on her cheeks at the woman with the brown bun and the dark red shawl, who looks away, stone house door, winter light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "One looks hurt, the other looks away, both breathing slowly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 25
+  },
+  {
+   "quien": [
+    "candelajoven"
+   ],
+   "dibujo": "The woman with the dark curly hair and the turquoise coat in an old kitchen at night, tears held back, hurt determined face, looking to the side, lamp light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The woman with the dark curly hair and the turquoise coat breathes deeply, holding back her tears. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 26
+  },
+  {
+   "quien": [
+    "candelajoven"
+   ],
+   "dibujo": "The woman with the dark curly hair and the turquoise coat wearing a black jumper without the coat, looking straight at us with teary determined eyes, dark old kitchen Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The woman with the dark curly hair and the turquoise coat looks straight ahead, her eyes shine. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 27
+  },
+  {
+   "quien": [
+    "remediosjoven"
+   ],
+   "dibujo": "The woman with the brown bun and the dark red shawl in an old kitchen at night, shocked cold face, wide eyes, looking to the side Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The woman with the brown bun and the dark red shawl breathes in, shocked, and her face hardens. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 29
+  },
+  {
+   "quien": [
+    "remediosjoven",
+    "fermin"
+   ],
+   "dibujo": "The woman with the brown bun and the dark red shawl with a furious stubborn face next to the old man with the beige flat cap, who looks at her worried, old stone room Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "She stays furious, he looks worried. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 31
+  },
+  {
+   "quien": [
+    "candela"
+   ],
+   "dibujo": "The old woman with the turquoise cardigan by a big fireplace, a small sandwich on a plate on the table in front of her, resigned funny face, warm fire light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the turquoise cardigan looks at her plate, resigned. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 33
+  },
+  {
+   "quien": [
+    "fermin"
+   ],
+   "dibujo": "The old man with the beige flat cap in a village street, looking to the side with an amused resigned face, snowy roofs behind Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the beige flat cap sighs with a small smile. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 36
+  },
+  {
+   "quien": [
+    "remedios",
+    "candela"
+   ],
+   "dibujo": "Inside a small village church, the old woman with the dark red shawl in the foreground looks ahead very stiff; far behind her, the old woman with the turquoise cardigan looks away, coloured window light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "Both stay stiff and proud, breathing slowly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 37
+  },
+  {
+   "quien": [
+    "remedios"
+   ],
+   "dibujo": "The old woman with the dark red shawl pale with a cold, wrapped in a blanket, surprised by a steaming bowl on the window sill, old bedroom Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the dark red shawl looks at the bowl, surprised and moved. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 40
+  },
+  {
+   "quien": [
+    "candela"
+   ],
+   "dibujo": "The old woman with the turquoise cardigan at her open front door at dawn, surprised eyes looking down at the clean ground, snow around Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the turquoise cardigan looks surprised, then thoughtful. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 42
+  },
+  {
+   "quien": [
+    "remedios",
+    "candela"
+   ],
+   "dibujo": "A thick rough white wall in the middle of the frame; on its left side the old woman with the dark red shawl, on its right side the old woman with the turquoise cardigan, back to back, both sad and lonely, warm lamp light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "Both breathe slowly, sad, looking down. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 43
+  },
+  {
+   "quien": [
+    "remedios"
+   ],
+   "dibujo": "The old woman with the dark red shawl looking up with a worried face, a drop of water on her forehead, old wooden beams above Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the dark red shawl looks up, worried. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 45
+  },
+  {
+   "quien": [
+    "candela"
+   ],
+   "dibujo": "The old woman with the turquoise cardigan very worried, reading something below the frame, fireplace behind her Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the turquoise cardigan reads and breathes in, worried. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 47
+  },
+  {
+   "quien": [
+    "fermin"
+   ],
+   "dibujo": "The old man with the beige flat cap in a village bar, shaking his head slightly with a worried face, looking at us Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the beige flat cap sighs, worried. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 49
+  },
+  {
+   "quien": [
+    "noa"
+   ],
+   "dibujo": "The young woman with the denim dungarees arriving in a snowy stone village, woolly scarf, determined smile, looking at us Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young woman with the denim dungarees smiles, determined, breathing the cold air. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 50
+  },
+  {
+   "quien": [
+    "remedios",
+    "noa"
+   ],
+   "dibujo": "The old woman with the dark red shawl with crossed stubborn expression, chin up, next to the young woman with the denim dungarees, who looks at her with patience, old kitchen, warm light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman raises her chin, the young woman sighs. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 54
+  },
+  {
+   "quien": [
+    "candela",
+    "noa"
+   ],
+   "dibujo": "The old woman with the turquoise cardigan opens her door happily, big closed-mouth smile, looking at the young woman with the denim dungarees, who smiles back tired, snowy light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They smile at each other warmly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 55
+  },
+  {
+   "quien": [
+    "candela"
+   ],
+   "dibujo": "The old woman with the turquoise cardigan by the fireplace, chin up, stubborn proud face, looking to the side Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the turquoise cardigan raises her chin, stubborn. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 57
+  },
+  {
+   "quien": [
+    "noa"
+   ],
+   "dibujo": "The young woman with the denim dungarees in a snowy village street, funny exasperated face, puffed cheeks, looking up at the sky Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young woman with the denim dungarees sighs, exasperated. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 58
+  },
+  {
+   "quien": [
+    "noa"
+   ],
+   "dibujo": "The young woman with the denim dungarees wearing a grey pyjama, in bed at night, eyes open, listening, alert face, blue moonlight Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young woman with the denim dungarees listens, eyes wide open. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 61
+  },
+  {
+   "quien": [
+    "remedios"
+   ],
+   "dibujo": "The old woman with the dark red shawl seen in profile at night, her ear against a rough white wall, eyes closed, lips together, lamp light, deep tenderness Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They sleep peacefully or hug with their eyes gently closed. The eyes stay closed from beginning to end, eyelids down, lips pressed together, only slow deep breathing.",
+   "hasta": 62
+  },
+  {
+   "quien": [
+    "remedios",
+    "noa"
+   ],
+   "dibujo": "The old woman with the dark red shawl startled and embarrassed with wide eyes, next to the young woman with the denim dungarees, who wears a grey pyjama and looks at her tenderly, dim corridor Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman looks embarrassed, the young woman looks at her tenderly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 63
+  },
+  {
+   "quien": [
+    "remedios"
+   ],
+   "dibujo": "The old woman with the dark red shawl looking down, sad smile, eyes full of tears, dim lamp light, rough white wall behind Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the dark red shawl smiles sadly, her eyes shine with tears. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 65
+  },
+  {
+   "quien": [
+    "noa"
+   ],
+   "dibujo": "The young woman with the denim dungarees wearing a grey pyjama, in bed at night, angry sad face, looking at the ceiling, moonlight Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young woman with the denim dungarees breathes deeply, upset. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 66
+  },
+  {
+   "quien": [
+    "noa",
+    "candela"
+   ],
+   "dibujo": "The young woman with the denim dungarees at a table with a cold serious face, looking away; the old woman with the turquoise cardigan looks at her confused, fireplace light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young woman stays serious, the old woman looks at her confused. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 68
+  },
+  {
+   "quien": [
+    "noa"
+   ],
+   "dibujo": "The young woman with the denim dungarees on an old sofa in front of a fireplace at night, narrowed suspicious eyes, looking to the side Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young woman with the denim dungarees watches, suspicious. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 70
+  },
+  {
+   "quien": [
+    "candela"
+   ],
+   "dibujo": "The old woman with the turquoise cardigan at night very close to a rough white wall, tender hopeful eyes looking at it, orange fire light on her face Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the turquoise cardigan looks at the wall with hope. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 73
+  },
+  {
+   "quien": [
+    "candela"
+   ],
+   "dibujo": "The old woman with the turquoise cardigan turning from a rough white wall, sad smile, eyes shining with tears, orange fire light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the turquoise cardigan smiles sadly, her eyes shine. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 74
+  },
+  {
+   "quien": [
+    "noa",
+    "candela"
+   ],
+   "dibujo": "The young woman with the denim dungarees with an astonished face, wide open eyes, closed mouth; in front of her the old woman with the turquoise cardigan looks down with sadness, fire light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young woman looks astonished, the old woman lowers her eyes. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 76
+  },
+  {
+   "quien": [
+    "remedios",
+    "candela"
+   ],
+   "dibujo": "A thick rough white wall in the middle of the frame at night; on its left side the old woman with the dark red shawl with her ear to the wall, on its right side the old woman with the turquoise cardigan with her ear to the wall, both sad and hopeful, lamp light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "Both listen in silence, breathing softly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 78
+  },
+  {
+   "quien": [
+    "noa"
+   ],
+   "dibujo": "The young woman with the denim dungarees with a pencil behind her ear, focused clever face, looking at a wall, morning light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young woman with the denim dungarees looks carefully, focused. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 79
+  },
+  {
+   "quien": [
+    "noa"
+   ],
+   "dibujo": "The young woman with the denim dungarees outside a stone house in deep snow, pencil behind her ear, woolly scarf, concentrated face Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young woman with the denim dungarees breathes the cold air, concentrated. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 81
+  },
+  {
+   "quien": [
+    "noa"
+   ],
+   "dibujo": "The young woman with the denim dungarees raising her eyes with sudden surprise, eyebrows up, pencil behind her ear, lamp light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young woman with the denim dungarees raises her eyes, surprised. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 84
+  },
+  {
+   "quien": [
+    "noa"
+   ],
+   "dibujo": "The young woman with the denim dungarees with her ear very close to a rough white wall, suspicious intrigued face, morning light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young woman with the denim dungarees listens closely, intrigued. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 86
+  },
+  {
+   "quien": [
+    "noa"
+   ],
+   "dibujo": "The young woman with the denim dungarees in a village bakery with loaves behind, very curious face, leaning a little forward Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young woman with the denim dungarees listens with great curiosity. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 87
+  },
+  {
+   "quien": [
+    "fermin"
+   ],
+   "dibujo": "The old man with the beige flat cap without his cap, bald head, guilty worried eyes, looking down, small stone patio in winter Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the beige flat cap lowers his eyes, guilty. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 88
+  },
+  {
+   "quien": [
+    "fermin",
+    "noa"
+   ],
+   "dibujo": "The old man with the beige flat cap without his cap, bald head, looks at the young woman with the denim dungarees with a resigned sad smile; she looks at him expectantly, stone patio Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "He smiles sadly, she waits, expectant. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 89
+  },
+  {
+   "quien": [
+    "remediosjoven"
+   ],
+   "dibujo": "The woman with the brown bun and the dark red shawl giving an order with a stern hurt face, chin up, wet dark brown eyes, old stone room Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The woman with the brown bun and the dark red shawl stays stern, her eyes shine. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 91
+  },
+  {
+   "quien": [
+    "candelajoven"
+   ],
+   "dibujo": "The woman with the dark curly hair and the turquoise coat proud and hurt, wet dark brown eyes, chin up, old stone room with a fireplace Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The woman with the dark curly hair and the turquoise coat stays proud, her chin trembles. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 93
+  },
+  {
+   "quien": [
+    "fermin"
+   ],
+   "dibujo": "The old man with the beige flat cap between two rough brick walls, uncomfortable worried face, looking at us, dusty light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the beige flat cap breathes slowly, uncomfortable. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 95
+  },
+  {
+   "quien": [
+    "noa"
+   ],
+   "dibujo": "The young woman with the denim dungarees sitting on a stone step in winter, overwhelmed, eyes full of tears, looking at nothing Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young woman with the denim dungarees breathes deeply, her eyes fill with tears. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 97
+  },
+  {
+   "quien": [
+    "remedios",
+    "candela"
+   ],
+   "dibujo": "A very thick rough white wall in the middle of the frame, blue moonlight; on its left side the old woman with the dark red shawl cries silently, on its right side the old woman with the turquoise cardigan cries silently Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "Both cry silently, breathing slowly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 99
+  },
+  {
+   "quien": [
+    "fermin"
+   ],
+   "dibujo": "The old man with the beige flat cap without his cap, bald head, tears in his eyes, ashamed honest face, looking at us, winter light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the beige flat cap breathes slowly, ashamed, his eyes shine. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 101
+  },
+  {
+   "quien": [
+    "noa"
+   ],
+   "dibujo": "The young woman with the denim dungarees in a snowy street at dusk between two old wooden doors of the same stone house, thoughtful serious face Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young woman with the denim dungarees breathes slowly, thoughtful. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 103
+  },
+  {
+   "quien": [
+    "remedios"
+   ],
+   "dibujo": "The old woman with the dark red shawl in an old kitchen at evening, guilty broken face, tears on her cheeks, looking down Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the dark red shawl cries silently, breathing slowly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 106
+  },
+  {
+   "quien": [
+    "remediosjoven",
+    "madre"
+   ],
+   "dibujo": "The woman with the brown bun and the dark red shawl beside a bed with a false calm smile and worried eyes, looking to the side; the very old mother with the white nightgown asleep on a white pillow behind her, lamp light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The daughter smiles sadly, worried, the mother breathes asleep. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 107
+  },
+  {
+   "quien": [
+    "remedios",
+    "noa"
+   ],
+   "dibujo": "The old woman with the dark red shawl crying with her head on the shoulder of the young woman with the denim dungarees, who closes her eyes with tenderness, old kitchen Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They breathe softly together in an embrace. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 109
+  },
+  {
+   "quien": [
+    "noa",
+    "candela"
+   ],
+   "dibujo": "The young woman with the denim dungarees looks seriously at the old woman with the turquoise cardigan, who looks at the fire with sad eyes, fireplace light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young woman waits, the old woman looks at the fire sadly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 110
+  },
+  {
+   "quien": [
+    "candelajoven"
+   ],
+   "dibujo": "The woman with the dark curly hair and the turquoise coat in a bus with a snowy landscape in the window, hopeful teary smile, a suitcase beside her Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The woman with the dark curly hair and the turquoise coat smiles with hope, her eyes shine. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 112
+  },
+  {
+   "quien": [
+    "candela"
+   ],
+   "dibujo": "The old woman with the turquoise cardigan by the fireplace, crying, tears on her round cheeks, honest sad face, looking at us Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the turquoise cardigan cries silently, her chin trembles. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 113
+  },
+  {
+   "quien": [
+    "noa"
+   ],
+   "dibujo": "The young woman with the denim dungarees alone in a snowy street at night, moved, tears in her eyes, warm windows of a stone house behind her Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young woman with the denim dungarees breathes slowly, moved. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 114
+  },
+  {
+   "quien": [
+    "noa",
+    "fermin"
+   ],
+   "dibujo": "The young woman with the denim dungarees with a determined face looks at the old man with the beige flat cap, who looks at her surprised and moved, heavy snow, door of a stone house Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "She looks determined, he looks moved. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 116
+  },
+  {
+   "quien": [
+    "noa",
+    "fermin"
+   ],
+   "dibujo": "The young woman with the denim dungarees and the old man with the beige flat cap side by side with very innocent suspicious faces, looking at us, old stone room Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They look innocent, holding back a smile. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 118
+  },
+  {
+   "quien": [
+    "fermin"
+   ],
+   "dibujo": "The old man with the beige flat cap with dust on his cap and moustache, concentrated emotional face, small hole in a brick wall behind him Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the beige flat cap breathes, tired and moved. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 119
+  },
+  {
+   "quien": [
+    "fermin"
+   ],
+   "dibujo": "The old man with the beige flat cap with dust on his cap, tears on his cheeks and white moustache, sad tender smile, dim light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the beige flat cap smiles sadly, his eyes full of tears. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 120
+  },
+  {
+   "quien": [
+    "remedios"
+   ],
+   "dibujo": "The old woman with the dark red shawl at night in front of a rough white wall with a small hanging linen cloth, tired sad eyes, lamp light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the dark red shawl breathes slowly, looking at the wall. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 122
+  },
+  {
+   "quien": [
+    "remedios"
+   ],
+   "dibujo": "The old woman with the dark red shawl frozen in front of a rough white wall, eyes wide open, astonished, holding her breath, lamp light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the dark red shawl opens her eyes wide, astonished. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 123
+  },
+  {
+   "quien": [
+    "candela"
+   ],
+   "dibujo": "The old woman with the turquoise cardigan in front of a rough white wall at night, astonished wide eyes filling with tears, orange fire light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the turquoise cardigan breathes in, her eyes fill with tears. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 124
+  },
+  {
+   "quien": [
+    "candela"
+   ],
+   "dibujo": "Through a rough square hole in a thick brick wall we see the face of the old woman with the turquoise cardigan, tears on her cheeks, amazed tender eyes looking at us, warm fire light behind her Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the turquoise cardigan looks at us, moved, her chin trembles. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 125
+  },
+  {
+   "quien": [
+    "remedios"
+   ],
+   "dibujo": "The old woman with the dark red shawl crying and smiling at the same time, tears on her cheeks, looking at someone in front of her, lamp light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the dark red shawl smiles through her tears. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 128
+  },
+  {
+   "quien": [
+    "candela",
+    "remedios"
+   ],
+   "dibujo": "The old woman with the turquoise cardigan and the old woman with the dark red shawl very close, foreheads almost touching, smiling with tears, looking at each other, warm light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They smile at each other through their tears. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 130
+  },
+  {
+   "quien": [
+    "remedios",
+    "candela"
+   ],
+   "dibujo": "Dawn golden light; the old woman with the dark red shawl and the old woman with the turquoise cardigan with their cheeks together beside a hole in a brick wall, exhausted and happy, peaceful smiles Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They breathe softly together, smiling. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 131
+  },
+  {
+   "quien": [
+    "candela",
+    "remedios"
+   ],
+   "dibujo": "The old woman with the turquoise cardigan and the old woman with the dark red shawl face to face at a wooden table, funny annoyed faces, holding back a smile, sunny morning kitchen Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They frown at each other, holding back a smile. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 133
+  },
+  {
+   "quien": [
+    "noa"
+   ],
+   "dibujo": "The young woman with the denim dungarees on a sunny spring day, proud happy smile, pencil behind her ear, new wooden beams behind her Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young woman with the denim dungarees smiles proudly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 134
+  },
+  {
+   "quien": [
+    "candela"
+   ],
+   "dibujo": "The old woman with the turquoise cardigan in front of a rough white wall with a wise playful smile, looking at us, spring light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the turquoise cardigan smiles, playful. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 135
+  },
+  {
+   "quien": [
+    "fermin"
+   ],
+   "dibujo": "The old man with the beige flat cap in front of a new wide wooden door frame in a white wall, proud peaceful smile, eyes shining, spring light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the beige flat cap smiles, proud and moved. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 137
+  },
+  {
+   "quien": [
+    "remedios",
+    "candela"
+   ],
+   "dibujo": "The old woman with the dark red shawl and the old woman with the turquoise cardigan side by side behind a table with two steaming bowls of soup, by a fireplace, happy mischievous smiles Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They look at us and smile happily. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 139
+  },
+  {
+   "quien": [
+    "remedios"
+   ],
+   "dibujo": "The old woman with the dark red shawl pretending to be offended, chin up, one eyebrow raised, amused eyes, sunny kitchen Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the dark red shawl raises her chin, then smiles slightly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 140
+  },
+  {
+   "quien": [
+    "remedios"
+   ],
+   "dibujo": "The old woman with the dark red shawl at night beside a wooden door, tender happy expectant smile, lamp light, eyes looking to the side Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old woman with the dark red shawl smiles, expectant. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 141
+  },
+  {
+   "quien": [
+    "candela"
+   ],
+   "dibujo": "The old woman with the turquoise cardigan at night with her cheek against a wooden door, eyes closed, big peaceful smile, one happy tear, orange fire light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They sleep peacefully or hug with their eyes gently closed. The eyes stay closed from beginning to end, eyelids down, lips pressed together, only slow deep breathing.",
+   "hasta": 142
+  }
+ ]
+}
