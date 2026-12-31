@@ -50,7 +50,7 @@ largos (ni dibujos ni clips) mientras a los 4 cortos les falte algo por dibujar 
 - Fases: `reparto`, `dibujos`, `clips`. Resultado: rama `dibujos-NOMBRE` (p-tomas.png, 001.png…, portada.png) y rama `clips-NOMBRE` (001.mp4…, ya alargados).
 - `solo`: lo que se repite («003 011», «portada» o el nombre de un personaje), con otra semilla. Si se cambia el texto, subir antes el plan a `main`.
 - **Nunca más de 14 máquinas a la vez entre todos los turnos.** La cuenta tiene 20 y las comparte con otra app de Carlos que no puede esperar. Contarlas antes de lanzar.
-- Tiempos por pieza: personaje, 11 min; dibujo, 10-11; clip, unos 28 con la mejora de nitidez (se anima a 704x1280 o 1280x704: por debajo de ese tamaño el modelo deforma ojos, bocas y manos). Más 3 de preparación por máquina. Cuando
+- Tiempos por pieza: personaje, 11 min; dibujo, 10-11; clip, unos 13 con la mejora de nitidez (desde el 31/12 a las 6:50 son de 17 fotogramas; con 33 eran 35 minutos) (se anima a 704x1280 o 1280x704: por debajo de ese tamaño el modelo deforma ojos, bocas y manos). Más 3 de preparación por máquina. Cuando
   una fase falla en alguna pieza, las demás se guardan igual: mirar cuáles faltan en la rama y pedir solo esas.
 
 ## Revisar: se mira TODO
@@ -108,3 +108,5 @@ rellena con dibujos quietos: antes, menos escenas y cada clip cubriendo más fra
 - 30/12, 21:43: Carlos vio Julián y Carmen y le encantan los muñecos, pero no los fallos: ojos que se van, manos que desaparecen, bocas y gestos raros, poca nitidez. Pidió que estén «en todo momento en HD», naturales y
   expresivos. Causas: animar a 512x896, clips largos (65 fotogramas) y pedir gestos con las manos. Por eso las reglas de arriba.
 - 31/12: con dos planes de 89 y 84 escenas, los largos no caben en la noche. De 50 a 60 como mucho.
+- 31/12: con 17 fotogramas en vez de 33, las dos escenas de prueba salieron enteras bien, con la boca cerrada, y en 13 minutos. Es lo normal desde ahora, sin poner nada en el plan.
+- 31/12: en «La factura», la gente del fondo de la escena 2 sale con cara de persona real, no de muñeco. En `dibujo` no poner gente de fondo («no other people»), o decir que son muñecos iguales.

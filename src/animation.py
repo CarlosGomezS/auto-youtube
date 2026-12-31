@@ -166,7 +166,7 @@ def animate(plan: dict[str, Any], names: list[str], seed: int, drawings: Path, o
     fetch({**ANIMATE, "nitidez.pth": MODEL_URL}, Path("modelos"))
     vertical = plan["formato"] == "vertical"
     w, h = SIZE[plan["formato"]]
-    frames = int(plan.get("fotogramas") or 33)  # corto: los fallos salen hacia el final de los clips largos
+    frames = int(plan.get("fotogramas") or 17)  # con 33 tardaba casi el triple, y a partir del 10 empezaban las bocas abiertas y los fallos
     for name in names:
         start, raw = Path("inicio.png"), Path("clip.avi")
         raw.unlink(missing_ok=True)
