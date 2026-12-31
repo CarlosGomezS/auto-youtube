@@ -3,5 +3,12 @@
     "youtube": "2026-12-28T15:44:41+00:00",
     "tiktok": "2026-12-28T15:44:41+00:00",
     "instagram": "2026-12-28T15:44:41+00:00"
-  }
+  },
+  "cancelled": true,
+  "deleted": true,
+  "off": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ]
 }

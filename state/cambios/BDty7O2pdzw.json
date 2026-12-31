@@ -1,3 +1,8 @@
 {
-  "title": "Por qué mi madre no gastaba ni un céntimo en ella misma"
+  "title": "Por qué mi madre no gastaba ni un céntimo en ella misma",
+  "cancelled": true,
+  "deleted": true,
+  "off": [
+    "youtube"
+  ]
 }
