@@ -1,0 +1,120 @@
+{
+ "nombre": "2026-12-31-3-radio-a",
+ "formato": "vertical",
+ "personajes": {
+  "abuelo": "A 72-year-old man with a very short white crew cut, a short white goatee, bushy white eyebrows, light blue eyes, a burnt orange checked flannel shirt with dark grey braces.",
+  "abuela": "A 70-year-old woman with silver hair in a braided crown around her head, thin grey eyebrows, mischievous hazel eyes, dimples, a lilac flowered apron over a pink blouse.",
+  "nino": "A 9-year-old boy with straight blond bowl-cut hair, blond eyebrows, big blue eyes, freckles, a bottle green knitted jumper.",
+  "nietomayor": "A 27-year-old man with short tousled blond hair, blond eyebrows, blue eyes, light blond stubble, smooth young skin, a bottle green knitted jumper."
+ },
+ "modelo": {
+  "abuelo": "julian",
+  "abuela": "carmen",
+  "nino": "lucia",
+  "nietomayor": "julian"
+ },
+ "portada": {
+  "quien": [
+   "abuela",
+   "abuelo"
+  ],
+  "dibujo": "The grandmother with the lilac apron and the grandfather with the orange shirt cheek to cheek, very large faces in the upper half of the frame, she smiles with closed eyes, he looks at us with a moved secret smile and shining teary eyes, a wooden vintage radio blurred behind, warm lamp light. Close-up, no hands visible."
+ },
+ "escenas": [
+  {
+   "quien": [
+    "abuela"
+   ],
+   "dibujo": "The grandmother with the lilac apron at night in a dark kitchen lit by a small warm lamp, mischievous guilty face, looking down at an old wooden vintage radio on the table in front of her Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The grandmother with the lilac apron looks down, mischievous, and smiles slightly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "abuelo"
+   ],
+   "dibujo": "The grandfather with the orange shirt wearing blue pyjamas, sleeping peacefully in bed, head on a white pillow, eyes closed, soft moonlight Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The grandfather with the orange shirt breathes slowly, asleep, eyes closed. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "abuela"
+   ],
+   "dibujo": "The grandmother with the lilac apron in a sunny morning kitchen, pretending to be worried, innocent wide eyes, an old wooden vintage radio on the table beside her Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The grandmother with the lilac apron looks innocent and worried. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "abuelo"
+   ],
+   "dibujo": "The grandfather with the orange shirt with small reading glasses low on his nose, very serious concentrated face, looking down at an old wooden vintage radio on the table in front of him, morning light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The grandfather with the orange shirt looks down at the radio, concentrated. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "nino",
+    "abuela"
+   ],
+   "dibujo": "The blond boy with the green jumper wearing grey pyjamas, surprised wide eyes, looks at the grandmother with the lilac apron, who looks back startled like a child caught, an old wooden vintage radio on the table, dark kitchen with a small warm lamp Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The boy looks surprised, the grandmother looks startled, then smiles. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "abuelo"
+   ],
+   "dibujo": "The grandfather with the orange shirt sitting alone by a window, sad empty eyes, looking down, a tool box on the table beside him, grey light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The grandfather with the orange shirt breathes slowly, sad, and lowers his eyes. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "abuelo"
+   ],
+   "dibujo": "The grandfather with the orange shirt in front of an old wooden vintage radio with a small glowing yellow light, happy bright eyes, proud closed-mouth smile, warm light on his face Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The grandfather with the orange shirt smiles proudly, his eyes bright. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "abuela",
+    "abuelo"
+   ],
+   "dibujo": "The grandmother with the lilac apron looks at the grandfather with the orange shirt with deep love while he looks at an old wooden vintage radio on the table, both smiling, sunny kitchen Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "She smiles at him tenderly, he smiles, concentrated. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "nietomayor",
+    "abuelo"
+   ],
+   "dibujo": "The young blond man with the green jumper, a grown adult man as tall and as big as the old man, looks with a confessing smile at the grandfather with the orange shirt, who listens calmly, both heads at the same height, two steaming coffee cups on the table, cozy kitchen, afternoon light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young man smiles, the old man listens calmly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "abuelo"
+   ],
+   "dibujo": "The grandfather with the orange shirt looking straight at us with a calm wise smile, eyes shining with tears, cozy kitchen, golden light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The grandfather with the orange shirt smiles calmly, his eyes shine with tears. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "nietomayor"
+   ],
+   "dibujo": "The young blond man with the green jumper astonished and moved, wide shiny eyes, dry clean skin, closed mouth, cozy kitchen, golden light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young blond man with the green jumper looks astonished, his eyes fill with tears. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "abuela"
+   ],
+   "dibujo": "The grandmother with the lilac apron radiant with happiness, eyes shining, big closed-mouth smile, only one single old wooden vintage radio on the table beside her, sunny morning kitchen Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The grandmother with the lilac apron smiles happily, her eyes shine. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "abuela",
+    "abuelo"
+   ],
+   "dibujo": "The grandmother with the lilac apron and the grandfather with the orange shirt with their foreheads together, eyes closed, happy tears, tender smiles, golden morning kitchen light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They breathe softly with their foreheads together, smiling. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  }
+ ]
+}
