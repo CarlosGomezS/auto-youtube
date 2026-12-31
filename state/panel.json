@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-31T08:38:28+00:00",
+  "fecha": "2026-12-31T08:40:43+00:00",
   "buffer_fecha": "2026-12-31T08:03:18+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,8 +11,8 @@
     "short": {
       "youtube": {
         "videos": 33,
-        "visitas": 48113,
-        "mediana": 435,
+        "visitas": 48037,
+        "mediana": 434,
         "likes": 1207,
         "comments": 18,
         "shares": 0,
@@ -74,7 +74,7 @@
       "suscriptores": 2320
     },
     "2026-12-31": {
-      "youtube": 7557,
+      "youtube": 7561,
       "tiktok": 0,
       "instagram": 0,
       "suscriptores": 2330
@@ -88,7 +88,7 @@
     "21": 2166.0,
     "22": 2730.5,
     "23": 2697.5,
-    "09": 2419.0,
+    "09": 2423.0,
     "11": 1095.0,
     "12": 647.0,
     "13": 1514.0,
@@ -117,7 +117,7 @@
           "videos": 3
         },
         "10": {
-          "valor": -0.188,
+          "valor": -0.189,
           "partida": 0.05,
           "audiencia": -0.162,
           "resultado": -0.076,
@@ -140,7 +140,7 @@
         "13": {
           "valor": 0.227,
           "partida": 0.45,
-          "audiencia": -0.214,
+          "audiencia": -0.215,
           "resultado": -0.009,
           "videos": 1
         },
@@ -247,7 +247,7 @@
         "13": {
           "valor": 0.167,
           "partida": 0.45,
-          "audiencia": -0.214,
+          "audiencia": -0.215,
           "resultado": -0.069,
           "videos": 1
         },
@@ -266,7 +266,7 @@
           "videos": 4
         },
         "16": {
-          "valor": 0.135,
+          "valor": 0.134,
           "partida": 0.25,
           "audiencia": 0.026,
           "resultado": -0.142,
@@ -354,7 +354,7 @@
         "13": {
           "valor": 0.176,
           "partida": 0.45,
-          "audiencia": -0.214,
+          "audiencia": -0.215,
           "resultado": -0.06,
           "videos": 2
         },
@@ -461,9 +461,9 @@
           "videos": 0
         },
         "13": {
-          "valor": 0.236,
+          "valor": 0.235,
           "partida": 0.45,
-          "audiencia": -0.214,
+          "audiencia": -0.215,
           "resultado": 0.0,
           "videos": 0
         },
@@ -700,7 +700,7 @@
       {
         "dia": "2026-12-30",
         "videos": 8,
-        "mediana": 453.0,
+        "mediana": 444.5,
         "mejor": 5811,
         "cerrado": false
       },
@@ -708,7 +708,7 @@
         "dia": "2026-12-31",
         "videos": 3,
         "mediana": 65,
-        "mejor": 112,
+        "mejor": 116,
         "cerrado": false
       }
     ],
@@ -832,7 +832,7 @@
   ],
   "observa": {
     "videos": 25,
-    "visitas": 55205,
+    "visitas": 55129,
     "gestos": 1389,
     "comentarios": 18,
     "curvas": 17,
@@ -1123,7 +1123,7 @@
           2
         ],
         "guitarra y coro": [
-          -0.2,
+          -0.201,
           2
         ],
         "piano y coro": [
@@ -1727,8 +1727,8 @@
       "text": "Cada treinta y uno de diciembre, mi abuelo celebraba la Nochevieja a las seis de la tarde. Nos sentaba a todos con doce uvas delante. Y daba las campanadas golpeando una cacerola. Los vecinos decían que se le había ido la cabeza. Un año le pregunté por qué no esperábamos a las doce, como todos. Mi abuelo miró a mi madre, que ya se ponía el abrigo. Mi madre era panadera, y todas las Nocheviejas trabajaba de noche en el horno. A las doce, tu madre está sola, me dijo. Y yo no quiero que mi hija empiece ningún año sin su familia. Por eso, en mi casa, el año nuevo llegaba seis horas antes. El año pasado mi madre se jubiló, y por fin oyó las campanadas de verdad. No pudo comerse ni una uva, de tanto llorar. Mi abuelo la abrazó y le dijo: feliz año, hija. Hoy no tienes que irte.",
       "networks": {
         "youtube": {
-          "days": 0.12,
-          "views": 112,
+          "days": 0.13,
+          "views": 116,
           "likes": 8,
           "comments": 0,
           "sent": "2026-12-31T05:39:26Z",
@@ -1793,7 +1793,7 @@
       "text": "Cada mañana, mi abuelo se presentaba a su propia mujer. Se peinaba, se ponía pajarita y cogía una margarita. Buenos días, le decía. Me llamo Julián. ¿Puedo sentarme con usted? Llevaban cincuenta años casados, pero mi abuela Carmen había perdido la memoria. No sabía quién era aquel señor tan elegante. Él le contaba chistes, y ella se reía como una niña. Luego mi abuelo salía al pasillo a llorar, para que ella no lo viera. Le pregunté por qué no le decía que era su marido. Porque se asusta, me dijo. Prefiero que me conozca otra vez, cada día. Un día se puso enfermo y no pudo ir a verla. A la mañana siguiente volvió con su margarita y empezó: Buenos días, me llamo... Julián, dijo ella. Ayer no vino usted. Y lo eché mucho de menos. Mi abuela nunca recordó que aquel hombre era su marido. Pero se había vuelto a enamorar de él.",
       "networks": {
         "youtube": {
-          "days": 0.35,
+          "days": 0.36,
           "views": 65,
           "likes": 3,
           "comments": 0,
@@ -1914,8 +1914,8 @@
       "text": "Mi padre aparcaba el taxi cada tarde frente a una panadería a oscuras. Los vecinos decían que esperaba a un cliente o que dormía un rato. Una tarde de invierno, con ocho años, me dejó ir en su coche. A las seis en punto, la antigua panadera salió a barrer la acera. Mi padre puso la calefacción al máximo y abrió la portezuela. El aire caliente iba directo a las manos heladas de la mujer. Ella le había pagado el billete de autobús cuando emigró sin nada. Mi padre ya no conduce, pero hoy he vuelto a esa acera con un pan caliente.",
       "networks": {
         "youtube": {
-          "days": 0.56,
-          "views": 376,
+          "days": 0.57,
+          "views": 319,
           "likes": 10,
           "comments": 0,
           "sent": "2026-12-30T19:05:28Z",
@@ -2044,7 +2044,7 @@
       "text": "Mi abuelo subía a la montaña cargando un leño pesadísimo. Lo ataba bajo la viga rota de una choza sin techo. Los vecinos decían que al viejo pastor se le había ido la cabeza. Nadie entendía para qué llevar madera seca a unas ruinas abandonadas. En Nochevieja cayó sobre el puerto una tormenta de nieve feroz. Un joven forestal se perdió en la cumbre con los pies congelados. Buscó cobijo en la choza y encontró aquel tronco resguardado del hielo. Pudo encender fuego y resistir el frío hasta el amanecer. Hay hombres que salvan vidas sin llegar a conocer jamás a nadie.",
       "networks": {
         "youtube": {
-          "days": 0.62,
+          "days": 0.63,
           "views": 455,
           "likes": 16,
           "comments": 0,
@@ -2156,7 +2156,7 @@
       "text": "Eladio vuelve del hospital un día antes y encuentra su casa en venta. Nerea le enseña su propia casa y le dice que el dueño todavía no lo sabe. La casa cuesta más del doble de lo normal, y el hijo la encarece cada semana. Eladio duerme en una pensión a doscientos metros de su cama y llama a su hija. Una fuga destapa a Eladio delante de Nerea y de una pareja. La hija cuenta la noche de las once horas en el suelo y le recuerda sus mentiras. Chema admite que subía el precio, y Eladio le abre la puerta del cuarto cerrado. Chema vive a escondidas en la casa, y Eladio descubre su parte de culpa. Eladio decide él mismo qué hacer con la casa. Eladio se muda a un bajo pequeño, y la casa lo sigue llamando.",
       "networks": {
         "youtube": {
-          "days": 0.64,
+          "days": 0.65,
           "views": 3,
           "likes": 0,
           "comments": 0,
@@ -2262,7 +2262,7 @@
       "text": "Cada mañana, el cartero le entregaba una carta a un perro. El perro la cogía con los dientes, muy serio, y entraba en casa. En el pueblo lo contaban como un chiste. Un verano hice la ruta con él, y vi los sobres. No llevaban sello. Los escribía él, por la noche. Dos líneas. Ya hay higos. Ha parido la vaca de Benito. Ahí vive Aurora, me dijo. Hace once años que no le escribe nadie. Si se la doy yo, pensará que es lástima. Al perro se la coge. Un lunes, el perro no quiso el sobre. Ya traía uno en la boca. Era para el cartero. Dentro ponía: cuénteme más de la vaca.",
       "networks": {
         "youtube": {
-          "days": 0.64,
+          "days": 0.65,
           "views": 39,
           "likes": 1,
           "comments": 0,
@@ -2328,7 +2328,7 @@
       "networks": {
         "youtube": {
           "days": 0.73,
-          "views": 1465,
+          "views": 1464,
           "likes": 18,
           "comments": 0,
           "sent": "2026-12-30T15:10:31Z",
@@ -2393,7 +2393,7 @@
       "networks": {
         "youtube": {
           "days": 0.81,
-          "views": 451,
+          "views": 434,
           "likes": 12,
           "comments": 0,
           "sent": "2026-12-30T13:10:33Z",
@@ -2745,7 +2745,7 @@
       "text": "Cada lunes, mi abuela tendía una camisa que no era de nadie. Blanca, de hombre, siempre limpia. La lavaba, la tendía y la volvía a guardar. Las vecinas decían que estaba perdiendo la cabeza. Un lunes la recogí yo antes de tiempo, y me riñó. Déjala hasta las doce, me dijo. A las doce la mira. A las doce, un anciano salió al balcón de enfrente y levantó la mano. Los dos vivimos solos, me explicó. Es nuestra manera de decir: sigo aquí. El lunes que ella faltó, tendí yo la camisa. Y a las doce, él levantó la mano.",
       "networks": {
         "youtube": {
-          "days": 1.64,
+          "days": 1.65,
           "views": 1069,
           "likes": 16,
           "comments": 0,
@@ -2880,14 +2880,14 @@
       "networks": {
         "youtube": {
           "days": 2.71,
-          "views": 1892,
+          "views": 1887,
           "likes": 30,
           "comments": 0,
           "sent": "2026-12-28T15:42:56Z",
           "public": true,
           "url": "https://youtu.be/xKTvh_CwdJs",
           "watch": 44,
-          "mark": 1.498
+          "mark": 1.496
         },
         "instagram": {
           "days": 2.7,
@@ -2968,7 +2968,7 @@
         "hora": "por la tarde",
         "dia": "entre semana"
       },
-      "score": 1.498,
+      "score": 1.496,
       "form": "short"
     },
     {
@@ -3519,7 +3519,7 @@
       "text": "De niño, iba con mi padre en el taxi cada madrugada. A las tres, él siempre dejaba una manzanilla tibia en urgencias. Yo creía que buscaba trato de favor para sus clientes nocturnos. Pero aquel coche nunca esperaba pasaje en la puerta del hospital. Mucho tiempo después, comprendí lo que pasó la noche en que nací. Los médicos salvaron a mi madre mientras él aguardaba helado fuera. Nadie en ese pasillo descansó hasta que salimos adelante. Aquella taza era su forma callada de cuidar a quien nos salvó.",
       "networks": {
         "youtube": {
-          "days": 2.64,
+          "days": 2.65,
           "views": 468,
           "likes": 18,
           "comments": 0,
@@ -3543,7 +3543,7 @@
           "mark": 0.336
         },
         "tiktok": {
-          "days": 2.6,
+          "days": 2.7,
           "views": 2,
           "sent": "2026-12-28T17:04:07.870Z",
           "updated": "2026-12-30T10:12:25.911Z",
@@ -3836,7 +3836,7 @@
       "text": "Yo creía que aquellos guantes de lana colgados del farol eran un despiste. Cada fin de año, mientras el pueblo entero brindaba, mi quitanieves limpiaba la plaza. El frío cortaba la cara y mis manos apenas respondían al volante. Aun así, junto a la bombilla, siempre aparecía un par limpio y seco. Hasta que una medianoche vi una luz encendida en la antigua relojería. El viejo relojero me miraba tiritar desde su mesa de trabajo. Él tejía cada par pensando en mis manos durante la helada. Hay quien cuida de los demás sin hacer ningún ruido.",
       "networks": {
         "youtube": {
-          "days": 3.89,
+          "days": 3.9,
           "views": 40,
           "likes": 0,
           "comments": 0,
@@ -4317,7 +4317,7 @@
       "text": "¿Por qué mi hermano mayor dejó esa franja de tierra sin sembrar? Llevábamos veinte años sin cruzarnos ni una sola palabra. Nos separamos tras repartir el viejo campo familiar. Yo creía que era puro orgullo de los dos. Hoy, al preparar la tierra antes de Nochevieja, miré mejor. Aquella linde intacta era el paso exacto hacia el abrevadero. Él la dejó libre para que mis ovejas pudieran beber. Caminé hasta su puerta con el corazón en un puño. Él solo me abrió y dijo que ya refrescaba. A veces el rencor calla, pero el cuidado permanece.",
       "networks": {
         "youtube": {
-          "days": 3.99,
+          "days": 4.0,
           "views": 1409,
           "likes": 30,
           "comments": 0,

@@ -1083,7 +1083,7 @@
       "suscriptores": 2320
     },
     "2026-12-31": {
-      "youtube": 7557,
+      "youtube": 7561,
       "tiktok": 0,
       "instagram": 0,
       "suscriptores": 2330
@@ -1133,7 +1133,7 @@
     "youtube:Xl_SV3MXMt8": 22153,
     "youtube:Q9J15kcVeIk": 105,
     "youtube:flh1QsSgCUk": 1021,
-    "youtube:xKTvh_CwdJs": 1892,
+    "youtube:xKTvh_CwdJs": 1887,
     "youtube:bLvpAyKhOZQ": 468,
     "youtube:P3O39IgY0fs": 1,
     "tiktok:eKWcHKd5VR0": 75,
@@ -1169,21 +1169,21 @@
     "instagram:uRmjPX248zk": 18,
     "instagram:I_-xz7Ez2dc": 3,
     "tiktok:I_-xz7Ez2dc": 576,
-    "youtube:nmkueKSxwaM": 451,
-    "youtube:awJKQ5OfJ0s": 1465,
+    "youtube:nmkueKSxwaM": 434,
+    "youtube:awJKQ5OfJ0s": 1464,
     "youtube:0VwUKnq9uJ8": 39,
     "youtube:_7P_XhnHkvs": 3,
     "youtube:5qLboNVWVs4": 455,
     "youtube:mUVaffIPTIs": 5811,
-    "youtube:YNSKhtWpV_4": 376,
+    "youtube:YNSKhtWpV_4": 319,
     "youtube:S2ZvW42b-mA": 818,
     "youtube:zpOJPJ2pdyk": 2,
     "youtube:vD4FSlgEsqQ": 1,
     "youtube:EgTeWX8VC0c": 65,
-    "youtube:O1JXIXIqr-g": 112,
+    "youtube:O1JXIXIqr-g": 116,
     "youtube:ehAZB0_SmKg": 0
   },
-  "fecha": "2026-12-31T08:38:28+00:00",
+  "fecha": "2026-12-31T08:40:43+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -1247,7 +1247,7 @@
     "2026-12-31T02": 659.0,
     "2026-12-31T06": 660.0,
     "2026-12-31T07": 640.0,
-    "2026-12-31T09": 1292.0
+    "2026-12-31T09": 1296.0
   },
   "desconectadas": [],
   "avisados": {},
@@ -1441,13 +1441,13 @@
     "nmkueKSxwaM": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 451,
+      "vistas": 434,
       "cerrado": false
     },
     "awJKQ5OfJ0s": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 1465,
+      "vistas": 1464,
       "cerrado": false
     },
     "0VwUKnq9uJ8": {
@@ -1477,7 +1477,7 @@
     "YNSKhtWpV_4": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 376,
+      "vistas": 319,
       "cerrado": false
     },
     "S2ZvW42b-mA": {
@@ -1507,7 +1507,7 @@
     "O1JXIXIqr-g": {
       "dia": "2026-12-31",
       "forma": "short",
-      "vistas": 112,
+      "vistas": 116,
       "cerrado": false
     },
     "ehAZB0_SmKg": {
