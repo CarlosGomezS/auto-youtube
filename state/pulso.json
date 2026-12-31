@@ -1176,7 +1176,7 @@
       "suscriptores": 2320
     },
     "2026-12-31": {
-      "youtube": 7986,
+      "youtube": 7998,
       "tiktok": 272,
       "instagram": 0,
       "suscriptores": 2330
@@ -1273,7 +1273,7 @@
     "youtube:zpOJPJ2pdyk": 2,
     "youtube:vD4FSlgEsqQ": 1,
     "youtube:EgTeWX8VC0c": 107,
-    "youtube:O1JXIXIqr-g": 220,
+    "youtube:O1JXIXIqr-g": 223,
     "youtube:ehAZB0_SmKg": 1,
     "tiktok:EgTeWX8VC0c": 135,
     "tiktok:O1JXIXIqr-g": 1,
@@ -1282,17 +1282,18 @@
     "tiktok:2fdd9fd98d8c58c644c8abe5": 17,
     "tiktok:mJHbecR4K4Y": 119,
     "tiktok:eWUcmrcl0kw": 17,
-    "youtube:mJHbecR4K4Y": 65,
-    "youtube:eWUcmrcl0kw": 2,
+    "youtube:mJHbecR4K4Y": 73,
+    "youtube:eWUcmrcl0kw": 3,
     "instagram:EgTeWX8VC0c": 445,
     "instagram:O1JXIXIqr-g": 335,
     "instagram:ehAZB0_SmKg": 403,
     "instagram:mJHbecR4K4Y": 555,
     "instagram:eWUcmrcl0kw": 589,
     "youtube:WRg6M3UiBoQ": 0,
-    "youtube:6GOtAs_DdpY": 0
+    "youtube:6GOtAs_DdpY": 0,
+    "youtube:toh_SfXCi_M": 0
   },
-  "fecha": "2026-12-31T16:29:42+00:00",
+  "fecha": "2026-12-31T16:42:23+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -1361,7 +1362,7 @@
     "2026-12-31T11": 11.0,
     "2026-12-31T12": 13.0,
     "2026-12-31T13": 4.0,
-    "2026-12-31T17": 59.0
+    "2026-12-31T17": 71.0
   },
   "desconectadas": [],
   "avisados": {},
@@ -1621,7 +1622,7 @@
     "O1JXIXIqr-g": {
       "dia": "2026-12-31",
       "forma": "short",
-      "vistas": 556,
+      "vistas": 559,
       "cerrado": false
     },
     "ehAZB0_SmKg": {
@@ -1645,13 +1646,13 @@
     "mJHbecR4K4Y": {
       "dia": "2026-12-31",
       "forma": "short",
-      "vistas": 739,
+      "vistas": 747,
       "cerrado": false
     },
     "eWUcmrcl0kw": {
       "dia": "2026-12-31",
       "forma": "short",
-      "vistas": 608,
+      "vistas": 609,
       "cerrado": false
     },
     "WRg6M3UiBoQ": {
@@ -1661,6 +1662,12 @@
       "cerrado": false
     },
     "6GOtAs_DdpY": {
+      "dia": "2026-12-31",
+      "forma": "short",
+      "vistas": 0,
+      "cerrado": false
+    },
+    "toh_SfXCi_M": {
       "dia": "2026-12-31",
       "forma": "short",
       "vistas": 0,
