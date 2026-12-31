@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-31T20:16:25+00:00",
-  "buffer_fecha": "2026-12-31T20:16:25+00:00",
+  "fecha": "2026-12-31T22:11:16+00:00",
+  "buffer_fecha": "2026-12-31T22:11:16+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
     "nombre": "Un Minuto para Sentir",
@@ -11,9 +11,9 @@
     "short": {
       "youtube": {
         "videos": 8,
-        "visitas": 529,
-        "mediana": 5.0,
-        "likes": 23,
+        "visitas": 572,
+        "mediana": 9.5,
+        "likes": 25,
         "comments": 0,
         "shares": 0,
         "saves": 0
@@ -74,7 +74,7 @@
       "suscriptores": 2320
     },
     "2026-12-31": {
-      "youtube": 8131,
+      "youtube": 8174,
       "tiktok": 272,
       "instagram": 0,
       "suscriptores": 2330
@@ -86,8 +86,8 @@
     "19": 3742.0,
     "20": 2934.5,
     "21": 2214.5,
-    "22": 2730.5,
-    "23": 2697.5,
+    "22": 2752.0,
+    "23": 2719.0,
     "09": 2423.0,
     "11": 1106.0,
     "12": 660.0,
@@ -131,9 +131,9 @@
           "videos": 0
         },
         "12": {
-          "valor": 0.069,
+          "valor": 0.068,
           "partida": 0.2,
-          "audiencia": -0.131,
+          "audiencia": -0.132,
           "resultado": 0.0,
           "videos": 0
         },
@@ -159,9 +159,9 @@
           "videos": 0
         },
         "16": {
-          "valor": 0.279,
+          "valor": 0.278,
           "partida": 0.25,
-          "audiencia": 0.029,
+          "audiencia": 0.028,
           "resultado": 0.0,
           "videos": 0
         },
@@ -187,30 +187,30 @@
           "videos": 0
         },
         "20": {
-          "valor": 0.723,
+          "valor": 0.722,
           "partida": 0.6,
-          "audiencia": 0.123,
+          "audiencia": 0.122,
           "resultado": 0.0,
           "videos": 0
         },
         "21": {
-          "valor": 0.76,
+          "valor": 0.761,
           "partida": 0.65,
-          "audiencia": 0.11,
+          "audiencia": 0.111,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.539,
+          "valor": 0.541,
           "partida": 0.4,
-          "audiencia": 0.139,
+          "audiencia": 0.141,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.235,
+          "valor": 0.236,
           "partida": 0.1,
-          "audiencia": 0.135,
+          "audiencia": 0.136,
           "resultado": 0.0,
           "videos": 0
         }
@@ -238,9 +238,9 @@
           "videos": 0
         },
         "12": {
-          "valor": 0.069,
+          "valor": 0.068,
           "partida": 0.2,
-          "audiencia": -0.131,
+          "audiencia": -0.132,
           "resultado": 0.0,
           "videos": 0
         },
@@ -266,9 +266,9 @@
           "videos": 0
         },
         "16": {
-          "valor": 0.279,
+          "valor": 0.278,
           "partida": 0.25,
-          "audiencia": 0.029,
+          "audiencia": 0.028,
           "resultado": 0.0,
           "videos": 0
         },
@@ -294,30 +294,30 @@
           "videos": 0
         },
         "20": {
-          "valor": 0.723,
+          "valor": 0.722,
           "partida": 0.6,
-          "audiencia": 0.123,
+          "audiencia": 0.122,
           "resultado": 0.0,
           "videos": 0
         },
         "21": {
-          "valor": 0.76,
+          "valor": 0.761,
           "partida": 0.65,
-          "audiencia": 0.11,
+          "audiencia": 0.111,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.539,
+          "valor": 0.541,
           "partida": 0.4,
-          "audiencia": 0.139,
+          "audiencia": 0.141,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.235,
+          "valor": 0.236,
           "partida": 0.1,
-          "audiencia": 0.135,
+          "audiencia": 0.136,
           "resultado": 0.0,
           "videos": 0
         }
@@ -345,9 +345,9 @@
           "videos": 0
         },
         "12": {
-          "valor": 0.069,
+          "valor": 0.068,
           "partida": 0.2,
-          "audiencia": -0.131,
+          "audiencia": -0.132,
           "resultado": 0.0,
           "videos": 0
         },
@@ -373,9 +373,9 @@
           "videos": 0
         },
         "16": {
-          "valor": 0.279,
+          "valor": 0.278,
           "partida": 0.25,
-          "audiencia": 0.029,
+          "audiencia": 0.028,
           "resultado": 0.0,
           "videos": 0
         },
@@ -401,30 +401,30 @@
           "videos": 0
         },
         "20": {
-          "valor": 0.723,
+          "valor": 0.722,
           "partida": 0.6,
-          "audiencia": 0.123,
+          "audiencia": 0.122,
           "resultado": 0.0,
           "videos": 0
         },
         "21": {
-          "valor": 0.76,
+          "valor": 0.761,
           "partida": 0.65,
-          "audiencia": 0.11,
+          "audiencia": 0.111,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.539,
+          "valor": 0.541,
           "partida": 0.4,
-          "audiencia": 0.139,
+          "audiencia": 0.141,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.235,
+          "valor": 0.236,
           "partida": 0.1,
-          "audiencia": 0.135,
+          "audiencia": 0.136,
           "resultado": 0.0,
           "videos": 0
         }
@@ -454,9 +454,9 @@
           "videos": 0
         },
         "12": {
-          "valor": 0.069,
+          "valor": 0.068,
           "partida": 0.2,
-          "audiencia": -0.131,
+          "audiencia": -0.132,
           "resultado": 0.0,
           "videos": 0
         },
@@ -482,9 +482,9 @@
           "videos": 0
         },
         "16": {
-          "valor": 0.279,
+          "valor": 0.278,
           "partida": 0.25,
-          "audiencia": 0.029,
+          "audiencia": 0.028,
           "resultado": 0.0,
           "videos": 0
         },
@@ -510,30 +510,30 @@
           "videos": 0
         },
         "20": {
-          "valor": 0.723,
+          "valor": 0.722,
           "partida": 0.6,
-          "audiencia": 0.123,
+          "audiencia": 0.122,
           "resultado": 0.0,
           "videos": 0
         },
         "21": {
-          "valor": 0.76,
+          "valor": 0.761,
           "partida": 0.65,
-          "audiencia": 0.11,
+          "audiencia": 0.111,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.539,
+          "valor": 0.541,
           "partida": 0.4,
-          "audiencia": 0.139,
+          "audiencia": 0.141,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.235,
+          "valor": 0.236,
           "partida": 0.1,
-          "audiencia": 0.135,
+          "audiencia": 0.136,
           "resultado": 0.0,
           "videos": 0
         }
@@ -708,7 +708,7 @@
         "dia": "2026-12-31",
         "videos": 10,
         "mediana": 262.0,
-        "mejor": 827,
+        "mejor": 847,
         "cerrado": false
       }
     ],
@@ -839,11 +839,11 @@
   ],
   "observa": {
     "videos": 0,
-    "visitas": 3130,
-    "gestos": 81,
+    "visitas": 3173,
+    "gestos": 83,
     "comentarios": 0,
     "curvas": 0,
-    "horas": 71,
+    "horas": 73,
     "titulos": 4,
     "canales": 0,
     "decisiones": 6
@@ -1316,8 +1316,8 @@
       "text": "Cada lunes, antes de irse con el camión, a mi padre le faltaba un zapato. Y cada lunes le echaba la culpa al perro. Mi padre pasaba toda la semana fuera, y yo tenía siete años. Lo buscaba debajo de la cama, detrás del sofá y hasta dentro del horno. Yo le ayudaba muy serio. Y así se quedaba conmigo una hora más. Nunca le dije que el zapato lo escondía yo. El pobre perro cargó con la culpa toda su vida. Treinta años después, por fin, se lo confesé. Él se echó a reír. «Estaba siempre en el cesto de tu ropa, hijo.» «Lo encontraba a la primera.» «Pero era la única hora de la semana que no quería que se acabara.» Ayer fui a verle. Y, cuando me iba, me faltaba un zapato.",
       "networks": {
         "youtube": {
-          "days": 0.13,
-          "views": 4,
+          "days": 0.21,
+          "views": 6,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-31T17:03:16Z",
@@ -1325,7 +1325,7 @@
           "url": "https://youtu.be/znQput_ZmpI"
         },
         "tiktok": {
-          "days": 0.1,
+          "days": 0.2,
           "views": null,
           "sent": "2026-12-31T17:08:56.917Z",
           "updated": "2026-12-31T17:06:24.233Z",
@@ -1337,7 +1337,7 @@
           "watch": 0
         },
         "instagram": {
-          "days": 0.1,
+          "days": 0.2,
           "views": null,
           "sent": "2026-12-31T17:06:53.074Z",
           "updated": "2026-12-31T17:02:52.645Z",
@@ -1382,9 +1382,9 @@
       "text": "Mi madre me llamaba todos los días porque no sabía poner la tele. «El botón verde, mamá», le repetía yo, cada vez con menos paciencia. Y al día siguiente se le había vuelto a olvidar. Un martes salí antes del trabajo y fui a verla sin avisar. No estaba en casa. La encontré en el centro de mayores, delante de un ordenador. Era la profesora. Enseñaba a los demás a hacer videollamadas. Me quedé en la puerta sin saber qué decir. Al verme, se puso colorada como una niña. «Si te llamo solo para hablar, siempre tienes prisa», me dijo. «Pero si no sé poner la tele, te quedas conmigo hasta que se enciende.» Ahora la llamo yo todas las noches. «Mamá, se me ha vuelto a olvidar cómo se hacían tus lentejas.»",
       "networks": {
         "youtube": {
-          "days": 0.15,
-          "views": 5,
-          "likes": 0,
+          "days": 0.23,
+          "views": 8,
+          "likes": 1,
           "comments": 0,
           "sent": "2026-12-31T16:34:24Z",
           "public": true,
@@ -1448,8 +1448,8 @@
       "text": "Cada noche, a las nueve, mi vecina llamaba a mi puerta para quejarse del ruido. Y yo vivía solo y en silencio, desde que murió mi mujer. «Arrastra usted los muebles», me decía muy seria. Yo le juraba que no, y acabábamos hablando un buen rato en la escalera. Algunas noches, era la única voz que yo oía en todo el día. Un invierno caí enfermo, y no pude levantarme a abrir. Ella no se marchó. Buscó ayuda, entró y me trajo un caldo caliente. Le pregunté, por fin, qué ruido era ese que tanto le molestaba. «Ninguno», me dijo. «Antes les oía reír a los dos. Y de pronto dejé de oír nada.» «Lo que no me dejaba dormir era su silencio.» Ahora es ella la que apenas hace ruido. Y cada noche, a las nueve, bajo yo a quejarme.",
       "networks": {
         "youtube": {
-          "days": 0.17,
-          "views": 5,
+          "days": 0.25,
+          "views": 11,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-31T16:06:05Z",
@@ -1457,7 +1457,7 @@
           "url": "https://youtu.be/6GOtAs_DdpY"
         },
         "tiktok": {
-          "days": 0.2,
+          "days": 0.3,
           "views": null,
           "sent": "2026-12-31T16:10:03.256Z",
           "updated": "2026-12-31T16:09:04.675Z",
@@ -1516,7 +1516,7 @@
       "text": "Silvia presenta a su padre como el señor que limpia, y Amador no la corrige. Quién es Amador, y lo que su hija ha conseguido. Lo que pasó aquel sábado de octubre. Amador vuelve el lunes con una factura y empieza a tratar de usted a su hija. El niño repite la mentira, y a Amador deja de hacerle gracia. Silvia le recuerda quién fue el primero que mintió. Lo que Silvia no le había contado a nadie, y lo que él sí vio. Doña Elvira llama a Amador, y resulta que sabía la verdad desde el primer minuto. Mateo tiene que llevar a alguien al colegio, y elige. Silvia le pasa la cuenta a su padre, y él la paga a plazos.",
       "networks": {
         "youtube": {
-          "days": 0.18,
+          "days": 0.26,
           "views": 2,
           "likes": 0,
           "comments": 0,
@@ -1557,7 +1557,7 @@
       "text": "Mi maestra escribía mal aquella suma muy fácil, y los demás niños se reían. En aquella clase yo era el único que nunca abría la boca delante de nadie. Cada mañana ella cometía el mismo fallo absurdo con los números. Y cada mañana yo bajaba la mirada para no ver las risas de los demás. Hasta que un día no pude aguantar más y dije el resultado correcto en voz alta. Fueron mis primeras palabras en todo el curso escolar. Ella se giró despacio y me miró con los ojos llenos de lágrimas. Aquel error nunca fue un despiste; lo hacía solo para que yo me atreviera a hablar. Hoy soy yo el que enseña en esa misma escuela. Tengo una alumna que nunca habla. Y hoy, al llegar a la pizarra, me he equivocado a propósito.",
       "networks": {
         "youtube": {
-          "days": 0.37,
+          "days": 0.45,
           "views": 4,
           "likes": 0,
           "comments": 0,
@@ -1622,16 +1622,16 @@
       "text": "Mi abuela soltaba un cable oculto de la vieja radio mientras mi abuelo dormía profundamente en la cama. Al amanecer ella decía que ya no sonaba, y él la desmontaba muy serio sobre la mesa. Yo la pillé una madrugada con las manos torpes junto al aparato de madera. Mi abuelo había sido electricista toda la vida, y desde que se jubiló se sentía inútil. Con cada soldadura recuperaba el pulso firme y el brillo exacto de su juventud. Años después se lo conté sonriendo despacio frente a un café caliente en la cocina. Él me miró con calma y me dijo que ya lo sabía desde el primer día de todos. Callaba porque le gustaba verla tan contenta al llevársela arreglada cada mañana.",
       "networks": {
         "youtube": {
-          "days": 0.37,
-          "views": 153,
-          "likes": 7,
+          "days": 0.45,
+          "views": 173,
+          "likes": 8,
           "comments": 0,
           "sent": "2026-12-31T11:27:04Z",
           "public": true,
           "url": "https://youtu.be/mJHbecR4K4Y"
         },
         "tiktok": {
-          "days": 0.5,
+          "days": 0.6,
           "views": 119,
           "sent": "2026-12-31T08:18:27.305Z",
           "updated": "2026-12-31T09:17:07.158Z",
@@ -1643,7 +1643,7 @@
           "watch": 18.91
         },
         "instagram": {
-          "days": 0.5,
+          "days": 0.6,
           "views": 555,
           "sent": "2026-12-31T08:16:30.058Z",
           "updated": "2026-12-31T13:50:31.745Z",
@@ -1687,7 +1687,7 @@
       "text": "El abuelo de Alba oía perfectamente, y llevaba un audífono. Se lo ponía cada mañana, y salía a la calle tan orgulloso. Su mujer decía que era una tontería de viejo. Alba tenía seis años, y a ella sí le hacía falta uno. Pero no quería ponérselo, porque en el colegio la miraban raro. Una tarde, su abuelo fue a buscarla y le enseñó la oreja. Mira, Alba, le dijo. Yo también llevo uno. Ahora somos iguales. Desde aquel día se lo puso siempre, para parecerse a él. De mayor descubrió que el de su abuelo estaba apagado. Lo llevó quince años solo para que su nieta no se sintiera distinta. Ahora el abuelo se ha quedado sordo de verdad. Le daba tanta vergüenza ponerse el audífono que no quería salir de casa. Así que Alba se sentó a su lado y le enseñó el suyo. Mira, abuelo, le dijo ella. Ahora somos iguales.",
       "networks": {
         "youtube": {
-          "days": 0.51,
+          "days": 0.59,
           "views": 2,
           "likes": 0,
           "comments": 0,
@@ -1696,7 +1696,7 @@
           "url": "https://youtu.be/ehAZB0_SmKg"
         },
         "tiktok": {
-          "days": 0.5,
+          "days": 0.6,
           "views": 0,
           "sent": "2026-12-31T08:00:22.823Z",
           "updated": "2026-12-31T09:17:07.158Z",
@@ -1708,7 +1708,7 @@
           "watch": 0
         },
         "instagram": {
-          "days": 0.5,
+          "days": 0.6,
           "views": 403,
           "sent": "2026-12-31T07:58:06.051Z",
           "updated": "2026-12-31T13:50:31.752Z",
@@ -1752,7 +1752,7 @@
       "text": "Cada treinta y uno de diciembre, mi abuelo celebraba la Nochevieja a las seis de la tarde. Nos sentaba a todos con doce uvas delante. Y daba las campanadas golpeando una cacerola. Los vecinos decían que se le había ido la cabeza. Un año le pregunté por qué no esperábamos a las doce, como todos. Mi abuelo miró a mi madre, que ya se ponía el abrigo. Mi madre era panadera, y todas las Nocheviejas trabajaba de noche en el horno. A las doce, tu madre está sola, me dijo. Y yo no quiero que mi hija empiece ningún año sin su familia. Por eso, en mi casa, el año nuevo llegaba seis horas antes. El año pasado mi madre se jubiló, y por fin oyó las campanadas de verdad. No pudo comerse ni una uva, de tanto llorar. Mi abuelo la abrazó y le dijo: feliz año, hija. Hoy no tienes que irte.",
       "networks": {
         "youtube": {
-          "days": 0.61,
+          "days": 0.69,
           "views": 233,
           "likes": 11,
           "comments": 0,
@@ -1761,7 +1761,7 @@
           "url": "https://youtu.be/O1JXIXIqr-g"
         },
         "tiktok": {
-          "days": 0.6,
+          "days": 0.7,
           "views": 1,
           "sent": "2026-12-31T05:42:29.581Z",
           "updated": "2026-12-31T09:17:07.158Z",
@@ -1773,7 +1773,7 @@
           "watch": 1.67
         },
         "instagram": {
-          "days": 0.6,
+          "days": 0.7,
           "views": 335,
           "sent": "2026-12-31T05:40:11.638Z",
           "updated": "2026-12-31T13:50:31.750Z",
@@ -1818,8 +1818,8 @@
       "text": "Cada mañana, mi abuelo se presentaba a su propia mujer. Se peinaba, se ponía pajarita y cogía una margarita. Buenos días, le decía. Me llamo Julián. ¿Puedo sentarme con usted? Llevaban cincuenta años casados, pero mi abuela Carmen había perdido la memoria. No sabía quién era aquel señor tan elegante. Él le contaba chistes, y ella se reía como una niña. Luego mi abuelo salía al pasillo a llorar, para que ella no lo viera. Le pregunté por qué no le decía que era su marido. Porque se asusta, me dijo. Prefiero que me conozca otra vez, cada día. Un día se puso enfermo y no pudo ir a verla. A la mañana siguiente volvió con su margarita y empezó: Buenos días, me llamo... Julián, dijo ella. Ayer no vino usted. Y lo eché mucho de menos. Mi abuela nunca recordó que aquel hombre era su marido. Pero se había vuelto a enamorar de él.",
       "networks": {
         "youtube": {
-          "days": 0.84,
-          "views": 123,
+          "days": 0.92,
+          "views": 135,
           "likes": 5,
           "comments": 0,
           "sent": "2026-12-31T00:09:22Z",
@@ -1827,7 +1827,7 @@
           "url": "https://youtu.be/EgTeWX8VC0c"
         },
         "tiktok": {
-          "days": 0.8,
+          "days": 0.9,
           "views": 135,
           "sent": "2026-12-31T00:14:09.628Z",
           "updated": "2026-12-31T09:17:07.158Z",
@@ -1839,7 +1839,7 @@
           "watch": 12.44
         },
         "instagram": {
-          "days": 0.8,
+          "days": 0.9,
           "views": 445,
           "sent": "2026-12-31T00:13:37.437Z",
           "updated": "2026-12-31T13:50:31.751Z",
@@ -1883,7 +1883,7 @@
       "text": "Cada mañana, mi abuelo se presentaba a su propia mujer. Se peinaba, se ponía pajarita y cogía una margarita. Buenos días, le decía. Me llamo Julián. ¿Puedo sentarme con usted? Llevaban cincuenta años casados, pero mi abuela Carmen había perdido la memoria. No sabía quién era aquel señor tan elegante. Él le contaba chistes, y ella se reía como una niña. Luego mi abuelo salía al pasillo a llorar, para que ella no lo viera. Le pregunté por qué no le decía que era su marido. Porque se asusta, me dijo. Prefiero que me conozca otra vez, cada día. Un día se puso enfermo y no pudo ir a verla. A la mañana siguiente volvió con su margarita y empezó: Buenos días, me llamo... Julián, dijo ella. Ayer no vino usted. Y lo eché mucho de menos. Mi abuela nunca recordó que aquel hombre era su marido. Pero se había vuelto a enamorar de él.",
       "networks": {
         "tiktok": {
-          "days": 1.0,
+          "days": 1.1,
           "views": null,
           "sent": "2026-12-30T20:42:16.146Z",
           "updated": "2026-12-30T20:40:33.406Z",
@@ -1895,7 +1895,7 @@
           "watch": 0
         },
         "instagram": {
-          "days": 1.0,
+          "days": 1.1,
           "views": null,
           "sent": "2026-12-30T20:40:00.614Z",
           "updated": "2026-12-30T20:39:02.481Z",
