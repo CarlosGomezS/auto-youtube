@@ -1,6 +1,30 @@
 {
   "buffer": [
     {
+      "id": "6b359de95871fb99d5949ffc",
+      "updated": "2026-12-31T00:12:25.905Z",
+      "network": "tiktok",
+      "title": "cada mañana mi abuelo se presentaba a su propia mujer",
+      "url": "https://tiktok.com/@unminparasentir/video/7725254411961781543",
+      "sent": "2026-12-31T00:14:09.628Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    },
+    {
+      "id": "6b359d16897ea29066c94103",
+      "updated": "2026-12-31T00:08:54.742Z",
+      "network": "instagram",
+      "title": "cada mañana mi abuelo se presentaba a su propia mujer",
+      "url": "https://www.instagram.com/reel/Dhl6MX4h5R4/",
+      "sent": "2026-12-31T00:13:37.437Z"
+    },
+    {
       "id": "6b356c41066df54c82b3ccf1",
       "updated": "2026-12-30T20:40:33.406Z",
       "network": "tiktok",
@@ -985,7 +1009,7 @@
       "averageTimeWatched": 3.97
     }
   ],
-  "buffer_fecha": "2026-12-30T23:32:36+00:00",
+  "buffer_fecha": "2026-12-31T01:46:49+00:00",
   "dias": {
     "2026-12-27": {
       "youtube": 863,
@@ -1011,7 +1035,7 @@
       "suscriptores": 2320
     },
     "2026-12-31": {
-      "youtube": 944,
+      "youtube": 1858,
       "tiktok": 0,
       "instagram": 0,
       "suscriptores": 2320
@@ -1056,12 +1080,12 @@
     "instagram:vzzoGOX0yoI": 13,
     "instagram:krdZJI8Ia7Q": 2,
     "youtube:eKWcHKd5VR0": 210,
-    "youtube:JHY4L40oAYs": 1212,
+    "youtube:JHY4L40oAYs": 1208,
     "youtube:iGE87Eiep04": 973,
-    "youtube:Xl_SV3MXMt8": 21899,
+    "youtube:Xl_SV3MXMt8": 21905,
     "youtube:Q9J15kcVeIk": 103,
     "youtube:flh1QsSgCUk": 1019,
-    "youtube:xKTvh_CwdJs": 1846,
+    "youtube:xKTvh_CwdJs": 1847,
     "youtube:bLvpAyKhOZQ": 468,
     "youtube:P3O39IgY0fs": 1,
     "tiktok:eKWcHKd5VR0": 75,
@@ -1083,7 +1107,7 @@
     "instagram:xKTvh_CwdJs": 7,
     "instagram:WY5NA8mEEJ0": 9,
     "instagram:GcwD6iIbqnE": 6,
-    "youtube:GcwD6iIbqnE": 4310,
+    "youtube:GcwD6iIbqnE": 4330,
     "youtube:WY5NA8mEEJ0": 252,
     "youtube:O2QDc7WGLoo": 5,
     "youtube:CgyXhPWPa_w": 1,
@@ -1097,19 +1121,19 @@
     "instagram:uRmjPX248zk": 18,
     "instagram:I_-xz7Ez2dc": 3,
     "tiktok:I_-xz7Ez2dc": 576,
-    "youtube:nmkueKSxwaM": 334,
-    "youtube:awJKQ5OfJ0s": 1035,
-    "youtube:0VwUKnq9uJ8": 18,
+    "youtube:nmkueKSxwaM": 255,
+    "youtube:awJKQ5OfJ0s": 1115,
+    "youtube:0VwUKnq9uJ8": 17,
     "youtube:_7P_XhnHkvs": 3,
-    "youtube:5qLboNVWVs4": 295,
-    "youtube:mUVaffIPTIs": 1548,
-    "youtube:YNSKhtWpV_4": 222,
-    "youtube:S2ZvW42b-mA": 240,
+    "youtube:5qLboNVWVs4": 374,
+    "youtube:mUVaffIPTIs": 2097,
+    "youtube:YNSKhtWpV_4": 276,
+    "youtube:S2ZvW42b-mA": 363,
     "youtube:zpOJPJ2pdyk": 2,
     "youtube:vD4FSlgEsqQ": 1,
-    "youtube:EgTeWX8VC0c": 0
+    "youtube:EgTeWX8VC0c": 2
   },
-  "fecha": "2026-12-31T00:15:57+00:00",
+  "fecha": "2026-12-31T01:46:49+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -1169,7 +1193,8 @@
     "2026-12-30T22": 1232.0,
     "2026-12-30T23": 585.0,
     "2026-12-31T00": 700.0,
-    "2026-12-31T01": 244.0
+    "2026-12-31T01": 701.0,
+    "2026-12-31T02": 457.0
   },
   "desconectadas": [],
   "avisados": {},
@@ -1363,19 +1388,19 @@
     "nmkueKSxwaM": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 334,
+      "vistas": 255,
       "cerrado": false
     },
     "awJKQ5OfJ0s": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 1035,
+      "vistas": 1115,
       "cerrado": false
     },
     "0VwUKnq9uJ8": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 18,
+      "vistas": 17,
       "cerrado": false
     },
     "_7P_XhnHkvs": {
@@ -1387,25 +1412,25 @@
     "5qLboNVWVs4": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 295,
+      "vistas": 374,
       "cerrado": false
     },
     "mUVaffIPTIs": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 1548,
+      "vistas": 2097,
       "cerrado": false
     },
     "YNSKhtWpV_4": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 222,
+      "vistas": 276,
       "cerrado": false
     },
     "S2ZvW42b-mA": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 240,
+      "vistas": 363,
       "cerrado": false
     },
     "zpOJPJ2pdyk": {
@@ -1423,7 +1448,7 @@
     "EgTeWX8VC0c": {
       "dia": "2026-12-31",
       "forma": "short",
-      "vistas": 0,
+      "vistas": 2,
       "cerrado": false
     }
   }
