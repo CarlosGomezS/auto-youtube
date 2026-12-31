@@ -1,0 +1,34 @@
+{
+ "nombre": "2026-12-31-7-tele-b",
+ "formato": "vertical",
+ "personajes": {
+  "madre": "A charming 72-year-old woman with a silver bob haircut, thin grey eyebrows, big green eyes, round tortoiseshell glasses, a turquoise blouse with a cream shawl.",
+  "hijo": "A busy 40-year-old man with short black hair, thick black eyebrows, a clean shaven face, dark brown eyes, a burgundy knitted jumper over a white shirt collar."
+ },
+ "modelo": {
+  "madre": "carmen",
+  "hijo": "julian"
+ },
+ "portada": {
+  "quien": [
+   "madre"
+  ],
+  "dibujo": "The lady with silver bob hair, tortoiseshell glasses and turquoise blouse, sweet guilty shy closed-mouth smile, shiny wet eyes, plain dark warm living room background with one old television blurred. One single person, one single face, large, in the upper half of the frame. Chest up, no hands visible."
+ },
+ "escenas": [
+  {
+   "quien": [
+    "madre"
+   ],
+   "dibujo": "The lady with silver bob hair, tortoiseshell glasses and turquoise blouse, no shawl, proud and radiant closed-mouth smile, alone in a bright classroom, empty tables with open laptops softly blurred behind her, no other people. Close-up, chest up, lips together, no hands visible.",
+   "movimiento": "The lady with the turquoise blouse smiles proudly. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "madre"
+   ],
+   "dibujo": "The lady with silver bob hair, tortoiseshell glasses and turquoise blouse on her sofa at night, delighted wide closed-mouth smile, lips together, no teeth, happy wet eyes, an old television glowing softly blurred behind her. Close-up, chest up, no hands visible.",
+   "movimiento": "The lady with the turquoise blouse smiles wider and wider, delighted. One single gentle gesture. Lips stay pressed together all the time."
+  }
+ ]
+}
