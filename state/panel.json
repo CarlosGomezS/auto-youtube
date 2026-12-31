@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-31T10:12:38+00:00",
+  "fecha": "2026-12-31T10:56:42+00:00",
   "buffer_fecha": "2026-12-31T10:12:38+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,7 +11,7 @@
     "short": {
       "youtube": {
         "videos": 3,
-        "visitas": 273,
+        "visitas": 262,
         "mediana": 94,
         "likes": 14,
         "comments": 0,
@@ -55,7 +55,7 @@
     },
     "2026-12-31": {
       "youtube": 7842,
-      "tiktok": 136,
+      "tiktok": 272,
       "instagram": 0,
       "suscriptores": 2330
     }
@@ -686,7 +686,7 @@
       },
       {
         "dia": "2026-12-31",
-        "videos": 5,
+        "videos": 7,
         "mediana": 119,
         "mejor": 229,
         "cerrado": false
@@ -812,7 +812,7 @@
   ],
   "observa": {
     "videos": 0,
-    "visitas": 545,
+    "visitas": 534,
     "gestos": 17,
     "comentarios": 0,
     "curvas": 0,
@@ -1252,13 +1252,13 @@
   "pendientes": [],
   "videos": [
     {
-      "id": "2fdd9fd98d8c58c644c8abe5",
+      "id": "eWUcmrcl0kw",
       "plan": {
-        "youtube": "2026-12-31T09:10:00+00:00",
+        "youtube": "2027-01-01T09:10:00+00:00",
         "tiktok": "2026-12-31T09:00:00+00:00",
         "instagram": "2026-12-31T09:20:00+00:00"
       },
-      "youtube_id": null,
+      "youtube_id": "eWUcmrcl0kw",
       "title": "Toda la clase se reía de la maestra que no sabía sumar",
       "cancelled": false,
       "like": null,
@@ -1267,7 +1267,7 @@
       "text": "Mi maestra escribía mal aquella suma muy fácil, y los demás niños se reían. En aquella clase yo era el único que nunca abría la boca delante de nadie. Cada mañana ella cometía el mismo fallo absurdo con los números. Y cada mañana yo bajaba la mirada para no ver las risas de los demás. Hasta que un día no pude aguantar más y dije el resultado correcto en voz alta. Fueron mis primeras palabras en todo el curso escolar. Ella se giró despacio y me miró con los ojos llenos de lágrimas. Aquel error nunca fue un despiste; lo hacía solo para que yo me atreviera a hablar. Hoy soy yo el que enseña en esa misma escuela. Tengo una alumna que nunca habla. Y hoy, al llegar a la pizarra, me he equivocado a propósito.",
       "networks": {
         "tiktok": {
-          "days": 0.0,
+          "days": 0.1,
           "views": 17,
           "sent": "2026-12-31T09:01:57.265Z",
           "updated": "2026-12-31T09:17:07.158Z",
@@ -1279,7 +1279,7 @@
           "watch": 0
         },
         "instagram": {
-          "days": 0.0,
+          "days": 0.1,
           "views": null,
           "sent": "2026-12-31T09:23:06.849Z",
           "updated": "2026-12-31T08:27:25.501Z",
@@ -1308,13 +1308,13 @@
       "form": "short"
     },
     {
-      "id": "39c880579951135447ddc4aa",
+      "id": "mJHbecR4K4Y",
       "plan": {
-        "youtube": "2026-12-31T08:15:03+00:00",
+        "youtube": "2026-12-31T12:10:00+00:00",
         "tiktok": "2026-12-31T08:15:03+00:00",
         "instagram": "2026-12-31T08:15:03+00:00"
       },
-      "youtube_id": null,
+      "youtube_id": "mJHbecR4K4Y",
       "title": "Pillé a mi abuela rompiendo la radio de mi abuelo de madrugada",
       "cancelled": false,
       "like": null,
@@ -1379,7 +1379,7 @@
       "text": "El abuelo de Alba oía perfectamente, y llevaba un audífono. Se lo ponía cada mañana, y salía a la calle tan orgulloso. Su mujer decía que era una tontería de viejo. Alba tenía seis años, y a ella sí le hacía falta uno. Pero no quería ponérselo, porque en el colegio la miraban raro. Una tarde, su abuelo fue a buscarla y le enseñó la oreja. Mira, Alba, le dijo. Yo también llevo uno. Ahora somos iguales. Desde aquel día se lo puso siempre, para parecerse a él. De mayor descubrió que el de su abuelo estaba apagado. Lo llevó quince años solo para que su nieta no se sintiera distinta. Ahora el abuelo se ha quedado sordo de verdad. Le daba tanta vergüenza ponerse el audífono que no quería salir de casa. Así que Alba se sentó a su lado y le enseñó el suyo. Mira, abuelo, le dijo ella. Ahora somos iguales.",
       "networks": {
         "youtube": {
-          "days": 0.09,
+          "days": 0.12,
           "views": 0,
           "likes": 0,
           "comments": 0,
@@ -1444,8 +1444,8 @@
       "text": "Cada treinta y uno de diciembre, mi abuelo celebraba la Nochevieja a las seis de la tarde. Nos sentaba a todos con doce uvas delante. Y daba las campanadas golpeando una cacerola. Los vecinos decían que se le había ido la cabeza. Un año le pregunté por qué no esperábamos a las doce, como todos. Mi abuelo miró a mi madre, que ya se ponía el abrigo. Mi madre era panadera, y todas las Nocheviejas trabajaba de noche en el horno. A las doce, tu madre está sola, me dijo. Y yo no quiero que mi hija empiece ningún año sin su familia. Por eso, en mi casa, el año nuevo llegaba seis horas antes. El año pasado mi madre se jubiló, y por fin oyó las campanadas de verdad. No pudo comerse ni una uva, de tanto llorar. Mi abuelo la abrazó y le dijo: feliz año, hija. Hoy no tienes que irte.",
       "networks": {
         "youtube": {
-          "days": 0.19,
-          "views": 179,
+          "days": 0.22,
+          "views": 168,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-31T05:39:26Z",
@@ -1510,7 +1510,7 @@
       "text": "Cada mañana, mi abuelo se presentaba a su propia mujer. Se peinaba, se ponía pajarita y cogía una margarita. Buenos días, le decía. Me llamo Julián. ¿Puedo sentarme con usted? Llevaban cincuenta años casados, pero mi abuela Carmen había perdido la memoria. No sabía quién era aquel señor tan elegante. Él le contaba chistes, y ella se reía como una niña. Luego mi abuelo salía al pasillo a llorar, para que ella no lo viera. Le pregunté por qué no le decía que era su marido. Porque se asusta, me dijo. Prefiero que me conozca otra vez, cada día. Un día se puso enfermo y no pudo ir a verla. A la mañana siguiente volvió con su margarita y empezó: Buenos días, me llamo... Julián, dijo ella. Ayer no vino usted. Y lo eché mucho de menos. Mi abuela nunca recordó que aquel hombre era su marido. Pero se había vuelto a enamorar de él.",
       "networks": {
         "youtube": {
-          "days": 0.42,
+          "days": 0.45,
           "views": 94,
           "likes": 3,
           "comments": 0,
