@@ -1,8 +1,56 @@
 {
   "buffer": [
     {
+      "id": "6b3611ed2d966fc1e313489e",
+      "updated": "2026-12-31T09:17:07.158Z",
+      "network": "tiktok",
+      "title": "toda la clase se reía de la maestra que no sabía sumar",
+      "url": "https://tiktok.com/@unminparasentir/video/7725390411430186279",
+      "sent": "2026-12-31T09:01:57.265Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 17,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    },
+    {
+      "id": "6b3611ed0ddb17bb3e508a18",
+      "updated": "2026-12-31T08:27:25.501Z",
+      "network": "instagram",
+      "title": "toda la clase se reía de la maestra que no sabía sumar",
+      "url": "https://www.instagram.com/reel/Dhm5GyPPDQe/",
+      "sent": "2026-12-31T09:23:06.849Z"
+    },
+    {
+      "id": "6b360f6c1ce30ac4b75c636e",
+      "updated": "2026-12-31T09:17:07.158Z",
+      "network": "tiktok",
+      "title": "pillé a mi abuela rompiendo la radio de mi abuelo de madrugada",
+      "url": "https://tiktok.com/@unminparasentir/video/7725379130295979297",
+      "sent": "2026-12-31T08:18:27.305Z",
+      "reactions": 2,
+      "comments": 0,
+      "engagementRate": 1.68,
+      "views": 119,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 39.7,
+      "averageTimeWatched": 18.91
+    },
+    {
+      "id": "6b360f120ddb17bb3e4f52c4",
+      "updated": "2026-12-31T08:15:14.021Z",
+      "network": "instagram",
+      "title": "pillé a mi abuela rompiendo la radio de mi abuelo de madrugada",
+      "url": "https://www.instagram.com/reel/DhmxnLCvEPR/",
+      "sent": "2026-12-31T08:16:30.058Z"
+    },
+    {
       "id": "6b360b305871fb99d5bd649e",
-      "updated": "2026-12-31T07:58:40.076Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "llevó quince años un audífono apagado su nieta descubrió por qué",
       "url": "https://tiktok.com/@unminparasentir/video/7725374515215093025",
@@ -26,7 +74,7 @@
     },
     {
       "id": "6b35eade897ea29066e53f18",
-      "updated": "2026-12-31T05:40:46.574Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "decían que mi abuelo estaba loco daba las campanadas a las seis",
       "url": "https://tiktok.com/@unminparasentir/video/7725338880588713255",
@@ -34,11 +82,11 @@
       "reactions": 0,
       "comments": 0,
       "engagementRate": 0,
-      "views": 0,
+      "views": 1,
       "shares": 0,
       "reach": 0,
-      "totalTimeWatched": 0,
-      "averageTimeWatched": 0
+      "totalTimeWatched": 0.02,
+      "averageTimeWatched": 1.67
     },
     {
       "id": "6b35ea832d966fc1e30310b3",
@@ -50,19 +98,19 @@
     },
     {
       "id": "6b359de95871fb99d5949ffc",
-      "updated": "2026-12-31T00:12:25.905Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "cada mañana mi abuelo se presentaba a su propia mujer",
       "url": "https://tiktok.com/@unminparasentir/video/7725254411961781543",
       "sent": "2026-12-31T00:14:09.628Z",
-      "reactions": 0,
+      "reactions": 1,
       "comments": 0,
-      "engagementRate": 0,
-      "views": 0,
+      "engagementRate": 0.74,
+      "views": 135,
       "shares": 0,
       "reach": 0,
-      "totalTimeWatched": 0,
-      "averageTimeWatched": 0
+      "totalTimeWatched": 28.6,
+      "averageTimeWatched": 12.44
     },
     {
       "id": "6b359d16897ea29066c94103",
@@ -98,7 +146,7 @@
     },
     {
       "id": "6b3556bb897ea29066aa8799",
-      "updated": "2026-12-30T19:08:43.503Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "por qué mi padre aparcaba el taxi en la panadería",
       "url": "https://tiktok.com/@unminparasentir/video/7725176151957703975",
@@ -106,11 +154,11 @@
       "reactions": 0,
       "comments": 0,
       "engagementRate": 0,
-      "views": 0,
+      "views": 2,
       "shares": 0,
       "reach": 0,
-      "totalTimeWatched": 0,
-      "averageTimeWatched": 0
+      "totalTimeWatched": 0.9,
+      "averageTimeWatched": 27.28
     },
     {
       "id": "6b3555e76fcef7f14c201f0b",
@@ -122,7 +170,7 @@
     },
     {
       "id": "6b3554080ddb17bb3e050ee6",
-      "updated": "2026-12-30T18:57:12.449Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "por qué mi padre bajaba cada noche en pijama a quitar el coche",
       "url": "https://tiktok.com/@unminparasentir/video/7725173193786412327",
@@ -130,11 +178,11 @@
       "reactions": 0,
       "comments": 0,
       "engagementRate": 0,
-      "views": 0,
+      "views": 4,
       "shares": 0,
       "reach": 0,
-      "totalTimeWatched": 0,
-      "averageTimeWatched": 0
+      "totalTimeWatched": 1.28,
+      "averageTimeWatched": 19.46
     },
     {
       "id": "6b3553ad1ce30ac4b70ef3d9",
@@ -146,19 +194,19 @@
     },
     {
       "id": "6b3542651ce30ac4b7056bff",
-      "updated": "2026-12-30T17:41:57.245Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "por qué el pastor llevaba madera seca a un refugio roto",
       "url": "https://tiktok.com/@unminparasentir/video/7725153809277668647",
       "sent": "2026-12-30T17:43:40.031Z",
-      "reactions": 0,
+      "reactions": 13,
       "comments": 0,
-      "engagementRate": 0,
-      "views": 0,
+      "engagementRate": 1.82,
+      "views": 716,
       "shares": 0,
       "reach": 0,
-      "totalTimeWatched": 0,
-      "averageTimeWatched": 0
+      "totalTimeWatched": 113.4,
+      "averageTimeWatched": 8.96
     },
     {
       "id": "6b3541911ce30ac4b7050056",
@@ -178,23 +226,23 @@
     },
     {
       "id": "6b3450cf57756705bf836ec6",
-      "updated": "2026-12-30T00:31:11.432Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "mi abuelo se sabía todas las respuestas y suspendió once veces el examen",
       "url": "https://tiktok.com/@unminparasentir/video/7725066354260299041",
       "sent": "2026-12-30T12:04:48.995Z",
-      "reactions": 0,
-      "comments": 0,
-      "engagementRate": 0,
-      "views": 0,
+      "reactions": 15,
+      "comments": 2,
+      "engagementRate": 7.69,
+      "views": 221,
       "shares": 0,
       "reach": 0,
-      "totalTimeWatched": 0,
-      "averageTimeWatched": 0
+      "totalTimeWatched": 77.23,
+      "averageTimeWatched": 20.32
     },
     {
       "id": "6b344f9e57756705bf82ee78",
-      "updated": "2026-12-30T00:26:06.257Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "por qué el cartero le llevaba cada mañana una carta a un perro",
       "url": "https://tiktok.com/@unminparasentir/video/7725190221683346727",
@@ -202,11 +250,11 @@
       "reactions": 0,
       "comments": 0,
       "engagementRate": 0,
-      "views": 0,
+      "views": 2,
       "shares": 0,
       "reach": 0,
-      "totalTimeWatched": 0,
-      "averageTimeWatched": 0
+      "totalTimeWatched": 0.12,
+      "averageTimeWatched": 0.9
     },
     {
       "id": "6b344f9d57756705bf82ee3f",
@@ -218,19 +266,19 @@
     },
     {
       "id": "6b344e68131484acae3e54cf",
-      "updated": "2026-12-30T00:20:56.187Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "por qué el barbero le cortaba el pelo cada viernes a un hombre calvo",
       "url": "https://tiktok.com/@unminparasentir/video/7725159347302436129",
       "sent": "2026-12-30T18:05:17.171Z",
-      "reactions": 0,
+      "reactions": 9,
       "comments": 0,
-      "engagementRate": 0,
-      "views": 0,
+      "engagementRate": 1.27,
+      "views": 708,
       "shares": 0,
       "reach": 0,
-      "totalTimeWatched": 0,
-      "averageTimeWatched": 0
+      "totalTimeWatched": 110.53,
+      "averageTimeWatched": 8.87
     },
     {
       "id": "6b344e6783506ddadd002a34",
@@ -242,19 +290,19 @@
     },
     {
       "id": "6b344d572a68e87cc698976e",
-      "updated": "2026-12-30T00:16:24.155Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "por qué mi madre con ochenta años llamaba al timbre y salía corriendo",
       "url": "https://tiktok.com/@unminparasentir/video/7725097279597694241",
       "sent": "2026-12-30T14:04:12.549Z",
-      "reactions": 0,
+      "reactions": 2,
       "comments": 0,
-      "engagementRate": 0,
-      "views": 0,
+      "engagementRate": 0.87,
+      "views": 231,
       "shares": 0,
       "reach": 0,
-      "totalTimeWatched": 0,
-      "averageTimeWatched": 0
+      "totalTimeWatched": 40.93,
+      "averageTimeWatched": 10.15
     },
     {
       "id": "6b344d56929979eff783eb84",
@@ -283,35 +331,35 @@
     },
     {
       "id": "6b3374d52e0f5d2fa06a45b5",
-      "updated": "2026-12-30T10:12:25.910Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "por qué mi hermana llegaba siempre la última a la meta",
       "url": "https://tiktok.com/@unminparasentir/video/7724849801140915489",
       "sent": "2026-12-29T22:03:57.222Z",
-      "reactions": 5,
+      "reactions": 8,
       "comments": 0,
-      "engagementRate": 0.87,
-      "views": 576,
+      "engagementRate": 1.11,
+      "views": 721,
       "shares": 0,
-      "reach": 0,
-      "totalTimeWatched": 131.02,
-      "averageTimeWatched": 13.48
+      "reach": 200,
+      "totalTimeWatched": 145,
+      "averageTimeWatched": 11.74
     },
     {
       "id": "6b33739113c76ae062314785",
-      "updated": "2026-12-30T10:12:25.910Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "un desconocido me pagaba el café cada mañana",
       "url": "https://tiktok.com/@unminparasentir/video/7724818847240391969",
       "sent": "2026-12-29T20:04:30.493Z",
-      "reactions": 6,
+      "reactions": 8,
       "comments": 0,
-      "engagementRate": 1.1,
-      "views": 546,
+      "engagementRate": 1.07,
+      "views": 745,
       "shares": 0,
-      "reach": 0,
-      "totalTimeWatched": 63.07,
-      "averageTimeWatched": 6.83
+      "reach": 248,
+      "totalTimeWatched": 82.95,
+      "averageTimeWatched": 6.54
     },
     {
       "id": "6b33739013c76ae06231477c",
@@ -332,19 +380,19 @@
     },
     {
       "id": "6b3371885a6ad1030a344865",
-      "updated": "2026-12-30T10:12:25.910Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "por qué el pescador devolvía al mar todo lo que pescaba",
       "url": "https://tiktok.com/@unminparasentir/video/7724710541050072359",
       "sent": "2026-12-29T13:03:14.165Z",
       "reactions": 1,
       "comments": 0,
-      "engagementRate": 1.75,
-      "views": 57,
+      "engagementRate": 1.72,
+      "views": 58,
       "shares": 0,
-      "reach": 0,
-      "totalTimeWatched": 13.58,
-      "averageTimeWatched": 14.07
+      "reach": 54,
+      "totalTimeWatched": 13.6,
+      "averageTimeWatched": 13.84
     },
     {
       "id": "6b3371875a6ad1030a344864",
@@ -382,23 +430,23 @@
     },
     {
       "id": "6b336b0328d8733306f4bcd9",
-      "updated": "2026-12-30T10:12:25.910Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "por qué mi abuela tendía cada lunes una camisa que no era de nadie",
       "url": "https://tiktok.com/@unminparasentir/video/7724788226145144103",
       "sent": "2026-12-29T18:05:08.481Z",
       "reactions": 5,
       "comments": 0,
-      "engagementRate": 1,
-      "views": 499,
+      "engagementRate": 0.71,
+      "views": 700,
       "shares": 0,
-      "reach": 0,
-      "totalTimeWatched": 80.73,
-      "averageTimeWatched": 9.42
+      "reach": 326,
+      "totalTimeWatched": 115.57,
+      "averageTimeWatched": 9.53
     },
     {
       "id": "6b32a9a1b3ada339867863fe",
-      "updated": "2026-12-30T10:12:25.911Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "por qué el caballo de mi abuelo se paraba siempre en la misma verja",
       "url": "https://tiktok.com/@unminparasentir/video/7724422880548654375",
@@ -408,7 +456,7 @@
       "engagementRate": 2.82,
       "views": 71,
       "shares": 0,
-      "reach": 70,
+      "reach": 71,
       "totalTimeWatched": 11.05,
       "averageTimeWatched": 8.4
     },
@@ -448,7 +496,7 @@
     },
     {
       "id": "6b328276bea3262700e62c6e",
-      "updated": "2026-12-30T10:12:25.911Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "por qué el jardinero regaba cada día un árbol seco",
       "url": "https://tiktok.com/@unminparasentir/video/7724381581380455713",
@@ -456,15 +504,15 @@
       "reactions": 0,
       "comments": 0,
       "engagementRate": 0,
-      "views": 1,
+      "views": 2,
       "shares": 0,
       "reach": 0,
-      "totalTimeWatched": 0,
-      "averageTimeWatched": 0.88
+      "totalTimeWatched": 0.02,
+      "averageTimeWatched": 0.94
     },
     {
       "id": "6b32814dbea3262700e5a277",
-      "updated": "2026-12-30T10:12:25.911Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "por qué el barquero cruzaba el lago sin llevar a nadie",
       "url": "https://tiktok.com/@unminparasentir/video/7724381568168480039",
@@ -474,7 +522,7 @@
       "engagementRate": 0,
       "views": 1,
       "shares": 0,
-      "reach": 0,
+      "reach": 1,
       "totalTimeWatched": 0.13,
       "averageTimeWatched": 8.58
     },
@@ -497,7 +545,7 @@
     },
     {
       "id": "6b32800eb3ada33986670f2a",
-      "updated": "2026-12-30T10:12:25.911Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "por qué mi vecina tocaba el piano con la ventana abierta en enero",
       "url": "https://tiktok.com/@unminparasentir/video/7724381414447205671",
@@ -547,7 +595,7 @@
     },
     {
       "id": "6b327e9561da62bb5d111df0",
-      "updated": "2026-12-30T10:12:25.911Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "por qué mi vecino barría la acera de quien no le hablaba",
       "url": "https://tiktok.com/@unminparasentir/video/7724381428003114273",
@@ -580,23 +628,23 @@
     },
     {
       "id": "6b327d4e342c77b881311524",
-      "updated": "2026-12-30T10:12:25.911Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "por qué mi padre nunca me ganó al ajedrez",
       "url": "https://tiktok.com/@unminparasentir/video/7724381400161439015",
       "sent": "2026-12-28T15:46:28.935Z",
       "reactions": 1,
       "comments": 0,
-      "engagementRate": 1.54,
-      "views": 65,
+      "engagementRate": 1.52,
+      "views": 66,
       "shares": 0,
-      "reach": 64,
+      "reach": 65,
       "totalTimeWatched": 11.17,
-      "averageTimeWatched": 9.45
+      "averageTimeWatched": 9.32
     },
     {
       "id": "6b327bdafa4e9e096cda10a1",
-      "updated": "2026-12-30T10:12:25.911Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "por qué un perro que no era mío me acompañaba a casa",
       "url": "https://tiktok.com/@unminparasentir/video/7724372544458886439",
@@ -606,7 +654,7 @@
       "engagementRate": 6.19,
       "views": 226,
       "shares": 0,
-      "reach": 224,
+      "reach": 225,
       "totalTimeWatched": 51.28,
       "averageTimeWatched": 12.82
     },
@@ -646,7 +694,7 @@
     },
     {
       "id": "6b322155c62895d0de5ad1f9",
-      "updated": "2026-12-30T10:12:25.911Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "por qué mi padre dejaba una manzanilla en urgencias",
       "url": "https://tiktok.com/@unminparasentir/video/7724401603087781153",
@@ -656,13 +704,13 @@
       "engagementRate": 0,
       "views": 2,
       "shares": 0,
-      "reach": 1,
+      "reach": 2,
       "totalTimeWatched": 0.12,
       "averageTimeWatched": 2.44
     },
     {
       "id": "6b321da95e47106afe552bb6",
-      "updated": "2026-12-30T10:12:25.911Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "por qué el viejo revisor reserva dos asientos",
       "url": "https://tiktok.com/@unminparasentir/video/7724354907637075239",
@@ -672,7 +720,7 @@
       "engagementRate": 0,
       "views": 75,
       "shares": 0,
-      "reach": 0,
+      "reach": 75,
       "totalTimeWatched": 4.68,
       "averageTimeWatched": 3.47
     },
@@ -695,7 +743,7 @@
     },
     {
       "id": "6b321b20f9cc51f51ec19ae6",
-      "updated": "2026-12-30T10:12:25.911Z",
+      "updated": "2026-12-31T09:17:07.158Z",
       "network": "tiktok",
       "title": "el margen que dos impresores guardaban sin hablar",
       "url": "https://tiktok.com/@unminparasentir/video/7724323802695437601",
@@ -728,7 +776,7 @@
     },
     {
       "id": "6b313c8c3e18cd5004c27d3b",
-      "updated": "2026-12-30T10:12:25.911Z",
+      "updated": "2026-12-31T09:17:07.159Z",
       "network": "tiktok",
       "title": "por qué el viejo relojero adelantaba las horas",
       "url": "https://tiktok.com/@unminparasentir/video/7724021463757458727",
@@ -761,7 +809,7 @@
     },
     {
       "id": "6b313a390bfafb393b93281c",
-      "updated": "2026-12-30T10:12:25.911Z",
+      "updated": "2026-12-31T09:17:07.159Z",
       "network": "tiktok",
       "title": "lo que mi madre guardaba en el fondo del cajón",
       "url": "https://tiktok.com/@unminparasentir/video/7724018913763265831",
@@ -794,7 +842,7 @@
     },
     {
       "id": "6b31378e7b4f623d927ed555",
-      "updated": "2026-12-30T10:12:25.911Z",
+      "updated": "2026-12-31T09:17:07.159Z",
       "network": "tiktok",
       "title": "por qué mi madre guardaba folletos de farmacia",
       "url": "https://tiktok.com/@unminparasentir/video/7724016151352708385",
@@ -827,7 +875,7 @@
     },
     {
       "id": "6b3135337b4f623d927da3c6",
-      "updated": "2026-12-30T10:12:25.911Z",
+      "updated": "2026-12-31T09:17:07.159Z",
       "network": "tiktok",
       "title": "el secreto tras las fotos borrosas del abuelo",
       "url": "https://tiktok.com/@unminparasentir/video/7724013380633120033",
@@ -860,7 +908,7 @@
     },
     {
       "id": "6b312efc099bea9d0312d0ff",
-      "updated": "2026-12-30T10:12:25.911Z",
+      "updated": "2026-12-31T09:17:07.159Z",
       "network": "tiktok",
       "title": "lo que mi abuelo guardaba en aquella vieja hucha",
       "url": "https://tiktok.com/@unminparasentir/video/7724006558975266081",
@@ -893,7 +941,7 @@
     },
     {
       "id": "6b312d5abecfa982018175ab",
-      "updated": "2026-12-30T10:12:25.911Z",
+      "updated": "2026-12-31T09:17:07.159Z",
       "network": "tiktok",
       "title": "por qué mi padre guardaba billetes de tren caducados",
       "url": "https://tiktok.com/@unminparasentir/video/7724004746834611489",
@@ -994,7 +1042,7 @@
     },
     {
       "id": "6b311f447b4f623d92750a85",
-      "updated": "2026-12-30T10:12:25.911Z",
+      "updated": "2026-12-31T09:17:07.159Z",
       "network": "tiktok",
       "title": "por qué mi hermano nunca aró esa linde",
       "url": "https://tiktok.com/@unminparasentir/video/7723989269114522919",
@@ -1004,13 +1052,13 @@
       "engagementRate": 1.8,
       "views": 832,
       "shares": 0,
-      "reach": 797,
+      "reach": 799,
       "totalTimeWatched": 222.63,
       "averageTimeWatched": 15.57
     },
     {
       "id": "6b311dece1a66c0620c8c40f",
-      "updated": "2026-12-30T10:12:25.911Z",
+      "updated": "2026-12-31T09:17:07.159Z",
       "network": "tiktok",
       "title": "la carta de amor que tardó treinta años en llegar",
       "url": "https://tiktok.com/@unminparasentir/video/7723987791956331815",
@@ -1026,7 +1074,7 @@
     },
     {
       "id": "6b311c337b4f623d9273ce0b",
-      "updated": "2026-12-30T10:12:25.911Z",
+      "updated": "2026-12-31T09:17:07.159Z",
       "network": "tiktok",
       "title": "por qué el autobús de medianoche cambiaba su ruta",
       "url": "https://tiktok.com/@unminparasentir/video/7723985880431578401",
@@ -1042,7 +1090,7 @@
     },
     {
       "id": "6b310f03bdeb193644b5cb2e",
-      "updated": "2026-12-30T10:12:25.911Z",
+      "updated": "2026-12-31T09:17:07.159Z",
       "network": "tiktok",
       "title": "por qué aparecían guantes de lana en aquel viejo farol",
       "url": "https://tiktok.com/@unminparasentir/video/7723971386414271777",
@@ -1053,11 +1101,11 @@
       "views": 722,
       "shares": 0,
       "reach": 708,
-      "totalTimeWatched": 51.05,
+      "totalTimeWatched": 51.17,
       "averageTimeWatched": 3.97
     }
   ],
-  "buffer_fecha": "2026-12-31T08:03:18+00:00",
+  "buffer_fecha": "2026-12-31T10:12:38+00:00",
   "dias": {
     "2026-12-27": {
       "youtube": 863,
@@ -1083,8 +1131,8 @@
       "suscriptores": 2320
     },
     "2026-12-31": {
-      "youtube": 7831,
-      "tiktok": 0,
+      "youtube": 7842,
+      "tiktok": 136,
       "instagram": 0,
       "suscriptores": 2330
     }
@@ -1180,10 +1228,15 @@
     "youtube:zpOJPJ2pdyk": 2,
     "youtube:vD4FSlgEsqQ": 1,
     "youtube:EgTeWX8VC0c": 94,
-    "youtube:O1JXIXIqr-g": 168,
-    "youtube:ehAZB0_SmKg": 0
+    "youtube:O1JXIXIqr-g": 179,
+    "youtube:ehAZB0_SmKg": 0,
+    "tiktok:EgTeWX8VC0c": 135,
+    "tiktok:O1JXIXIqr-g": 1,
+    "tiktok:ehAZB0_SmKg": 0,
+    "tiktok:39c880579951135447ddc4aa": 119,
+    "tiktok:2fdd9fd98d8c58c644c8abe5": 17
   },
-  "fecha": "2026-12-31T09:19:29+00:00",
+  "fecha": "2026-12-31T10:12:38+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -1248,7 +1301,8 @@
     "2026-12-31T06": 660.0,
     "2026-12-31T07": 640.0,
     "2026-12-31T09": 1296.0,
-    "2026-12-31T10": 270.0
+    "2026-12-31T10": 270.0,
+    "2026-12-31T11": 11.0
   },
   "desconectadas": [],
   "avisados": {},
@@ -1502,19 +1556,31 @@
     "EgTeWX8VC0c": {
       "dia": "2026-12-31",
       "forma": "short",
-      "vistas": 94,
+      "vistas": 229,
       "cerrado": false
     },
     "O1JXIXIqr-g": {
       "dia": "2026-12-31",
       "forma": "short",
-      "vistas": 168,
+      "vistas": 180,
       "cerrado": false
     },
     "ehAZB0_SmKg": {
       "dia": "2026-12-31",
       "forma": "short",
       "vistas": 0,
+      "cerrado": false
+    },
+    "39c880579951135447ddc4aa": {
+      "dia": "2026-12-31",
+      "forma": "short",
+      "vistas": 119,
+      "cerrado": false
+    },
+    "2fdd9fd98d8c58c644c8abe5": {
+      "dia": "2026-12-31",
+      "forma": "short",
+      "vistas": 17,
       "cerrado": false
     }
   }

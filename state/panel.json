@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-31T09:19:29+00:00",
-  "buffer_fecha": "2026-12-31T08:03:18+00:00",
+  "fecha": "2026-12-31T10:12:38+00:00",
+  "buffer_fecha": "2026-12-31T10:12:38+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
     "nombre": "Un Minuto para Sentir",
@@ -11,9 +11,18 @@
     "short": {
       "youtube": {
         "videos": 3,
-        "visitas": 262,
+        "visitas": 273,
         "mediana": 94,
         "likes": 14,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      "tiktok": {
+        "videos": 5,
+        "visitas": 272,
+        "mediana": 17,
+        "likes": 3,
         "comments": 0,
         "shares": 0,
         "saves": 0
@@ -45,8 +54,8 @@
       "suscriptores": 2320
     },
     "2026-12-31": {
-      "youtube": 7831,
-      "tiktok": 0,
+      "youtube": 7842,
+      "tiktok": 136,
       "instagram": 0,
       "suscriptores": 2330
     }
@@ -60,7 +69,7 @@
     "22": 2730.5,
     "23": 2697.5,
     "09": 2423.0,
-    "11": 1095.0,
+    "11": 1106.0,
     "12": 647.0,
     "13": 1514.0,
     "14": 49.0,
@@ -88,16 +97,16 @@
           "videos": 0
         },
         "10": {
-          "valor": -0.079,
+          "valor": -0.078,
           "partida": 0.05,
-          "audiencia": -0.129,
+          "audiencia": -0.128,
           "resultado": 0.0,
           "videos": 0
         },
         "11": {
-          "valor": -0.089,
+          "valor": -0.087,
           "partida": 0.1,
-          "audiencia": -0.189,
+          "audiencia": -0.187,
           "resultado": 0.0,
           "videos": 0
         },
@@ -144,9 +153,9 @@
           "videos": 0
         },
         "18": {
-          "valor": 0.857,
+          "valor": 0.856,
           "partida": 0.65,
-          "audiencia": 0.207,
+          "audiencia": 0.206,
           "resultado": 0.0,
           "videos": 0
         },
@@ -195,16 +204,16 @@
           "videos": 0
         },
         "10": {
-          "valor": -0.079,
+          "valor": -0.078,
           "partida": 0.05,
-          "audiencia": -0.129,
+          "audiencia": -0.128,
           "resultado": 0.0,
           "videos": 0
         },
         "11": {
-          "valor": -0.089,
+          "valor": -0.087,
           "partida": 0.1,
-          "audiencia": -0.189,
+          "audiencia": -0.187,
           "resultado": 0.0,
           "videos": 0
         },
@@ -251,9 +260,9 @@
           "videos": 0
         },
         "18": {
-          "valor": 0.857,
+          "valor": 0.856,
           "partida": 0.65,
-          "audiencia": 0.207,
+          "audiencia": 0.206,
           "resultado": 0.0,
           "videos": 0
         },
@@ -302,16 +311,16 @@
           "videos": 0
         },
         "10": {
-          "valor": -0.079,
+          "valor": -0.078,
           "partida": 0.05,
-          "audiencia": -0.129,
+          "audiencia": -0.128,
           "resultado": 0.0,
           "videos": 0
         },
         "11": {
-          "valor": -0.089,
+          "valor": -0.087,
           "partida": 0.1,
-          "audiencia": -0.189,
+          "audiencia": -0.187,
           "resultado": 0.0,
           "videos": 0
         },
@@ -358,9 +367,9 @@
           "videos": 0
         },
         "18": {
-          "valor": 0.857,
+          "valor": 0.856,
           "partida": 0.65,
-          "audiencia": 0.207,
+          "audiencia": 0.206,
           "resultado": 0.0,
           "videos": 0
         },
@@ -411,16 +420,16 @@
           "videos": 0
         },
         "10": {
-          "valor": -0.079,
+          "valor": -0.078,
           "partida": 0.05,
-          "audiencia": -0.129,
+          "audiencia": -0.128,
           "resultado": 0.0,
           "videos": 0
         },
         "11": {
-          "valor": -0.089,
+          "valor": -0.087,
           "partida": 0.1,
-          "audiencia": -0.189,
+          "audiencia": -0.187,
           "resultado": 0.0,
           "videos": 0
         },
@@ -467,9 +476,9 @@
           "videos": 0
         },
         "18": {
-          "valor": 0.857,
+          "valor": 0.856,
           "partida": 0.65,
-          "audiencia": 0.207,
+          "audiencia": 0.206,
           "resultado": 0.0,
           "videos": 0
         },
@@ -677,9 +686,9 @@
       },
       {
         "dia": "2026-12-31",
-        "videos": 3,
-        "mediana": 94,
-        "mejor": 168,
+        "videos": 5,
+        "mediana": 119,
+        "mejor": 229,
         "cerrado": false
       }
     ],
@@ -803,11 +812,11 @@
   ],
   "observa": {
     "videos": 0,
-    "visitas": 262,
-    "gestos": 14,
+    "visitas": 545,
+    "gestos": 17,
     "comentarios": 0,
     "curvas": 0,
-    "horas": 64,
+    "horas": 65,
     "titulos": 4,
     "canales": 0,
     "decisiones": 6
@@ -1256,7 +1265,32 @@
       "apuesta": "Texto de Gemini sobre una idea de Claude. El título enseña una torpeza que no cuadra con el oficio. Es el experimento: niños y colegio, sin abuelos ni vecinos. Si se queda cerca de los demás, no hace falta que el protagonista sea mayor",
       "date": "2026-12-31T08:27:20+00:00",
       "text": "Mi maestra escribía mal aquella suma muy fácil, y los demás niños se reían. En aquella clase yo era el único que nunca abría la boca delante de nadie. Cada mañana ella cometía el mismo fallo absurdo con los números. Y cada mañana yo bajaba la mirada para no ver las risas de los demás. Hasta que un día no pude aguantar más y dije el resultado correcto en voz alta. Fueron mis primeras palabras en todo el curso escolar. Ella se giró despacio y me miró con los ojos llenos de lágrimas. Aquel error nunca fue un despiste; lo hacía solo para que yo me atreviera a hablar. Hoy soy yo el que enseña en esa misma escuela. Tengo una alumna que nunca habla. Y hoy, al llegar a la pizarra, me he equivocado a propósito.",
-      "networks": {},
+      "networks": {
+        "tiktok": {
+          "days": 0.0,
+          "views": 17,
+          "sent": "2026-12-31T09:01:57.265Z",
+          "updated": "2026-12-31T09:17:07.158Z",
+          "url": "https://tiktok.com/@unminparasentir/video/7725390411430186279",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        },
+        "instagram": {
+          "days": 0.0,
+          "views": null,
+          "sent": "2026-12-31T09:23:06.849Z",
+          "updated": "2026-12-31T08:27:25.501Z",
+          "url": "https://www.instagram.com/reel/Dhm5GyPPDQe/",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        }
+      },
       "style": "recuerdo",
       "field": "un maestro y su alumno",
       "sound": "caja de música",
@@ -1266,7 +1300,65 @@
         "mecanismo": "alguien hace algo raro a la vista",
         "arranque": "un recuerdo en primera persona",
         "duracion": "más de 45 segundos",
-        "protagonista": "un oficio"
+        "protagonista": "un oficio",
+        "hora": "por la mañana",
+        "dia": "entre semana"
+      },
+      "score": null,
+      "form": "short"
+    },
+    {
+      "id": "39c880579951135447ddc4aa",
+      "plan": {
+        "youtube": "2026-12-31T08:15:03+00:00",
+        "tiktok": "2026-12-31T08:15:03+00:00",
+        "instagram": "2026-12-31T08:15:03+00:00"
+      },
+      "youtube_id": null,
+      "title": "Pillé a mi abuela rompiendo la radio de mi abuelo de madrugada",
+      "cancelled": false,
+      "like": null,
+      "apuesta": "Texto de Gemini sobre una idea de Claude. Gesto absurdo en el título y dos secretos que se cuidan entre sí. Más me gusta por visita que el de la maestra; dudo de que tenga frases muy largas",
+      "date": "2026-12-31T08:15:03+00:00",
+      "text": "Mi abuela soltaba un cable oculto de la vieja radio mientras mi abuelo dormía profundamente en la cama. Al amanecer ella decía que ya no sonaba, y él la desmontaba muy serio sobre la mesa. Yo la pillé una madrugada con las manos torpes junto al aparato de madera. Mi abuelo había sido electricista toda la vida, y desde que se jubiló se sentía inútil. Con cada soldadura recuperaba el pulso firme y el brillo exacto de su juventud. Años después se lo conté sonriendo despacio frente a un café caliente en la cocina. Él me miró con calma y me dijo que ya lo sabía desde el primer día de todos. Callaba porque le gustaba verla tan contenta al llevársela arreglada cada mañana.",
+      "networks": {
+        "tiktok": {
+          "days": 0.1,
+          "views": 119,
+          "sent": "2026-12-31T08:18:27.305Z",
+          "updated": "2026-12-31T09:17:07.158Z",
+          "url": "https://tiktok.com/@unminparasentir/video/7725379130295979297",
+          "likes": 2,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 18.91
+        },
+        "instagram": {
+          "days": 0.1,
+          "views": null,
+          "sent": "2026-12-31T08:16:30.058Z",
+          "updated": "2026-12-31T08:15:14.021Z",
+          "url": "https://www.instagram.com/reel/DhmxnLCvEPR/",
+          "likes": 0,
+          "shares": 0,
+          "saves": 0,
+          "comments": 0,
+          "watch": 0
+        }
+      },
+      "style": "gesto",
+      "field": "un matrimonio de muchos años",
+      "sound": "piano y coro",
+      "rasgos": {
+        "titulo": "otro comienzo",
+        "titulo_largo": "título de más de 10 palabras",
+        "mecanismo": "otra cosa",
+        "arranque": "un recuerdo en primera persona",
+        "duracion": "más de 45 segundos",
+        "protagonista": "abuelos",
+        "hora": "por la mañana",
+        "dia": "entre semana"
       },
       "score": null,
       "form": "short"
@@ -1287,7 +1379,7 @@
       "text": "El abuelo de Alba oía perfectamente, y llevaba un audífono. Se lo ponía cada mañana, y salía a la calle tan orgulloso. Su mujer decía que era una tontería de viejo. Alba tenía seis años, y a ella sí le hacía falta uno. Pero no quería ponérselo, porque en el colegio la miraban raro. Una tarde, su abuelo fue a buscarla y le enseñó la oreja. Mira, Alba, le dijo. Yo también llevo uno. Ahora somos iguales. Desde aquel día se lo puso siempre, para parecerse a él. De mayor descubrió que el de su abuelo estaba apagado. Lo llevó quince años solo para que su nieta no se sintiera distinta. Ahora el abuelo se ha quedado sordo de verdad. Le daba tanta vergüenza ponerse el audífono que no quería salir de casa. Así que Alba se sentó a su lado y le enseñó el suyo. Mira, abuelo, le dijo ella. Ahora somos iguales.",
       "networks": {
         "youtube": {
-          "days": 0.06,
+          "days": 0.09,
           "views": 0,
           "likes": 0,
           "comments": 0,
@@ -1297,9 +1389,9 @@
         },
         "tiktok": {
           "days": 0.1,
-          "views": null,
+          "views": 0,
           "sent": "2026-12-31T08:00:22.823Z",
-          "updated": "2026-12-31T07:58:40.076Z",
+          "updated": "2026-12-31T09:17:07.158Z",
           "url": "https://tiktok.com/@unminparasentir/video/7725374515215093025",
           "likes": 0,
           "shares": 0,
@@ -1352,8 +1444,8 @@
       "text": "Cada treinta y uno de diciembre, mi abuelo celebraba la Nochevieja a las seis de la tarde. Nos sentaba a todos con doce uvas delante. Y daba las campanadas golpeando una cacerola. Los vecinos decían que se le había ido la cabeza. Un año le pregunté por qué no esperábamos a las doce, como todos. Mi abuelo miró a mi madre, que ya se ponía el abrigo. Mi madre era panadera, y todas las Nocheviejas trabajaba de noche en el horno. A las doce, tu madre está sola, me dijo. Y yo no quiero que mi hija empiece ningún año sin su familia. Por eso, en mi casa, el año nuevo llegaba seis horas antes. El año pasado mi madre se jubiló, y por fin oyó las campanadas de verdad. No pudo comerse ni una uva, de tanto llorar. Mi abuelo la abrazó y le dijo: feliz año, hija. Hoy no tienes que irte.",
       "networks": {
         "youtube": {
-          "days": 0.15,
-          "views": 168,
+          "days": 0.19,
+          "views": 179,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-31T05:39:26Z",
@@ -1362,15 +1454,15 @@
         },
         "tiktok": {
           "days": 0.2,
-          "views": null,
+          "views": 1,
           "sent": "2026-12-31T05:42:29.581Z",
-          "updated": "2026-12-31T05:40:46.574Z",
+          "updated": "2026-12-31T09:17:07.158Z",
           "url": "https://tiktok.com/@unminparasentir/video/7725338880588713255",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 0
+          "watch": 1.67
         },
         "instagram": {
           "days": 0.2,
@@ -1418,7 +1510,7 @@
       "text": "Cada mañana, mi abuelo se presentaba a su propia mujer. Se peinaba, se ponía pajarita y cogía una margarita. Buenos días, le decía. Me llamo Julián. ¿Puedo sentarme con usted? Llevaban cincuenta años casados, pero mi abuela Carmen había perdido la memoria. No sabía quién era aquel señor tan elegante. Él le contaba chistes, y ella se reía como una niña. Luego mi abuelo salía al pasillo a llorar, para que ella no lo viera. Le pregunté por qué no le decía que era su marido. Porque se asusta, me dijo. Prefiero que me conozca otra vez, cada día. Un día se puso enfermo y no pudo ir a verla. A la mañana siguiente volvió con su margarita y empezó: Buenos días, me llamo... Julián, dijo ella. Ayer no vino usted. Y lo eché mucho de menos. Mi abuela nunca recordó que aquel hombre era su marido. Pero se había vuelto a enamorar de él.",
       "networks": {
         "youtube": {
-          "days": 0.38,
+          "days": 0.42,
           "views": 94,
           "likes": 3,
           "comments": 0,
@@ -1428,15 +1520,15 @@
         },
         "tiktok": {
           "days": 0.4,
-          "views": null,
+          "views": 135,
           "sent": "2026-12-31T00:14:09.628Z",
-          "updated": "2026-12-31T00:12:25.905Z",
+          "updated": "2026-12-31T09:17:07.158Z",
           "url": "https://tiktok.com/@unminparasentir/video/7725254411961781543",
-          "likes": 0,
+          "likes": 1,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 0
+          "watch": 12.44
         },
         "instagram": {
           "days": 0.4,
@@ -1483,7 +1575,7 @@
       "text": "Cada mañana, mi abuelo se presentaba a su propia mujer. Se peinaba, se ponía pajarita y cogía una margarita. Buenos días, le decía. Me llamo Julián. ¿Puedo sentarme con usted? Llevaban cincuenta años casados, pero mi abuela Carmen había perdido la memoria. No sabía quién era aquel señor tan elegante. Él le contaba chistes, y ella se reía como una niña. Luego mi abuelo salía al pasillo a llorar, para que ella no lo viera. Le pregunté por qué no le decía que era su marido. Porque se asusta, me dijo. Prefiero que me conozca otra vez, cada día. Un día se puso enfermo y no pudo ir a verla. A la mañana siguiente volvió con su margarita y empezó: Buenos días, me llamo... Julián, dijo ella. Ayer no vino usted. Y lo eché mucho de menos. Mi abuela nunca recordó que aquel hombre era su marido. Pero se había vuelto a enamorar de él.",
       "networks": {
         "tiktok": {
-          "days": 0.5,
+          "days": 0.6,
           "views": null,
           "sent": "2026-12-30T20:42:16.146Z",
           "updated": "2026-12-30T20:40:33.406Z",
@@ -1495,7 +1587,7 @@
           "watch": 0
         },
         "instagram": {
-          "days": 0.5,
+          "days": 0.6,
           "views": null,
           "sent": "2026-12-30T20:40:00.614Z",
           "updated": "2026-12-30T20:39:02.481Z",
