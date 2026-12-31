@@ -2811,6 +2811,52 @@
         "instagram": "6b3683fb5ba8f613238d7293",
         "tiktok": "6b3684cf1ce30ac4b79191a0"
       }
+    },
+    {
+      "video_hash": "9e49fc3412ca283a4ea9d2ed",
+      "topic_hash": "48e55b2bd1c5e34bc4ef8e45",
+      "source_topic_hash": "48e55b2bd1c5e34bc4ef8e45",
+      "topic": "camionero lunes padre pierde zapato",
+      "status": "dry_run",
+      "youtube_id": null,
+      "date": "2026-12-31T16:56:43+00:00",
+      "theme": "emotivo",
+      "title": "A mi padre le faltaba un zapato cada lunes. Y no era cosa del perro",
+      "field": "padres e hijos",
+      "style": "recuerdo",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "Un niño esconde cada lunes un zapato de su padre para que tarde más en irse, y el padre lo encuentra a la primera pero sigue buscando para quedarse con él",
+      "clips": [],
+      "sound": "caja de música",
+      "order": "extra",
+      "sketch": [
+        "después",
+        "pasaba",
+        "zapato",
+        "confesé",
+        "faltaba",
+        "debajo",
+        "quería",
+        "treinta",
+        "primera",
+        "conmigo",
+        "quedaba",
+        "ayudaba",
+        "echaba",
+        "siempre",
+        "encontraba",
+        "estaba",
+        "escondía",
+        "semana",
+        "cuando",
+        "buscaba",
+        "camión",
+        "detrás",
+        "acabara",
+        "dentro"
+      ],
+      "text": "Cada lunes, antes de irse con el camión, a mi padre le faltaba un zapato. Y cada lunes le echaba la culpa al perro. Mi padre pasaba toda la semana fuera, y yo tenía siete años. Lo buscaba debajo de la cama, detrás del sofá y hasta dentro del horno. Yo le ayudaba muy serio. Y así se quedaba conmigo una hora más. Nunca le dije que el zapato lo escondía yo. El pobre perro cargó con la culpa toda su vida. Treinta años después, por fin, se lo confesé. Él se echó a reír. «Estaba siempre en el cesto de tu ropa, hijo.» «Lo encontraba a la primera.» «Pero era la única hora de la semana que no quería que se acabara.» Ayer fui a verle. Y, cuando me iba, me faltaba un zapato.",
+      "apuesta": "Confesión con doble giro: el niño escondía el zapato y el padre lo sabía. Perro, infancia y padre. Si funciona, gana el final con sorpresa doble"
     }
   ]
 }
