@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-31T09:13:56+00:00",
+  "fecha": "2026-12-31T09:16:01+00:00",
   "buffer_fecha": "2026-12-31T08:03:18+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,8 +11,8 @@
     "short": {
       "youtube": {
         "videos": 3,
-        "visitas": 226,
-        "mediana": 62,
+        "visitas": 254,
+        "mediana": 89,
         "likes": 14,
         "comments": 0,
         "shares": 0,
@@ -45,7 +45,7 @@
       "suscriptores": 2320
     },
     "2026-12-31": {
-      "youtube": 7795,
+      "youtube": 7823,
       "tiktok": 0,
       "instagram": 0,
       "suscriptores": 2330
@@ -74,23 +74,23 @@
     "06": 1429.0,
     "07": 2311.0,
     "08": 925.0,
-    "10": 1054.0
+    "10": 1082.0
   },
   "dias_de_curva": 5,
   "horas": {
     "short": {
       "youtube": {
         "9": {
-          "valor": 0.054,
+          "valor": 0.056,
           "partida": 0.05,
-          "audiencia": 0.004,
+          "audiencia": 0.006,
           "resultado": 0.0,
           "videos": 0
         },
         "10": {
-          "valor": -0.083,
+          "valor": -0.08,
           "partida": 0.05,
-          "audiencia": -0.133,
+          "audiencia": -0.13,
           "resultado": 0.0,
           "videos": 0
         },
@@ -137,9 +137,9 @@
           "videos": 0
         },
         "17": {
-          "valor": 0.476,
+          "valor": 0.475,
           "partida": 0.4,
-          "audiencia": 0.076,
+          "audiencia": 0.075,
           "resultado": 0.0,
           "videos": 0
         },
@@ -158,9 +158,9 @@
           "videos": 0
         },
         "20": {
-          "valor": 0.719,
+          "valor": 0.718,
           "partida": 0.6,
-          "audiencia": 0.119,
+          "audiencia": 0.118,
           "resultado": 0.0,
           "videos": 0
         },
@@ -179,25 +179,25 @@
           "videos": 0
         },
         "23": {
-          "valor": 0.237,
+          "valor": 0.236,
           "partida": 0.1,
-          "audiencia": 0.137,
+          "audiencia": 0.136,
           "resultado": 0.0,
           "videos": 0
         }
       },
       "tiktok": {
         "9": {
-          "valor": 0.054,
+          "valor": 0.056,
           "partida": 0.05,
-          "audiencia": 0.004,
+          "audiencia": 0.006,
           "resultado": 0.0,
           "videos": 0
         },
         "10": {
-          "valor": -0.083,
+          "valor": -0.08,
           "partida": 0.05,
-          "audiencia": -0.133,
+          "audiencia": -0.13,
           "resultado": 0.0,
           "videos": 0
         },
@@ -244,9 +244,9 @@
           "videos": 0
         },
         "17": {
-          "valor": 0.476,
+          "valor": 0.475,
           "partida": 0.4,
-          "audiencia": 0.076,
+          "audiencia": 0.075,
           "resultado": 0.0,
           "videos": 0
         },
@@ -265,9 +265,9 @@
           "videos": 0
         },
         "20": {
-          "valor": 0.719,
+          "valor": 0.718,
           "partida": 0.6,
-          "audiencia": 0.119,
+          "audiencia": 0.118,
           "resultado": 0.0,
           "videos": 0
         },
@@ -286,25 +286,25 @@
           "videos": 0
         },
         "23": {
-          "valor": 0.237,
+          "valor": 0.236,
           "partida": 0.1,
-          "audiencia": 0.137,
+          "audiencia": 0.136,
           "resultado": 0.0,
           "videos": 0
         }
       },
       "instagram": {
         "9": {
-          "valor": 0.054,
+          "valor": 0.056,
           "partida": 0.05,
-          "audiencia": 0.004,
+          "audiencia": 0.006,
           "resultado": 0.0,
           "videos": 0
         },
         "10": {
-          "valor": -0.083,
+          "valor": -0.08,
           "partida": 0.05,
-          "audiencia": -0.133,
+          "audiencia": -0.13,
           "resultado": 0.0,
           "videos": 0
         },
@@ -351,9 +351,9 @@
           "videos": 0
         },
         "17": {
-          "valor": 0.476,
+          "valor": 0.475,
           "partida": 0.4,
-          "audiencia": 0.076,
+          "audiencia": 0.075,
           "resultado": 0.0,
           "videos": 0
         },
@@ -372,9 +372,9 @@
           "videos": 0
         },
         "20": {
-          "valor": 0.719,
+          "valor": 0.718,
           "partida": 0.6,
-          "audiencia": 0.119,
+          "audiencia": 0.118,
           "resultado": 0.0,
           "videos": 0
         },
@@ -393,9 +393,9 @@
           "videos": 0
         },
         "23": {
-          "valor": 0.237,
+          "valor": 0.236,
           "partida": 0.1,
-          "audiencia": 0.137,
+          "audiencia": 0.136,
           "resultado": 0.0,
           "videos": 0
         }
@@ -404,16 +404,16 @@
     "long": {
       "youtube": {
         "9": {
-          "valor": 0.054,
+          "valor": 0.056,
           "partida": 0.05,
-          "audiencia": 0.004,
+          "audiencia": 0.006,
           "resultado": 0.0,
           "videos": 0
         },
         "10": {
-          "valor": -0.083,
+          "valor": -0.08,
           "partida": 0.05,
-          "audiencia": -0.133,
+          "audiencia": -0.13,
           "resultado": 0.0,
           "videos": 0
         },
@@ -460,9 +460,9 @@
           "videos": 0
         },
         "17": {
-          "valor": 0.476,
+          "valor": 0.475,
           "partida": 0.4,
-          "audiencia": 0.076,
+          "audiencia": 0.075,
           "resultado": 0.0,
           "videos": 0
         },
@@ -481,9 +481,9 @@
           "videos": 0
         },
         "20": {
-          "valor": 0.719,
+          "valor": 0.718,
           "partida": 0.6,
-          "audiencia": 0.119,
+          "audiencia": 0.118,
           "resultado": 0.0,
           "videos": 0
         },
@@ -502,9 +502,9 @@
           "videos": 0
         },
         "23": {
-          "valor": 0.237,
+          "valor": 0.236,
           "partida": 0.1,
-          "audiencia": 0.137,
+          "audiencia": 0.136,
           "resultado": 0.0,
           "videos": 0
         }
@@ -678,8 +678,8 @@
       {
         "dia": "2026-12-31",
         "videos": 3,
-        "mediana": 62,
-        "mejor": 164,
+        "mediana": 89,
+        "mejor": 165,
         "cerrado": false
       }
     ],
@@ -803,14 +803,14 @@
   ],
   "observa": {
     "videos": 0,
-    "visitas": 226,
+    "visitas": 254,
     "gestos": 14,
     "comentarios": 0,
     "curvas": 0,
     "horas": 64,
     "titulos": 4,
     "canales": 0,
-    "decisiones": 4
+    "decisiones": 6
   },
   "trozos": {
     "esperan": 0,
@@ -1353,7 +1353,7 @@
       "networks": {
         "youtube": {
           "days": 0.15,
-          "views": 164,
+          "views": 165,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-31T05:39:26Z",
@@ -1419,7 +1419,7 @@
       "networks": {
         "youtube": {
           "days": 0.38,
-          "views": 62,
+          "views": 89,
           "likes": 3,
           "comments": 0,
           "sent": "2026-12-31T00:09:22Z",
