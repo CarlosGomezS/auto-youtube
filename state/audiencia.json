@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-31T16:57:27+00:00",
+  "fecha": "2026-12-31T22:51:01+00:00",
   "permisos": {
     "subir": true,
     "cambiar": true,
@@ -709,8 +709,8 @@
       "curva_visitas": 68
     }
   },
-  "visitas_shorts_90": 16781,
-  "horas_todas": 899.7,
+  "visitas_shorts_90": 37234,
+  "horas_todas": 899.8,
   "horas_dia": {
     "2026-12-27": 0.0,
     "2026-12-28": 0.0,

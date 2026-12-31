@@ -1248,7 +1248,7 @@
       "suscriptores": 2320
     },
     "2026-12-31": {
-      "youtube": 8174,
+      "youtube": 8189,
       "tiktok": 272,
       "instagram": 0,
       "suscriptores": 2330
@@ -1354,8 +1354,8 @@
     "tiktok:2fdd9fd98d8c58c644c8abe5": 17,
     "tiktok:mJHbecR4K4Y": 119,
     "tiktok:eWUcmrcl0kw": 17,
-    "youtube:mJHbecR4K4Y": 173,
-    "youtube:eWUcmrcl0kw": 4,
+    "youtube:mJHbecR4K4Y": 186,
+    "youtube:eWUcmrcl0kw": 6,
     "instagram:EgTeWX8VC0c": 445,
     "instagram:O1JXIXIqr-g": 335,
     "instagram:ehAZB0_SmKg": 403,
@@ -1366,7 +1366,7 @@
     "youtube:toh_SfXCi_M": 8,
     "youtube:znQput_ZmpI": 6
   },
-  "fecha": "2026-12-31T22:11:16+00:00",
+  "fecha": "2026-12-31T22:51:01+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -1440,7 +1440,7 @@
     "2026-12-31T20": 48.5,
     "2026-12-31T21": 48.5,
     "2026-12-31T22": 21.5,
-    "2026-12-31T23": 21.5
+    "2026-12-31T23": 36.5
   },
   "desconectadas": [],
   "avisados": {},
@@ -1724,13 +1724,13 @@
     "mJHbecR4K4Y": {
       "dia": "2026-12-31",
       "forma": "short",
-      "vistas": 847,
+      "vistas": 860,
       "cerrado": false
     },
     "eWUcmrcl0kw": {
       "dia": "2026-12-31",
       "forma": "short",
-      "vistas": 610,
+      "vistas": 612,
       "cerrado": false
     },
     "WRg6M3UiBoQ": {
