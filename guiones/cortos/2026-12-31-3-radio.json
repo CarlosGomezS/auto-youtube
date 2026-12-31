@@ -1,0 +1,96 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "fiction": true,
+ "topic": "abuela estropea la radio para que el abuelo la arregle",
+ "original_angle": "Una abuela suelta cada noche un cable de la radio para que su marido, electricista jubilado, vuelva a sentirse útil, y él lo sabía desde el primer día",
+ "title_variants": [
+  "Por qué mi abuela rompía cada noche la radio que arreglaba mi abuelo",
+  "Lo que mi abuela hacía cada noche con la radio de mi abuelo",
+  "Mi abuelo arreglaba siempre la misma radio"
+ ],
+ "title": "Por qué mi abuela rompía cada noche la radio que arreglaba mi abuelo",
+ "description": "Cada noche, ella soltaba un cable de la radio. Cada mañana, él la arreglaba muy serio.\n\nUn relato animado sobre un matrimonio de toda la vida y un secreto que guardaban los dos.\n\n¿Quién cuidaba así de quién en tu casa?\n#abuelos #matrimonio #historiasemotivas",
+ "tags": [
+  "historias emotivas",
+  "abuelos",
+  "matrimonio",
+  "amor de toda la vida",
+  "radio antigua",
+  "animación",
+  "relato corto",
+  "historias que emocionan",
+  "jubilación",
+  "amor verdadero",
+  "cortometraje animado"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "Lo sabía desde el principio",
+ "field": "un matrimonio de muchos años",
+ "style": "gesto",
+ "apuesta": "Texto de Gemini sobre una idea de Claude. Gesto absurdo en el título y dos secretos que se cuidan entre sí. Más me gusta por visita que el de la maestra; dudo de que tenga frases muy largas",
+ "scenes": [
+  {
+   "narration": "Mi abuela soltaba un cable oculto de la vieja radio mientras mi abuelo dormía profundamente en la cama.",
+   "visual_query": "old woman portrait",
+   "clips": [
+    "d:clips-2026-12-31-3-radio/001.mp4",
+    "d:clips-2026-12-31-3-radio/002.mp4"
+   ]
+  },
+  {
+   "narration": "Al amanecer ella decía que ya no sonaba, y él la desmontaba muy serio sobre la mesa.",
+   "visual_query": "old woman portrait",
+   "clips": [
+    "d:clips-2026-12-31-3-radio/003.mp4",
+    "d:clips-2026-12-31-3-radio/004.mp4"
+   ]
+  },
+  {
+   "narration": "Yo la pillé una madrugada con las manos torpes junto al aparato de madera.",
+   "visual_query": "young woman portrait",
+   "clips": [
+    "d:clips-2026-12-31-3-radio/005.mp4"
+   ]
+  },
+  {
+   "narration": "Mi abuelo había sido electricista toda la vida, y desde que se jubiló se sentía inútil.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-3-radio/006.mp4"
+   ]
+  },
+  {
+   "narration": "Con cada soldadura recuperaba el pulso firme y el brillo exacto de su juventud.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-3-radio/007.mp4",
+    "d:clips-2026-12-31-3-radio/008.mp4"
+   ]
+  },
+  {
+   "narration": "Años después se lo conté sonriendo despacio frente a un café caliente en la cocina.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-3-radio/009.mp4"
+   ]
+  },
+  {
+   "narration": "Él me miró con calma y me dijo que ya lo sabía desde el primer día de todos.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-3-radio/010.mp4",
+    "d:clips-2026-12-31-3-radio/011.mp4"
+   ]
+  },
+  {
+   "narration": "Callaba porque le gustaba verla tan contenta al llevársela arreglada cada mañana.",
+   "visual_query": "old woman portrait",
+   "clips": [
+    "d:clips-2026-12-31-3-radio/012.mp4",
+    "d:clips-2026-12-31-3-radio/013.mp4"
+   ]
+  }
+ ],
+ "cover": "d:dibujos-2026-12-31-3-radio/portada.png"
+}
