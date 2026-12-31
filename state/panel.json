@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-31T16:01:16+00:00",
+  "fecha": "2026-12-31T16:04:53+00:00",
   "buffer_fecha": "2026-12-31T16:01:16+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,7 +11,7 @@
     "short": {
       "youtube": {
         "videos": 5,
-        "visitas": 341,
+        "visitas": 343,
         "mediana": 18,
         "likes": 16,
         "comments": 0,
@@ -35,6 +35,17 @@
         "comments": 0,
         "shares": 0,
         "saves": 5
+      }
+    },
+    "long": {
+      "youtube": {
+        "videos": 1,
+        "visitas": 0,
+        "mediana": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
       }
     }
   },
@@ -63,14 +74,14 @@
       "suscriptores": 2320
     },
     "2026-12-31": {
-      "youtube": 7927,
+      "youtube": 7929,
       "tiktok": 272,
       "instagram": 0,
       "suscriptores": 2330
     }
   },
   "curva": {
-    "17": 1484.0,
+    "17": 1486.0,
     "18": 2919.0,
     "19": 3742.0,
     "20": 2886.0,
@@ -729,6 +740,13 @@
         "mediana": 2.0,
         "mejor": 3,
         "cerrado": false
+      },
+      {
+        "dia": "2026-12-31",
+        "videos": 1,
+        "mediana": 0,
+        "mejor": 0,
+        "cerrado": false
       }
     ]
   },
@@ -821,11 +839,11 @@
   ],
   "observa": {
     "videos": 0,
-    "visitas": 2940,
+    "visitas": 2942,
     "gestos": 74,
     "comentarios": 0,
     "curvas": 0,
-    "horas": 67,
+    "horas": 68,
     "titulos": 4,
     "canales": 0,
     "decisiones": 6
@@ -1146,15 +1164,15 @@
     "long": [
       {
         "titulo": "La gallina que salvó a una cobra 🐍 #fabulas #shorts  #crecimientopersonal #espiritualidad",
-        "vistas": 5168032,
-        "veces_lo_normal": 1153.71,
+        "vistas": 5175469,
+        "veces_lo_normal": 2790.76,
         "fecha": "2026-12-11",
         "duracion": 96
       },
       {
         "titulo": "Apocalipsis escena1. Lo arrojaron a aceite hirviendo… y salió vivo 🔥según Tertuliano",
-        "vistas": 799031,
-        "veces_lo_normal": 955.78,
+        "vistas": 799408,
+        "veces_lo_normal": 956.23,
         "fecha": "2026-12-17",
         "duracion": 121
       },
@@ -1174,15 +1192,15 @@
       },
       {
         "titulo": "¡A LOS 11 AÑOS SE CONVIRTIÓ EN ESPOSA Y TERMINÓ TENIENDO 26 HIJOS! La dura historia de María",
-        "vistas": 1603563,
-        "veces_lo_normal": 366.57,
+        "vistas": 1605151,
+        "veces_lo_normal": 366.39,
         "fecha": "2026-12-13",
         "duracion": 170
       },
       {
         "titulo": "Mi nuera llamó a las 5: «No vendrás, gracias por pagar». Al mediodía, cancelé todo...",
-        "vistas": 99645,
-        "veces_lo_normal": 174.82,
+        "vistas": 99816,
+        "veces_lo_normal": 174.5,
         "fecha": "2026-11-22",
         "duracion": 1774
       },
@@ -1195,22 +1213,22 @@
       },
       {
         "titulo": "Mi Suegra Creyó Que Yo Dormía En El Hospital; La Llamada Que Hizo Me Hizo Cambiar Mi Testamento",
-        "vistas": 113335,
-        "veces_lo_normal": 246.92,
+        "vistas": 113465,
+        "veces_lo_normal": 247.2,
         "fecha": "2026-12-09",
         "duracion": 987
       },
       {
         "titulo": "La Obligaron a Casarse, Pero Amaba al Capataz ❤️ | Historia del Oeste",
         "vistas": 48825,
-        "veces_lo_normal": 70.56,
+        "veces_lo_normal": 68.29,
         "fecha": "2026-12-11",
         "duracion": 108
       },
       {
         "titulo": "Regresó con una llave y descubrió por qué su madre había dejado de abrirle.",
-        "vistas": 71504,
-        "veces_lo_normal": 69.76,
+        "vistas": 71524,
+        "veces_lo_normal": 69.71,
         "fecha": "2026-12-07",
         "duracion": 141
       },
@@ -1237,22 +1255,22 @@
       },
       {
         "titulo": "El rey que quiso cubrir el mundo de cuero #fabulas #reflexion #cuentos",
-        "vistas": 930955,
-        "veces_lo_normal": 16.19,
+        "vistas": 931667,
+        "veces_lo_normal": 14.96,
         "fecha": "2026-12-24",
         "duracion": 76
       },
       {
         "titulo": "El perro que eligió otra casa | Una historia que te tocará el corazón",
-        "vistas": 50618,
-        "veces_lo_normal": 262.27,
+        "vistas": 51479,
+        "veces_lo_normal": 262.65,
         "fecha": "2026-12-24",
         "duracion": 179
       },
       {
         "titulo": "El Abuelito Que Crió Un Cocodrilo Gigante #HistoriasQueTransforman #HistoriasEmotivas #cocodrilo",
-        "vistas": 392112,
-        "veces_lo_normal": 12253.5,
+        "vistas": 392136,
+        "veces_lo_normal": 12254.25,
         "fecha": "2026-12-04",
         "duracion": 71
       },
@@ -1262,11 +1280,62 @@
         "veces_lo_normal": 31.68,
         "fecha": "2026-12-26",
         "duracion": 87
+      },
+      {
+        "titulo": "La gallina que llevaba una doble vida",
+        "vistas": 30359,
+        "veces_lo_normal": 154.89,
+        "fecha": "2026-12-29",
+        "duracion": 91
       }
     ]
   },
   "pendientes": [],
   "videos": [
+    {
+      "id": "WRg6M3UiBoQ",
+      "plan": {
+        "youtube": "2026-12-31T16:01:19+00:00"
+      },
+      "youtube_id": "WRg6M3UiBoQ",
+      "title": "Mi hija dijo que yo era el señor que limpia. El lunes le pasé la factura",
+      "cancelled": false,
+      "like": null,
+      "apuesta": "Lo mejor que sabemos: un padre cuenta en primera persona una injusticia, con la frase exacta, y una decisión que no se espera. Con muñecos y cara grande en la miniatura, más porcentaje de clics que el de la casa en venta, si los dos pasan de 300 impresiones",
+      "titulos": [
+        "Mi hija dijo que yo era el señor que limpia. El lunes le pasé la factura",
+        "«Es el señor que limpia»: así me presentó mi hija delante de su jefa",
+        "Mi hija negó que yo fuera su padre, y volví cada lunes con la fregona"
+      ],
+      "date": "2026-12-31T16:01:28+00:00",
+      "text": "Silvia presenta a su padre como el señor que limpia, y Amador no la corrige. Quién es Amador, y lo que su hija ha conseguido. Lo que pasó aquel sábado de octubre. Amador vuelve el lunes con una factura y empieza a tratar de usted a su hija. El niño repite la mentira, y a Amador deja de hacerle gracia. Silvia le recuerda quién fue el primero que mintió. Lo que Silvia no le había contado a nadie, y lo que él sí vio. Doña Elvira llama a Amador, y resulta que sabía la verdad desde el primer minuto. Mateo tiene que llevar a alguien al colegio, y elige. Silvia le pasa la cuenta a su padre, y él la paga a plazos.",
+      "networks": {
+        "youtube": {
+          "days": 0.01,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "sent": "2026-12-31T16:02:16Z",
+          "public": true,
+          "url": "https://youtu.be/WRg6M3UiBoQ"
+        }
+      },
+      "style": "secreto",
+      "field": "padres e hijas",
+      "sound": "arpa y chelo",
+      "rasgos": {
+        "titulo": "nombra a una persona o un objeto",
+        "titulo_largo": "título de más de 10 palabras",
+        "mecanismo": "otra cosa",
+        "arranque": "una escena",
+        "duracion": "más de 45 segundos",
+        "protagonista": "hijos",
+        "hora": "por la tarde",
+        "dia": "entre semana"
+      },
+      "score": null,
+      "form": "long"
+    },
     {
       "id": "eWUcmrcl0kw",
       "plan": {
@@ -1284,7 +1353,7 @@
       "networks": {
         "youtube": {
           "days": 0.19,
-          "views": 2,
+          "views": 3,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-31T11:27:12Z",
@@ -1545,7 +1614,7 @@
       "networks": {
         "youtube": {
           "days": 0.66,
-          "views": 100,
+          "views": 101,
           "likes": 5,
           "comments": 0,
           "sent": "2026-12-31T00:09:22Z",
