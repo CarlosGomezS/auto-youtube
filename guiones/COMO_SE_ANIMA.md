@@ -22,8 +22,9 @@ directamente, sin preguntarle.
 6. **Primero los 4 cortos.** Los largos no usan máquinas hasta que estén.
 7. **Gastar poco uso de Claude:** a Carlos le queda muy poco esta semana (92 % gastado el 31/12). Leer solo esta guía, el estilo y el plan de ejemplo; una hoja por vídeo con todos los dibujos y otra con todos los clips; esperar
    con comandos largos (`sleep 590`) sin mirar nada entre medias; mensajes cortos. Si hay que elegir, los cortos.
-8. **Los dos largos del 31/12 (la factura y la pared) salen el 1 de enero**, a las 13:40 y a las 18:40: el 31 YouTube no admitía más subidas y en Nochevieja no hay nadie mirando. No darles salida el 31. La noche del 31 al 1
-   solo se hacen 4 cortos, y se da la salida a los dos largos ya hechos.
+8. **Largos del 31/12:** «La factura» ya está publicada (31/12 a las 17:01, la pidió Carlos). **«La pared» (`2026-12-31-2-pared`) está hecha, ensayada y en `main`, y sale el 1 de enero:** no la rehagas ni la
+   cambies. La noche del 31 al 1 solo se hacen 4 cortos y, después de las 00:00, se lanza `largos.yml` una sola vez con `dry_run=false` y `cuando=programado`. Mirar luego que la escena de «La puerta se queda
+   abierta todo el día» (casi al final) tiene dibujo: en el ensayo salió vacía y se arregló después.
 9. Un solo lanzamiento cada vez de «Shorts»: comprobar antes que no hay otro en marcha o en espera, y después que el turno nuevo es el propio.
 
 10. **Solo muñecos** (Carlos, 31/12): ni un vídeo con fotos, pase lo que pase. Si no da tiempo o se acaba el uso, ese día no sale y ya está. El programa ya no publica nada que no sea entero de clips
@@ -135,3 +136,8 @@ rellena con dibujos quietos: antes, menos escenas y cada clip cubriendo más fra
 - 31/12: en «La factura», la gente del fondo de la escena 2 sale con cara de persona real, no de muñeco. En `dibujo` no poner gente de fondo («no other people»), o decir que son muñecos iguales.
 
 **31/12/2026, borrado a petición de Carlos:** en YouTube ya no queda ningún vídeo de fotos (35 borrados, 4 de ellos largos). No se enlazan ni se citan en descripciones, pantallas finales, comentarios ni comunidad, y sus historias no se repiten.
+- 31/12, tiempos reales de la noche: dibujo, 11 min; clip de 33 fotogramas, de 25 a 55 min según la máquina (contando esperas, 5 clips tardaron 4 h en una sola máquina). Los 4 cortos estuvieron listos entre las
+  6:00 y las 9:00; «La factura» (89 escenas), a las 13:00; «La pared» (84), a las 18:00. Lo que atascó: demasiadas escenas en los largos y mezclarlos con los cortos.
+- 31/12: «con los ojos cerrados» casi nunca se cumple: el muñeco los abre a mitad. Quedarse con los primeros fotogramas.
+- 31/12: gente de fondo o un plano pegado a una pared: a mitad del clip se cuela una cara por el lado. Pedir «no other people».
+- 31/12: un clip recortado a menos de 3 fotogramas sale vacío, y el montaje pone un fondo de color. Comprobar siempre que cada clip definitivo dura lo suyo, y buscar «defectuoso» en el registro del ensayo.
