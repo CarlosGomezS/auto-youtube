@@ -32,7 +32,8 @@
         "18:00",
         "21:00"
       ]
-    }
+    },
+    "reparto": "mitad"
   },
   "horas_vistas": 0,
   "indicaciones": "",

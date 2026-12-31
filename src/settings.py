@@ -36,6 +36,7 @@ def load(path: Path = FILE, day: str | None = None) -> dict[str, Any]:
         return found if isinstance(found, dict) else {}
 
     hours, clean = part(raw, "horas"), {"paused": raw.get("pausado") is True, "auto": part(raw, "horas").get("modo") != "manual",
+                                        "halves": part(raw, "horas").get("reparto") == "mitad",
                                         "count": {}, "hours": {},
                                         "notes": raw["indicaciones"].strip()[:600] if isinstance(raw.get("indicaciones"), str) else "",
                                         "excluded": [t for t in raw.get("temas_apagados") or [] if isinstance(t, str)]

@@ -76,3 +76,10 @@ def test_un_dia_suelto_cambia_las_cantidades_y_luego_vuelven(tmp_path):
     special, normal = settings.load(file, "2026-12-28"), settings.load(file, "2026-12-29")
     assert (special["count"]["short"]["youtube"], special["count"]["long"]["youtube"]) == (5, 3)
     assert (normal["count"]["short"]["youtube"], normal["count"]["long"]["youtube"]) == (2, 2)
+
+
+def test_half_in_the_morning_and_half_in_the_evening():
+    values = P.hour_values({}, 0, {})
+    for count, morning in ((4, 2), (2, 1), (3, 1)):
+        hours = P.split_hours(values, count, 10)
+        assert len(hours) == count and sum(h < "15:00" for h in hours) == morning

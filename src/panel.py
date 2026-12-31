@@ -220,6 +220,8 @@ def main() -> int:
         "fecha": now.isoformat(timespec="seconds"), "buffer_fecha": pulse.get("buffer_fecha"), "canal": channel,
         "resumen": summary(rows), "dias": dict(list(pulse["dias"].items())[-60:]), "curva": curve,
         "dias_de_curva": len({s[:10] for s in pulse.get("horas", {})}), "horas": hours, "horas_recomendadas": chosen,
+        "horas_reparto": {name: {form: {n: planner.hours_for(form, n, {**decided, "auto": True, "halves": name == "mitad"}, hours) for n in networks} for form, networks in chosen.items()}
+                          for name in ("mitad", "libre")},
         "lecciones": _read("lecciones.json", {}), "progreso": progress(pulse["primer_dia"]), "permisos": {**heard.get("permisos", {}), "falta_api": bool(heard.get("falta_api")), "avisos": bool(os.environ.get("NTFY_TOPIC", "").strip())},
         "audiencia": {k: heard[k] for k in ("horas", "visitas_shorts_90", "ingresos", "horas_dia") if k in heard},
         "diario": _read("diario.json", [])[-20:], "observa": observed(rows, pulse, decided, entries),

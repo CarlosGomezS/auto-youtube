@@ -44,6 +44,15 @@ def hour_values(curve: dict[int, float], days: float, marks: dict[int, list[floa
     return values
 
 
+HALVES = (range(10, 14), range(16, 22))  # mañana y tarde: Carlos quiere la mitad en cada una, para ver qué funciona mejor
+
+
+def split_hours(values: dict[int, dict[str, float]], count: int, minute: int = 0) -> list[str]:
+    """La mitad por la mañana y la mitad por la tarde, cada una en sus mejores horas. Si son impares, el que sobra va por la tarde."""
+    morning, evening = ({h: v for h, v in values.items() if h in half} for half in HALVES)
+    return best_hours(morning, count // 2, minute) + best_hours(evening, count - count // 2, minute)
+
+
 def best_hours(values: dict[int, dict[str, float]], count: int, minute: int = 0) -> list[str]:
     """Las mejores horas, separadas entre sí para que los vídeos no se quiten sitio."""
     gap = 3 if count <= 3 else 2
@@ -69,7 +78,7 @@ def hours_for(form: str, network: str, settings: dict[str, Any], learned: dict[s
             learned = {}
     saved = (learned.get(form) or {}).get(network) or {}
     values = {int(h): v for h, v in saved.items()} or hour_values({}, 0, {})
-    return best_hours(values, count, MINUTES[network])
+    return (split_hours if settings.get("halves") and count <= 6 else best_hours)(values, count, (MINUTES[network] + 30 * (form == "long")) % 60)  # el largo, media hora después del corto
 
 
 def full(form: str, entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
