@@ -1,0 +1,100 @@
+{
+ "nombre": "2027-01-01-3-camarero",
+ "formato": "vertical",
+ "personajes": {
+  "jubilado": "A lonely gentle 66-year-old man with short thick white hair combed back, white bushy eyebrows, clean-shaven, big light blue eyes, round thin glasses, a burgundy knitted cardigan over a pale yellow shirt.",
+  "camarero": "A shy skinny 20-year-old man with messy straight brown hair falling on his forehead, thin brown eyebrows, big honey brown eyes, clean-shaven, a teal shirt with a dark brown waiter apron.",
+  "jefe": "A stout grumpy 55-year-old man with slicked-back black hair, thick black eyebrows, a thick black moustache, dark eyes, a grey shirt with a white cloth on the shoulder.",
+  "camareroadulto": "A warm confident 35-year-old man with neat straight brown hair, a short brown beard, big honey brown eyes, a white chef jacket."
+ },
+ "modelo": {
+  "jubilado": "julian",
+  "camarero": "julian",
+  "jefe": "julian",
+  "camareroadulto": "julian"
+ },
+ "portada": {
+  "quien": [
+   "jubilado",
+   "camarero"
+  ],
+  "dibujo": "The older man with the white hair and the burgundy cardigan and the young waiter with the messy brown hair and the teal shirt side by side looking at each other with tenderness, the older man with shining wet eyes, small tender closed-mouth smiles, warm golden light. Very large faces in the upper half of the frame, simple soft background. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible."
+ },
+ "escenas": [
+  {
+   "quien": [
+    "jubilado"
+   ],
+   "dibujo": "The older man with the white hair and the burgundy cardigan sitting at a small wooden table with two identical steaming soup plates on it in front of him, puzzled look down at the two plates, cosy traditional Spanish neighbourhood bar, warm light. Arms down under the table. Waist up, closed mouths, lips gently sealed, no other people.",
+   "movimiento": "The man looks slowly from one plate to the other, puzzled. One single slow gentle gesture. Lips stay pressed together all the time.",
+   "manos": true
+  },
+  {
+   "quien": [
+    "jefe",
+    "camarero"
+   ],
+   "dibujo": "The bar owner with the thick black moustache and the grey shirt on the left looking angrily with a deep frown at the young waiter with the messy brown hair and the teal shirt on the right, who looks down ashamed, behind a bar counter, cosy traditional Spanish neighbourhood bar, warm light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The young waiter lowers his eyes slowly, ashamed, while the owner frowns. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "jubilado",
+    "camarero"
+   ],
+   "dibujo": "The young waiter with the messy brown hair and the teal shirt without apron sitting at a small wooden table opposite the older man with the white hair and the burgundy cardigan, two steaming soup plates between them, the young waiter with a shy small smile, the older man surprised, cosy traditional Spanish neighbourhood bar, warm light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The young waiter smiles shyly at the older man. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "camarero"
+   ],
+   "dibujo": "Portrait of the young waiter with the messy brown hair and the teal shirt, looking sideways, pretending to be innocent, eyebrows up, small guilty smile, cosy traditional Spanish neighbourhood bar, warm light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The young waiter slides his eyes to the side with an innocent face. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "jubilado"
+   ],
+   "dibujo": "The older man with the white hair and the burgundy cardigan alone in an armchair in a quiet dim living room, an empty chair behind him, grey window light with natural skin colour, very sad eyes looking down. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The older man sighs slowly, his shoulders go down, sad. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "jubilado",
+    "camarero"
+   ],
+   "dibujo": "The older man with the white hair and the burgundy cardigan and the young waiter with the messy brown hair and the teal shirt sitting side by side at a bar table laughing softly with closed mouths, eyes happy, a loaf of bread on the table, cosy traditional Spanish neighbourhood bar, warm light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The older man and the young waiter look at each other and laugh softly with their mouths closed. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "camareroadulto"
+   ],
+   "dibujo": "The grown man with the short brown beard and the white chef jacket standing proudly in front of the stone facade and wooden door of a small village tavern, sunny square, small proud smile. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The grown man lifts his chin slowly and smiles, proud. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "camareroadulto",
+    "jubilado"
+   ],
+   "dibujo": "The grown man with the short brown beard and the white chef jacket and the older man with the white hair and the burgundy cardigan at a corner table with two deep soup plates on it, the older man surprised and moved, the grown man smiling at him with affection, cosy stone tavern, warm light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The older man looks at the two plates and slowly smiles, moved. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "camareroadulto"
+   ],
+   "dibujo": "Portrait of the grown man with the short brown beard and the white chef jacket, honest confessing look, shining eyes, small shy smile, cosy stone tavern, warm light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The grown man shakes his head very slightly once and smiles shyly. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "jubilado"
+   ],
+   "dibujo": "Portrait of the older man with the white hair and the burgundy cardigan, deeply moved, tears on his cheeks, small tender smile, eyes full of gratitude, cosy tavern, warm golden light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The older man's chin trembles slightly and his eyes shine, moved. One single slow gentle gesture. Lips stay pressed together all the time."
+  }
+ ]
+}
