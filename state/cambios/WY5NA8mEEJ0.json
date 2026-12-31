@@ -1,5 +1,12 @@
 {
   "plan": {
     "youtube": "2026-12-29T15:10:00+00:00"
-  }
+  },
+  "cancelled": true,
+  "deleted": true,
+  "off": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ]
 }
