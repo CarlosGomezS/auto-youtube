@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-31T16:44:38+00:00",
+  "fecha": "2026-12-31T16:57:27+00:00",
   "buffer_fecha": "2026-12-31T16:01:16+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,7 +11,7 @@
     "short": {
       "youtube": {
         "videos": 7,
-        "visitas": 407,
+        "visitas": 410,
         "mediana": 4,
         "likes": 18,
         "comments": 0,
@@ -74,14 +74,14 @@
       "suscriptores": 2320
     },
     "2026-12-31": {
-      "youtube": 8001,
+      "youtube": 8004,
       "tiktok": 272,
       "instagram": 0,
       "suscriptores": 2330
     }
   },
   "curva": {
-    "17": 1558.0,
+    "17": 1561.0,
     "18": 2919.0,
     "19": 3742.0,
     "20": 2886.0,
@@ -159,9 +159,9 @@
           "videos": 0
         },
         "16": {
-          "valor": 0.279,
+          "valor": 0.28,
           "partida": 0.25,
-          "audiencia": 0.029,
+          "audiencia": 0.03,
           "resultado": 0.0,
           "videos": 0
         },
@@ -187,9 +187,9 @@
           "videos": 0
         },
         "20": {
-          "valor": 0.718,
+          "valor": 0.717,
           "partida": 0.6,
-          "audiencia": 0.118,
+          "audiencia": 0.117,
           "resultado": 0.0,
           "videos": 0
         },
@@ -266,9 +266,9 @@
           "videos": 0
         },
         "16": {
-          "valor": 0.279,
+          "valor": 0.28,
           "partida": 0.25,
-          "audiencia": 0.029,
+          "audiencia": 0.03,
           "resultado": 0.0,
           "videos": 0
         },
@@ -294,9 +294,9 @@
           "videos": 0
         },
         "20": {
-          "valor": 0.718,
+          "valor": 0.717,
           "partida": 0.6,
-          "audiencia": 0.118,
+          "audiencia": 0.117,
           "resultado": 0.0,
           "videos": 0
         },
@@ -373,9 +373,9 @@
           "videos": 0
         },
         "16": {
-          "valor": 0.279,
+          "valor": 0.28,
           "partida": 0.25,
-          "audiencia": 0.029,
+          "audiencia": 0.03,
           "resultado": 0.0,
           "videos": 0
         },
@@ -401,9 +401,9 @@
           "videos": 0
         },
         "20": {
-          "valor": 0.718,
+          "valor": 0.717,
           "partida": 0.6,
-          "audiencia": 0.118,
+          "audiencia": 0.117,
           "resultado": 0.0,
           "videos": 0
         },
@@ -482,9 +482,9 @@
           "videos": 0
         },
         "16": {
-          "valor": 0.279,
+          "valor": 0.28,
           "partida": 0.25,
-          "audiencia": 0.029,
+          "audiencia": 0.03,
           "resultado": 0.0,
           "videos": 0
         },
@@ -510,9 +510,9 @@
           "videos": 0
         },
         "20": {
-          "valor": 0.718,
+          "valor": 0.717,
           "partida": 0.6,
-          "audiencia": 0.118,
+          "audiencia": 0.117,
           "resultado": 0.0,
           "videos": 0
         },
@@ -708,7 +708,7 @@
         "dia": "2026-12-31",
         "videos": 9,
         "mediana": 404,
-        "mejor": 747,
+        "mejor": 750,
         "cerrado": false
       }
     ],
@@ -839,7 +839,7 @@
   ],
   "observa": {
     "videos": 0,
-    "visitas": 3006,
+    "visitas": 3009,
     "gestos": 76,
     "comentarios": 0,
     "curvas": 0,
@@ -950,7 +950,7 @@
   },
   "pedidos": {},
   "voz": {
-    "usadas": 13,
+    "usadas": 14,
     "tope": 20,
     "agotada": false
   },
@@ -1316,7 +1316,7 @@
       "text": "Mi madre me llamaba todos los días porque no sabía poner la tele. «El botón verde, mamá», le repetía yo, cada vez con menos paciencia. Y al día siguiente se le había vuelto a olvidar. Un martes salí antes del trabajo y fui a verla sin avisar. No estaba en casa. La encontré en el centro de mayores, delante de un ordenador. Era la profesora. Enseñaba a los demás a hacer videollamadas. Me quedé en la puerta sin saber qué decir. Al verme, se puso colorada como una niña. «Si te llamo solo para hablar, siempre tienes prisa», me dijo. «Pero si no sé poner la tele, te quedas conmigo hasta que se enciende.» Ahora la llamo yo todas las noches. «Mamá, se me ha vuelto a olvidar cómo se hacían tus lentejas.»",
       "networks": {
         "youtube": {
-          "days": 0.01,
+          "days": 0.02,
           "views": 0,
           "likes": 0,
           "comments": 0,
@@ -1358,7 +1358,7 @@
       "text": "Cada noche, a las nueve, mi vecina llamaba a mi puerta para quejarse del ruido. Y yo vivía solo y en silencio, desde que murió mi mujer. «Arrastra usted los muebles», me decía muy seria. Yo le juraba que no, y acabábamos hablando un buen rato en la escalera. Algunas noches, era la única voz que yo oía en todo el día. Un invierno caí enfermo, y no pude levantarme a abrir. Ella no se marchó. Buscó ayuda, entró y me trajo un caldo caliente. Le pregunté, por fin, qué ruido era ese que tanto le molestaba. «Ninguno», me dijo. «Antes les oía reír a los dos. Y de pronto dejé de oír nada.» «Lo que no me dejaba dormir era su silencio.» Ahora es ella la que apenas hace ruido. Y cada noche, a las nueve, bajo yo a quejarme.",
       "networks": {
         "youtube": {
-          "days": 0.03,
+          "days": 0.04,
           "views": 0,
           "likes": 0,
           "comments": 0,
@@ -1402,7 +1402,7 @@
       "text": "Silvia presenta a su padre como el señor que limpia, y Amador no la corrige. Quién es Amador, y lo que su hija ha conseguido. Lo que pasó aquel sábado de octubre. Amador vuelve el lunes con una factura y empieza a tratar de usted a su hija. El niño repite la mentira, y a Amador deja de hacerle gracia. Silvia le recuerda quién fue el primero que mintió. Lo que Silvia no le había contado a nadie, y lo que él sí vio. Doña Elvira llama a Amador, y resulta que sabía la verdad desde el primer minuto. Mateo tiene que llevar a alguien al colegio, y elige. Silvia le pasa la cuenta a su padre, y él la paga a plazos.",
       "networks": {
         "youtube": {
-          "days": 0.03,
+          "days": 0.04,
           "views": 0,
           "likes": 0,
           "comments": 0,
@@ -1443,7 +1443,7 @@
       "text": "Mi maestra escribía mal aquella suma muy fácil, y los demás niños se reían. En aquella clase yo era el único que nunca abría la boca delante de nadie. Cada mañana ella cometía el mismo fallo absurdo con los números. Y cada mañana yo bajaba la mirada para no ver las risas de los demás. Hasta que un día no pude aguantar más y dije el resultado correcto en voz alta. Fueron mis primeras palabras en todo el curso escolar. Ella se giró despacio y me miró con los ojos llenos de lágrimas. Aquel error nunca fue un despiste; lo hacía solo para que yo me atreviera a hablar. Hoy soy yo el que enseña en esa misma escuela. Tengo una alumna que nunca habla. Y hoy, al llegar a la pizarra, me he equivocado a propósito.",
       "networks": {
         "youtube": {
-          "days": 0.22,
+          "days": 0.23,
           "views": 4,
           "likes": 0,
           "comments": 0,
@@ -1508,8 +1508,8 @@
       "text": "Mi abuela soltaba un cable oculto de la vieja radio mientras mi abuelo dormía profundamente en la cama. Al amanecer ella decía que ya no sonaba, y él la desmontaba muy serio sobre la mesa. Yo la pillé una madrugada con las manos torpes junto al aparato de madera. Mi abuelo había sido electricista toda la vida, y desde que se jubiló se sentía inútil. Con cada soldadura recuperaba el pulso firme y el brillo exacto de su juventud. Años después se lo conté sonriendo despacio frente a un café caliente en la cocina. Él me miró con calma y me dijo que ya lo sabía desde el primer día de todos. Callaba porque le gustaba verla tan contenta al llevársela arreglada cada mañana.",
       "networks": {
         "youtube": {
-          "days": 0.22,
-          "views": 73,
+          "days": 0.23,
+          "views": 76,
           "likes": 2,
           "comments": 0,
           "sent": "2026-12-31T11:27:04Z",
@@ -1638,7 +1638,7 @@
       "text": "Cada treinta y uno de diciembre, mi abuelo celebraba la Nochevieja a las seis de la tarde. Nos sentaba a todos con doce uvas delante. Y daba las campanadas golpeando una cacerola. Los vecinos decían que se le había ido la cabeza. Un año le pregunté por qué no esperábamos a las doce, como todos. Mi abuelo miró a mi madre, que ya se ponía el abrigo. Mi madre era panadera, y todas las Nocheviejas trabajaba de noche en el horno. A las doce, tu madre está sola, me dijo. Y yo no quiero que mi hija empiece ningún año sin su familia. Por eso, en mi casa, el año nuevo llegaba seis horas antes. El año pasado mi madre se jubiló, y por fin oyó las campanadas de verdad. No pudo comerse ni una uva, de tanto llorar. Mi abuelo la abrazó y le dijo: feliz año, hija. Hoy no tienes que irte.",
       "networks": {
         "youtube": {
-          "days": 0.46,
+          "days": 0.47,
           "views": 220,
           "likes": 11,
           "comments": 0,
@@ -1704,7 +1704,7 @@
       "text": "Cada mañana, mi abuelo se presentaba a su propia mujer. Se peinaba, se ponía pajarita y cogía una margarita. Buenos días, le decía. Me llamo Julián. ¿Puedo sentarme con usted? Llevaban cincuenta años casados, pero mi abuela Carmen había perdido la memoria. No sabía quién era aquel señor tan elegante. Él le contaba chistes, y ella se reía como una niña. Luego mi abuelo salía al pasillo a llorar, para que ella no lo viera. Le pregunté por qué no le decía que era su marido. Porque se asusta, me dijo. Prefiero que me conozca otra vez, cada día. Un día se puso enfermo y no pudo ir a verla. A la mañana siguiente volvió con su margarita y empezó: Buenos días, me llamo... Julián, dijo ella. Ayer no vino usted. Y lo eché mucho de menos. Mi abuela nunca recordó que aquel hombre era su marido. Pero se había vuelto a enamorar de él.",
       "networks": {
         "youtube": {
-          "days": 0.69,
+          "days": 0.7,
           "views": 109,
           "likes": 5,
           "comments": 0,
