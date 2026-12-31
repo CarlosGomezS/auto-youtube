@@ -1,0 +1,30 @@
+{
+ "nombre": "prueba17",
+ "formato": "horizontal",
+ "fotogramas": 17,
+ "personajes": {
+  "amador": "A sturdy 68-year-old man with short grey hair, a short neat grey beard, thick dark grey eyebrows, warm brown eyes, tanned wrinkled face, a buttoned cobalt blue cotton janitor work jacket with a small shirt collar and two chest patch pockets, no lapels, over a checked shirt.",
+  "silvia": "A 41-year-old elegant woman with straight black hair in a chin-length bob, thin black eyebrows, big dark brown eyes, small gold earrings, a bright red blazer over a white blouse.",
+  "mateo": "A 9-year-old boy with curly brown hair, thick eyebrows, big brown eyes, round freckled cheeks, a bright orange hoodie.",
+  "gonzalo": "A kind 44-year-old man with short reddish hair and a short reddish beard, light green eyes, a bottle green knitted jumper over a white shirt collar.",
+  "elvira": "An elegant 72-year-old lady with very short white hair, big round black glasses, blue eyes, a black turtleneck jumper and a large turquoise necklace.",
+  "silvianina": "An 11-year-old girl with black hair in two braids and a straight fringe, big dark brown eyes, a pale blue striped school smock.",
+  "amadorjoven": "A strong 38-year-old man with short black hair, a short neat black beard, thick black eyebrows, warm brown eyes, a cobalt blue cotton work jacket over a white t-shirt."
+ },
+ "escenas": [
+  {
+   "quien": [
+    "silvia"
+   ],
+   "dibujo": "The woman with the red blazer with a tense fake smile and frightened eyes, looking to the side, elegant living room with blurred dinner guests behind Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The woman with the red blazer smiles tensely, her smile slowly fades. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket sitting in a humble small kitchen with old tiles, looking straight at us, honest melancholic face, soft window light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket breathes slowly, melancholic. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  }
+ ]
+}

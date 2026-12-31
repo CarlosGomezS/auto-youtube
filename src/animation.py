@@ -179,7 +179,7 @@ def animate(plan: dict[str, Any], names: list[str], seed: int, drawings: Path, o
             clean = out / f"{name}-crudo.mp4"  # se guarda por si hay que retocarlo
             if not call([sys.executable, "-m", "src.sharpen", raw, clean, "modelos/nitidez.pth"], f"nitidez {name}"):
                 call(["ffmpeg", "-v", "error", "-y", "-i", raw, "-c:v", "libx264", "-crf", 12, "-pix_fmt", "yuv420p", clean], f"crudo {name}")
-            stretch(clean, out / f"{name}.mp4", vertical)
+            stretch(clean, out / f"{name}.mp4", vertical, max(1.6, 40 / frames))  # los cortos, más lentos: que la ida y vuelta dure más de 3 segundos
 
 
 def place(script: dict[str, Any], plan: dict[str, Any]) -> dict[str, Any]:
