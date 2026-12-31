@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-31T09:11:23+00:00",
+  "fecha": "2026-12-31T09:13:56+00:00",
   "buffer_fecha": "2026-12-31T08:03:18+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,8 +11,8 @@
     "short": {
       "youtube": {
         "videos": 3,
-        "visitas": 227,
-        "mediana": 64,
+        "visitas": 226,
+        "mediana": 62,
         "likes": 14,
         "comments": 0,
         "shares": 0,
@@ -45,7 +45,7 @@
       "suscriptores": 2320
     },
     "2026-12-31": {
-      "youtube": 7794,
+      "youtube": 7795,
       "tiktok": 0,
       "instagram": 0,
       "suscriptores": 2330
@@ -74,7 +74,7 @@
     "06": 1429.0,
     "07": 2311.0,
     "08": 925.0,
-    "10": 1053.0
+    "10": 1054.0
   },
   "dias_de_curva": 5,
   "horas": {
@@ -678,8 +678,8 @@
       {
         "dia": "2026-12-31",
         "videos": 3,
-        "mediana": 64,
-        "mejor": 163,
+        "mediana": 62,
+        "mejor": 164,
         "cerrado": false
       }
     ],
@@ -803,14 +803,14 @@
   ],
   "observa": {
     "videos": 0,
-    "visitas": 227,
+    "visitas": 226,
     "gestos": 14,
     "comentarios": 0,
     "curvas": 0,
     "horas": 64,
     "titulos": 4,
     "canales": 0,
-    "decisiones": 3
+    "decisiones": 4
   },
   "trozos": {
     "esperan": 0,
@@ -1296,7 +1296,7 @@
           "url": "https://youtu.be/ehAZB0_SmKg"
         },
         "tiktok": {
-          "days": 0.0,
+          "days": 0.1,
           "views": null,
           "sent": "2026-12-31T08:00:22.823Z",
           "updated": "2026-12-31T07:58:40.076Z",
@@ -1353,7 +1353,7 @@
       "networks": {
         "youtube": {
           "days": 0.15,
-          "views": 163,
+          "views": 164,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-31T05:39:26Z",
@@ -1419,7 +1419,7 @@
       "networks": {
         "youtube": {
           "days": 0.38,
-          "views": 64,
+          "views": 62,
           "likes": 3,
           "comments": 0,
           "sent": "2026-12-31T00:09:22Z",
