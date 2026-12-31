@@ -1,19 +1,19 @@
 {
-  "fecha": "2026-12-31T12:00:41+00:00",
-  "buffer_fecha": "2026-12-31T10:12:38+00:00",
+  "fecha": "2026-12-31T16:01:16+00:00",
+  "buffer_fecha": "2026-12-31T16:01:16+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
     "nombre": "Un Minuto para Sentir",
     "suscriptores": 2330,
-    "visitas": 41191
+    "visitas": 49170
   },
   "resumen": {
     "short": {
       "youtube": {
         "videos": 5,
-        "visitas": 273,
-        "mediana": 2,
-        "likes": 14,
+        "visitas": 341,
+        "mediana": 18,
+        "likes": 16,
         "comments": 0,
         "shares": 0,
         "saves": 0
@@ -26,6 +26,15 @@
         "comments": 0,
         "shares": 0,
         "saves": 0
+      },
+      "instagram": {
+        "videos": 5,
+        "visitas": 2327,
+        "mediana": 445,
+        "likes": 50,
+        "comments": 0,
+        "shares": 0,
+        "saves": 5
       }
     }
   },
@@ -54,7 +63,7 @@
       "suscriptores": 2320
     },
     "2026-12-31": {
-      "youtube": 7859,
+      "youtube": 7927,
       "tiktok": 272,
       "instagram": 0,
       "suscriptores": 2330
@@ -687,8 +696,8 @@
       {
         "dia": "2026-12-31",
         "videos": 7,
-        "mediana": 119,
-        "mejor": 224,
+        "mediana": 556,
+        "mejor": 692,
         "cerrado": false
       }
     ],
@@ -812,8 +821,8 @@
   ],
   "observa": {
     "videos": 0,
-    "visitas": 545,
-    "gestos": 17,
+    "visitas": 2940,
+    "gestos": 74,
     "comentarios": 0,
     "curvas": 0,
     "horas": 67,
@@ -923,7 +932,7 @@
   },
   "pedidos": {},
   "voz": {
-    "usadas": 6,
+    "usadas": 7,
     "tope": 20,
     "agotada": false
   },
@@ -994,16 +1003,9 @@
   "tendencias": {
     "short": [
       {
-        "titulo": "El Millonario en Silla de Ruedas se Enamora de su Enfermera | Historia de Amor y Superación",
-        "vistas": 69239,
-        "veces_lo_normal": 19.94,
-        "fecha": "2026-12-22",
-        "duracion": 87
-      },
-      {
         "titulo": "George Strait was at a farm store, watching a 74 year old farmer pacing by the shoe",
-        "vistas": 86985,
-        "veces_lo_normal": 107.79,
+        "vistas": 91036,
+        "veces_lo_normal": 137.72,
         "fecha": "2026-12-22",
         "duracion": 71
       },
@@ -1058,8 +1060,8 @@
       },
       {
         "titulo": "Aurora, el verdadero Amor. Tráiler 1, suscríbete la historia pronto en mi canal de YouTube.",
-        "vistas": 20693,
-        "veces_lo_normal": 13795.33,
+        "vistas": 21026,
+        "veces_lo_normal": 14017.33,
         "fecha": "2026-12-27",
         "duracion": 181
       },
@@ -1079,29 +1081,29 @@
       },
       {
         "titulo": "Cuatro HERMANOS Vendían Muebles… un SECUESTRO los DIVIDIÓ y Hoy son Dueños de tu HOSPITAL",
-        "vistas": 41346,
-        "veces_lo_normal": 15.15,
+        "vistas": 43146,
+        "veces_lo_normal": 39.55,
         "fecha": "2026-12-20",
         "duracion": 1452
       },
       {
         "titulo": "Dos HERMANOS Dividieron sus Hoteles de CANCÚN… y se PELEARON por un Terreno SIN MAR",
-        "vistas": 66150,
-        "veces_lo_normal": 19.05,
+        "vistas": 69272,
+        "veces_lo_normal": 30.65,
         "fecha": "2026-12-22",
         "duracion": 1407
       },
       {
         "titulo": "Ella iba todos los días. Su hermano, cuando podía",
-        "vistas": 486316,
-        "veces_lo_normal": 8.82,
+        "vistas": 514923,
+        "veces_lo_normal": 10.75,
         "fecha": "2026-12-28",
         "duracion": 51
       },
       {
         "titulo": "El pleito de hermanos que creó Adidas y Puma",
-        "vistas": 24093,
-        "veces_lo_normal": 131.66,
+        "vistas": 24110,
+        "veces_lo_normal": 131.75,
         "fecha": "2026-12-27",
         "duracion": 98
       },
@@ -1114,24 +1116,31 @@
       },
       {
         "titulo": "\"EL MILLONARIO QUE SE ENAMORO DE SU EMPLEADA\"              #AmorVerdadero.    #FinalInesperado",
-        "vistas": 24868,
-        "veces_lo_normal": 80.22,
+        "vistas": 25872,
+        "veces_lo_normal": 83.19,
         "fecha": "2026-12-29",
         "duracion": 181
       },
       {
         "titulo": "Le prohibió estudiar para que criara a sus hermanos… y un día la hija se fue.",
-        "vistas": 764326,
-        "veces_lo_normal": 41.14,
+        "vistas": 768550,
+        "veces_lo_normal": 48.33,
         "fecha": "2026-12-26",
         "duracion": 89
       },
       {
         "titulo": "Sus hermanos heredaron la casa y él una llave vieja #reflexionesdeldia",
-        "vistas": 71851,
-        "veces_lo_normal": 970.96,
+        "vistas": 71908,
+        "veces_lo_normal": 971.73,
         "fecha": "2026-12-26",
         "duracion": 177
+      },
+      {
+        "titulo": "¡Feliz Navidad 2026! 🎄 Una carta para ti 💌 Un abrazo convertido en palabras",
+        "vistas": 54004,
+        "veces_lo_normal": 44.78,
+        "fecha": "2026-12-20",
+        "duracion": 36
       }
     ],
     "long": [
@@ -1274,7 +1283,7 @@
       "text": "Mi maestra escribía mal aquella suma muy fácil, y los demás niños se reían. En aquella clase yo era el único que nunca abría la boca delante de nadie. Cada mañana ella cometía el mismo fallo absurdo con los números. Y cada mañana yo bajaba la mirada para no ver las risas de los demás. Hasta que un día no pude aguantar más y dije el resultado correcto en voz alta. Fueron mis primeras palabras en todo el curso escolar. Ella se giró despacio y me miró con los ojos llenos de lágrimas. Aquel error nunca fue un despiste; lo hacía solo para que yo me atreviera a hablar. Hoy soy yo el que enseña en esa misma escuela. Tengo una alumna que nunca habla. Y hoy, al llegar a la pizarra, me he equivocado a propósito.",
       "networks": {
         "youtube": {
-          "days": 0.02,
+          "days": 0.19,
           "views": 2,
           "likes": 0,
           "comments": 0,
@@ -1283,7 +1292,7 @@
           "url": "https://youtu.be/eWUcmrcl0kw"
         },
         "tiktok": {
-          "days": 0.1,
+          "days": 0.3,
           "views": 17,
           "sent": "2026-12-31T09:01:57.265Z",
           "updated": "2026-12-31T09:17:07.158Z",
@@ -1295,16 +1304,16 @@
           "watch": 0
         },
         "instagram": {
-          "days": 0.1,
-          "views": null,
+          "days": 0.3,
+          "views": 589,
           "sent": "2026-12-31T09:23:06.849Z",
-          "updated": "2026-12-31T08:27:25.501Z",
+          "updated": "2026-12-31T13:50:31.754Z",
           "url": "https://www.instagram.com/reel/Dhm5GyPPDQe/",
-          "likes": 0,
+          "likes": 13,
           "shares": 0,
-          "saves": 0,
+          "saves": 1,
           "comments": 0,
-          "watch": 0
+          "watch": 31.82
         }
       },
       "style": "recuerdo",
@@ -1339,8 +1348,8 @@
       "text": "Mi abuela soltaba un cable oculto de la vieja radio mientras mi abuelo dormía profundamente en la cama. Al amanecer ella decía que ya no sonaba, y él la desmontaba muy serio sobre la mesa. Yo la pillé una madrugada con las manos torpes junto al aparato de madera. Mi abuelo había sido electricista toda la vida, y desde que se jubiló se sentía inútil. Con cada soldadura recuperaba el pulso firme y el brillo exacto de su juventud. Años después se lo conté sonriendo despacio frente a un café caliente en la cocina. Él me miró con calma y me dijo que ya lo sabía desde el primer día de todos. Callaba porque le gustaba verla tan contenta al llevársela arreglada cada mañana.",
       "networks": {
         "youtube": {
-          "days": 0.02,
-          "views": 2,
+          "days": 0.19,
+          "views": 18,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-31T11:27:04Z",
@@ -1348,7 +1357,7 @@
           "url": "https://youtu.be/mJHbecR4K4Y"
         },
         "tiktok": {
-          "days": 0.2,
+          "days": 0.3,
           "views": 119,
           "sent": "2026-12-31T08:18:27.305Z",
           "updated": "2026-12-31T09:17:07.158Z",
@@ -1360,16 +1369,16 @@
           "watch": 18.91
         },
         "instagram": {
-          "days": 0.2,
-          "views": null,
+          "days": 0.3,
+          "views": 555,
           "sent": "2026-12-31T08:16:30.058Z",
-          "updated": "2026-12-31T08:15:14.021Z",
+          "updated": "2026-12-31T13:50:31.745Z",
           "url": "https://www.instagram.com/reel/DhmxnLCvEPR/",
-          "likes": 0,
+          "likes": 13,
           "shares": 0,
-          "saves": 0,
+          "saves": 1,
           "comments": 0,
-          "watch": 0
+          "watch": 29.58
         }
       },
       "style": "gesto",
@@ -1404,7 +1413,7 @@
       "text": "El abuelo de Alba oía perfectamente, y llevaba un audífono. Se lo ponía cada mañana, y salía a la calle tan orgulloso. Su mujer decía que era una tontería de viejo. Alba tenía seis años, y a ella sí le hacía falta uno. Pero no quería ponérselo, porque en el colegio la miraban raro. Una tarde, su abuelo fue a buscarla y le enseñó la oreja. Mira, Alba, le dijo. Yo también llevo uno. Ahora somos iguales. Desde aquel día se lo puso siempre, para parecerse a él. De mayor descubrió que el de su abuelo estaba apagado. Lo llevó quince años solo para que su nieta no se sintiera distinta. Ahora el abuelo se ha quedado sordo de verdad. Le daba tanta vergüenza ponerse el audífono que no quería salir de casa. Así que Alba se sentó a su lado y le enseñó el suyo. Mira, abuelo, le dijo ella. Ahora somos iguales.",
       "networks": {
         "youtube": {
-          "days": 0.17,
+          "days": 0.34,
           "views": 1,
           "likes": 0,
           "comments": 0,
@@ -1413,7 +1422,7 @@
           "url": "https://youtu.be/ehAZB0_SmKg"
         },
         "tiktok": {
-          "days": 0.2,
+          "days": 0.3,
           "views": 0,
           "sent": "2026-12-31T08:00:22.823Z",
           "updated": "2026-12-31T09:17:07.158Z",
@@ -1425,16 +1434,16 @@
           "watch": 0
         },
         "instagram": {
-          "days": 0.2,
-          "views": null,
+          "days": 0.3,
+          "views": 403,
           "sent": "2026-12-31T07:58:06.051Z",
-          "updated": "2026-12-31T07:57:09.476Z",
+          "updated": "2026-12-31T13:50:31.752Z",
           "url": "https://www.instagram.com/reel/DhmviTmJT_1/",
-          "likes": 0,
+          "likes": 5,
           "shares": 0,
-          "saves": 0,
+          "saves": 1,
           "comments": 0,
-          "watch": 0
+          "watch": 30.28
         }
       },
       "style": "gesto",
@@ -1469,8 +1478,8 @@
       "text": "Cada treinta y uno de diciembre, mi abuelo celebraba la Nochevieja a las seis de la tarde. Nos sentaba a todos con doce uvas delante. Y daba las campanadas golpeando una cacerola. Los vecinos decían que se le había ido la cabeza. Un año le pregunté por qué no esperábamos a las doce, como todos. Mi abuelo miró a mi madre, que ya se ponía el abrigo. Mi madre era panadera, y todas las Nocheviejas trabajaba de noche en el horno. A las doce, tu madre está sola, me dijo. Y yo no quiero que mi hija empiece ningún año sin su familia. Por eso, en mi casa, el año nuevo llegaba seis horas antes. El año pasado mi madre se jubiló, y por fin oyó las campanadas de verdad. No pudo comerse ni una uva, de tanto llorar. Mi abuelo la abrazó y le dijo: feliz año, hija. Hoy no tienes que irte.",
       "networks": {
         "youtube": {
-          "days": 0.26,
-          "views": 179,
+          "days": 0.43,
+          "views": 220,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-31T05:39:26Z",
@@ -1478,7 +1487,7 @@
           "url": "https://youtu.be/O1JXIXIqr-g"
         },
         "tiktok": {
-          "days": 0.3,
+          "days": 0.4,
           "views": 1,
           "sent": "2026-12-31T05:42:29.581Z",
           "updated": "2026-12-31T09:17:07.158Z",
@@ -1490,16 +1499,16 @@
           "watch": 1.67
         },
         "instagram": {
-          "days": 0.3,
-          "views": null,
+          "days": 0.4,
+          "views": 335,
           "sent": "2026-12-31T05:40:11.638Z",
-          "updated": "2026-12-31T05:39:15.208Z",
+          "updated": "2026-12-31T13:50:31.750Z",
           "url": "https://www.instagram.com/reel/DhmfwT1I853/",
-          "likes": 0,
+          "likes": 8,
           "shares": 0,
-          "saves": 0,
+          "saves": 1,
           "comments": 0,
-          "watch": 0
+          "watch": 23.35
         }
       },
       "style": "recuerdo",
@@ -1535,16 +1544,16 @@
       "text": "Cada mañana, mi abuelo se presentaba a su propia mujer. Se peinaba, se ponía pajarita y cogía una margarita. Buenos días, le decía. Me llamo Julián. ¿Puedo sentarme con usted? Llevaban cincuenta años casados, pero mi abuela Carmen había perdido la memoria. No sabía quién era aquel señor tan elegante. Él le contaba chistes, y ella se reía como una niña. Luego mi abuelo salía al pasillo a llorar, para que ella no lo viera. Le pregunté por qué no le decía que era su marido. Porque se asusta, me dijo. Prefiero que me conozca otra vez, cada día. Un día se puso enfermo y no pudo ir a verla. A la mañana siguiente volvió con su margarita y empezó: Buenos días, me llamo... Julián, dijo ella. Ayer no vino usted. Y lo eché mucho de menos. Mi abuela nunca recordó que aquel hombre era su marido. Pero se había vuelto a enamorar de él.",
       "networks": {
         "youtube": {
-          "days": 0.49,
-          "views": 89,
-          "likes": 3,
+          "days": 0.66,
+          "views": 100,
+          "likes": 5,
           "comments": 0,
           "sent": "2026-12-31T00:09:22Z",
           "public": true,
           "url": "https://youtu.be/EgTeWX8VC0c"
         },
         "tiktok": {
-          "days": 0.5,
+          "days": 0.7,
           "views": 135,
           "sent": "2026-12-31T00:14:09.628Z",
           "updated": "2026-12-31T09:17:07.158Z",
@@ -1556,16 +1565,16 @@
           "watch": 12.44
         },
         "instagram": {
-          "days": 0.5,
-          "views": null,
+          "days": 0.7,
+          "views": 445,
           "sent": "2026-12-31T00:13:37.437Z",
-          "updated": "2026-12-31T00:08:54.742Z",
+          "updated": "2026-12-31T13:50:31.751Z",
           "url": "https://www.instagram.com/reel/Dhl6MX4h5R4/",
-          "likes": 0,
+          "likes": 11,
           "shares": 0,
-          "saves": 0,
+          "saves": 1,
           "comments": 0,
-          "watch": 0
+          "watch": 33.7
         }
       },
       "style": "gesto",
@@ -1600,7 +1609,7 @@
       "text": "Cada mañana, mi abuelo se presentaba a su propia mujer. Se peinaba, se ponía pajarita y cogía una margarita. Buenos días, le decía. Me llamo Julián. ¿Puedo sentarme con usted? Llevaban cincuenta años casados, pero mi abuela Carmen había perdido la memoria. No sabía quién era aquel señor tan elegante. Él le contaba chistes, y ella se reía como una niña. Luego mi abuelo salía al pasillo a llorar, para que ella no lo viera. Le pregunté por qué no le decía que era su marido. Porque se asusta, me dijo. Prefiero que me conozca otra vez, cada día. Un día se puso enfermo y no pudo ir a verla. A la mañana siguiente volvió con su margarita y empezó: Buenos días, me llamo... Julián, dijo ella. Ayer no vino usted. Y lo eché mucho de menos. Mi abuela nunca recordó que aquel hombre era su marido. Pero se había vuelto a enamorar de él.",
       "networks": {
         "tiktok": {
-          "days": 0.6,
+          "days": 0.8,
           "views": null,
           "sent": "2026-12-30T20:42:16.146Z",
           "updated": "2026-12-30T20:40:33.406Z",
@@ -1612,7 +1621,7 @@
           "watch": 0
         },
         "instagram": {
-          "days": 0.6,
+          "days": 0.8,
           "views": null,
           "sent": "2026-12-30T20:40:00.614Z",
           "updated": "2026-12-30T20:39:02.481Z",
