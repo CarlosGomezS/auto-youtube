@@ -1,14 +1,14 @@
 {
   "short": {
-    "resumen": "El único vídeo probado con muñecos animados tuvo un resultado dentro de lo normal (nota 0.0, 137 visitas), por lo que la apuesta de que la animación aumentaría por sí sola los «me gusta» o la retención no se ha cumplido. Debido a que la tabla de ventajas no contiene datos acumulados suficientes y falta el análisis de aguante por tramos, la sección de recomendaciones basadas en datos propios queda en pausa y las pruebas se basan en los mecanismos de vídeos ajenos con alto éxito.",
+    "resumen": "Con solo un vídeo en el canal (nota 0.0 y 135 visitas), la tabla de ventajas está vacía, por lo que no hay datos propios suficientes para fijar pautas definitivas de repetir o evitar. La apuesta del autor falló: los muñecos animados no mejoraron las métricas por sí solos frente al material de archivo. Las recomendaciones de prueba se basan en los mecanismos observados en vídeos ajenos con alto rendimiento en YouTube.",
     "repetir": [],
     "evitar": [],
     "probar": [
-      "Historias de conflictos de herencia o propiedades entre hermanos que ocultan una razón protectora.",
-      "Reencuentros emotivos tras años de separación provocados por un animal o un objeto del pasado.",
-      "Decisiones extremas de un progenitor que parecen injustas pero buscan la superación de sus hijos.",
-      "Costumbres infantiles compartidas entre familiares que reaparecen años después en una situación crítica.",
-      "Un desconocido de posición acomodada que ayuda en secreto a cumplir el último deseo de una persona mayor"
+      "Historias de conflictos de herencia o reparto entre hermanos donde la decisión parece injusta pero busca proteger un secreto.",
+      "Reencuentros emotivos propiciados por un animal o un objeto antiguo que revela la verdadera relación entre dos personas.",
+      "Decisiones drásticas o prohibiciones de un progenitor que parecen crueles pero ocultan un sacrificio por el futuro del hijo.",
+      "Un personaje acomodado que ayuda en secreto a cumplir el último deseo de una persona mayor vulnerable.",
+      "Rutinas diarias o promesas mantenidas durante años por un familiar que encierran una muestra de amor silenciosa."
     ],
     "nuevo": [],
     "confirmado": [],
@@ -17,15 +17,15 @@
     "date": "2026-12-31"
   },
   "long": {
-    "resumen": "No existen vídeos propios puntuados ni ventajas medidas en la base de datos al no haber métricas registradas del canal. El análisis de pruebas se fundamenta exclusivamente en los vídeos ajenos de éxito en YouTube con duraciones de 15 a 30 minutos y en los títulos fijados por el dueño sobre sacrificios íntimos sostenidos en el tiempo.",
+    "resumen": "No hay vídeos propios puntuados ni ventajas registradas en la base de datos para medir el rendimiento del canal. El análisis se fundamenta en los vídeos ajenos de larga duración (15 a 30 minutos) de mayor éxito y en las decisiones de títulos fijadas por el dueño, centradas en secretos familiares prolongados y justicia moral.",
     "repetir": [],
     "evitar": [],
     "probar": [
-      "Titular incluyendo entre comillas una frase de desprecio familiar seguida de una reacción drástica e irrevocable, porque activa la indignación inmediata y la curiosidad por el desenlace.",
-      "Arrancar la historia con el protagonista escuchando casualmente cómo sus allegados planean aprovecharse de su dinero o herencia, porque legitima moralmente la ruptura posterior y retiene a la audiencia.",
-      "Plantear como misterio central una contradicción material evidente, como una persona viviendo en la precariedad pese a tener recursos enviados, porque obliga al espectador a querer resolver el engaño.",
-      "Construir el núcleo emotivo sobre una costumbre inexplicable mantenida durante más de una década por un anciano, porque despierta ternura y asegura un clímax conmovedor al revelarse su razón de ser.",
-      "Resolver la traición familiar mediante una retirada económica silenciosa y definitiva sin discusiones violentas, porque produce una satisfacción de justicia poética limpia."
+      "Enmarcar el título en una frase de rechazo familiar directo entre comillas seguida de una respuesta drástica e irreversible, porque despierta indignación inmediata y necesidad de ver la resolución.",
+      "Plantear el enigma central sobre un sacrificio oculto sostenido por muchos años, como pagar un inmueble deshabitado o enviar recursos no aprovechados, porque genera un clímax de alta potencia emotiva.",
+      "Introducir el punto de giro mediante una conversación telefónica escuchada por casualidad donde se revela una traición, porque engancha de inmediato al espectador buscando justicia.",
+      "Centrar la trama entrañable en un hábito incomprensible de una persona mayor revelado al final por su nieta o hijo, porque conecta profundamente con el afecto familiar y la nostalgia.",
+      "Resolver el conflicto mediante una retirada de apoyo financiero o un cambio testamentario silencioso y definitivo, porque ofrece una satisfacción de justicia moral limpia sin caer en agresividad."
     ],
     "nuevo": [],
     "confirmado": [],
