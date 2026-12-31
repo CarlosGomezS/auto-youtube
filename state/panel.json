@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-31T22:51:01+00:00",
+  "fecha": "2026-12-31T22:51:32+00:00",
   "buffer_fecha": "2026-12-31T22:11:16+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,8 +11,8 @@
     "short": {
       "youtube": {
         "videos": 8,
-        "visitas": 587,
-        "mediana": 9.5,
+        "visitas": 572,
+        "mediana": 9.0,
         "likes": 27,
         "comments": 0,
         "shares": 0,
@@ -839,7 +839,7 @@
   ],
   "observa": {
     "videos": 0,
-    "visitas": 3188,
+    "visitas": 3173,
     "gestos": 85,
     "comentarios": 0,
     "curvas": 0,
@@ -1317,7 +1317,7 @@
       "networks": {
         "youtube": {
           "days": 0.24,
-          "views": 6,
+          "views": 5,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-31T17:03:16Z",
@@ -1449,7 +1449,7 @@
       "networks": {
         "youtube": {
           "days": 0.28,
-          "views": 11,
+          "views": 10,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-31T16:06:05Z",
@@ -1557,7 +1557,7 @@
       "text": "Mi maestra escribía mal aquella suma muy fácil, y los demás niños se reían. En aquella clase yo era el único que nunca abría la boca delante de nadie. Cada mañana ella cometía el mismo fallo absurdo con los números. Y cada mañana yo bajaba la mirada para no ver las risas de los demás. Hasta que un día no pude aguantar más y dije el resultado correcto en voz alta. Fueron mis primeras palabras en todo el curso escolar. Ella se giró despacio y me miró con los ojos llenos de lágrimas. Aquel error nunca fue un despiste; lo hacía solo para que yo me atreviera a hablar. Hoy soy yo el que enseña en esa misma escuela. Tengo una alumna que nunca habla. Y hoy, al llegar a la pizarra, me he equivocado a propósito.",
       "networks": {
         "youtube": {
-          "days": 0.47,
+          "days": 0.48,
           "views": 6,
           "likes": 1,
           "comments": 0,
@@ -1622,7 +1622,7 @@
       "text": "Mi abuela soltaba un cable oculto de la vieja radio mientras mi abuelo dormía profundamente en la cama. Al amanecer ella decía que ya no sonaba, y él la desmontaba muy serio sobre la mesa. Yo la pillé una madrugada con las manos torpes junto al aparato de madera. Mi abuelo había sido electricista toda la vida, y desde que se jubiló se sentía inútil. Con cada soldadura recuperaba el pulso firme y el brillo exacto de su juventud. Años después se lo conté sonriendo despacio frente a un café caliente en la cocina. Él me miró con calma y me dijo que ya lo sabía desde el primer día de todos. Callaba porque le gustaba verla tan contenta al llevársela arreglada cada mañana.",
       "networks": {
         "youtube": {
-          "days": 0.47,
+          "days": 0.48,
           "views": 186,
           "likes": 9,
           "comments": 0,
@@ -1819,7 +1819,7 @@
       "networks": {
         "youtube": {
           "days": 0.95,
-          "views": 135,
+          "views": 122,
           "likes": 5,
           "comments": 0,
           "sent": "2026-12-31T00:09:22Z",
