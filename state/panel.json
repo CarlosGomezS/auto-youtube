@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-31T09:10:40+00:00",
+  "fecha": "2026-12-31T09:11:23+00:00",
   "buffer_fecha": "2026-12-31T08:03:18+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,8 +11,8 @@
     "short": {
       "youtube": {
         "videos": 3,
-        "visitas": 228,
-        "mediana": 65,
+        "visitas": 227,
+        "mediana": 64,
         "likes": 14,
         "comments": 0,
         "shares": 0,
@@ -678,7 +678,7 @@
       {
         "dia": "2026-12-31",
         "videos": 3,
-        "mediana": 65,
+        "mediana": 64,
         "mejor": 163,
         "cerrado": false
       }
@@ -803,7 +803,7 @@
   ],
   "observa": {
     "videos": 0,
-    "visitas": 228,
+    "visitas": 227,
     "gestos": 14,
     "comentarios": 0,
     "curvas": 0,
@@ -1419,7 +1419,7 @@
       "networks": {
         "youtube": {
           "days": 0.38,
-          "views": 65,
+          "views": 64,
           "likes": 3,
           "comments": 0,
           "sent": "2026-12-31T00:09:22Z",

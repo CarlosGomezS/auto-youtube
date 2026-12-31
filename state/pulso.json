@@ -1179,11 +1179,11 @@
     "youtube:S2ZvW42b-mA": 832,
     "youtube:zpOJPJ2pdyk": 2,
     "youtube:vD4FSlgEsqQ": 1,
-    "youtube:EgTeWX8VC0c": 65,
+    "youtube:EgTeWX8VC0c": 64,
     "youtube:O1JXIXIqr-g": 163,
     "youtube:ehAZB0_SmKg": 0
   },
-  "fecha": "2026-12-31T09:10:40+00:00",
+  "fecha": "2026-12-31T09:11:23+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -1502,7 +1502,7 @@
     "EgTeWX8VC0c": {
       "dia": "2026-12-31",
       "forma": "short",
-      "vistas": 65,
+      "vistas": 64,
       "cerrado": false
     },
     "O1JXIXIqr-g": {
