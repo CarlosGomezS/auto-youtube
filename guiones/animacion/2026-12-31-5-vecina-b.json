@@ -1,0 +1,36 @@
+{
+ "nombre": "2026-12-31-5-vecina-b",
+ "formato": "vertical",
+ "personajes": {
+  "ernesto": "A kind 66-year-old man with short grey hair, thick grey eyebrows, a grey moustache, sad light brown eyes, an olive green knitted waistcoat over a cream shirt.",
+  "vecina": "A grumpy but tender 74-year-old woman with short curly white hair, thin white eyebrows, big blue eyes, small pearl earrings, a lilac knitted cardigan."
+ },
+ "modelo": {
+  "ernesto": "julian",
+  "vecina": "carmen"
+ },
+ "portada": {
+  "quien": [
+   "vecina",
+   "ernesto"
+  ],
+  "dibujo": "The old lady with the lilac cardigan and the man with the olive waistcoat face to face on a warm stairwell, she frowns with wet eyes, he looks at her with a tender surprised smile. Very large faces in the upper half of the frame. Close-up, closed mouths, no hands visible."
+ },
+ "escenas": [
+  {
+   "quien": [
+    "ernesto"
+   ],
+   "dibujo": "The man with the olive waistcoat lying in bed, head on a white pillow, a beige blanket up to his chest, tired face, natural pale skin, grey hair, eyes half open, soft neutral grey morning light, warm wooden headboard. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The man with the olive waistcoat breathes slowly, tired, the blanket rises gently. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "ernesto",
+    "vecina"
+   ],
+   "dibujo": "The man with the olive waistcoat on the left with a playful fake frown, and the old lady with the lilac cardigan on the right with a wide closed-mouth smile, lips together, no teeth, happy wet eyes, looking at each other at an open wooden door, golden warm light. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old lady with the lilac cardigan smiles wider and wider, happy, while the man with the olive waistcoat keeps a playful frown. One single gentle gesture. Lips stay pressed together all the time."
+  }
+ ]
+}
