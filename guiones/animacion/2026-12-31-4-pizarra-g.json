@@ -1,0 +1,126 @@
+{
+ "nombre": "2026-12-31-4-pizarra-g",
+ "formato": "vertical",
+ "personajes": {
+  "maestra": "A sweet 48-year-old woman with chestnut hair in a loose messy bun, thin chestnut eyebrows, round red glasses, green eyes, a coral pink knitted cardigan over a white blouse.",
+  "nino": "A shy 7-year-old boy with straight dark brown hair with a long fringe, thin dark eyebrows, very big sad dark brown eyes, a navy blue and white striped knitted jumper.",
+  "companero": "A cheeky 7-year-old boy with curly ginger hair, ginger eyebrows, green eyes, many freckles, a bright yellow polo shirt.",
+  "maestro": "A 36-year-old man with dark brown hair with a side fringe, a short dark brown beard, dark brown eyes, a navy blue knitted cardigan over a white shirt.",
+  "alumna": "A shy 7-year-old girl with brown skin, black curly hair in two puffy buns, very big black eyes, a purple knitted jumper."
+ },
+ "modelo": {
+  "maestra": "carmen",
+  "nino": "lucia",
+  "companero": "lucia",
+  "maestro": "julian",
+  "alumna": "lucia"
+ },
+ "portada": {
+  "quien": [
+   "maestra",
+   "nino"
+  ],
+  "dibujo": "The teacher with the red glasses and the shy boy with the striped jumper face to face very close, very large faces in the upper half of the frame, she looks at him with happy tears on her cheeks and a tender smile, he looks at her with a shy proud smile, golden classroom light. Close-up, no hands visible."
+ },
+ "escenas": [
+  {
+   "quien": [
+    "maestra"
+   ],
+   "dibujo": "The teacher with the red glasses in front of a plain empty green blackboard, pretending to be distracted, innocent smile, looking to the side, sunny old classroom Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The teacher with the red glasses smiles innocently and looks to the side. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "companero"
+   ],
+   "dibujo": "The red-haired boy with the yellow polo in a sunny old classroom, laughing with a mocking closed-mouth grin, cheeks puffed, looking to the side, other children blurred behind Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The red-haired boy with the yellow polo holds back his laughter. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "nino"
+   ],
+   "dibujo": "The shy boy with the striped jumper alone at a wooden school desk, very shy sad face, lips pressed together, looking at us from under his fringe, old classroom Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The shy boy with the striped jumper breathes softly, shy, lips together. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "maestra"
+   ],
+   "dibujo": "The teacher with the red glasses thoughtful in front of a plain empty green blackboard, a small secret smile, looking sideways, morning light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The teacher with the red glasses smiles slightly, looking sideways. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "nino"
+   ],
+   "dibujo": "The shy boy with the striped jumper at a wooden school desk looking down sadly, laughing children blurred far behind, old classroom Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The shy boy with the striped jumper lowers his eyes sadly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "nino"
+   ],
+   "dibujo": "The shy boy with the striped jumper in an old classroom, suddenly brave, eyes wide open, red cheeks, chin up, looking straight ahead Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The shy boy with the striped jumper breathes in deeply, brave and nervous. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "companero"
+   ],
+   "dibujo": "The red-haired boy with the yellow polo astonished, wide open eyes, eyebrows up, closed mouth, looking to the side, old classroom Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The red-haired boy with the yellow polo looks astonished. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "nino"
+   ],
+   "dibujo": "The shy boy with the striped jumper surprised at himself, eyes shining, a tiny shy smile beginning, sunny classroom Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The shy boy with the striped jumper begins to smile shyly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "maestra"
+   ],
+   "dibujo": "The teacher with the red glasses looking at us with eyes full of tears, deeply moved tender smile, plain empty green blackboard behind her, golden light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The teacher with the red glasses smiles, moved, her eyes shine with tears. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "maestra",
+    "nino"
+   ],
+   "dibujo": "The teacher with the red glasses at the same height as the shy boy with the striped jumper, looking at each other very close, she smiles with tears on her cheeks, he smiles proudly, empty golden classroom Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They smile at each other tenderly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "maestro"
+   ],
+   "dibujo": "The male teacher with the navy cardigan in a sunny classroom, plain empty green blackboard behind him, kind calm closed-mouth smile, looking at us Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The male teacher with the navy cardigan smiles calmly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "alumna"
+   ],
+   "dibujo": "The little girl with the purple jumper alone at a wooden school desk, very shy sad eyes, lips pressed together, looking down, sunny classroom Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The little girl with the purple jumper breathes softly, shy, looking down. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "maestro"
+   ],
+   "dibujo": "The male teacher with the navy cardigan looking sideways with a tender secret smile and shining eyes, plain empty green blackboard behind him, golden light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The male teacher with the navy cardigan smiles tenderly, his eyes shine. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  },
+  {
+   "quien": [
+    "alumna"
+   ],
+   "dibujo": "The little girl with the purple jumper in a sunny classroom, raising her eyes with surprise and a tiny brave smile beginning, golden light on her face Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The little girl with the purple jumper raises her eyes and begins to smile. Lips stay pressed together all the time, only the eyes and eyebrows move slightly."
+  }
+ ]
+}
