@@ -1083,7 +1083,7 @@
       "suscriptores": 2320
     },
     "2026-12-31": {
-      "youtube": 7109,
+      "youtube": 7233,
       "tiktok": 0,
       "instagram": 0,
       "suscriptores": 2330
@@ -1099,7 +1099,7 @@
     "tiktok:RO8H-y46srs": 2,
     "youtube:AUsOnP5aQng": 1409,
     "tiktok:AUsOnP5aQng": 832,
-    "youtube:YlHgsBNRkts": 836,
+    "youtube:YlHgsBNRkts": 838,
     "tiktok:YlHgsBNRkts": 736,
     "youtube:EAH4DHJD0tY": 135,
     "tiktok:EAH4DHJD0tY": 733,
@@ -1130,10 +1130,10 @@
     "youtube:eKWcHKd5VR0": 210,
     "youtube:JHY4L40oAYs": 1224,
     "youtube:iGE87Eiep04": 977,
-    "youtube:Xl_SV3MXMt8": 22103,
-    "youtube:Q9J15kcVeIk": 103,
+    "youtube:Xl_SV3MXMt8": 22152,
+    "youtube:Q9J15kcVeIk": 105,
     "youtube:flh1QsSgCUk": 1021,
-    "youtube:xKTvh_CwdJs": 1891,
+    "youtube:xKTvh_CwdJs": 1892,
     "youtube:bLvpAyKhOZQ": 468,
     "youtube:P3O39IgY0fs": 1,
     "tiktok:eKWcHKd5VR0": 75,
@@ -1156,12 +1156,12 @@
     "instagram:WY5NA8mEEJ0": 9,
     "instagram:GcwD6iIbqnE": 6,
     "youtube:GcwD6iIbqnE": 4476,
-    "youtube:WY5NA8mEEJ0": 252,
+    "youtube:WY5NA8mEEJ0": 253,
     "youtube:O2QDc7WGLoo": 5,
     "youtube:CgyXhPWPa_w": 1,
-    "youtube:niha8r0-vHE": 1069,
+    "youtube:niha8r0-vHE": 1066,
     "youtube:uRmjPX248zk": 435,
-    "youtube:I_-xz7Ez2dc": 304,
+    "youtube:I_-xz7Ez2dc": 305,
     "instagram:niha8r0-vHE": 3,
     "tiktok:niha8r0-vHE": 499,
     "tiktok:GcwD6iIbqnE": 57,
@@ -1169,21 +1169,21 @@
     "instagram:uRmjPX248zk": 18,
     "instagram:I_-xz7Ez2dc": 3,
     "tiktok:I_-xz7Ez2dc": 576,
-    "youtube:nmkueKSxwaM": 416,
-    "youtube:awJKQ5OfJ0s": 1451,
-    "youtube:0VwUKnq9uJ8": 43,
+    "youtube:nmkueKSxwaM": 420,
+    "youtube:awJKQ5OfJ0s": 1456,
+    "youtube:0VwUKnq9uJ8": 46,
     "youtube:_7P_XhnHkvs": 3,
-    "youtube:5qLboNVWVs4": 453,
-    "youtube:mUVaffIPTIs": 5649,
-    "youtube:YNSKhtWpV_4": 305,
-    "youtube:S2ZvW42b-mA": 770,
+    "youtube:5qLboNVWVs4": 455,
+    "youtube:mUVaffIPTIs": 5662,
+    "youtube:YNSKhtWpV_4": 319,
+    "youtube:S2ZvW42b-mA": 789,
     "youtube:zpOJPJ2pdyk": 2,
     "youtube:vD4FSlgEsqQ": 1,
-    "youtube:EgTeWX8VC0c": 68,
-    "youtube:O1JXIXIqr-g": 75,
+    "youtube:EgTeWX8VC0c": 64,
+    "youtube:O1JXIXIqr-g": 83,
     "youtube:ehAZB0_SmKg": 0
   },
-  "fecha": "2026-12-31T08:03:18+00:00",
+  "fecha": "2026-12-31T08:09:56+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -1247,7 +1247,7 @@
     "2026-12-31T02": 659.0,
     "2026-12-31T06": 660.0,
     "2026-12-31T07": 640.0,
-    "2026-12-31T09": 844.0
+    "2026-12-31T09": 968.0
   },
   "desconectadas": [],
   "avisados": {},
@@ -1441,19 +1441,19 @@
     "nmkueKSxwaM": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 416,
+      "vistas": 420,
       "cerrado": false
     },
     "awJKQ5OfJ0s": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 1451,
+      "vistas": 1456,
       "cerrado": false
     },
     "0VwUKnq9uJ8": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 43,
+      "vistas": 46,
       "cerrado": false
     },
     "_7P_XhnHkvs": {
@@ -1465,25 +1465,25 @@
     "5qLboNVWVs4": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 453,
+      "vistas": 455,
       "cerrado": false
     },
     "mUVaffIPTIs": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 5649,
+      "vistas": 5662,
       "cerrado": false
     },
     "YNSKhtWpV_4": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 305,
+      "vistas": 319,
       "cerrado": false
     },
     "S2ZvW42b-mA": {
       "dia": "2026-12-30",
       "forma": "short",
-      "vistas": 770,
+      "vistas": 789,
       "cerrado": false
     },
     "zpOJPJ2pdyk": {
@@ -1501,13 +1501,13 @@
     "EgTeWX8VC0c": {
       "dia": "2026-12-31",
       "forma": "short",
-      "vistas": 68,
+      "vistas": 64,
       "cerrado": false
     },
     "O1JXIXIqr-g": {
       "dia": "2026-12-31",
       "forma": "short",
-      "vistas": 75,
+      "vistas": 83,
       "cerrado": false
     },
     "ehAZB0_SmKg": {
