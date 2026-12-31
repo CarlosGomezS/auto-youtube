@@ -136,6 +136,7 @@ render:
 
 upload:
   privacy_status: public   # private | unlisted | public
+  only_dolls: true             # Carlos, 31/12/2026: solo vídeos con muñecos animados; si no hay ninguno hecho, no se publica nada
   works_without_search: true   # sin cuota de búsqueda, inventa la historia igualmente
   category_id: 22          # 22 gente y blogs, 27 educación, 28 ciencia y tecnología, 24 entretenimiento
   language_code: es

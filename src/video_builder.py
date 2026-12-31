@@ -214,6 +214,7 @@ def build_video(script: dict[str, Any], cfg: dict[str, Any], output: Path, workd
         query = script["scenes"][scene]["visual_query"]
         for _ in range(3):  # si un clip está corrupto se prueba con otro
             source, kind = library.get(query, i, scene)
+            visuals.only_own(source, script["scenes"][scene].get("clips") or [])
             try:
                 render_shot(source, kind, frames, size, fps, segment, i)
                 break

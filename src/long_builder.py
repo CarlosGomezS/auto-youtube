@@ -272,7 +272,9 @@ def story_clips(chapters: list[dict[str, Any]], ends: list[float], total: float,
         for i, (scene, _) in enumerate(shots):
             while sum(not f.done() for f in futures) >= WORKERS + 2:  # no llenar el disco de clips en espera
                 next(f for f in futures if not f.done()).result()
-            futures.append(pool.submit(work, i, *library.get(scenes[scene][1], i, scene)))
+            source, kind = library.get(scenes[scene][1], i, scene)
+            visuals.only_own(source, names[scene] if scene < len(names) else [])
+            futures.append(pool.submit(work, i, source, kind))
         for future in futures:
             future.result()
     if cfg["visuals"]["provider"] != "offline" and library.generated > len(shots) * 0.2:

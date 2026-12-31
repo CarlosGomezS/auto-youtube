@@ -143,6 +143,12 @@ class Offline:
 PROVIDERS = {"pexels": Pexels, "pixabay": Pixabay, "offline": Offline}
 
 
+def only_own(source: Path, clips: list[str]) -> None:
+    """En una historia de muñecos, si un clip suyo no llega, se para todo: antes ningún vídeo que uno con una foto en medio."""
+    if clips and all(c.startswith("d:") for c in clips) and not source.name.startswith("propio"):
+        raise RuntimeError(f"No se ha podido usar {clips[0]}: el vídeo no se hace para no poner otra imagen en su lugar")
+
+
 def own_cover(script: dict[str, Any], workdir: Path) -> Path | None:
     """El dibujo de la portada, si la historia trae uno. Si no se puede descargar, el vídeo sale con la portada de siempre."""
     if not script.get("cover"):

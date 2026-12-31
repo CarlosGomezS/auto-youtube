@@ -26,6 +26,9 @@ directamente, sin preguntarle.
    solo se hacen 4 cortos, y se da la salida a los dos largos ya hechos.
 9. Un solo lanzamiento cada vez de «Shorts»: comprobar antes que no hay otro en marcha o en espera, y después que el turno nuevo es el propio.
 
+10. **Solo muñecos** (Carlos, 31/12): ni un vídeo con fotos, pase lo que pase. Si no da tiempo o se acaba el uso, ese día no sale y ya está. El programa ya no publica nada que no sea entero de clips
+    animados, así que el «plan B con fotos» que se menciona más abajo ya no existe.
+
 ## El orden de la noche
 
 1. Escribir la historia y montar su guion (`COMO_SE_ESCRIBEN.md`, apartados 1 a 3).

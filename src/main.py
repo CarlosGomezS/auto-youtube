@@ -72,7 +72,13 @@ def choose_and_write(cfg: dict[str, Any], generator: ScriptGenerator | LongScrip
     return None
 
 
-def ready_script(state: StateStore, folder: str = "guiones") -> tuple[Idea, dict[str, Any]] | None:
+def all_dolls(script: dict[str, Any]) -> bool:
+    """Si todas las escenas son clips animados propios: ni una foto ni un dibujo quieto."""
+    rows = [s.get("clips") or [] for s in script["scenes"]] if "scenes" in script else [c for chapter in script["chapters"] for c in (chapter.get("clips") or [[]])]
+    return bool(rows) and all(row and all(c.startswith("d:") and c.endswith(".mp4") for c in row) for row in rows)
+
+
+def ready_script(state: StateStore, folder: str = "guiones", only_dolls: bool = False) -> tuple[Idea, dict[str, Any]] | None:
     """Una historia ya escrita y revisada en guiones/, si queda alguna sin usar. Va antes que las que se inventan solas."""
     used = {e.get("title") for e in changes.apply(state.entries) if e["status"] not in ("rejected", "dry_run") and not e.get("cancelled")}
     rehearsal = os.environ.get("GUION", "").strip()  # ensayar una concreta, sin subirla
@@ -88,6 +94,9 @@ def ready_script(state: StateStore, folder: str = "guiones") -> tuple[Idea, dict
             errors = workshop.check(script, "short" if "scenes" in script else "long")
             if errors:  # mejor otra historia que un vídeo mal hecho
                 log.warning("%s no está bien y se salta: %s", path.name, "; ".join(errors[:5]))
+                continue
+            if only_dolls and not all_dolls(script):
+                log.warning("%s se salta: no está hecha entera con muñecos animados", path.name)
                 continue
             log.info("Historia ya escrita: %s", path.name)
             return Idea(topic=script["topic"], angle=script["original_angle"], why_now="Historia preparada", field_name=script.pop("field", ""), interest=10), script
@@ -246,7 +255,11 @@ def run(cfg: dict[str, Any], output: Path) -> int:
     only_text = os.environ.get("SOLO_GUION") == "true"  # Gemini escribe varias y se elige una: ni voz, ni vídeo, ni subida
     if only_text and os.environ.get("NOTA", "").strip():
         generator.lessons = {**(generator.lessons or {}), "indicaciones_del_dueño_del_canal": os.environ["NOTA"].strip()[:600]}
-    written = ready_script(state, "guiones" if form == "long" else "guiones/cortos") if not order and not only_text else None
+    written = ready_script(state, "guiones" if form == "long" else "guiones/cortos", opts.get("only_dolls", False)) if not order and not only_text else None
+    if opts.get("only_dolls") and not written and not only_text:
+        log.info("No hay ningún vídeo de muñecos preparado: no se publica nada")
+        summarize(["### Nada que hacer: no hay ningún vídeo de muñecos preparado, y no se publican de otro tipo"])
+        return 0
     if written:
         ideas, style = [], written[1].pop("style", style)
         if form == "short":

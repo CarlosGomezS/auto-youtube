@@ -66,3 +66,17 @@ def test_smooth_keeps_only_the_first_frames(tmp_path):
     assert animation.main(["suavizar", str(source), str(target), "9"]) == 0
     size = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=width,height:format=duration", "-of", "csv=p=0", str(target)], capture_output=True, text=True).stdout.split()
     assert size[0] == "1080,1920" and 2.8 < float(size[1]) < 3.8
+
+
+def test_only_dolls_are_published(tmp_path):
+    from pathlib import Path
+
+    from src import main, visuals
+    clip = "d:clips-x/001.mp4"
+    assert main.all_dolls({"scenes": [{"clips": [clip]}]}) and main.all_dolls({"chapters": [{"clips": [[clip], [clip]]}]})
+    for bad in ({"scenes": [{"clips": [clip]}, {"clips": ["v12"]}]}, {"scenes": [{}]}, {"scenes": [{"clips": ["d:dibujos-x/001.png"]}]}, {"chapters": [{"paragraphs": ["a"]}]}):
+        assert not main.all_dolls(bad)
+    visuals.only_own(Path("propio_001.mp4"), [clip])
+    visuals.only_own(Path("clip_001.mp4"), ["v12"])
+    with pytest.raises(RuntimeError):
+        visuals.only_own(Path("clip_001.mp4"), [clip])
