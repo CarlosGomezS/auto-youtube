@@ -17,7 +17,8 @@ directamente, sin preguntarle.
 4. Poner los clips en el guion, comprobar y subirlo.
 5. Con los seis listos (o los que haya), `guiones/LISTO`. Al acabar, revisar los vídeos.
 
-Se trabaja en cadena: en cuanto esté el plan de un corto se lanza, y mientras se dibuja se escribe la siguiente historia. Primero los cortos, que salen antes.
+Se trabaja en cadena: en cuanto esté el plan de un corto se lanza, y mientras se dibuja se escribe la siguiente historia. Primero los cortos, que salen antes. **Ninguna máquina para los
+largos (ni dibujos ni clips) mientras a los 4 cortos les falte algo por dibujar o animar:** el 31/12 se mezclaron y a las 6:30 solo había dos cortos montados.
 
 ## El plan
 
@@ -106,3 +107,4 @@ rellena con dibujos quietos: antes, menos escenas y cada clip cubriendo más fra
 - 30/12: «Julián y Carmen», el primero. Los dibujos con referencia mantienen muy bien a cada personaje. Falló uno de 14 (dormido con traje): decir siempre la ropa si no es la de siempre.
 - 30/12, 21:43: Carlos vio Julián y Carmen y le encantan los muñecos, pero no los fallos: ojos que se van, manos que desaparecen, bocas y gestos raros, poca nitidez. Pidió que estén «en todo momento en HD», naturales y
   expresivos. Causas: animar a 512x896, clips largos (65 fotogramas) y pedir gestos con las manos. Por eso las reglas de arriba.
+- 31/12: con dos planes de 89 y 84 escenas, los largos no caben en la noche. De 50 a 60 como mucho.
