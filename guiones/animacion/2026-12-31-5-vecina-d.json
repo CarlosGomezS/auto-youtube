@@ -1,0 +1,38 @@
+{
+ "nombre": "2026-12-31-5-vecina-d",
+ "formato": "vertical",
+ "personajes": {
+  "ernesto": "A kind 66-year-old man with short grey hair, thick grey eyebrows, a grey moustache, sad light brown eyes, an olive green knitted waistcoat over a cream shirt.",
+  "vecina": "A grumpy but tender 74-year-old woman with short curly white hair, thin white eyebrows, big blue eyes, small pearl earrings, a lilac knitted cardigan."
+ },
+ "modelo": {
+  "ernesto": "julian",
+  "vecina": "carmen"
+ },
+ "escenas": [
+  {
+   "quien": [
+    "ernesto",
+    "vecina"
+   ],
+   "dibujo": "The man with the olive waistcoat on the left with a playful fake frown, and the old lady with the lilac cardigan on the right with a small tender smile, lips gently sealed, matte dry soft skin, clean face, looking at each other by a wooden door, soft warm light. Close-up, chest up, no hands visible.",
+   "movimiento": "The man and the lady look at each other in silence, breathing softly. Almost still. Mouths shut."
+  },
+  {
+   "quien": [
+    "ernesto",
+    "vecina"
+   ],
+   "dibujo": "The man with the olive waistcoat on the left with a playful fake frown, and the old lady with the lilac cardigan on the right with a small tender smile, lips gently sealed, matte dry soft skin, clean face, looking at each other by a wooden door, soft warm light. Close-up, chest up, no hands visible.",
+   "movimiento": "The man with the moustache looks at the lady and his cheeks lift in a silent tender smile. She looks at him, still. Mouths shut."
+  },
+  {
+   "quien": [
+    "ernesto",
+    "vecina"
+   ],
+   "dibujo": "The man with the olive waistcoat on the left with a playful fake frown, and the old lady with the lilac cardigan on the right with a small tender smile, lips gently sealed, matte dry soft skin, clean face, looking at each other by a wooden door, soft warm light. Close-up, chest up, no hands visible.",
+   "movimiento": "The lady with white hair slowly smiles at the man with her mouth shut. He keeps looking at her, still."
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "nombre": "2026-12-31-7-tele-c",
+ "formato": "vertical",
+ "personajes": {
+  "madre": "A charming 72-year-old woman with a silver bob haircut, thin grey eyebrows, big green eyes, round tortoiseshell glasses, a turquoise blouse with a cream shawl.",
+  "hijo": "A busy 40-year-old man with short black hair, thick black eyebrows, a clean shaven face, dark brown eyes, a burgundy knitted jumper over a white shirt collar."
+ },
+ "modelo": {
+  "madre": "carmen",
+  "hijo": "julian"
+ },
+ "portada": {
+  "quien": [
+   "madre"
+  ],
+  "dibujo": "The lady with silver bob hair, tortoiseshell glasses and turquoise blouse, sweet guilty shy closed-mouth smile, shiny wet eyes, plain dark warm living room background with one old television blurred. One single person, one single face, large, in the upper half of the frame. Chest up, no hands visible."
+ },
+ "escenas": [
+  {
+   "quien": [
+    "madre"
+   ],
+   "dibujo": "The lady with the turquoise blouse on a sofa, innocent helpless face, an old television switched off blurred behind her, cosy evening light. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The lady with the turquoise blouse raises her eyebrows innocently, helpless. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "hijo"
+   ],
+   "dibujo": "The man with the burgundy jumper in an office at evening, impatient tired face, eyes looking up, cold screen light. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The man with the burgundy jumper rolls his eyes up slowly, tired. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "madre"
+   ],
+   "dibujo": "The lady with the turquoise blouse on a sofa, a tiny secret mischievous smile, looking sideways, warm lamp light. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The lady with the turquoise blouse looks sideways and a tiny secret smile appears. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "hijo"
+   ],
+   "dibujo": "The man with the burgundy jumper on a sunny old street in front of a green front door, hopeful smile, looking ahead. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The man with the burgundy jumper smiles hopefully, a soft breeze moves his hair. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "madre"
+   ],
+   "dibujo": "The lady with the turquoise blouse sitting behind an open laptop in a bright community classroom, confident and focused, looking at the screen, soft screen light on her face. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The lady with the turquoise blouse follows the screen with her eyes and nods once, confident. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "madre"
+   ],
+   "dibujo": "The lady with silver bob hair, tortoiseshell glasses and turquoise blouse, no shawl, proud and radiant closed-mouth smile, alone in a bright classroom, empty tables with open laptops softly blurred behind her, no other people. Close-up, chest up, lips together, no hands visible.",
+   "movimiento": "The lady with the turquoise blouse smiles proudly. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "hijo"
+   ],
+   "dibujo": "The man with the burgundy jumper standing in a classroom doorway, stunned, eyes wide open, mouth closed. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The man with the burgundy jumper stares, stunned, his eyebrows slowly go up. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "madre"
+   ],
+   "dibujo": "The lady with the turquoise blouse in a classroom, caught by surprise, very blushing red cheeks, embarrassed shy smile, eyes looking up at someone. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The lady with the turquoise blouse lowers her eyes, embarrassed. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "madre"
+   ],
+   "dibujo": "The lady with the turquoise blouse by a window, honest sad smile, green eyes full of tears behind the glasses, looking at us. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The eyes of the lady with the turquoise blouse shine with emotion, her sad smile trembles. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "hijo"
+   ],
+   "dibujo": "The man with the burgundy jumper heartbroken and moved, tears on his cheeks, lips pressed together, soft window light. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The chin of the man with the burgundy jumper trembles, he swallows his emotion. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "hijo"
+   ],
+   "dibujo": "The man with the burgundy jumper in his cosy kitchen at night, tender happy smile, a cooking pot steaming blurred behind him, warm lamp. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "A tender smile grows on the face of the man with the burgundy jumper, steam rises behind him. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "madre"
+   ],
+   "dibujo": "The lady with silver bob hair, tortoiseshell glasses and turquoise blouse on her sofa at night, small tender smile, lips gently sealed, calm serene face, cheeks up, tears of joy in her eyes, warm lamp light, an old television softly glowing blurred behind her. Close-up, chest up, no hands visible.",
+   "movimiento": "The lady with the turquoise blouse smiles wider and wider, delighted. One single gentle gesture. Lips stay pressed together all the time."
+  }
+ ]
+}
