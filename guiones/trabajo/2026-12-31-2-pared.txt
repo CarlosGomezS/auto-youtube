@@ -1,0 +1,258 @@
+tema: dos hermanas parten la casa con una pared
+angulo: Dos hermanas enfadadas parten la casa con una pared y cada noche llaman con tres golpes sin que nadie conteste, hasta que su sobrina mide la casa y descubre que falta medio metro
+titulos: Partió la casa en dos con una pared para no volver a ver a su hermana | Dos hermanas partieron la casa y vivieron así diecinueve años | «Quiero mi mitad»: la frase que partió en dos la casa de su madre
+descripcion: Después del entierro de su madre, Remedios mandó levantar una pared en mitad de la casa. A un lado, ella. Al otro, su hermana Candela. Pero cada noche, a las diez, daba tres golpes en esa pared y esperaba.\n\nUna historia animada sobre dos hermanas, diecinueve años de silencio y medio metro que no aparecía por ninguna parte.\n\n¿Hay alguien al otro lado de tu pared?\n#hermanas #familia #historiasemotivas
+etiquetas: historias emotivas, relatos narrados, hermanas, historia de familia, orgullo, perdón, reconciliación, historias de pueblo, historias para reflexionar, relato animado, animación, historia completa
+miniatura: «Quiero mi mitad»
+campo: hermanas
+estilo: segunda_oportunidad
+apuesta: Experimento. Tercera persona, dos mujeres mayores en un pueblo y un gesto absurdo en el título, frente al padre que cuenta su propia injusticia. Si a los siete días tiene más clics que el de la factura, el gesto absurdo sirve también para los largos
+busqueda_miniatura: sad elderly woman portrait
+aspecto: elderly woman dark red shawl
+mundo: Remedios, 74 años, y Candela, 70, hermanas solteras. Noa, 29 años, su sobrina, carpintera. Fermín, 77 años, albañil jubilado. Un pueblo de montaña de Teruel, en enero
+---
+remedios | carmen | the old woman with the dark red shawl | A thin 74-year-old woman with grey hair in a low bun, thin dark grey eyebrows, serious dark brown eyes, long face, a dark red knitted wool shawl over a grey dress.
+candela | carmen | the old woman with the turquoise cardigan | A chubby 70-year-old woman with short curly white hair, light eyebrows, lively dark brown eyes, round face, a turquoise knitted cardigan over a white blouse.
+noa | lucia | the young woman with the denim dungarees | A 29-year-old woman with short wavy copper hair, copper eyebrows, green eyes, freckles, denim dungarees over a green and white striped jumper.
+fermin | julian | the old man with the beige flat cap | A 77-year-old man with a beige flat cap, big white moustache, bushy white eyebrows, small blue eyes, a brown corduroy jacket over a cream shirt.
+remediosjoven | carmen | the woman with the brown bun and the dark red shawl | A thin 55-year-old woman with dark brown hair with some grey strands in a low bun, thin eyebrows, serious dark brown eyes, long face, a dark red knitted wool shawl over a black dress.
+candelajoven | carmen | the woman with the dark curly hair and the turquoise coat | A chubby 51-year-old woman with short curly dark brown hair, lively dark brown eyes, round face, a turquoise wool coat over a black jumper.
+madre | carmen | the very old mother with the white nightgown | A very old 89-year-old woman with thin long white hair in a side braid, very wrinkled sweet face, dark brown eyes, a white nightgown with small embroidered flowers.
+portada | remedios candela | Wide horizontal scene. On the right side of the frame, very large close-up of {remedios}, face fully visible, sad teary eyes, closed mouth, her cheek near a rough white wall; at the far right behind the wall edge {candela}, also sad, looking the other way. Plain dark warm brown wall filling the whole left half, empty. No hands visible.
+---
+# Tres golpes | Remedios llama cada noche a la pared que ella misma mandó levantar.
+Remedios partió la casa de su madre en dos con una pared, para no volver a ver a su hermana.
+> remedios | {remedios} in front of a rough white plastered wall inside an old stone house, serious hard face, looking at us | {remedios} breathes slowly, serious.
+De eso hacía diecinueve años. A un lado de la pared vivía ella. Al otro, Candela.
+En todo ese tiempo no se habían dicho ni una sola palabra.
+Ni un buenos días. Ni un salud, cuando alguna estornudaba.
+> remedios | {remedios} alone at a wooden table with one bowl of soup in front of her, lonely sad face, old kitchen, evening lamp light | {remedios} lowers her eyes, lonely.
+Y sin embargo, cada noche, cuando daban las diez, Remedios se acercaba a la pared y daba tres golpes con los nudillos. /s
+> remedios | {remedios} at night very close to a rough white wall, her face near it, expectant fragile eyes, soft candle light | {remedios} looks at the wall, expectant.
+Luego esperaba un minuto entero, con la oreja pegada a la cal.
+> remedios | {remedios} with her ear against a rough white wall, eyes looking to the side, listening, hopeful face, night lamp light | {remedios} listens, breathing softly.
+Nunca contestaba nadie. Entonces se arreglaba la toquilla, apagaba la luz y se iba a dormir. /l
+Al día siguiente, otra vez. En verano, en invierno, con fiebre y el día de su santo.
+> remedios | {remedios} in a dim room at night, disappointed sad face, looking down, blue moonlight | {remedios} lowers her eyes, disappointed.
+¿Por qué llama alguien, cada noche, a una pared que ha levantado con su propio dinero?
+> noa | {noa} in an old stone house, puzzled curious face, one eyebrow raised, looking to the side, warm light | {noa} frowns slightly, curious.
+Hizo falta una gotera, una sobrina carpintera y medio metro que no aparecía por ninguna parte para saberlo.
+Y lo que apareció en ese medio metro no se lo esperaba ninguna de las dos.
+> noa | {noa} looking up at an old wooden ceiling with beams, surprised attentive face, wet stain on the ceiling behind | {noa} looks up, attentive.
+# Quiero mi mitad | Lo que se dijeron las hermanas el día del entierro.
+La casa estaba en un pueblo de la sierra de Teruel, donde el invierno empieza en octubre y no tiene prisa por irse.
+Era grande, de piedra, con un balcón de madera torcido y una sola puerta para todos.
+> fermin | {fermin} in a snowy stone mountain village, wool scarf, calm smile, looking at us | {fermin} breathes the cold air, smiling slightly.
+Remedios no salió nunca de allí. Se quedó soltera, con las gallinas, el huerto y su madre.
+Era seca de carácter, de las que te riñen mientras te ponen otro plato.
+> remediosjoven madre | {remediosjoven} and {madre} side by side by a fireplace, tender tired smiles, old stone house | They smile softly by the fire.
+Candela, cuatro años más joven, se marchó a Barcelona a trabajar en una fábrica de galletas. Volvía en agosto, con una maleta que olía a vainilla.
+> candelajoven | {candelajoven} at a small village bus stop in summer light, joyful smile, a suitcase beside her | {candelajoven} smiles joyfully.
+Se querían mucho, pero se querían discutiendo. Por la sal, por la ventana, por quién fregaba.
+Su madre decía que en aquella casa el silencio solo entraba en septiembre, cuando Candela se iba.
+> remediosjoven candelajoven | {remediosjoven} and {candelajoven} face to face in an old kitchen, funny annoyed faces, both frowning | They frown at each other, holding back a smile.
+Un febrero, la madre se puso enferma. Remedios la cuidó sola, noche tras noche.
+La casa olía a eucalipto, y afuera la nieve llegaba a las ventanas.
+> remediosjoven madre | {madre} lying in bed with her head on a white pillow, eyes closed, peaceful; beside her {remediosjoven} watches her, exhausted and worried, lamp light | The mother breathes softly asleep, the daughter looks at her, worried.
+Cuando Candela llegó, con el primer autobús que pudo coger, las campanas ya estaban tocando. /l
+Había viajado toda la noche, sentada encima de la maleta.
+> candelajoven | {candelajoven} in a snowy village street, devastated wide eyes full of tears, looking up, grey morning light | {candelajoven} breathes in, her eyes fill with tears.
+Remedios la esperaba en la puerta, vestida de negro, sin haber dormido en cuatro días. Le dijo: llegas tarde, como siempre.
+> remediosjoven | {remediosjoven} at the door of a stone house in winter, exhausted hard face, tired dark brown eyes, looking straight at us | {remediosjoven} stays hard, her chin trembles slightly.
+Aquella frase no se le dice a nadie, y menos ese día.
+Se le escapó. Y en cuanto la oyó, quiso tragársela, pero ya estaba dicha.
+> candelajoven remediosjoven | {candelajoven} looks deeply hurt with tears on her cheeks at {remediosjoven}, who looks away, stone house door, winter light | One looks hurt, the other looks away, both breathing slowly.
+Candela aguantó el entierro, el rosario y las visitas. Y por la noche, en la cocina, con los platos sin recoger, contestó.
+> candelajoven | {candelajoven} in an old kitchen at night, tears held back, hurt determined face, looking to the side, lamp light | {candelajoven} breathes deeply, holding back her tears.
+Quiero mi mitad de la casa, dijo. /l
+> candelajoven | {candelajoven} wearing a black jumper without the coat, looking straight at us with teary determined eyes, dark old kitchen | {candelajoven} looks straight ahead, her eyes shine.
+Remedios sintió que se le helaba la sangre. Su madre llevaba seis horas enterrada, y su hermana ya estaba repartiendo.
+No le preguntó para qué la quería. Ese fue el error, no preguntarle.
+> remediosjoven | {remediosjoven} in an old kitchen at night, shocked cold face, wide eyes, looking to the side | {remediosjoven} breathes in, shocked, and her face hardens.
+¿Quieres tu mitad?, le dijo. Pues la vas a tener. Y a la semana siguiente llamó a Fermín, el albañil.
+En ocho días estaba hecha. Subía desde el suelo hasta las vigas, sin una ventana ni una rendija.
+> remediosjoven fermin | {remediosjoven} with a furious stubborn face next to {fermin}, who looks at her worried, old stone room | She stays furious, he looks worried.
+# Pared con pared | Cómo se vive diecinueve años en media casa.
+A Remedios le tocó la cocina. A Candela, la chimenea. Una guisaba y pasaba frío, y la otra estaba calentita y cenaba bocadillos.
+Ninguna de las dos se quejó nunca. Antes muertas que pedirle un ascua a la otra.
+> candela | {candela} by a big fireplace, a small sandwich on a plate on the table in front of her, resigned funny face, warm fire light | {candela} looks at her plate, resigned.
+Tardaron un invierno en arreglarlo, cada una por su cuenta y sin dar su brazo a torcer.
+El pueblo tuvo que aprenderse los horarios. A las nueve compraba el pan Remedios. A las diez, Candela.
+El que llegaba a las diez menos cinco y veía a las dos en la plaza se metía en el bar.
+> fermin | {fermin} in a village street, looking to the side with an amused resigned face, snowy roofs behind | {fermin} sighs with a small smile.
+En misa, una se sentaba en el primer banco y la otra en el último, y el cura no sabía hacia dónde mirar cuando hablaba del perdón.
+> remedios candela | Inside a small village church, {remedios} in the foreground looks ahead very stiff; far behind her, {candela} looks away, coloured window light | Both stay stiff and proud, breathing slowly.
+Si una tendía sábanas, la otra esperaba al día siguiente.
+Pero había cosas raras. Cuando Remedios tuvo la gripe, le apareció un caldo en la ventana. Le echó la culpa a la vecina.
+La vecina llevaba un mes en casa de su hijo.
+> remedios | {remedios} pale with a cold, wrapped in a blanket, surprised by a steaming bowl on the window sill, old bedroom | {remedios} looks at the bowl, surprised and moved.
+Y cuando Candela se torció el tobillo, alguien le quitó la nieve de la puerta antes de que amaneciera. Ella se la agradeció al alcalde, que no supo de qué le hablaba. /s
+En los pueblos se sabe todo, pero hay cosas que nadie se atreve a decir.
+> candela | {candela} at her open front door at dawn, surprised eyes looking down at the clean ground, snow around | {candela} keeps looking down with half-closed eyes, thoughtful and moved, breathing softly.
+Así pasaron diecinueve inviernos. Se hicieron viejas a quince centímetros la una de la otra. Eso creían ellas, al menos.
+> remedios candela | A thick rough white wall in the middle of the frame; on its left side {remedios}, on its right side {candela}, back to back, both sad and lonely, warm lamp light | Both breathe slowly, sad, looking down.
+# La gotera | Llega Noa con un papel que tienen que firmar las dos.
+El problema llegó por arriba. Una pared puede partir una casa, pero el tejado no se entera.
+Una noche de enero empezó a gotear en los dos lados al mismo tiempo.
+> remedios | {remedios} looking up with a worried face, a drop of water on her forehead, old wooden beams above | {remedios} looks up, worried.
+Se había podrido la viga grande, la que cruza de lado a lado. El ayuntamiento mandó una carta: o se arreglaba antes de la primavera, o tendrían que desalojar la casa entera.
+Remedios puso un barreño. Candela puso una olla.
+> candela | {candela} very worried, reading something below the frame, fireplace behind her | {candela} reads and breathes in, worried.
+Para la obra hacían falta dos firmas en el mismo papel. Y ahí estaba el lío. /s
+Si una no firmaba, se quedaban las dos en la calle.
+> fermin | {fermin} in a village bar, shaking his head slightly with a worried face, looking at us | {fermin} sighs, worried.
+Su hermano Anselmo, que vivía en Zaragoza y ya no estaba para viajes, mandó a su hija. Noa tenía veintinueve años, era carpintera y no había heredado la paciencia de nadie.
+> noa | {noa} arriving in a snowy stone village, woolly scarf, determined smile, looking at us | {noa} smiles, determined, breathing the cold air.
+Primero llamó a la puerta de la izquierda.
+Se sacudió la nieve de las botas y puso su mejor sonrisa.
+Remedios le dio un abrazo, un plato de migas y una respuesta. Yo firmo cuando venga ella a pedírmelo.
+Diecinueve años esperando, y ni se le ha ocurrido llamar a esta puerta.
+> remedios noa | {remedios} with crossed stubborn expression, chin up, next to {noa}, who looks at her with patience, old kitchen, warm light | The old woman raises her chin, the young woman sighs.
+La otra puerta estaba a cuatro pasos. Noa pensó que nunca había visto cuatro pasos tan largos.
+> candela noa | {candela} opens her door happily, big closed-mouth smile, looking at {noa}, who smiles back tired, snowy light | They smile at each other warmly.
+Candela le dio un abrazo, un trozo de bizcocho y la misma respuesta, palabra por palabra.
+Que venga ella. Que yo tampoco me he movido de aquí.
+> candela | {candela} by the fireplace, chin up, stubborn proud face, looking to the side | {candela} raises her chin, stubborn.
+Noa salió a la calle con el papel sin firmar y el estómago llenísimo.
+> noa | {noa} in a snowy village street, funny exasperated face, puffed cheeks, looking up at the sky | {noa} sighs, exasperated.
+Tenía una semana de vacaciones. Decidió dormir una noche en cada lado, para que nadie se enfadara.
+# A las diez | Noa oye los golpes a un lado de la pared, y luego al otro.
+La primera noche le tocó con Remedios. A las diez, desde la cama, oyó tres golpes.
+Secos, despacio, siempre iguales.
+> noa | {noa} wearing a grey pyjama, in bed at night, eyes open, listening, alert face, blue moonlight | {noa} listens, eyes wide open.
+Se asomó descalza al pasillo. Su tía estaba en camisón, con la oreja en la pared, tan quieta que parecía que rezaba.
+> remedios | {remedios} seen in profile at night, her ear against a rough white wall, eyes closed, lips together, lamp light, deep tenderness | {remedios} listens with her eyes closed, breathing softly.
+¿A quién llamas, tía?, le preguntó. Remedios dio un respingo, como una niña con la mano en el azúcar.
+> remedios noa | {remedios} startled and embarrassed with wide eyes, next to {noa}, who wears a grey pyjama and looks at her tenderly, dim corridor | The old woman looks embarrassed, the young woman looks at her tenderly.
+A nadie, contestó. Eso ya lo sé yo, que no llamo a nadie. Hace diecinueve años que nadie contesta. /l
+Entonces, ¿por qué sigues? Remedios se encogió de hombros. Por si acaso, dijo.
+> remedios | {remedios} looking down, sad smile, eyes full of tears, dim lamp light, rough white wall behind | {remedios} smiles sadly, her eyes shine with tears.
+Noa no durmió. Pensaba en su otra tía, al otro lado, oyendo aquellos golpes cada noche y callándose. Le pareció de una crueldad tremenda.
+> noa | {noa} wearing a grey pyjama, in bed at night, angry sad face, looking at the ceiling, moonlight | {noa} breathes deeply, upset.
+La segunda noche le tocó con Candela, y casi no le habló durante la cena.
+Candela le preguntó si le había sentado mal la sopa.
+> noa candela | {noa} at a table with a cold serious face, looking away; {candela} looks at her confused, fireplace light | The young woman stays serious, the old woman looks at her confused.
+Se quedó despierta en el sofá, delante de la chimenea, esperando los golpes de Remedios. Quería ver la cara que ponía Candela al oírlos.
+El reloj de la chimenea hacía más ruido que nunca.
+> noa | {noa} on an old sofa in front of a fireplace at night, narrowed suspicious eyes, looking to the side | {noa} watches, suspicious.
+Dieron las diez. No se oyó nada. Ni un golpe. /s
+Y entonces Candela dejó la labor, se levantó, se acercó a la pared y dio tres golpes con los nudillos. /l
+Despacio. Siempre iguales.
+> candela | {candela} at night very close to a rough white wall, tender hopeful eyes looking at it, orange fire light on her face | {candela} looks at the wall with hope.
+Esperó un minuto, con la oreja pegada. Luego se volvió hacia su sobrina y sonrió con mucha pena.
+> candela | {candela} turning from a rough white wall, sad smile, eyes shining with tears, orange fire light | {candela} smiles sadly, her eyes shine.
+Es una tontería, le dijo. Tu tía no me ha contestado nunca.
+Pero me duermo mejor si le doy las buenas noches.
+> noa candela | {noa} with an astonished face, wide open eyes, closed mouth; in front of her {candela} looks down with sadness, fire light | The young woman looks astonished, the old woman lowers her eyes.
+# Medio metro | Noa mide la casa, y las cuentas no salen.
+Las dos llamaban. Las dos esperaban. Y las dos juraban que la otra no contestaba.
+O una mentía, o la pared mentía.
+> remedios candela | A thick rough white wall in the middle of the frame at night; on its left side {remedios} with her ear to the wall, on its right side {candela} with her ear to the wall, both sad and hopeful, lamp light | Both listen in silence, breathing softly.
+Noa era carpintera. Cuando algo no encaja, una carpintera no le da vueltas. Lo mide.
+> noa | {noa} with a pencil behind her ear, focused clever face, looking at a wall, morning light | {noa} looks carefully, focused.
+Midió la fachada por fuera, con la nieve por las rodillas. Catorce metros justos.
+Dos perros y un niño con trineo la miraban como si estuviera loca.
+> noa | {noa} outside a stone house in deep snow, woolly scarf, concentrated face | {noa} breathes the cold air, concentrated.
+Midió por dentro el lado de Remedios, y después el de Candela. Sumó. Volvió a sumar.
+Descontó los muros de piedra y descontó la pared. Y le faltaba medio metro de casa. /s
+Repitió las cuentas tres veces, con café y sin café. Medio metro.
+> noa | {noa} raising her eyes with sudden surprise, eyebrows up, lamp light, old room with a white wall | {noa} raises her eyes, surprised.
+Medio metro no se pierde. Medio metro está en algún sitio.
+Dio un golpe en la pared con la palma, y sonó a sordo, como un colchón.
+> noa | {noa} with her ear very close to a rough white wall, suspicious intrigued face, morning light | {noa} listens closely, intrigued.
+Preguntó en la panadería quién había hecho aquella obra. La panadera bajó la voz y le dijo: Fermín, pero no le gusta hablar de eso.
+> noa | {noa} in a village bakery with loaves behind, very curious face, leaning a little forward | {noa} listens with great curiosity.
+# El secreto de Fermín | El albañil cuenta lo que juró dos veces no contar.
+Fermín tenía setenta y siete años y estaba dando de comer a un gato. Cuando Noa le enseñó las cuentas, se quitó la gorra.
+> fermin | {fermin} without his cap, bald head, guilty worried eyes, looking down, small stone patio in winter | {fermin} lowers his eyes, guilty.
+Sabía que algún día vendría alguien con un metro, dijo. /s
+> fermin noa | {fermin} without his cap, bald head, looks at {noa} with a resigned sad smile; she looks at him expectantly, stone patio | He smiles sadly, she waits, expectant.
+Remedios lo había llamado un lunes para levantar la pared. Que fuera gorda, le pidió, que no quiero oírla ni respirar.
+Le temblaba la voz, pero no quiso sentarse.
+> remediosjoven | {remediosjoven} giving an order with a stern hurt face, chin up, wet dark brown eyes, old stone room | {remediosjoven} stays stern, her eyes shine.
+Y el martes lo llamó Candela. Quería otra pared, por su lado. Y que Remedios no se enterase nunca, porque no pensaba deberle ni un ladrillo.
+Y le pagó por adelantado, con lo que traía de la fábrica.
+> candelajoven | {candelajoven} proud and hurt, wet dark brown eyes, chin up, old stone room with a fireplace | {candelajoven} stays proud, her chin trembles.
+A las dos les juró que guardaría el secreto. Así que hizo dos paredes, y en medio dejó un hueco. /l
+Medio metro, para que no se tocaran ni se oyeran al trabajar.
+> fermin | {fermin} between two rough brick walls, uncomfortable worried face, looking at us, dusty light | {fermin} breathes slowly, uncomfortable.
+¿Y qué metió en el hueco?, preguntó Noa. Corcho, contestó él. Corcho del bueno. Ahí no pasa ni un cañonazo.
+Noa se sentó en el escalón, porque le temblaban las piernas.
+> noa | {noa} sitting on a stone step in winter, overwhelmed, eyes full of tears, looking at nothing | {noa} breathes deeply, her eyes fill with tears.
+Diecinueve años llamando las dos a la misma hora, a medio metro de distancia, y ninguna había oído a la otra. /l
+Cada una se acostaba pensando que la otra no la quería perdonar.
+> remedios candela | A very thick rough white wall in the middle of the frame, blue moonlight; on its left side {remedios} cries silently, on its right side {candela} cries silently | Both cry silently, breathing slowly.
+Yo creía que durarían enfadadas hasta Navidad, dijo Fermín. Y luego ya me dio vergüenza contarlo.
+Ni se le había pasado por la cabeza que las dos estuvieran llamando.
+> fermin | {fermin} without his cap, bald head, tears in his eyes, ashamed honest face, looking at us, winter light | {fermin} breathes slowly, ashamed, his eyes shine.
+# Lo que no se dijeron | Cada hermana le confiesa a Noa lo que calló aquel día.
+Noa podía habérselo contado aquella misma tarde. Pero antes quiso saber una cosa, y se la preguntó a las dos por separado.
+Porque una pared se tira en una tarde, pero lo que la levantó, no.
+> noa | {noa} in a snowy street at dusk between two old wooden doors of the same stone house, thoughtful serious face | {noa} breathes slowly, thoughtful.
+Tía Remedios, si tan enfadada estás, ¿por qué llamas?
+Remedios tardó mucho en contestar. Porque la culpa fue mía, dijo. Candela llamó por teléfono tres días antes, y yo le dije que no viniera.
+Yo le dije que se quedara tranquila, que no hacía falta.
+> remedios | {remedios} in an old kitchen at evening, guilty broken face, tears on her cheeks, looking down | {remedios} cries silently, breathing slowly.
+Le dije que madre estaba mejor. No quería asustarla. Y después, en la puerta, le eché en cara que llegaba tarde. /l
+> remediosjoven madre | {remediosjoven} beside a bed with a false calm smile and worried eyes, looking to the side; {madre} asleep on a white pillow behind her, lamp light | The daughter smiles sadly, worried, the mother breathes asleep.
+Eso no se lo había confesado a nadie. Ni a su hermana, ni al cura, ni a la pared.
+Por eso llamaba. Tres golpes, uno por cada palabra. Perdóname, Candela, hermana.
+> remedios noa | {remedios} crying with her head on the shoulder of {noa}, who closes her eyes with tenderness, old kitchen | They breathe softly together in an embrace.
+Después cruzó la calle nevada y entró por la otra puerta. Tía Candela, ¿tú para qué querías media casa?
+> noa candela | {noa} looks seriously at {candela}, who looks at the fire with sad eyes, fireplace light | The young woman waits, the old woman looks at the fire sadly.
+Para quedarme, contestó. Había dejado la fábrica. Me traía en la maleta todo lo que tenía.
+Cincuenta y un años, una maleta y unas ganas locas de volver a casa.
+> candelajoven | {candelajoven} in a bus with a snowy landscape in the window, hopeful teary smile, a suitcase beside her | {candelajoven} smiles with hope, her eyes shine.
+Yo no quería la casa, dijo. Quería que Remedios no se quedara sola. Pero me salió mal dicho, y ella ya estaba llamando al albañil. /l
+> candela | {candela} by the fireplace, crying, tears on her round cheeks, honest sad face, looking at us | {candela} cries silently, her chin trembles.
+Una había mentido por cariño, y la otra había pedido mal lo que más quería. Con eso levantaron dos paredes.
+> noa | {noa} alone in a snowy street at night, moved, tears in her eyes, warm windows of a stone house behind her | {noa} breathes slowly, moved.
+# El hueco | Noa y Fermín abren la pared, y dan las diez.
+Al día siguiente empezó a nevar y no paró. Noa se presentó en casa de Fermín a la hora de comer, con dos mazas. Usted las levantó, le dijo. Usted me ayuda.
+El hombre miró la maza, miró a su gato y se puso la gorra.
+> noa fermin | {noa} with a determined face looks at {fermin}, who looks at her surprised and moved, heavy snow, door of a stone house | She looks determined, he looks moved.
+A Remedios le dijeron que iban a mirar una humedad. A Candela, que venían por la chimenea.
+Las dos protestaron por el polvo, con las mismas palabras y a la misma hora.
+> noa fermin | {noa} and {fermin} side by side with very innocent suspicious faces, looking at us, old stone room | They look innocent, holding back a smile.
+Trabajaron toda la tarde, primero por un lado y luego por el otro. Un ladrillo, y otro, hasta que cupo una cara.
+> fermin | {fermin} with dust on his cap and moustache, concentrated emotional face, small hole in a brick wall behind him | {fermin} breathes, tired and moved.
+Fermín sacó el corcho a puñados, y se le caían las lágrimas en el bigote. Taparon el hueco con un paño por cada lado, y se fueron sin explicar nada.
+> fermin | {fermin} with dust on his cap, tears on his cheeks and white moustache, sad tender smile, dim light | {fermin} smiles sadly, his eyes full of tears.
+Dieron las diez. Remedios colgó el delantal y fue a lo suyo, como siempre. /s
+Había visto el paño, pero estaba cansada, y pensó que ya lo miraría por la mañana.
+> remedios | {remedios} at night in front of a rough white wall with a small hanging linen cloth, tired sad eyes, lamp light | {remedios} breathes slowly, looking at the wall.
+Dio tres golpes. Y antes de que pudiera pegar la oreja, alguien, al otro lado, dio otros tres. /l
+> remedios | {remedios} frozen in front of a rough white wall, eyes wide open, astonished, holding her breath, lamp light | {remedios} opens her eyes wide, astonished.
+No era el eco. Remedios se llevó la mano al pecho. Llamó otra vez, y otra vez le contestaron.
+> candela | {candela} in front of a rough white wall at night, astonished wide eyes filling with tears, orange fire light | {candela} breathes in, her eyes fill with tears.
+Apartó el paño muy despacio. Y en el agujero, llena de polvo, estaba la cara de su hermana, diecinueve años más vieja. /l
+> candela | Through a rough square hole in a thick brick wall we see the face of {candela}, tears on her cheeks, amazed tender eyes looking at us, warm fire light behind her | {candela} looks at us, moved, her chin trembles.
+# Buenas noches | Lo que se dijeron, y lo que hicieron con la pared.
+Se miraron un buen rato. Ninguna sabía por dónde empezar.
+Tenían las mismas arrugas en los mismos sitios.
+Llegas tarde, dijo Remedios, llorando. Como siempre, contestó Candela, llorando también. /s
+> remedios | {remedios} crying and smiling at the same time, tears on her cheeks, looking at someone in front of her, lamp light | {remedios} smiles through her tears.
+Y entonces hablaron las dos a la vez, atropelladas, como cuando eran niñas. Del teléfono. De la maleta. De la mitad mal pedida.
+Se pedían perdón y se interrumpían, todo a la vez.
+> candela remedios | {candela} and {remedios} very close, foreheads almost touching, smiling with tears, looking at each other, warm light | They smile at each other through their tears.
+Fuiste tú la de la nieve, dijo una. Fuiste tú la del caldo, dijo la otra. Les amaneció sentadas en el suelo, cada una en su lado, con las cabezas asomadas al agujero.
+> remedios candela | Dawn golden light; {remedios} and {candela} with their cheeks together beside a hole in a brick wall, exhausted and happy, peaceful smiles | They breathe softly together, smiling.
+Por la mañana firmaron el papel del tejado. Discutieron por quién firmaba primero.
+Noa les dejó el bolígrafo y se fue a llorar un poco al corral, con las gallinas.
+> candela remedios | {candela} and {remedios} face to face at a wooden table, funny annoyed faces, holding back a smile, sunny morning kitchen | They frown at each other, holding back a smile.
+El tejado se arregló en marzo. Noa puso la viga nueva, de pino de allí mismo, y su padre vino a verla con bastón y todo.
+> noa | {noa} on a sunny spring day, proud happy smile, new wooden beams behind her | {noa} smiles proudly.
+¿Y la pared? La pared no la tiraron. Dijo Candela que diecinueve años no se tiran a un contenedor.
+> candela | {candela} in front of a rough white wall with a wise playful smile, looking at us, spring light | {candela} smiles, playful.
+Fermín les abrió una puerta en medio. Ancha, para que cupieran las dos a la vez, porque ninguna quería pasar la segunda. No les cobró nada.
+Le dieron de cenar todos los viernes, y con eso se dio por pagado.
+> fermin | {fermin} in front of a new wide wooden door frame in a white wall, proud peaceful smile, eyes shining, spring light | {fermin} smiles, proud and moved.
+Ahora Remedios guisa y Candela enciende la chimenea. Cenan juntas, y siguen peleándose por la sal.
+Una dice que está soso, la otra dice que se levante y lo haga ella.
+> remedios candela | {remedios} and {candela} side by side behind a table with two steaming bowls of soup, by a fireplace, happy mischievous smiles | They look at us and smile happily.
+La puerta se queda abierta todo el día. Solo la cierran para dormir, porque Remedios ronca, aunque no lo reconoce.
+> remedios | {remedios} pretending to be offended, chin up, one eyebrow raised, amused eyes, sunny kitchen | {remedios} raises her chin, then smiles slightly.
+Y cada noche, cuando dan las diez, en esa casa se oyen tres golpes. /s
+> remedios | {remedios} at night beside a wooden door, tender happy expectant smile, lamp light, eyes looking to the side | {remedios} smiles, expectant.
+Y enseguida, del otro lado, otros tres. Que quieren decir lo que quisieron decir siempre: buenas noches, hermana. Sigo aquí. /l
+> candela | {candela} at night with her cheek against a wooden door, eyes closed, big peaceful smile, one happy tear, orange fire light | {candela} smiles peacefully with her eyes closed.

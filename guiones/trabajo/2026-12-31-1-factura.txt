@@ -1,0 +1,281 @@
+tema: hija presenta a su padre como el señor que limpia
+angulo: Un limpiador jubilado al que su hija presenta como el señor que limpia le pasa la factura cada lunes, hasta que descubre que fue él quien le enseñó a esconderlo
+titulos: Mi hija dijo que yo era el señor que limpia. El lunes le pasé la factura | «Es el señor que limpia»: así me presentó mi hija delante de su jefa | Mi hija negó que yo fuera su padre, y volví cada lunes con la fregona
+descripcion: Era la noche más importante de su hija. Había invitados, y él apareció con la chaqueta de trabajo. Es el señor que limpia, dijo ella. Él no la corrigió: cogió la fregona, y el lunes volvió con una factura.\n\nUna historia animada sobre un padre orgulloso, una hija con miedo y algo que los dos llevaban treinta años sin decirse.\n\n¿Tú qué habrías hecho aquella noche?\n#padreseHijas #familia #historiasemotivas
+etiquetas: historias emotivas, relatos narrados, padres e hijas, historia de familia, orgullo, perdón, dignidad, abuelos y nietos, historias para reflexionar, relato animado, animación, historia completa
+miniatura: «Es el que limpia»
+campo: padres e hijas
+estilo: secreto
+apuesta: Lo mejor que sabemos: un padre cuenta en primera persona una injusticia, con la frase exacta, y una decisión que no se espera. Con muñecos y cara grande en la miniatura, más porcentaje de clics que el de la casa en venta, si los dos pasan de 300 impresiones
+busqueda_miniatura: sad elderly man portrait
+aspecto: elderly man blue work jacket
+mundo: Amador, 68 años, narrador, limpiador jubilado, viudo, orgulloso y con humor. Silvia, 41 años, su hija, arquitecta. Mateo, 9 años, su nieto. Gonzalo, 44 años, marido de Silvia. Elvira, 72 años, dueña del estudio donde trabaja Silvia. Una ciudad de Castilla, de octubre a marzo
+---
+amador | julian | the old man with the blue work jacket | A sturdy 68-year-old man with short grey hair, a short neat grey beard, thick dark grey eyebrows, warm brown eyes, tanned wrinkled face, a buttoned cobalt blue cotton janitor work jacket with a small shirt collar and two chest patch pockets, no lapels, over a checked shirt.
+silvia | lucia | the woman with the red blazer | A 41-year-old elegant woman with straight black hair in a chin-length bob, thin black eyebrows, big dark brown eyes, small gold earrings, a bright red blazer over a white blouse.
+mateo | lucia | the boy with the orange hoodie | A 9-year-old boy with curly brown hair, thick eyebrows, big brown eyes, round freckled cheeks, a bright orange hoodie.
+gonzalo | julian | the man with the green jumper | A kind 44-year-old man with short reddish hair and a short reddish beard, light green eyes, a bottle green knitted jumper over a white shirt collar.
+elvira | carmen | the lady with the big black glasses | An elegant 72-year-old lady with very short white hair, big round black glasses, blue eyes, a black turtleneck jumper and a large turquoise necklace.
+silvianina | lucia | the schoolgirl with two braids | An 11-year-old girl with black hair in two braids and a straight fringe, big dark brown eyes, a pale blue striped school smock.
+amadorjoven | julian | the young father with the black beard | A strong 38-year-old man with short black hair, a short neat black beard, thick black eyebrows, warm brown eyes, a cobalt blue cotton work jacket over a white t-shirt.
+portada | amador silvia | Wide horizontal scene. On the right side of the frame, very large close-up of {amador}, face fully visible, deeply hurt teary eyes looking at us, closed mouth; just behind him, smaller, {silvia} looks away with a guilty ashamed face. Plain dark warm brown wall filling the whole left half, empty. No hands visible.
+---
+# El señor que limpia | Silvia presenta a su padre como el señor que limpia, y Amador no la corrige.
+Mi hija me miró a los ojos, delante de siete invitados, y dijo que yo era el señor que limpia. /l
+> amador silvia | {silvia} on the left looks nervously aside; {amador} on the right looks at her, shocked and hurt, elegant hall of a modern home with warm lights | The old man looks hurt and breathes slowly, she lowers her eyes.
+No dijo es mi padre. Dijo: es el señor que limpia, que ya se iba.
+> silvia | {silvia} with a tense fake smile and frightened eyes, looking to the side, elegant living room with a dinner table and candles behind, no other people | {silvia} smiles tensely, her smile slowly fades.
+Yo llevaba puesta la chaqueta de trabajo, y en la mano una fuente de croquetas que había hecho para mi nieto. /s
+Las croquetas todavía quemaban.
+> amador | {amador} standing at the front door, a covered dish on the small table beside him, confused sad face, looking at someone out of frame | {amador} blinks sadly and lowers his eyes.
+Pude decir la verdad. Pude dar media vuelta. Y lo que hice fue entrar en la cocina, coger la fregona y ponerme a fregar.
+No porque me lo mandaran. Porque me dolía tanto que necesitaba tener las manos ocupadas.
+> amador | {amador} in a modern white kitchen, serious proud face, chin up, eyes shining, a mop leaning on the wall behind him | {amador} breathes in with dignity, his eyes shine.
+El lunes, a las nueve en punto, volví a esa casa con una factura.
+Con su fecha, su concepto y su total, como las facturas de verdad.
+> amador | {amador} at a front door in the morning light, dignified little smile, one eyebrow raised, a folded white paper in his chest pocket | {amador} raises his chin slightly with a small smile.
+Voy a contar por qué lo hice, y también por qué estuve a punto de perder a mi hija por tener razón. /l
+> amador | {amador} sitting in a humble small kitchen with old tiles, looking straight at us, honest melancholic face, soft window light | {amador} breathes slowly, melancholic.
+Porque en esta historia hay una pregunta que tardé meses en hacerme: ¿quién le había enseñado a ella a decir aquello?
+Y la respuesta no me gustó nada.
+> amador | {amador} seen in three-quarter view, thoughtful worried face, looking down, rain on the window behind, humble kitchen | {amador} lowers his eyes, thoughtful.
+# Los portales | Quién es Amador, y lo que su hija ha conseguido.
+Me llamo Amador, tengo sesenta y ocho años, y he limpiado toda mi vida.
+> amador | {amador} in a bright old building entrance with a staircase, calm proud closed-mouth smile, looking at us | {amador} smiles calmly and proudly.
+Portales, oficinas, una estación de autobuses y, durante seis años, un colegio.
+He fregado más metros que un barco, y nunca me ha parecido poca cosa.
+> amadorjoven | {amadorjoven} in a long empty school corridor with shiny floor, morning light, calm hard-working face, a mop bucket behind him | {amadorjoven} breathes calmly and smiles a little.
+Sé cuánto tarda en secarse una escalera en enero, y sé que la gente no mira a la cara a quien lleva un cubo.
+No es maldad. Es que un cubo te vuelve transparente.
+> amador | {amador} on a staircase, looking to the side with a wise sad smile, two blurred people passing far behind without looking at him | {amador} smiles sadly and lowers his eyes.
+Mi mujer murió cuando Silvia tenía ocho años, y nos quedamos los dos solos.
+En casa se cenaba tarde, se planchaba mal y se hablaba mucho.
+> amadorjoven silvianina | {amadorjoven} and {silvianina} side by side on an old sofa, her head on his shoulder, tender melancholic faces, lamp light | They breathe softly together.
+Le aprendí a hacer trenzas con un cordel atado a una silla.
+Las primeras le duraban hasta la esquina. Las últimas aguantaban un día entero de recreo.
+> amadorjoven silvianina | {silvianina} in front smiling, looking at us, {amadorjoven} just behind her looking at her braids with great concentration, sunny humble kitchen | The girl smiles, the father looks at her braids with tenderness.
+Silvia salió lista. De esas niñas que terminan los deberes y piden más. /s
+Con nueve años me dibujó un portal con ascensor, para que yo no subiera el cubo a pulso.
+> silvianina | {silvianina} behind an open book, bright curious eyes, happy closed-mouth smile, desk lamp light | {silvianina} smiles, her eyes full of curiosity.
+Estudió Arquitectura con una beca y con mis horas extra, y el día que le dieron el título lloré tanto que un señor me ofreció su pañuelo.
+Le dije que se me había metido algo en el ojo. En los dos.
+> amador silvia | {amador} crying with pride, tears on his cheeks, beside {silvia}, who smiles happily at him, sunny university courtyard | He smiles moved with shining eyes, she smiles at him.
+Se casó con Gonzalo, que es un buen hombre, y me dieron un nieto, Mateo, que ahora tiene nueve años.
+> gonzalo silvia mateo | {gonzalo}, {silvia} and {mateo} together, happy family portrait, smiling at us, sunny park | They smile softly and breathe gently.
+Yo iba a su casa los domingos. Nunca avisaba, porque nunca había hecho falta.
+Llevaba yo el postre, discutíamos por el fútbol y me echaba la siesta en su sofá.
+> mateo amador | {mateo} looks up with joy at {amador}, who smiles at him, sunny front door of a modern house | They smile happily at each other.
+# La noche de las croquetas | Lo que pasó aquel sábado de octubre.
+Aquel sábado de octubre no era domingo, y ese fue mi error.
+Los sábados no me esperaba nadie.
+Había estado ayudando a un vecino a fregar el portal, por eso iba con la chaqueta azul.
+> amador | {amador} in a building entrance, a little tired but satisfied, a wet shiny floor behind him, evening light | {amador} breathes out, tired and satisfied.
+Mateo me había pedido croquetas por teléfono, y pensé en dejárselas en la puerta y marcharme.
+Un minuto. Ese era todo mi plan.
+> mateo | {mateo} at home, happy hopeful face, gentle smile with lips pressed together, looking to the side, evening lamp light | {mateo} smiles mischievously.
+Pero me abrió una señora con unas gafas enormes y un collar azul, que no me conocía de nada.
+Olía a colonia cara, y me sonrió como se sonríe a alguien que se ha equivocado de piso.
+> elvira | {elvira} standing at an open door with warm light behind her, curious polite face, one eyebrow raised, looking at us | {elvira} looks with curiosity and smiles a little.
+Era doña Elvira, la dueña del estudio donde trabaja mi hija. Aquella noche iban a decidir si la hacían socia.
+Silvia llevaba once años trabajando para llegar a esa cena, y yo no sabía nada.
+> elvira silvia | {elvira} on the left smiles politely at {silvia} on the right, who has no glasses and smiles back very nervous with bare eyes, elegant dinner table with candles behind them | The lady smiles politely, the younger woman breathes nervously.
+Doña Elvira se volvió hacia dentro y preguntó, muy amable: ¿Y este señor quién es?
+> elvira amador | {elvira} looks back over her shoulder with a polite question on her face, {amador} beside her smiles shyly, elegant hall | She looks curious, he smiles shyly.
+Mi hija apareció en el pasillo. Me vio la chaqueta. Me vio los zapatos mojados. Y vio a todos sus invitados mirando.
+Conozco esa cara. Es la que ponía de pequeña cuando se le caía un vaso.
+> silvia | {silvia} in a hall, frozen, wide scared eyes, looking at someone in front of her, empty elegant hallway with warm lamps behind her, no other people | {silvia} breathes fast, frightened.
+Y fue entonces cuando lo dijo, bajito, mirando al suelo. /l
+> silvia amador | {silvia} in the foreground looks down, pale and ashamed; behind her, {amador} looks at her with broken sad eyes, dim hall | She lowers her eyes, he looks at her, hurt.
+Detrás de ella estaba mi nieto, en pijama, con la boca abierta. /s
+Fue lo único que de verdad no pude soportar.
+> mateo | {mateo} wearing blue striped pyjamas instead of the hoodie, standing in a hall at night, shocked confused face, big wide eyes, looking up | {mateo} looks up confused, his eyes shine.
+Fregué aquella cocina como si fuera la de un palacio, mientras al otro lado de la puerta se oían las copas y las risas.
+En un momento entró Gonzalo, blanco como la pared, y me dijo: Amador, por Dios, deje eso. Yo le contesté que no se pisa lo fregado.
+> amador | {amador} alone in a modern kitchen at night, tears held in his eyes, tight closed mouth, warm light coming from a door behind him | {amador} breathes slowly, holding back his tears.
+Al irme, dejé las croquetas en el horno, para que no se enfriaran. /l
+Se puede estar muy enfadado y no querer que nadie cene frío.
+> amador | {amador} in a dark kitchen lit by the orange glow of an oven, sad tender face, looking down | {amador} looks down sadly and tenderly.
+# La factura | Amador vuelve el lunes con una factura y empieza a tratar de usted a su hija.
+El domingo no fui a comer. Silvia me llamó cuatro veces, y no lo cogí.
+A la quinta llamada, desconecté el teléfono y me sentí importante.
+> amador | {amador} sitting alone at a small kitchen table with one plate of soup, stubborn hurt face, looking at an old phone on the table, grey daylight | {amador} breathes heavily, stubborn and sad.
+Yo estaba en la mesa de mi cocina, con un cuaderno de cuadros, haciendo cuentas.
+Nunca había hecho una factura. Siempre me habían pagado lo que les parecía.
+Limpieza de cocina en noche de cena, dos horas. Total, veinticuatro euros.
+Las croquetas no las cobré. Las croquetas eran un regalo, y eso lo puse también, para que doliera.
+> amador | {amador} looking up from a notebook with a small ironic satisfied smile, one eyebrow raised, humble kitchen | {amador} smiles ironically.
+El lunes toqué el timbre. Buenos días, señora, le dije a mi hija. Vengo a cobrar lo del sábado.
+Llevaba el cuello de la camisa planchado y la voz de un notario.
+> silvia amador | {silvia} at her front door in the morning, astonished pale face, looking at {amador}, who stands very straight and serious | She looks at him astonished, he looks at her seriously.
+Papá, por favor, me dijo. No me hagas esto.
+Fue un momento, me entró miedo, te lo iba a explicar.
+> silvia | {silvia} at the door, pleading teary eyes, sad face, looking at someone in front of her, morning light | {silvia} pleads silently, her chin trembles.
+Usted perdone, le contesté, pero yo aquí soy el señor que limpia. Y el señor que limpia cobra. /s
+> amador | {amador} very dignified, chin up, cold polite face but shining hurt eyes, blue morning sky behind | {amador} raises his chin, his eyes shine.
+Me pagó. Le temblaba la barbilla, pero me pagó. Y yo le dije: hasta el lunes que viene.
+> silvia | {silvia} alone in the doorway, crying silently, tears on her cheeks, looking at someone walking away | {silvia} cries silently, breathing slowly.
+Y volví. Todos los lunes de octubre, y todos los de noviembre, con mi cubo y mi chaqueta azul.
+Llovía, y yo volvía. Tenía fiebre, y yo volvía.
+> amador | {amador} walking in a cold autumn street with fallen leaves, wool scarf around his neck, determined proud face | {amador} breathes in the cold air, determined.
+Le dejaba los cristales que no se veían. Le decía señora. Le preguntaba si deseaba algo más.
+Y mi hija, que dirige obras con cuarenta hombres, se escondía en su propio baño.
+Gonzalo me seguía por la casa pidiéndome perdón en voz baja, y yo le mandaba levantar los pies.
+Un día me ofreció un café. Le pregunté si iba incluido en el precio.
+> gonzalo amador | {gonzalo} with a funny guilty face looks at {amador}, who looks away with a stern face, modern living room | The younger man looks guilty, the old man stays stern.
+Os parecerá gracioso. A mí también me lo parecía. Me sentía el hombre más digno del mundo. /l
+El orgullo abriga mucho, pero solo al principio.
+> amador | {amador} smiling with proud satisfaction, looking at us, but with sad eyes, living room window light | {amador} smiles, and his smile slowly fades.
+# Lo que aprendió Mateo | El niño repite la mentira, y a Amador deja de hacerle gracia.
+Hasta que un lunes de diciembre fui a buscar a Mateo al colegio.
+Gonzalo tenía una reunión, Silvia estaba en una obra, y yo era el único libre.
+> amador | {amador} with a wool scarf in front of a school gate in winter, happy expectant smile, bare trees | {amador} smiles, expectant.
+Es el mismo colegio donde yo había fregado durante seis años. Y donde había estudiado su madre.
+Han pintado la fachada, pero la puerta sigue chirriando igual.
+> amador | {amador} looking up with nostalgia at an old brick school building behind him, soft winter light | {amador} looks up with nostalgia, breathing slowly.
+Mateo salió con un amigo. El amigo me miró la chaqueta y le preguntó quién era yo.
+Una pregunta normal, de las que se contestan sin pensar.
+> mateo | {mateo} outside a school in winter, nervous hesitant face, looking to the side, a blurred child behind him | {mateo} looks nervous and breathes quickly.
+Y mi nieto, que me quiere con locura, bajó la cabeza y dijo: es el señor que limpia en mi casa. /l
+No lo dijo con mala intención. Lo dijo como quien se sabe la lección.
+> mateo amador | {mateo} looks down ashamed on the left; behind him {amador} with a frozen broken smile, smooth clean skin, dry face, school gate, soft winter light, no snow falling | The boy lowers his eyes, the old man's smile fades.
+Hicimos todo el camino callados. En el semáforo, me tiró de la manga.
+Yo buscaba algo que decir, y no me salía nada.
+Abuelo, me dijo, ¿lo he dicho bien? Es lo que dijo mamá. Y es lo que dices tú cada lunes.
+> mateo | {mateo} looking up with innocent sad big eyes full of tears, winter street at dusk | {mateo} looks up innocently, his eyes shine with tears.
+Se me cayó toda la dignidad al suelo, allí mismo, en el paso de cebra. /l
+El semáforo se puso en verde, y luego en rojo, y nosotros seguíamos allí.
+> amador | {amador} devastated, eyes wide and full of tears, trembling closed mouth, dusk street lights behind | {amador} breathes in sharply, his eyes fill with tears.
+Yo creía que le estaba dando una lección a mi hija, y se la estaba dando a un niño de nueve años.
+> amador mateo | {amador} looks down at {mateo} with deep regret and love, the boy looks at him confused, dusk street | The old man looks at him with regret, his chin trembles.
+Le estaba enseñando que un abuelo con chaqueta azul es algo que hay que explicar.
+Colgué la chaqueta y no pegué ojo en toda la noche.
+> amador | {amador} alone at night in a dim bedroom, his cobalt blue jacket hanging on a chair behind him, he wears only the checked shirt, sad thoughtful face | {amador} lowers his eyes, thoughtful and sad.
+# Aquí no soy tu padre | Silvia le recuerda quién fue el primero que mintió.
+La noche siguiente fui a casa de Silvia sin cubo y sin factura.
+Me abrió ella, y por la cara que traía yo, no me preguntó nada. Puso agua a calentar.
+> amador silvia | {silvia} opens the door at night, wearing a grey home cardigan instead of the red blazer, surprised; {amador} looks at her with a humble sad face | They look at each other in silence, breathing slowly.
+Le conté lo de Mateo. Le dije: mira lo que has hecho. Le ha salido igual que a ti. /s
+Todavía quería ganar, fijaos si soy terco.
+> amador | {amador} speaking seriously stopped, closed mouth, angry hurt eyes, kitchen at night with a hanging lamp | {amador} frowns, hurt and angry.
+Y entonces mi hija, que llevaba dos meses aguantando mis lunes, se levantó de la silla.
+> silvia | {silvia} wearing a grey home cardigan instead of the red blazer, kitchen at night, intense hurt eyes full of tears, looking straight at someone | {silvia} breathes deeply, her eyes fill with tears.
+¿Y a mí quién me lo enseñó, papá?, me dijo. ¿Ya no te acuerdas del colegio? /l
+Y me quedé con la taza a medio camino, porque de pronto me acordé de todo.
+> silvia amador | {silvia} wearing a grey home cardigan instead of the red blazer looks at {amador} with tears on her cheeks; he looks back confused, kitchen at night | She looks at him crying silently, he looks confused.
+Silvia tenía once años cuando me dieron el puesto de limpiador en su colegio.
+> silvianina | {silvianina} in a sunny school corridor, happy excited smile, looking at someone out of frame | {silvianina} smiles, excited.
+Ella estaba contentísima. Iba a ver a su padre todos los días, en el recreo.
+Se lo había contado hasta a la panadera.
+> silvianina amadorjoven | {silvianina} looks up with joy at {amadorjoven}, who looks back at her with a worried smile, school corridor with morning light | The girl smiles with joy, the father looks worried.
+Y el primer día, antes de entrar, me agaché y le dije una cosa.
+Me pareció la cosa más sensata del mundo.
+Aquí dentro no me saludes, hija. Aquí yo no soy tu padre. Aquí soy el señor que limpia. /l
+> silvianina | {silvianina} with a face of surprise turning into sadness, big wet eyes looking up, school gate in the morning | {silvianina} slowly stops smiling, her eyes fill with tears.
+Lo hice por ella. Yo sabía cómo son los niños, y no quería que nadie se riera de mi hija por mi culpa.
+A mí de niño me llamaban el hijo de la fregona, y sé cómo se vuelve a casa después de eso.
+> amadorjoven | {amadorjoven} alone in a school corridor, sad loving eyes, looking to the side, children blurred far behind | {amadorjoven} breathes slowly, sad and loving.
+Estuvo tres años cruzándose conmigo por el pasillo sin decirme ni buenos días. Obedeciendo. /s
+Yo le dejaba un caramelo en la repisa de los percheros, y ella lo cogía cuando no miraba nadie.
+> silvianina amadorjoven | In a school corridor, {silvianina} in the foreground looks down with a sad face; behind her {amadorjoven} looks at her with sad eyes | The girl lowers her eyes, the father looks at her sadly.
+La frase que me rompió el corazón delante de siete invitados me la había inventado yo.
+Mi hija solo la había guardado treinta años.
+> amador | {amador} overwhelmed, looking at nothing, tears on his cheeks, dark kitchen with one lamp | {amador} breathes slowly, tears in his eyes, devastated.
+# El suelo mojado | Lo que Silvia no le había contado a nadie, y lo que él sí vio.
+Silvia se sentó otra vez, y me contó lo que no le había contado a nadie.
+> silvia | {silvia} wearing a grey home cardigan instead of the red blazer, sitting at a kitchen table at night, looking down, ashamed, tears on her cheeks | {silvia} looks down and breathes slowly.
+Un día de lluvia, yo resbalé en el pasillo con el cubo, delante de toda su clase.
+El agua llegó hasta la puerta de la clase de sexto.
+> amadorjoven | {amadorjoven} sitting on a wet school corridor floor, embarrassed hurt face, dry air, clean dry ceiling, a tipped bucket behind him, grey daylight from the windows | {amadorjoven} breathes heavily, embarrassed.
+Los niños se rieron. Y ella se quedó quieta, con su bata de rayas, sin ayudarme.
+Un niño preguntó si aquel señor era de su familia, y ella dijo que no.
+> silvianina | {silvianina} frozen in a school corridor, horrified teary eyes, blurred laughing children behind her | {silvianina} stands frozen, her chin trembles.
+Llevo treinta años viéndote en el suelo, papá, me dijo. Y el sábado te volví a dejar allí. /l
+Me entró el mismo miedo que entonces, y dije las mismas palabras.
+> silvia | {silvia} wearing a grey home cardigan instead of the red blazer, crying openly but with closed mouth, tears on her cheeks, looking at us, dark kitchen | {silvia} cries silently, her chin trembles.
+Yo me quedé mirando el hule de la mesa, porque aquello también lo sabía.
+> amador | {amador} looking down at a kitchen table, guilty sad face, lamp light from above | {amador} lowers his eyes, guilty.
+La había visto. Desde el suelo, entre las piernas de los niños, le vi la cara a mi hija.
+Era la única que no se reía. Estaba llorando sin hacer ruido.
+> silvianina | {silvianina} seen from slightly below, looking down at us with big desperate teary eyes, dry school corridor, grey daylight from the windows | {silvianina} looks at us, tears in her eyes.
+Y nunca le dije que la había visto. Me callé treinta años para no avergonzarla. /s
+Aquella noche cenamos sopa, hablamos del tiempo y la acosté más pronto que nunca.
+> amadorjoven | {amadorjoven} at night in a humble kitchen, silent worried face, looking to the side, lamp light | {amadorjoven} breathes slowly, holding his sadness.
+Fíjate qué familia. Uno callaba para no hacer daño, y la otra creía que callaba porque no se lo perdonaba.
+> amador silvia | {amador} and {silvia} wearing a grey home cardigan instead of the red blazer, sitting side by side at a kitchen table at night, both looking down, sad and tired | They breathe slowly, looking down.
+Le dije: hija, tenías once años y hacías lo que te había mandado tu padre. No había nada que perdonar. /l
+El que tenía que pedir perdón era el de la fregona.
+> amador silvia | {amador} looks at {silvia} with infinite tenderness and tears in his eyes; she, wearing a grey home cardigan instead of the red blazer, looks at him crying, kitchen lamp light | He looks at her tenderly, she cries softly.
+Aquella noche nos abrazamos por primera vez desde octubre. Pero el lunes siguiente todavía quedaba una mentira en pie.
+Rompí la factura que llevaba en el bolsillo, porque sí, llevaba una en el bolsillo.
+> amador silvia | {amador} and {silvia} wearing a grey home cardigan instead of the red blazer, cheek to cheek in an embrace, eyes closed, tears on their cheeks, kitchen at night | They breathe softly together with their eyes closed.
+# La señora de las gafas | Doña Elvira llama a Amador, y resulta que sabía la verdad desde el primer minuto.
+Doña Elvira seguía creyendo que yo era el que limpia, y a Silvia la habían hecho socia.
+Silvia quería contárselo, pero cada día que pasaba le costaba más.
+> silvia elvira | On the left {silvia}, black hair and no glasses, no necklace, with a guilty uneasy smile; on the right {elvira}, short white hair, smiles proudly at her, bright architecture office | The lady smiles, the younger woman looks uneasy.
+O eso pensábamos. En enero me llamó por teléfono y me preguntó si podía pasarme por su despacho.
+> amador | {amador} in his humble kitchen, puzzled face, one eyebrow raised, looking at an old phone on the wall beside him, winter light | {amador} frowns, puzzled.
+Fui con mi chaqueta azul. Pensé que quería contratarme.
+Iba pensando en qué precio decirle.
+Siéntese, Amador, me dijo. Yo no le había dicho cómo me llamaba. /s
+Y tampoco me había sentado nunca en una silla tan blanca.
+> elvira | {elvira} behind a wooden desk, knowing gentle smile, looking straight at us, big window behind | {elvira} smiles gently.
+Aquella noche, me explicó, usted estaba de pie justo debajo de la foto de la boda de su hija. Y en la foto está usted, llorando como una magdalena.
+> amador elvira | {elvira} smiles with tender humour at {amador}, who looks at her astonished with wide eyes, elegant office | She smiles, he looks astonished.
+Lo había sabido desde el primer minuto, y no había dicho nada.
+Ni a Silvia ni a nadie. Pero el contrato de socia seguía en su cajón, sin firmar.
+> elvira | {elvira} remembering, serious thoughtful face, looking to the side, soft window light on her big glasses | {elvira} breathes slowly, thoughtful.
+Le pregunté por qué. Se ajustó las gafas, miró por la ventana y tardó un rato.
+Mi madre fregaba escaleras, me dijo. Y yo contaba en la universidad que era una señora que venía a ayudarnos.
+Una vez vino a traerme un abrigo, y le di las gracias como se las das a una desconocida.
+> elvira | {elvira} without her glasses, eyes full of tears, ashamed honest face, looking at us | {elvira} looks at us, her eyes shine with tears.
+Nunca encontré el momento de arreglarlo, y un día ya no estaba. A su hija todavía le queda tiempo, y yo no quería quitárselo. /l
+Dígale que firmo cuando ella quiera, me dijo. Pero que antes arregle lo importante.
+> elvira amador | {elvira} without her glasses, a tear on her cheek, looks at {amador}, who looks back at her with compassion, elegant office at sunset | She smiles sadly, he looks at her with compassion.
+# El día de los oficios | Mateo tiene que llevar a alguien al colegio, y elige.
+En marzo, en el colegio de Mateo celebraron el día de los oficios. Cada niño llevaba a alguien de su familia.
+Mateo tardó una semana en contarnos a quién había elegido.
+> mateo | {mateo} in a colourful classroom, excited nervous smile, looking to the side, sunny window | {mateo} smiles nervously.
+Había un piloto, una dentista y un señor que hacía videojuegos, y Mateo me había elegido a mí.
+> mateo amador | {mateo} looks proudly at {amador}, who looks nervous with a shy smile, colourful classroom | The boy smiles proudly, the old man breathes nervously.
+Fui con la chaqueta azul recién planchada, y les conté cuánto tarda en secarse un pasillo en invierno.
+También les enseñé a escurrir una fregona, y se pelearon por probar.
+> amador | {amador} in front of a green blackboard without writing, shy but happy smile, eyes bright, looking at us | {amador} smiles, more and more confident.
+Una niña me preguntó si me daba vergüenza limpiar lo que ensuciaban otros.
+La maestra se puso colorada, pero a mí me pareció la mejor pregunta de la mañana.
+Le dije que vergüenza, ninguna. Que lo único que me había dado vergüenza en la vida era haberme escondido. /s
+> amador | {amador} in a colourful classroom, moved honest face, eyes shining, soft smile, looking at us | {amador} smiles softly, his eyes shine.
+Al terminar salimos todos al pasillo. El mismo pasillo. Padres, maestras, niños. Y doña Elvira, que había venido con mi hija.
+El suelo estaba recién fregado, y yo, por costumbre, fui pegado a la pared.
+> elvira gonzalo | {elvira} and {gonzalo} side by side in a bright school corridor, expectant tender smiles, looking to the side, blurred parents behind | They smile, expectant.
+Silvia estaba al fondo, junto a los percheros. Me vio venir y se puso muy seria.
+> silvia | {silvia} at the end of a bright school corridor with small coat hooks behind, serious nervous face, eyes shining, looking at us | {silvia} breathes deeply, nervous.
+Cruzó el pasillo entero, delante de todo el mundo, hasta que la tuve enfrente.
+Yo pensé que venía a decirme que llevaba mal puesto el cuello.
+> silvia amador | {silvia} and {amador} face to face in a bright school corridor, she looks at him with determined teary eyes, he looks at her surprised | They look at each other, breathing slowly.
+Y lo dijo alto, para que se oyera hasta en el patio. Buenos días, papá. /l
+> silvia | {silvia} in a bright school corridor, smiling with tears running still on her cheeks, eyes full of love, golden light | {silvia} smiles, moved, her eyes full of tears.
+Tres años enteros había tardado aquel saludo, y otros treinta más. Y yo, que tengo respuesta para todo, no supe qué decir.
+> amador | {amador} crying with happiness, tears on his cheeks, trembling closed-mouth smile, bright school corridor | {amador} cries softly, his chin trembles, he smiles.
+Mateo se volvió hacia su amigo, el de aquel lunes, y le dijo muy tranquilo: ese es mi abuelo. /l
+> mateo | {mateo} in a school corridor, very proud happy smile, chin up, looking to the side, golden light | {mateo} smiles proudly.
+# La última factura | Silvia le pasa la cuenta a su padre, y él la paga a plazos.
+El lunes siguiente, a las nueve en punto, sonó el timbre de mi casa.
+> amador | {amador} wearing only the checked shirt, no jacket, in his humble kitchen in the morning, surprised face, looking to the side | {amador} looks surprised, raising his eyebrows.
+Era mi hija, con un cubo en la mano y un papel doblado. Buenos días, señor, me dijo. Vengo a cobrar.
+> silvia | {silvia} at an old apartment door, pretending to be very serious, playful bright eyes, a folded white paper in her blazer pocket | {silvia} holds back a smile, her eyes bright.
+Era una factura en papel de cuadros, con su letra de arquitecta. Decía: tres años de buenos días sin dar. Total, quinientos veinticinco.
+> amador | {amador} wearing only the checked shirt, reading something below the frame, moved face, reading glasses, eyes filling with tears, humble kitchen | {amador} reads and his eyes fill with tears.
+Le dije que era muchísimo, que yo tenía una pensión pequeña. Y ella me contestó que podíamos ir a plazos.
+Me puso delante el cuaderno, y firmamos los dos.
+> amador silvia | {amador} wearing only the checked shirt and {silvia} laugh softly together, looking at each other, sunny humble kitchen | They smile at each other, holding back laughter.
+Así que ahora, cada mañana, a las ocho, me suena el teléfono. Son diez segundos. Buenos días, papá. Buenos días, hija. /s
+> amador | {amador} wearing only the checked shirt, an empty wooden table in front of him, a steaming coffee cup, happy peaceful smile, golden sunrise light | {amador} smiles peacefully.
+El dinero que le cobré aquel otoño lo guardé en un bote, y con él pagué las gafas de bucear de Mateo.
+> mateo | {mateo} wearing big blue diving goggles on his forehead, delighted closed-mouth smile, sunny kitchen | {mateo} smiles, delighted.
+A Mateo le hemos hecho una chaqueta azul igual que la mía. Le llega por las rodillas, y se la pone para hacer croquetas conmigo.
+Dice que da suerte, y puede que tenga razón.
+> mateo amador | {mateo} wearing an oversized cobalt blue work jacket, flour on his cheeks, beside {amador} wearing only the checked shirt, both smiling happily, humble sunny kitchen | They smile happily together.
+Los domingos vuelvo a ir a su casa sin avisar, y muchas veces está allí doña Elvira, repitiendo plato.
+> elvira amador silvia | {elvira}, {amador} and {silvia} at a sunny family dining table, laughing softly with closed mouths, warm light | They smile and breathe gently.
+Y cuando llaman a la puerta y alguien pregunta quién es ese señor, mi hija ya no espera a que termine la pregunta. /l
+> silvia amador | {silvia} rests her head on the shoulder of {amador}, both smiling peacefully, looking at us, golden window light, cozy living room | They smile peacefully, breathing softly together.
