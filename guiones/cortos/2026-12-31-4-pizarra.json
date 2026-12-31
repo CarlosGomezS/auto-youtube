@@ -1,0 +1,115 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "fiction": true,
+ "topic": "maestra se equivoca a propósito en una suma",
+ "original_angle": "Una maestra escribe mal cada mañana una suma muy fácil para que un alumno que no habla se atreva a corregirla, y él hace lo mismo de mayor",
+ "title_variants": [
+  "Por qué mi maestra se equivocaba cada día en la pizarra",
+  "El pequeño error que mi maestra repetía cada mañana",
+  "Mi maestra no sabía sumar, o eso creíamos todos"
+ ],
+ "title": "Por qué mi maestra se equivocaba cada día en la pizarra",
+ "description": "Cada mañana, mi maestra escribía mal una suma muy fácil. Toda la clase se reía de ella.\n\nUn relato animado sobre un niño que no hablaba y una maestra con mucha paciencia.\n\n¿Qué maestra o maestro no has olvidado nunca?\n#maestros #colegio #historiasemotivas",
+ "tags": [
+  "historias emotivas",
+  "maestra",
+  "colegio",
+  "timidez",
+  "infancia",
+  "animación",
+  "relato corto",
+  "historias que emocionan",
+  "profesores",
+  "educación",
+  "cortometraje animado"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "Mis primeras palabras",
+ "field": "un maestro y su alumno",
+ "style": "recuerdo",
+ "apuesta": "Texto de Gemini sobre una idea de Claude. El título enseña una torpeza que no cuadra con el oficio. Es el experimento: niños y colegio, sin abuelos ni vecinos. Si se queda cerca de los demás, no hace falta que el protagonista sea mayor",
+ "scenes": [
+  {
+   "narration": "Mi maestra escribía mal aquella suma muy fácil, y los demás niños se reían.",
+   "visual_query": "old woman portrait",
+   "clips": [
+    "d:clips-2026-12-31-4-pizarra/001.mp4",
+    "d:clips-2026-12-31-4-pizarra/002.mp4"
+   ]
+  },
+  {
+   "narration": "En aquella clase yo era el único que nunca abría la boca delante de nadie.",
+   "visual_query": "young woman portrait",
+   "clips": [
+    "d:clips-2026-12-31-4-pizarra/003.mp4"
+   ]
+  },
+  {
+   "narration": "Cada mañana ella cometía el mismo fallo absurdo con los números.",
+   "visual_query": "old woman portrait",
+   "clips": [
+    "d:clips-2026-12-31-4-pizarra/004.mp4"
+   ]
+  },
+  {
+   "narration": "Y cada mañana yo bajaba la mirada para no ver las risas de los demás.",
+   "visual_query": "young woman portrait",
+   "clips": [
+    "d:clips-2026-12-31-4-pizarra/005.mp4"
+   ]
+  },
+  {
+   "narration": "Hasta que un día no pude aguantar más y dije el resultado correcto en voz alta.",
+   "visual_query": "young woman portrait",
+   "clips": [
+    "d:clips-2026-12-31-4-pizarra/006.mp4",
+    "d:clips-2026-12-31-4-pizarra/007.mp4"
+   ]
+  },
+  {
+   "narration": "Fueron mis primeras palabras en todo el curso escolar.",
+   "visual_query": "young woman portrait",
+   "clips": [
+    "d:clips-2026-12-31-4-pizarra/008.mp4"
+   ]
+  },
+  {
+   "narration": "Ella se giró despacio y me miró con los ojos llenos de lágrimas.",
+   "visual_query": "old woman portrait",
+   "clips": [
+    "d:clips-2026-12-31-4-pizarra/009.mp4"
+   ]
+  },
+  {
+   "narration": "Aquel error nunca fue un despiste; lo hacía solo para que yo me atreviera a hablar.",
+   "visual_query": "old woman portrait",
+   "clips": [
+    "d:clips-2026-12-31-4-pizarra/010.mp4"
+   ]
+  },
+  {
+   "narration": "Hoy soy yo el que enseña en esa misma escuela.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-4-pizarra/011.mp4"
+   ]
+  },
+  {
+   "narration": "Tengo una alumna que nunca habla.",
+   "visual_query": "young woman portrait",
+   "clips": [
+    "d:clips-2026-12-31-4-pizarra/012.mp4"
+   ]
+  },
+  {
+   "narration": "Y hoy, al llegar a la pizarra, me he equivocado a propósito.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-4-pizarra/013.mp4",
+    "d:clips-2026-12-31-4-pizarra/014.mp4"
+   ]
+  }
+ ],
+ "cover": "d:dibujos-2026-12-31-4-pizarra/portada.png"
+}
