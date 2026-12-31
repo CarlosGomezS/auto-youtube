@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-31T09:16:01+00:00",
+  "fecha": "2026-12-31T09:19:29+00:00",
   "buffer_fecha": "2026-12-31T08:03:18+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,8 +11,8 @@
     "short": {
       "youtube": {
         "videos": 3,
-        "visitas": 254,
-        "mediana": 89,
+        "visitas": 262,
+        "mediana": 94,
         "likes": 14,
         "comments": 0,
         "shares": 0,
@@ -45,7 +45,7 @@
       "suscriptores": 2320
     },
     "2026-12-31": {
-      "youtube": 7823,
+      "youtube": 7831,
       "tiktok": 0,
       "instagram": 0,
       "suscriptores": 2330
@@ -74,23 +74,23 @@
     "06": 1429.0,
     "07": 2311.0,
     "08": 925.0,
-    "10": 1082.0
+    "10": 1090.0
   },
   "dias_de_curva": 5,
   "horas": {
     "short": {
       "youtube": {
         "9": {
-          "valor": 0.056,
+          "valor": 0.057,
           "partida": 0.05,
-          "audiencia": 0.006,
+          "audiencia": 0.007,
           "resultado": 0.0,
           "videos": 0
         },
         "10": {
-          "valor": -0.08,
+          "valor": -0.079,
           "partida": 0.05,
-          "audiencia": -0.13,
+          "audiencia": -0.129,
           "resultado": 0.0,
           "videos": 0
         },
@@ -165,9 +165,9 @@
           "videos": 0
         },
         "21": {
-          "valor": 0.759,
+          "valor": 0.758,
           "partida": 0.65,
-          "audiencia": 0.109,
+          "audiencia": 0.108,
           "resultado": 0.0,
           "videos": 0
         },
@@ -188,16 +188,16 @@
       },
       "tiktok": {
         "9": {
-          "valor": 0.056,
+          "valor": 0.057,
           "partida": 0.05,
-          "audiencia": 0.006,
+          "audiencia": 0.007,
           "resultado": 0.0,
           "videos": 0
         },
         "10": {
-          "valor": -0.08,
+          "valor": -0.079,
           "partida": 0.05,
-          "audiencia": -0.13,
+          "audiencia": -0.129,
           "resultado": 0.0,
           "videos": 0
         },
@@ -272,9 +272,9 @@
           "videos": 0
         },
         "21": {
-          "valor": 0.759,
+          "valor": 0.758,
           "partida": 0.65,
-          "audiencia": 0.109,
+          "audiencia": 0.108,
           "resultado": 0.0,
           "videos": 0
         },
@@ -295,16 +295,16 @@
       },
       "instagram": {
         "9": {
-          "valor": 0.056,
+          "valor": 0.057,
           "partida": 0.05,
-          "audiencia": 0.006,
+          "audiencia": 0.007,
           "resultado": 0.0,
           "videos": 0
         },
         "10": {
-          "valor": -0.08,
+          "valor": -0.079,
           "partida": 0.05,
-          "audiencia": -0.13,
+          "audiencia": -0.129,
           "resultado": 0.0,
           "videos": 0
         },
@@ -379,9 +379,9 @@
           "videos": 0
         },
         "21": {
-          "valor": 0.759,
+          "valor": 0.758,
           "partida": 0.65,
-          "audiencia": 0.109,
+          "audiencia": 0.108,
           "resultado": 0.0,
           "videos": 0
         },
@@ -404,16 +404,16 @@
     "long": {
       "youtube": {
         "9": {
-          "valor": 0.056,
+          "valor": 0.057,
           "partida": 0.05,
-          "audiencia": 0.006,
+          "audiencia": 0.007,
           "resultado": 0.0,
           "videos": 0
         },
         "10": {
-          "valor": -0.08,
+          "valor": -0.079,
           "partida": 0.05,
-          "audiencia": -0.13,
+          "audiencia": -0.129,
           "resultado": 0.0,
           "videos": 0
         },
@@ -488,9 +488,9 @@
           "videos": 0
         },
         "21": {
-          "valor": 0.759,
+          "valor": 0.758,
           "partida": 0.65,
-          "audiencia": 0.109,
+          "audiencia": 0.108,
           "resultado": 0.0,
           "videos": 0
         },
@@ -678,8 +678,8 @@
       {
         "dia": "2026-12-31",
         "videos": 3,
-        "mediana": 89,
-        "mejor": 165,
+        "mediana": 94,
+        "mejor": 168,
         "cerrado": false
       }
     ],
@@ -803,7 +803,7 @@
   ],
   "observa": {
     "videos": 0,
-    "visitas": 254,
+    "visitas": 262,
     "gestos": 14,
     "comentarios": 0,
     "curvas": 0,
@@ -1287,7 +1287,7 @@
       "text": "El abuelo de Alba oía perfectamente, y llevaba un audífono. Se lo ponía cada mañana, y salía a la calle tan orgulloso. Su mujer decía que era una tontería de viejo. Alba tenía seis años, y a ella sí le hacía falta uno. Pero no quería ponérselo, porque en el colegio la miraban raro. Una tarde, su abuelo fue a buscarla y le enseñó la oreja. Mira, Alba, le dijo. Yo también llevo uno. Ahora somos iguales. Desde aquel día se lo puso siempre, para parecerse a él. De mayor descubrió que el de su abuelo estaba apagado. Lo llevó quince años solo para que su nieta no se sintiera distinta. Ahora el abuelo se ha quedado sordo de verdad. Le daba tanta vergüenza ponerse el audífono que no quería salir de casa. Así que Alba se sentó a su lado y le enseñó el suyo. Mira, abuelo, le dijo ella. Ahora somos iguales.",
       "networks": {
         "youtube": {
-          "days": 0.05,
+          "days": 0.06,
           "views": 0,
           "likes": 0,
           "comments": 0,
@@ -1353,7 +1353,7 @@
       "networks": {
         "youtube": {
           "days": 0.15,
-          "views": 165,
+          "views": 168,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-31T05:39:26Z",
@@ -1361,7 +1361,7 @@
           "url": "https://youtu.be/O1JXIXIqr-g"
         },
         "tiktok": {
-          "days": 0.1,
+          "days": 0.2,
           "views": null,
           "sent": "2026-12-31T05:42:29.581Z",
           "updated": "2026-12-31T05:40:46.574Z",
@@ -1373,7 +1373,7 @@
           "watch": 0
         },
         "instagram": {
-          "days": 0.1,
+          "days": 0.2,
           "views": null,
           "sent": "2026-12-31T05:40:11.638Z",
           "updated": "2026-12-31T05:39:15.208Z",
@@ -1419,7 +1419,7 @@
       "networks": {
         "youtube": {
           "days": 0.38,
-          "views": 89,
+          "views": 94,
           "likes": 3,
           "comments": 0,
           "sent": "2026-12-31T00:09:22Z",
