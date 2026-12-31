@@ -82,4 +82,4 @@ def test_half_in_the_morning_and_half_in_the_evening():
     values = P.hour_values({}, 0, {})
     for count, morning in ((4, 2), (2, 1), (3, 1)):
         hours = P.split_hours(values, count, 10)
-        assert len(hours) == count and sum(h < "15:00" for h in hours) == morning
+        assert len(hours) == count and sum(h < "14:00" for h in hours) == morning
