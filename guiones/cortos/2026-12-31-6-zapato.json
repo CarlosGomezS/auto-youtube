@@ -1,0 +1,119 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "fiction": true,
+ "extra": true,
+ "topic": "padre camionero pierde un zapato cada lunes",
+ "original_angle": "Un niño esconde cada lunes un zapato de su padre para que tarde más en irse, y el padre lo encuentra a la primera pero sigue buscando para quedarse con él",
+ "title_variants": [
+  "A mi padre le faltaba un zapato cada lunes. Y no era cosa del perro",
+  "El zapato que mi padre buscaba cada lunes",
+  "Cada lunes mi padre llegaba tarde por culpa de un zapato"
+ ],
+ "title": "A mi padre le faltaba un zapato cada lunes. Y no era cosa del perro",
+ "description": "Cada lunes, antes de irse con el camión, a mi padre le faltaba un zapato. La culpa se la llevaba el perro.\n\nUn relato animado sobre un niño, un padre camionero y una hora robada al reloj.\n\n¿Qué harías tú por tener una hora más con él?\n#padres #infancia #historiasemotivas",
+ "tags": [
+  "historias emotivas",
+  "animación",
+  "relato corto",
+  "historias que emocionan",
+  "cortometraje animado",
+  "padres e hijos",
+  "infancia",
+  "camionero",
+  "perro",
+  "amor de padre"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "«Siempre lo supe»",
+ "field": "padres e hijos",
+ "style": "recuerdo",
+ "apuesta": "Confesión con doble giro: el niño escondía el zapato y el padre lo sabía. Perro, infancia y padre. Si funciona, gana el final con sorpresa doble",
+ "scenes": [
+  {
+   "narration": "Cada lunes, antes de irse con el camión, a mi padre le faltaba un zapato.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-6-zapato/001.mp4"
+   ]
+  },
+  {
+   "narration": "Y cada lunes le echaba la culpa al perro.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-6-zapato/002.mp4"
+   ]
+  },
+  {
+   "narration": "Mi padre pasaba toda la semana fuera, y yo tenía siete años.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-6-zapato/003.mp4"
+   ]
+  },
+  {
+   "narration": "Lo buscaba debajo de la cama, detrás del sofá y hasta dentro del horno.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-6-zapato/004.mp4"
+   ]
+  },
+  {
+   "narration": "Yo le ayudaba muy serio. Y así se quedaba conmigo una hora más.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-6-zapato/005.mp4"
+   ]
+  },
+  {
+   "narration": "Nunca le dije que el zapato lo escondía yo.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-6-zapato/006.mp4"
+   ]
+  },
+  {
+   "narration": "El pobre perro cargó con la culpa toda su vida.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-6-zapato/007.mp4"
+   ]
+  },
+  {
+   "narration": "Treinta años después, por fin, se lo confesé.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-6-zapato/008.mp4"
+   ]
+  },
+  {
+   "narration": "Él se echó a reír. «Estaba siempre en el cesto de tu ropa, hijo.»",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-6-zapato/009.mp4"
+   ]
+  },
+  {
+   "narration": "«Lo encontraba a la primera.»",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-6-zapato/010.mp4"
+   ]
+  },
+  {
+   "narration": "«Pero era la única hora de la semana que no quería que se acabara.»",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-6-zapato/011.mp4"
+   ]
+  },
+  {
+   "narration": "Ayer fui a verle. Y, cuando me iba, me faltaba un zapato.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-6-zapato/012.mp4"
+   ]
+  }
+ ],
+ "cover": "d:dibujos-2026-12-31-6-zapato/portada.png"
+}
