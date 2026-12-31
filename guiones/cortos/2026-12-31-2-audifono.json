@@ -5,11 +5,11 @@
  "topic": "abuelo que oye bien lleva un audífono",
  "original_angle": "Un abuelo que oye perfectamente lleva un audífono apagado para que su nieta, que sí lo necesita, no se sienta distinta; y años después ella le devuelve el gesto",
  "title_variants": [
+  "Llevó quince años un audífono apagado. Su nieta descubrió por qué",
   "Por qué un abuelo llevaba un audífono si oía perfectamente",
-  "Oía perfectamente y llevaba un audífono apagado",
-  "El audífono del abuelo de Alba llevaba quince años apagado"
+  "Oía perfectamente y llevaba un audífono apagado"
  ],
- "title": "Por qué un abuelo llevaba un audífono si oía perfectamente",
+ "title": "Llevó quince años un audífono apagado. Su nieta descubrió por qué",
  "description": "Oía perfectamente, y aun así se ponía un audífono cada mañana.\n\nUn relato animado sobre un abuelo, una niña que no quería ser distinta y una frase que volvió veinte años después.\n\n¿Quién hizo algo así por ti?\n#abuelos #nietos #historiasemotivas",
  "tags": [
   "historias emotivas",
@@ -48,7 +48,7 @@
    "narration": "Su mujer decía que era una tontería de viejo.",
    "visual_query": "old woman portrait",
    "clips": [
-    "d:clips-2026-12-31-2-audifono/003.mp4"
+    "d:clips-2026-12-31-2-audifono/003b.mp4"
    ]
   },
   {
@@ -104,7 +104,7 @@
    "narration": "Ahora el abuelo se ha quedado sordo de verdad.",
    "visual_query": "old man portrait",
    "clips": [
-    "d:clips-2026-12-31-2-audifono/011.mp4"
+    "d:clips-2026-12-31-2-audifono/011b.mp4"
    ]
   },
   {
