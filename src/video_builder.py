@@ -97,7 +97,11 @@ def render_shot(source: Path, kind: str, frames: int, size: tuple[int, int], fps
     if source.name.startswith("propio"):  # la cámara se acerca o se aleja muy despacio
         step = f"on/{max(frames - 1, 1)}"
         push = f",zoompan=z='{'1+0.07*' + step if index % 2 == 0 else '1.07-0.07*' + step}':x='(iw-iw/zoom)/2':y='(ih-ih/zoom)*0.4':d=1:s={w}x{h}:fps={fps}"
-    ffmpeg("-stream_loop", -1, "-ss", offset, "-i", source, "-vf",
+    loop, pace = ["-stream_loop", -1], ""
+    length = float(info["format"].get("duration", 0))
+    if source.name.startswith("propio") and length >= 4.4:  # un gesto de principio a fin: se ajusta a la frase, no se repite
+        loop, pace = [], f"setpts={min(1.8, max(.7, frames / fps / length)):.3f}*PTS,tpad=stop_mode=clone:stop_duration=60,"
+    ffmpeg(*loop, "-ss", offset, "-i", source, "-vf", pace +
            fit.format(w, h) + f",fps={fps}{push},setsar=1,{look}", *encode)
 
 

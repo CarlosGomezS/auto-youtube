@@ -6,6 +6,7 @@
     python -m src.animation retocar CRUDO.mp4 DESTINO.mp4 "3 4 20-32"   lo vuelve a montar sin esos fotogramas (contando desde 0)
 
 El plan está en guiones/animacion/NOMBRE.json. Ver guiones/COMO_SE_ANIMA.md.
+    python -m src.animation unavez CRUDO.mp4 DESTINO.mp4 "0-20"      el gesto una sola vez, en 5 segundos, con solo esos fotogramas
     python -m src.animation suavizar CRUDO.mp4 DESTINO.mp4 9       se queda con los 9 primeros, muy lentos y fluidos: el arreglo que mejor queda
 """
 from __future__ import annotations
@@ -15,6 +16,7 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
 import time
 from pathlib import Path
 from typing import Any
@@ -142,6 +144,27 @@ def retouch(source: Path, target: Path, drop: str) -> bool:
     return done
 
 
+RIFE = "https://github.com/nihui/rife-ncnn-vulkan/releases/download/20221029/rife-ncnn-vulkan-20221029-ubuntu.zip"
+
+
+def once(source: Path, target: Path, first: int = 0, last: int = 999, seconds: float = 5.0) -> bool:
+    """El gesto una sola vez, de principio a fin y sin volver atrás: se crean las imágenes intermedias (RIFE, licencia MIT) hasta llenar los segundos."""
+    tool = Path("modelos/rife/rife-ncnn-vulkan-20221029-ubuntu")
+    if not tool.exists():
+        fetch({"rife.zip": RIFE}, Path("modelos"))
+        subprocess.run(["unzip", "-q", "-o", "modelos/rife.zip", "*/rife-ncnn-vulkan", "*/rife-v4.6/*", "-d", "modelos/rife"], check=True)
+        (tool / "rife-ncnn-vulkan").chmod(0o755)
+    size, inner = ("1080:1920", "1088:1920") if target_size(source) else ("1920:1080", "1920:1088")  # con 1080 el programa descuadra las imágenes que crea
+    with tempfile.TemporaryDirectory() as folder:
+        a, b = Path(folder, "a"), Path(folder, "b")
+        a.mkdir(), b.mkdir()
+        return (call(["ffmpeg", "-v", "error", "-i", source, "-vf", f"select='between(n,{first},{last})',scale={inner}:force_original_aspect_ratio=increase:flags=lanczos,crop={inner}",
+                      "-fps_mode", "passthrough", a / "%04d.png"], f"fotogramas {target.stem}")
+                and call([tool / "rife-ncnn-vulkan", "-i", a, "-o", b, "-n", round(seconds * 30), "-m", tool / "rife-v4.6", "-g", -1, "-f", "%04d.png"], f"fluidez {target.stem}")
+                and call(["ffmpeg", "-v", "error", "-y", "-framerate", 30, "-i", b / "%04d.png", "-vf", f"crop={size},unsharp=5:5:0.4", "-c:v", "libx264", "-crf", 16, "-pix_fmt", "yuv420p", target],
+                         f"una vez {target.stem}"))
+
+
 def smooth(source: Path, target: Path, first: int) -> bool:
     """Los primeros fotogramas de un clip (antes de que abra la boca o parpadee), ida y vuelta en unos 3,5 segundos y fluidos.
 
@@ -166,20 +189,22 @@ def animate(plan: dict[str, Any], names: list[str], seed: int, drawings: Path, o
     fetch({**ANIMATE, "nitidez.pth": MODEL_URL}, Path("modelos"))
     vertical = plan["formato"] == "vertical"
     w, h = SIZE[plan["formato"]]
-    frames = int(plan.get("fotogramas") or 17)  # con 33 tardaba casi el triple, y a partir del 10 empezaban las bocas abiertas y los fallos
+    frames = int(plan.get("fotogramas") or (33 if vertical else 25))  # lo que ocupa un gesto entero; con más, tarda el triple y aparecen fallos
     for name in names:
         start, raw = Path("inicio.png"), Path("clip.avi")
         raw.unlink(missing_ok=True)
         if not call(["ffmpeg", "-v", "error", "-y", "-i", drawings / f"{name}.png", "-vf", f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}", start], f"preparar {name}"):
             continue
-        prompt = MOVE[0] + plan["escenas"][int(name) - 1]["movimiento"] + MOVE[1]
+        scene = plan["escenas"][int(name) - 1]
+        prompt = MOVE[0] + scene["movimiento"] + (MOVE[1].replace("Hands and arms stay still. ", "") if scene.get("manos") else MOVE[1])
         if call([program(), "-M", "vid_gen", "--diffusion-model", "modelos/wan.gguf", "--vae", "modelos/vae.safetensors", "--tae", "modelos/tae.safetensors",
                  "--t5xxl", "modelos/umt5.gguf", "-p", prompt, "-i", start, "--cfg-scale", "1.0", "--sampling-method", "euler", "--steps", 4, "--flow-shift", "5.0",
                  "-W", w, "-H", h, "--video-frames", frames, "--fps", 24, "-s", seed, "-t", os.cpu_count(), "--diffusion-fa", "--vae-tiling", "-o", raw], f"clip {name}"):
             clean = out / f"{name}-crudo.mp4"  # se guarda por si hay que retocarlo
             if not call([sys.executable, "-m", "src.sharpen", raw, clean, "modelos/nitidez.pth"], f"nitidez {name}"):
                 call(["ffmpeg", "-v", "error", "-y", "-i", raw, "-c:v", "libx264", "-crf", 12, "-pix_fmt", "yuv420p", clean], f"crudo {name}")
-            stretch(clean, out / f"{name}.mp4", vertical, max(1.6, 40 / frames))  # los cortos, más lentos: que la ida y vuelta dure más de 3 segundos
+            if not once(clean, out / f"{name}.mp4"):
+                stretch(clean, out / f"{name}.mp4", vertical, max(1.6, 40 / frames))
 
 
 def place(script: dict[str, Any], plan: dict[str, Any]) -> dict[str, Any]:
@@ -204,6 +229,9 @@ def place(script: dict[str, Any], plan: dict[str, Any]) -> dict[str, Any]:
 
 
 def main(args: list[str]) -> int:
+    if args[0] == "unavez":
+        first, _, last = (args[3] if len(args) > 3 else "0-999").partition("-")
+        return 0 if once(Path(args[1]), Path(args[2]), int(first), int(last or 999)) else 1
     if args[0] == "suavizar":
         return 0 if smooth(Path(args[1]), Path(args[2]), int(args[3])) else 1
     if args[0] == "retocar":

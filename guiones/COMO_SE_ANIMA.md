@@ -9,6 +9,23 @@ antes de que se publique, y si algo falla se retoca solo esa escena, no el víde
 directamente, sin preguntarle.
  Todo es gratis: dos modelos abiertos en las máquinas de GitHub.
 
+## Reglas del 31/12/2026 (las últimas de Carlos; mandan sobre el encargo de la noche y sobre lo de abajo)
+
+1. **Un gesto por escena, de principio a fin, y que no se repita.** Nada de bajar y subir la cabeza una y otra vez. El movimiento es LO QUE SE CUENTA: si coge una cazuela, que la coja. Cada escena, un gesto distinto al de la anterior.
+   Los clips ya salen así: 5 segundos, una sola vez (`animation.once`), y el montaje los ajusta a la frase. `suavizar` y `retocar` van y vuelven: no usarlos. Para salvar un clip:
+   `python -m src.animation unavez CRUDO.mp4 DESTINO.mp4 "4-20"`, con los fotogramas buenos (al menos 10).
+2. **Manos:** solo en las escenas en que la acción es lo importante (2 o 3 por corto). En esas, `"manos": true`, el dibujo con el objeto YA en las manos o tocándolo, y una acción corta y clara: «she lifts the
+   saucepan slowly from the stove». Se miran las manos fotograma a fotograma; si falla dos veces, se cuenta solo con la cara. Es nuevo y sin probar: si no sale limpio, no se usa.
+3. **Máxima calidad siempre** y revisión al milímetro: en cada clip, 12 instantes ampliados. Los personajes y su estilo son perfectos: no cambiarlos.
+4. **Cada frase, su clip.** Ninguna escena de más de 9 segundos: la frase larga lleva dos clips distintos. Largos de 1.900 a 2.200 palabras y como mucho 75 escenas.
+5. **Horas:** 2 cortos por la mañana y 2 por la tarde; un largo por la mañana (13:40) y otro por la tarde (18:40). Lo pone solo el programa. El primer corto sale a las 10:00.
+6. **Primero los 4 cortos.** Los largos no usan máquinas hasta que estén.
+7. **Gastar poco uso de Claude:** a Carlos le queda muy poco esta semana (92 % gastado el 31/12). Leer solo esta guía, el estilo y el plan de ejemplo; una hoja por vídeo con todos los dibujos y otra con todos los clips; esperar
+   con comandos largos (`sleep 590`) sin mirar nada entre medias; mensajes cortos. Si hay que elegir, los cortos.
+8. **Los dos largos del 31/12 (la factura y la pared) salen el 1 de enero**, a las 13:40 y a las 18:40: el 31 YouTube no admitía más subidas y en Nochevieja no hay nadie mirando. No darles salida el 31. La noche del 31 al 1
+   solo se hacen 4 cortos, y se da la salida a los dos largos ya hechos.
+9. Un solo lanzamiento cada vez de «Shorts»: comprobar antes que no hay otro en marcha o en espera, y después que el turno nuevo es el propio.
+
 ## El orden de la noche
 
 1. Escribir la historia y montar su guion (`COMO_SE_ESCRIBEN.md`, apartados 1 a 3).
