@@ -1,0 +1,35 @@
+{
+  "name": "2fdd9fd98d8c58c644c8abe5",
+  "form": "short",
+  "file": "https://api.github.com/repos/CarlosGomezS/auto-youtube/releases/assets/976870449",
+  "thumb": "",
+  "body": {
+    "snippet": {
+      "title": "Toda la clase se reía de la maestra que no sabía sumar",
+      "description": "Cada mañana, mi maestra escribía mal una suma muy fácil. Toda la clase se reía de ella.\n\nUn relato animado sobre un niño que no hablaba y una maestra con mucha paciencia.\n\n¿Qué maestra o maestro no has olvidado nunca?\n#maestros #colegio #historiasemotivas\n\nRelato de ficción. Guion, voz y algunas imágenes creados con ayuda de inteligencia artificial.\n\n▶ Si te ha gustado, tienes una historia larga en el canal: «Su hijo le pidió que no fuera a la boda, y ella cocinaba el banquete» https://youtu.be/vD4FSlgEsqQ",
+      "tags": [
+        "historias emotivas",
+        "maestra",
+        "colegio",
+        "timidez",
+        "infancia",
+        "animación",
+        "relato corto",
+        "historias que emocionan",
+        "profesores",
+        "educación",
+        "cortometraje animado"
+      ],
+      "categoryId": "22",
+      "defaultLanguage": "es",
+      "defaultAudioLanguage": "es"
+    },
+    "status": {
+      "privacyStatus": "private",
+      "publishAt": "2026-12-31T09:10:00+00:00",
+      "selfDeclaredMadeForKids": false,
+      "containsSyntheticMedia": true
+    }
+  },
+  "when": "2026-12-31T09:10:00+00:00"
+}

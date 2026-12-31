@@ -2533,6 +2533,66 @@
         "instagram": "6b360f120ddb17bb3e4f52c4",
         "tiktok": "6b360f6c1ce30ac4b75c636e"
       }
+    },
+    {
+      "video_hash": "2fdd9fd98d8c58c644c8abe5",
+      "topic_hash": "d8b3e73b4665ff6b24e4e20a",
+      "source_topic_hash": "d8b3e73b4665ff6b24e4e20a",
+      "topic": "equivoca maestra proposito suma",
+      "status": "uploaded",
+      "youtube_id": null,
+      "date": "2026-12-31T08:27:20+00:00",
+      "theme": "emotivo",
+      "title": "Toda la clase se reía de la maestra que no sabía sumar",
+      "field": "un maestro y su alumno",
+      "style": "recuerdo",
+      "voice": "es-ES-AlvaroNeural",
+      "twist": "Una maestra escribe mal cada mañana una suma muy fácil para que un alumno que no habla se atreva a corregirla, y él hace lo mismo de mayor",
+      "clips": [],
+      "sound": "caja de música",
+      "sketch": [
+        "absurdo",
+        "palabras",
+        "aguantar",
+        "pizarra",
+        "correcto",
+        "despiste",
+        "mañana",
+        "llenos",
+        "despacio",
+        "bajaba",
+        "primeras",
+        "hablar",
+        "escolar",
+        "lágrimas",
+        "fueron",
+        "mirada",
+        "alumna",
+        "delante",
+        "maestra",
+        "equivocado",
+        "enseña",
+        "llegar",
+        "resultado",
+        "números",
+        "cometía",
+        "escuela",
+        "atreviera",
+        "escribía",
+        "propósito",
+        "aquella"
+      ],
+      "text": "Mi maestra escribía mal aquella suma muy fácil, y los demás niños se reían. En aquella clase yo era el único que nunca abría la boca delante de nadie. Cada mañana ella cometía el mismo fallo absurdo con los números. Y cada mañana yo bajaba la mirada para no ver las risas de los demás. Hasta que un día no pude aguantar más y dije el resultado correcto en voz alta. Fueron mis primeras palabras en todo el curso escolar. Ella se giró despacio y me miró con los ojos llenos de lágrimas. Aquel error nunca fue un despiste; lo hacía solo para que yo me atreviera a hablar. Hoy soy yo el que enseña en esa misma escuela. Tengo una alumna que nunca habla. Y hoy, al llegar a la pizarra, me he equivocado a propósito.",
+      "apuesta": "Texto de Gemini sobre una idea de Claude. El título enseña una torpeza que no cuadra con el oficio. Es el experimento: niños y colegio, sin abuelos ni vecinos. Si se queda cerca de los demás, no hace falta que el protagonista sea mayor",
+      "plan": {
+        "youtube": "2026-12-31T09:10:00+00:00",
+        "tiktok": "2026-12-31T09:00:00+00:00",
+        "instagram": "2026-12-31T09:20:00+00:00"
+      },
+      "posts": {
+        "instagram": "6b3611ed0ddb17bb3e508a18",
+        "tiktok": "6b3611ed2d966fc1e313489e"
+      }
     }
   ]
 }
