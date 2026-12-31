@@ -98,7 +98,7 @@ En la descripción, además de «Relato de ficción», queda dicho que los dibuj
 
 ## Si algo falla
 
-El objetivo son las 9:00, pero lo que manda es la hora de salida (si nadie da la salida, el programa empieza solo a las 11:17 con los cortos y a las 14:37 con los largos, y lo que falte lo inventa Gemini con fotos: hay que ir por delante): el primer corto sale sobre las 13:00 y los largos, a las 18:10 y 21:10. Si algo se retrasa, se termina por la mañana. Nunca se
+El objetivo son las 9:00, pero lo que manda es la hora de salida (si nadie da la salida, el programa empieza solo a las 11:17 con los cortos y a las 17:37 con los largos, y lo que falte lo inventa Gemini con fotos: hay que ir por delante): el primer corto sale sobre las 13:00 y los largos, a las 18:10 y 21:10. Si algo se retrasa, se termina por la mañana. Nunca se
 rellena con dibujos quietos: antes, menos escenas y cada clip cubriendo más frases. Solo si a las 11:30 un corto (o a las 15:00 un largo) no tiene arreglo, ese vídeo va entero con fotos de archivo, y se dice.
 
 ## Lo aprendido

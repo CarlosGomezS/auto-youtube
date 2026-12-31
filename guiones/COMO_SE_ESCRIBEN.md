@@ -209,4 +209,4 @@ Subir a `main` cada historia en cuanto esté lista, sin esperar a tenerlas todas
 
 Cuando esté todo subido, y nunca antes, escribir la fecha y la hora en `guiones/LISTO` y subirlo a `main`. Ese cambio pone en marcha a la
 vez los cortos y los largos, uno detrás de otro, hasta completar el día. Si nadie da la salida, el programa empieza solo a partir de las 11:17
-(los largos, a las 14:37) con lo que haya, y Gemini escribe lo que falte. El objetivo es tener todos los vídeos del día creados, programados y revisados a las 9:00.
+(los largos, a las 17:37) con lo que haya, y Gemini escribe lo que falte. El objetivo es tener todos los vídeos del día creados, programados y revisados a las 9:00.
