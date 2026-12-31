@@ -1,52 +1,31 @@
 {
   "short": {
-    "resumen": "El análisis de los 16 vídeos confirma que el éxito absoluto del canal se concentra en los Shorts publicados por la tarde y entre semana, con una ventaja clara en la estructura de gesto (+0,41). Los mejores vídeos abren con una costumbre extraña y visible (ventaja +0,62), logrando que más del 50% de la audiencia supere el arranque. En contraste, las historias basadas en objetos estáticos encontrados en cajones o armarios sufren abandonos masivos en los primeros segundos. La interacción del público en comentarios demuestra una altísima sensibilidad hacia la protección discreta entre personas distanciadas.",
-    "repetir": [
-      "Publicar por la tarde para maximizar la tracción inicial de audiencia en la plataforma.",
-      "Arrancar el Short mostrando una costumbre física desconcertante y extraña a la vista.",
-      "Publicar exclusivamente entre semana para evitar la fuerte caída de rendimiento del fin de semana.",
-      "Estructurar la trama sobre un gesto silencioso de cuidado práctico en lugar de explicaciones.",
-      "Utilizar a padres o vecinos como protagonistas para acelerar la identificación afectiva."
-    ],
-    "evitar": [
-      "Publicar por la mañana debido a su baja retención y distribución inicial.",
-      "Publicar durante los fines de semana por el escaso consumo de este formato.",
-      "Basar el nudo o la intriga en un objeto guardado en cajones o armarios.",
-      "Abrir el vídeo describiendo una escena contemplativa estática.",
-      "Superar los diez palabras en los títulos para mantener el gancho directo."
-    ],
-    "probar": [
-      "Una rutina animal nocturna que vigila en silencio a una persona vulnerable tras el éxito de los perros y vecinos.",
-      "Un conflicto prolongado entre hermanos donde uno deja un recurso libre en secreto.",
-      "Señales visuales nocturnas a distancia para comprobar que un familiar solitario se encuentra bien.",
-      "Pagar o reservar un servicio en secreto para un familiar que no desea ver a nadie."
-    ],
-    "nuevo": [
-      "Los vecinos y padres como protagonistas consolidan ventajas de rendimiento muy superiores a otros roles.",
-      "El público deja comentarios muy participativos cuando el protagonista cuida a alguien con quien está enfadado.",
-      "La retención se dispara cuando el misterio inicial se enmarca en una acción en exteriores y no en interior."
-    ],
-    "confirmado": [
-      "Publicar por la tarde entre semana supera de forma consistente al resto de franjas horarias.",
-      "Arrancar con una costumbre extraña y visible retiene mucho más público que abrir con escenas estáticas.",
-      "El descubrimiento de objetos viejos en muebles provoca fugas críticas de audiencia al inicio."
-    ],
-    "descartado": [
-      "Descartado que cualquier título que empiece por 'Por qué' funcione por sí solo si la acción inicial es lenta."
-    ],
-    "videos": 16,
-    "date": "2026-12-31"
-  },
-  "long": {
-    "resumen": "No hay vídeos propios puntuados ni ventajas estadísticas para analizar el rendimiento interno del canal. El análisis se apoya en los patrones de los vídeos ajenos más virales y en las decisiones del propietario sobre tramas de intriga familiar duradera.",
+    "resumen": "El único vídeo probado con muñecos animados tuvo un resultado dentro de lo normal (nota 0.0, 137 visitas), por lo que la apuesta de que la animación aumentaría por sí sola los «me gusta» o la retención no se ha cumplido. Debido a que la tabla de ventajas no contiene datos acumulados suficientes y falta el análisis de aguante por tramos, la sección de recomendaciones basadas en datos propios queda en pausa y las pruebas se basan en los mecanismos de vídeos ajenos con alto éxito.",
     "repetir": [],
     "evitar": [],
     "probar": [
-      "Plantear en el título un secreto o sacrificio mantenido durante años para generar intriga sobre el motivo real.",
-      "Iniciar la narración con un rechazo o humillación directa entre familiares para provocar indignación inmediata.",
-      "Introducir un giro donde la persona traicionada ejecuta una respuesta económica drástica e irreversible.",
-      "Presentar a un personaje vulnerable que oculta una posición o patrimonio desconocido por sus agresores.",
-      "Centrar el misterio en un objeto o propiedad guardada durante décadas por un anciano que revela una verdad emotiva."
+      "Historias de conflictos de herencia o propiedades entre hermanos que ocultan una razón protectora.",
+      "Reencuentros emotivos tras años de separación provocados por un animal o un objeto del pasado.",
+      "Decisiones extremas de un progenitor que parecen injustas pero buscan la superación de sus hijos.",
+      "Costumbres infantiles compartidas entre familiares que reaparecen años después en una situación crítica.",
+      "Un desconocido de posición acomodada que ayuda en secreto a cumplir el último deseo de una persona mayor"
+    ],
+    "nuevo": [],
+    "confirmado": [],
+    "descartado": [],
+    "videos": 1,
+    "date": "2026-12-31"
+  },
+  "long": {
+    "resumen": "No existen vídeos propios puntuados ni ventajas medidas en la base de datos al no haber métricas registradas del canal. El análisis de pruebas se fundamenta exclusivamente en los vídeos ajenos de éxito en YouTube con duraciones de 15 a 30 minutos y en los títulos fijados por el dueño sobre sacrificios íntimos sostenidos en el tiempo.",
+    "repetir": [],
+    "evitar": [],
+    "probar": [
+      "Titular incluyendo entre comillas una frase de desprecio familiar seguida de una reacción drástica e irrevocable, porque activa la indignación inmediata y la curiosidad por el desenlace.",
+      "Arrancar la historia con el protagonista escuchando casualmente cómo sus allegados planean aprovecharse de su dinero o herencia, porque legitima moralmente la ruptura posterior y retiene a la audiencia.",
+      "Plantear como misterio central una contradicción material evidente, como una persona viviendo en la precariedad pese a tener recursos enviados, porque obliga al espectador a querer resolver el engaño.",
+      "Construir el núcleo emotivo sobre una costumbre inexplicable mantenida durante más de una década por un anciano, porque despierta ternura y asegura un clímax conmovedor al revelarse su razón de ser.",
+      "Resolver la traición familiar mediante una retirada económica silenciosa y definitiva sin discusiones violentas, porque produce una satisfacción de justicia poética limpia."
     ],
     "nuevo": [],
     "confirmado": [],
