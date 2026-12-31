@@ -1,0 +1,108 @@
+{
+ "nombre": "2026-12-31-5-vecina",
+ "formato": "vertical",
+ "personajes": {
+  "ernesto": "A kind 66-year-old man with short grey hair, thick grey eyebrows, a grey moustache, sad light brown eyes, an olive green knitted waistcoat over a cream shirt.",
+  "vecina": "A grumpy but tender 74-year-old woman with short curly white hair, thin white eyebrows, big blue eyes, small pearl earrings, a lilac knitted cardigan."
+ },
+ "modelo": {
+  "ernesto": "julian",
+  "vecina": "carmen"
+ },
+ "portada": {
+  "quien": [
+   "vecina",
+   "ernesto"
+  ],
+  "dibujo": "The old lady with the lilac cardigan and the man with the olive waistcoat face to face on a warm stairwell, she frowns with wet eyes, he looks at her with a tender surprised smile. Very large faces in the upper half of the frame. Close-up, closed mouths, no hands visible."
+ },
+ "escenas": [
+  {
+   "quien": [
+    "vecina"
+   ],
+   "dibujo": "The old lady with the lilac cardigan standing on a dim stairwell landing at night, very annoyed face, frowning, looking at us. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old lady with the lilac cardigan frowns more and more, annoyed. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "ernesto"
+   ],
+   "dibujo": "The man with the olive waistcoat alone in an armchair in a dim living room at night, an empty armchair beside him, very sad eyes looking down. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The man with the olive waistcoat slowly looks from the floor towards the empty armchair, sad. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "vecina"
+   ],
+   "dibujo": "The old lady with the lilac cardigan at an open apartment door, chin raised, stern face, one eyebrow higher than the other. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old lady with the lilac cardigan raises one eyebrow, stern. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "ernesto",
+    "vecina"
+   ],
+   "dibujo": "The man with the olive waistcoat and the old lady with the lilac cardigan side by side sitting on the stairs of an old building, warm lamp light, looking at each other, small smiles. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The man with the olive waistcoat and the old lady with the lilac cardigan smile softly at each other. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "ernesto"
+   ],
+   "dibujo": "The man with the olive waistcoat beside his closed front door inside home, head slightly tilted, grateful shy smile, warm hallway light. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "A small grateful smile grows on the face of the man with the olive waistcoat. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "ernesto"
+   ],
+   "dibujo": "The man with the olive waistcoat lying in bed on a white pillow under a thick blue blanket, tired pale face, eyes half open, cold blue evening light. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The man with the olive waistcoat breathes slowly, tired, the blanket rises gently. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "vecina"
+   ],
+   "dibujo": "The old lady with the lilac cardigan in a warm bedroom doorway, holding a big steaming bowl of soup with both hands in front of her chest, worried tender face, looking down at the bowl, waist up. Closed mouth.",
+   "movimiento": "The old lady with the lilac cardigan looks up from the bowl with worry, steam rises from the soup, she keeps holding the bowl still. One single gentle gesture. Lips stay pressed together all the time.",
+   "manos": true
+  },
+  {
+   "quien": [
+    "ernesto"
+   ],
+   "dibujo": "The man with the olive waistcoat sitting up in bed against a white pillow, curious questioning face, looking to the side, warm lamp light. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The man with the olive waistcoat raises his eyebrows, curious. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "vecina"
+   ],
+   "dibujo": "The old lady with the lilac cardigan in a warm bedroom at night, no longer angry, blue eyes full of tears, lips trembling, looking at us tenderly. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The eyes of the old lady with the lilac cardigan fill with emotion, her chin trembles slightly. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "ernesto"
+   ],
+   "dibujo": "The man with the olive waistcoat in warm lamp light, deeply moved, tears on his cheeks, looking up, small trembling smile. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The man with the olive waistcoat closes his lips tightly and a tender smile appears, moved. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "vecina"
+   ],
+   "dibujo": "The old lady with the lilac cardigan alone in her armchair by a window at night, a quiet lonely look, looking out of the window. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old lady with the lilac cardigan slowly lowers her gaze from the window. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "ernesto",
+    "vecina"
+   ],
+   "dibujo": "The man with the olive waistcoat pretending to be angry with a playful frown and the old lady with the lilac cardigan laughing with a closed mouth and happy wet eyes, face to face at an open door, golden light. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old lady with the lilac cardigan smiles wider and wider, happy, while the man with the olive waistcoat keeps a playful frown. One single gentle gesture. Lips stay pressed together all the time."
+  }
+ ]
+}

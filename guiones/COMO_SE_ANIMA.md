@@ -29,6 +29,9 @@ directamente, sin preguntarle.
 10. **Solo muñecos** (Carlos, 31/12): ni un vídeo con fotos, pase lo que pase. Si no da tiempo o se acaba el uso, ese día no sale y ya está. El programa ya no publica nada que no sea entero de clips
     animados, así que el «plan B con fotos» que se menciona más abajo ya no existe.
 
+**31/12, 12:15. AVISO para cualquier otra sesión:** Carlos ha pedido 3 cortos más HOY (`2026-12-31-5-vecina`, `6-zapato`, `7-tele`). Los lleva la sesión del chat: no tocarlos. Tienen prioridad de máquinas sobre
+los largos, que salen mañana: no lanzar para los largos más de 3 máquinas a la vez hasta que estos 3 estén publicados. Son un extra: no cuentan para los 4 del día 1.
+
 ## El orden de la noche
 
 1. Escribir la historia y montar su guion (`COMO_SE_ESCRIBEN.md`, apartados 1 a 3).
