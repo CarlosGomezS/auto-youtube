@@ -1,0 +1,775 @@
+{
+ "nombre": "2026-12-31-1-factura-p",
+ "formato": "horizontal",
+ "personajes": {
+  "amador": "A sturdy 68-year-old man with short grey hair, a short neat grey beard, thick dark grey eyebrows, warm brown eyes, tanned wrinkled face, a buttoned cobalt blue cotton janitor work jacket with a small shirt collar and two chest patch pockets, no lapels, over a checked shirt.",
+  "silvia": "A 41-year-old elegant woman with straight black hair in a chin-length bob, thin black eyebrows, big dark brown eyes, small gold earrings, a bright red blazer over a white blouse.",
+  "mateo": "A 9-year-old boy with curly brown hair, thick eyebrows, big brown eyes, round freckled cheeks, a bright orange hoodie.",
+  "gonzalo": "A kind 44-year-old man with short reddish hair and a short reddish beard, light green eyes, a bottle green knitted jumper over a white shirt collar.",
+  "elvira": "An elegant 72-year-old lady with very short white hair, big round black glasses, blue eyes, a black turtleneck jumper and a large turquoise necklace.",
+  "silvianina": "An 11-year-old girl with black hair in two braids and a straight fringe, big dark brown eyes, a pale blue striped school smock.",
+  "amadorjoven": "A strong 38-year-old man with short black hair, a short neat black beard, thick black eyebrows, warm brown eyes, a cobalt blue cotton work jacket over a white t-shirt."
+ },
+ "modelo": {
+  "amador": "julian",
+  "silvia": "lucia",
+  "mateo": "lucia",
+  "gonzalo": "julian",
+  "elvira": "carmen",
+  "silvianina": "lucia",
+  "amadorjoven": "julian"
+ },
+ "portada": {
+  "quien": [
+   "amador",
+   "silvia"
+  ],
+  "dibujo": "Wide horizontal scene. On the right side of the frame, very large close-up of the old man with the blue work jacket, face fully visible, deeply hurt teary eyes looking at us, closed mouth; just behind him, smaller, the woman with the red blazer looks away with a guilty ashamed face. Plain dark warm brown wall filling the whole left half, empty. No hands visible."
+ },
+ "escenas": [
+  {
+   "quien": [
+    "amador",
+    "silvia"
+   ],
+   "dibujo": "The woman with the red blazer on the left looks nervously aside; the old man with the blue work jacket on the right looks at her, shocked and hurt, elegant hall of a modern home with warm lights Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man looks hurt and breathes slowly, she lowers her eyes. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 1
+  },
+  {
+   "quien": [
+    "silvia"
+   ],
+   "dibujo": "The woman with the red blazer with a tense fake smile and frightened eyes, looking to the side, elegant living room with a dinner table and candles behind, no other people Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The woman with the red blazer smiles tensely, her smile slowly fades. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 2
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket standing at the front door, a covered dish on the small table beside him, confused sad face, looking at someone out of frame Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket blinks sadly and lowers his eyes. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 4
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket in a modern white kitchen, serious proud face, chin up, eyes shining, a mop leaning on the wall behind him Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket breathes in with dignity, his eyes shine. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 6
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket at a front door in the morning light, dignified little smile, one eyebrow raised, a folded white paper in his chest pocket Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket raises his chin slightly with a small smile. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 8
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket sitting in a humble small kitchen with old tiles, looking straight at us, honest melancholic face, soft window light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket breathes slowly, melancholic. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 9
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket seen in three-quarter view, thoughtful worried face, looking down, rain on the window behind, humble kitchen Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket lowers his eyes, thoughtful. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 11
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket in a bright old building entrance with a staircase, calm proud closed-mouth smile, looking at us Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket smiles calmly and proudly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 12
+  },
+  {
+   "quien": [
+    "amadorjoven"
+   ],
+   "dibujo": "The young father with the black beard in a long empty school corridor with shiny floor, morning light, calm hard-working face, a mop bucket behind him Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young father with the black beard breathes calmly and smiles a little. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 14
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket on a staircase, looking to the side with a wise sad smile, two blurred people passing far behind without looking at him Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket smiles sadly and lowers his eyes. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 16
+  },
+  {
+   "quien": [
+    "amadorjoven",
+    "silvianina"
+   ],
+   "dibujo": "The young father with the black beard and the schoolgirl with two braids side by side on an old sofa, her head on his shoulder, tender melancholic faces, lamp light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They breathe softly together. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 18
+  },
+  {
+   "quien": [
+    "amadorjoven",
+    "silvianina"
+   ],
+   "dibujo": "The schoolgirl with two braids in front smiling, looking at us, the young father with the black beard just behind her looking at her braids with great concentration, sunny humble kitchen Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The girl smiles, the father looks at her braids with tenderness. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 20
+  },
+  {
+   "quien": [
+    "silvianina"
+   ],
+   "dibujo": "The schoolgirl with two braids behind an open book, bright curious eyes, happy closed-mouth smile, desk lamp light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The schoolgirl with two braids smiles, her eyes full of curiosity. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 22
+  },
+  {
+   "quien": [
+    "amador",
+    "silvia"
+   ],
+   "dibujo": "The old man with the blue work jacket crying with pride, tears on his cheeks, beside the woman with the red blazer, who smiles happily at him, sunny university courtyard Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "He smiles moved with shining eyes, she smiles at him. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 24
+  },
+  {
+   "quien": [
+    "gonzalo",
+    "silvia",
+    "mateo"
+   ],
+   "dibujo": "The man with the green jumper, the woman with the red blazer and the boy with the orange hoodie together, happy family portrait, smiling at us, sunny park Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They smile softly and breathe gently. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 25
+  },
+  {
+   "quien": [
+    "mateo",
+    "amador"
+   ],
+   "dibujo": "The boy with the orange hoodie looks up with joy at the old man with the blue work jacket, who smiles at him, sunny front door of a modern house Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They smile happily at each other. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 27
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket in a building entrance, a little tired but satisfied, a wet shiny floor behind him, evening light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket breathes out, tired and satisfied. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 30
+  },
+  {
+   "quien": [
+    "mateo"
+   ],
+   "dibujo": "The boy with the orange hoodie at home, happy hopeful face, gentle smile with lips pressed together, looking to the side, evening lamp light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The boy with the orange hoodie smiles mischievously. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 32
+  },
+  {
+   "quien": [
+    "elvira"
+   ],
+   "dibujo": "The lady with the big black glasses standing at an open door with warm light behind her, curious polite face, one eyebrow raised, looking at us Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The lady with the big black glasses looks with curiosity and smiles a little. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 34
+  },
+  {
+   "quien": [
+    "elvira",
+    "silvia"
+   ],
+   "dibujo": "The lady with the big black glasses on the left smiles politely at the woman with the red blazer on the right, who has no glasses and smiles back very nervous with bare eyes, elegant dinner table with candles behind them Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The lady smiles politely, the younger woman breathes nervously. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 36
+  },
+  {
+   "quien": [
+    "elvira",
+    "amador"
+   ],
+   "dibujo": "The lady with the big black glasses looks back over her shoulder with a polite question on her face, the old man with the blue work jacket beside her smiles shyly, elegant hall Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "She looks curious, he smiles shyly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 37
+  },
+  {
+   "quien": [
+    "silvia"
+   ],
+   "dibujo": "The woman with the red blazer in a hall, frozen, wide scared eyes, looking at someone in front of her, blurred guests behind Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The woman with the red blazer breathes fast, frightened. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 39
+  },
+  {
+   "quien": [
+    "silvia",
+    "amador"
+   ],
+   "dibujo": "The woman with the red blazer in the foreground looks down, pale and ashamed; behind her, the old man with the blue work jacket looks at her with broken sad eyes, dim hall Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "She lowers her eyes, he looks at her, hurt. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 40
+  },
+  {
+   "quien": [
+    "mateo"
+   ],
+   "dibujo": "The boy with the orange hoodie wearing blue striped pyjamas instead of the hoodie, standing in a hall at night, shocked confused face, big wide eyes, looking up Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The boy with the orange hoodie looks up confused, his eyes shine. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 42
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket alone in a modern kitchen at night, tears held in his eyes, tight closed mouth, warm light coming from a door behind him Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket breathes slowly, holding back his tears. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 44
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket in a dark kitchen lit by the orange glow of an oven, sad tender face, looking down Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket looks down sadly and tenderly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 46
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket sitting alone at a small kitchen table with one plate of soup, stubborn hurt face, looking at an old phone on the table, grey daylight Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket breathes heavily, stubborn and sad. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 48
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket looking up from a notebook with a small ironic satisfied smile, one eyebrow raised, humble kitchen Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket smiles ironically. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 52
+  },
+  {
+   "quien": [
+    "silvia",
+    "amador"
+   ],
+   "dibujo": "The woman with the red blazer at her front door in the morning, astonished pale face, looking at the old man with the blue work jacket, who stands very straight and serious Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "She looks at him astonished, he looks at her seriously. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 54
+  },
+  {
+   "quien": [
+    "silvia"
+   ],
+   "dibujo": "The woman with the red blazer at the door, pleading teary eyes, sad face, looking at someone in front of her, morning light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The woman with the red blazer pleads silently, her chin trembles. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 56
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket very dignified, chin up, cold polite face but shining hurt eyes, blue morning sky behind Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket raises his chin, his eyes shine. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 57
+  },
+  {
+   "quien": [
+    "silvia"
+   ],
+   "dibujo": "The woman with the red blazer alone in the doorway, crying silently, tears on her cheeks, looking at someone walking away Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The woman with the red blazer cries silently, breathing slowly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 58
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket walking in a cold autumn street with fallen leaves, wool scarf around his neck, determined proud face Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket breathes in the cold air, determined. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 60
+  },
+  {
+   "quien": [
+    "gonzalo",
+    "amador"
+   ],
+   "dibujo": "The man with the green jumper with a funny guilty face looks at the old man with the blue work jacket, who looks away with a stern face, modern living room Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The younger man looks guilty, the old man stays stern. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 64
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket smiling with proud satisfaction, looking at us, but with sad eyes, living room window light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket smiles, and his smile slowly fades. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 66
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket with a wool scarf in front of a school gate in winter, happy expectant smile, bare trees Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket smiles, expectant. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 68
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket looking up with nostalgia at an old brick school building behind him, soft winter light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket looks up with nostalgia, breathing slowly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 70
+  },
+  {
+   "quien": [
+    "mateo"
+   ],
+   "dibujo": "The boy with the orange hoodie outside a school in winter, nervous hesitant face, looking to the side, a blurred child behind him Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The boy with the orange hoodie looks nervous and breathes quickly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 72
+  },
+  {
+   "quien": [
+    "mateo",
+    "amador"
+   ],
+   "dibujo": "The boy with the orange hoodie looks down ashamed on the left; behind him the old man with the blue work jacket with a frozen broken smile, smooth clean skin, dry face, school gate, soft winter light, no snow falling Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The boy lowers his eyes, the old man's smile fades. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 74
+  },
+  {
+   "quien": [
+    "mateo"
+   ],
+   "dibujo": "The boy with the orange hoodie looking up with innocent sad big eyes full of tears, winter street at dusk Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The boy with the orange hoodie looks up innocently, his eyes shine with tears. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 77
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket devastated, eyes wide and full of tears, trembling closed mouth, dusk street lights behind Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket breathes in sharply, his eyes fill with tears. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 79
+  },
+  {
+   "quien": [
+    "amador",
+    "mateo"
+   ],
+   "dibujo": "The old man with the blue work jacket looks down at the boy with the orange hoodie with deep regret and love, the boy looks at him confused, dusk street Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man looks at him with regret, his chin trembles. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 80
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket alone at night in a dim bedroom, his cobalt blue jacket hanging on a chair behind him, he wears only the checked shirt, sad thoughtful face Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket lowers his eyes, thoughtful and sad. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 82
+  },
+  {
+   "quien": [
+    "amador",
+    "silvia"
+   ],
+   "dibujo": "The woman with the red blazer opens the door at night, wearing a grey home cardigan instead of the red blazer, surprised; the old man with the blue work jacket looks at her with a humble sad face Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They look at each other in silence, breathing slowly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 84
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket speaking seriously stopped, closed mouth, angry hurt eyes, kitchen at night with a hanging lamp Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket frowns, hurt and angry. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 86
+  },
+  {
+   "quien": [
+    "silvia"
+   ],
+   "dibujo": "The woman with the red blazer wearing a grey home cardigan instead of the red blazer, kitchen at night, intense hurt eyes full of tears, looking straight at someone Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The woman with the red blazer breathes deeply, her eyes fill with tears. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 87
+  },
+  {
+   "quien": [
+    "silvia",
+    "amador"
+   ],
+   "dibujo": "The woman with the red blazer wearing a grey home cardigan instead of the red blazer looks at the old man with the blue work jacket with tears on her cheeks; he looks back confused, kitchen at night Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "She looks at him crying silently, he looks confused. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 89
+  },
+  {
+   "quien": [
+    "silvianina"
+   ],
+   "dibujo": "The schoolgirl with two braids in a sunny school corridor, happy excited smile, looking at someone out of frame Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The schoolgirl with two braids smiles, excited. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 90
+  },
+  {
+   "quien": [
+    "silvianina",
+    "amadorjoven"
+   ],
+   "dibujo": "The schoolgirl with two braids looks up with joy at the young father with the black beard, who looks back at her with a worried smile, school corridor with morning light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The girl smiles with joy, the father looks worried. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 92
+  },
+  {
+   "quien": [
+    "silvianina"
+   ],
+   "dibujo": "The schoolgirl with two braids with a face of surprise turning into sadness, big wet eyes looking up, school gate in the morning Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The schoolgirl with two braids slowly stops smiling, her eyes fill with tears. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 95
+  },
+  {
+   "quien": [
+    "amadorjoven"
+   ],
+   "dibujo": "The young father with the black beard alone in a school corridor, sad loving eyes, looking to the side, children blurred far behind Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young father with the black beard breathes slowly, sad and loving. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 97
+  },
+  {
+   "quien": [
+    "silvianina",
+    "amadorjoven"
+   ],
+   "dibujo": "In a school corridor, the schoolgirl with two braids in the foreground looks down with a sad face; behind her the young father with the black beard looks at her with sad eyes Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The girl lowers her eyes, the father looks at her sadly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 99
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket overwhelmed, looking at nothing, tears on his cheeks, dark kitchen with one lamp Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket breathes slowly, tears in his eyes, devastated. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 101
+  },
+  {
+   "quien": [
+    "silvia"
+   ],
+   "dibujo": "The woman with the red blazer wearing a grey home cardigan instead of the red blazer, sitting at a kitchen table at night, looking down, ashamed, tears on her cheeks Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The woman with the red blazer looks down and breathes slowly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 102
+  },
+  {
+   "quien": [
+    "amadorjoven"
+   ],
+   "dibujo": "The young father with the black beard sitting on a wet school corridor floor, embarrassed hurt face, dry air, clean dry ceiling, a tipped bucket behind him, grey daylight from the windows Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young father with the black beard breathes heavily, embarrassed. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 104
+  },
+  {
+   "quien": [
+    "silvianina"
+   ],
+   "dibujo": "The schoolgirl with two braids frozen in a school corridor, horrified teary eyes, blurred laughing children behind her Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The schoolgirl with two braids stands frozen, her chin trembles. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 106
+  },
+  {
+   "quien": [
+    "silvia"
+   ],
+   "dibujo": "The woman with the red blazer wearing a grey home cardigan instead of the red blazer, crying openly but with closed mouth, tears on her cheeks, looking at us, dark kitchen Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The woman with the red blazer cries silently, her chin trembles. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 108
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket looking down at a kitchen table, guilty sad face, lamp light from above Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket lowers his eyes, guilty. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 109
+  },
+  {
+   "quien": [
+    "silvianina"
+   ],
+   "dibujo": "The schoolgirl with two braids seen from slightly below, looking down at us with big desperate teary eyes, dry school corridor, grey daylight from the windows Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The schoolgirl with two braids looks at us, tears in her eyes. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 111
+  },
+  {
+   "quien": [
+    "amadorjoven"
+   ],
+   "dibujo": "The young father with the black beard at night in a humble kitchen, silent worried face, looking to the side, lamp light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young father with the black beard breathes slowly, holding his sadness. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 113
+  },
+  {
+   "quien": [
+    "amador",
+    "silvia"
+   ],
+   "dibujo": "The old man with the blue work jacket and the woman with the red blazer wearing a grey home cardigan instead of the red blazer, sitting side by side at a kitchen table at night, both looking down, sad and tired Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They breathe slowly, looking down. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 114
+  },
+  {
+   "quien": [
+    "amador",
+    "silvia"
+   ],
+   "dibujo": "The old man with the blue work jacket looks at the woman with the red blazer with infinite tenderness and tears in his eyes; she, wearing a grey home cardigan instead of the red blazer, looks at him crying, kitchen lamp light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "He looks at her tenderly, she cries softly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 116
+  },
+  {
+   "quien": [
+    "amador",
+    "silvia"
+   ],
+   "dibujo": "The old man with the blue work jacket and the woman with the red blazer wearing a grey home cardigan instead of the red blazer, cheek to cheek in an embrace, eyes closed, tears on their cheeks, kitchen at night Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They sleep peacefully or hug with their eyes gently closed. The eyes stay closed from beginning to end, eyelids down, lips pressed together, only slow deep breathing.",
+   "hasta": 118
+  },
+  {
+   "quien": [
+    "silvia",
+    "elvira"
+   ],
+   "dibujo": "On the left the woman with the red blazer, black hair and no glasses, no necklace, with a guilty uneasy smile; on the right the lady with the big black glasses, short white hair, smiles proudly at her, bright architecture office Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The lady smiles, the younger woman looks uneasy. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 120
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket in his humble kitchen, puzzled face, one eyebrow raised, looking at an old phone on the wall beside him, winter light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket frowns, puzzled. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 121
+  },
+  {
+   "quien": [
+    "elvira"
+   ],
+   "dibujo": "The lady with the big black glasses behind a wooden desk, knowing gentle smile, looking straight at us, big window behind Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The lady with the big black glasses smiles gently. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 125
+  },
+  {
+   "quien": [
+    "amador",
+    "elvira"
+   ],
+   "dibujo": "The lady with the big black glasses smiles with tender humour at the old man with the blue work jacket, who looks at her astonished with wide eyes, elegant office Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "She smiles, he looks astonished. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 126
+  },
+  {
+   "quien": [
+    "elvira"
+   ],
+   "dibujo": "The lady with the big black glasses remembering, serious thoughtful face, looking to the side, soft window light on her big glasses Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The lady with the big black glasses breathes slowly, thoughtful. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 128
+  },
+  {
+   "quien": [
+    "elvira"
+   ],
+   "dibujo": "The lady with the big black glasses without her glasses, eyes full of tears, ashamed honest face, looking at us Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The lady with the big black glasses looks at us, her eyes shine with tears. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 131
+  },
+  {
+   "quien": [
+    "elvira",
+    "amador"
+   ],
+   "dibujo": "The lady with the big black glasses without her glasses, a tear on her cheek, looks at the old man with the blue work jacket, who looks back at her with compassion, elegant office at sunset Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "She smiles sadly, he looks at her with compassion. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 133
+  },
+  {
+   "quien": [
+    "mateo"
+   ],
+   "dibujo": "The boy with the orange hoodie in a colourful classroom, excited nervous smile, looking to the side, sunny window Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The boy with the orange hoodie smiles nervously. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 135
+  },
+  {
+   "quien": [
+    "mateo",
+    "amador"
+   ],
+   "dibujo": "The boy with the orange hoodie looks proudly at the old man with the blue work jacket, who looks nervous with a shy smile, colourful classroom Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The boy smiles proudly, the old man breathes nervously. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 136
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket in front of a green blackboard without writing, shy but happy smile, eyes bright, looking at us Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket smiles, more and more confident. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 138
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket in a colourful classroom, moved honest face, eyes shining, soft smile, looking at us Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket smiles softly, his eyes shine. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 141
+  },
+  {
+   "quien": [
+    "elvira",
+    "gonzalo"
+   ],
+   "dibujo": "The lady with the big black glasses and the man with the green jumper side by side in a bright school corridor, expectant tender smiles, looking to the side, blurred parents behind Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They smile, expectant. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 143
+  },
+  {
+   "quien": [
+    "silvia"
+   ],
+   "dibujo": "The woman with the red blazer at the end of a bright school corridor with small coat hooks behind, serious nervous face, eyes shining, looking at us Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The woman with the red blazer breathes deeply, nervous. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 144
+  },
+  {
+   "quien": [
+    "silvia",
+    "amador"
+   ],
+   "dibujo": "The woman with the red blazer and the old man with the blue work jacket face to face in a bright school corridor, she looks at him with determined teary eyes, he looks at her surprised Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They look at each other, breathing slowly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 146
+  },
+  {
+   "quien": [
+    "silvia"
+   ],
+   "dibujo": "The woman with the red blazer in a bright school corridor, smiling with tears running still on her cheeks, eyes full of love, golden light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The woman with the red blazer smiles, moved, her eyes full of tears. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 147
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket crying with happiness, tears on his cheeks, trembling closed-mouth smile, bright school corridor Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket cries softly, his chin trembles, he smiles. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 148
+  },
+  {
+   "quien": [
+    "mateo"
+   ],
+   "dibujo": "The boy with the orange hoodie in a school corridor, very proud happy smile, chin up, looking to the side, golden light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The boy with the orange hoodie smiles proudly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 149
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket wearing only the checked shirt, no jacket, in his humble kitchen in the morning, surprised face, looking to the side Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket looks surprised, raising his eyebrows. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 150
+  },
+  {
+   "quien": [
+    "silvia"
+   ],
+   "dibujo": "The woman with the red blazer at an old apartment door, pretending to be very serious, playful bright eyes, a folded white paper in her blazer pocket Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The woman with the red blazer holds back a smile, her eyes bright. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 151
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket wearing only the checked shirt, reading something below the frame, moved face, reading glasses, eyes filling with tears, humble kitchen Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket reads and his eyes fill with tears. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 152
+  },
+  {
+   "quien": [
+    "amador",
+    "silvia"
+   ],
+   "dibujo": "The old man with the blue work jacket wearing only the checked shirt and the woman with the red blazer laugh softly together, looking at each other, sunny humble kitchen Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They smile at each other, holding back laughter. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 154
+  },
+  {
+   "quien": [
+    "amador"
+   ],
+   "dibujo": "The old man with the blue work jacket wearing only the checked shirt, an empty wooden table in front of him, a steaming coffee cup, happy peaceful smile, golden sunrise light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the blue work jacket smiles peacefully. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 155
+  },
+  {
+   "quien": [
+    "mateo"
+   ],
+   "dibujo": "The boy with the orange hoodie wearing big blue diving goggles on his forehead, delighted closed-mouth smile, sunny kitchen Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The boy with the orange hoodie smiles, delighted. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 156
+  },
+  {
+   "quien": [
+    "mateo",
+    "amador"
+   ],
+   "dibujo": "The boy with the orange hoodie wearing an oversized cobalt blue work jacket, flour on his cheeks, beside the old man with the blue work jacket wearing only the checked shirt, both smiling happily, humble sunny kitchen Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They smile happily together. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 158
+  },
+  {
+   "quien": [
+    "elvira",
+    "amador",
+    "silvia"
+   ],
+   "dibujo": "The lady with the big black glasses, the old man with the blue work jacket and the woman with the red blazer at a sunny family dining table, laughing softly with closed mouths, warm light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They smile and breathe gently. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 159
+  },
+  {
+   "quien": [
+    "silvia",
+    "amador"
+   ],
+   "dibujo": "The woman with the red blazer rests her head on the shoulder of the old man with the blue work jacket, both smiling peacefully, looking at us, golden window light, cozy living room Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They smile peacefully, breathing softly together. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 160
+  }
+ ]
+}
