@@ -183,5 +183,20 @@ def main() -> int:
     return 1 if failed else 0
 
 
+def several() -> int:
+    """Para borrar varios de una vez: identificadores separados por espacios y sus títulos exactos, uno por línea y en el mismo orden."""
+    videos, titles = os.environ.get("VIDEO", "").split(), os.environ.get("VALOR", "").strip().splitlines()
+    if os.environ.get("ACCION", "").strip() != "borrar" or len(videos) < 2:
+        return main()
+    if len(videos) != len(titles) or len(set(videos)) != len(videos):
+        log.error("Tiene que haber un título por cada vídeo: no se borra nada")
+        return 1
+    failed = 0
+    for video, title in zip(videos, titles):
+        os.environ["VIDEO"], os.environ["VALOR"] = video, title
+        failed += main()
+    return int(failed > 0)
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(several())
