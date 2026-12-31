@@ -1,0 +1,114 @@
+{
+ "nombre": "2026-12-31-6-zapato-c",
+ "formato": "vertical",
+ "personajes": {
+  "nino": "A sweet 7-year-old boy with messy light brown hair, thin brown eyebrows, very big hazel eyes, a small gap of freckles on the nose, a red knitted jumper.",
+  "padre": "A strong friendly 38-year-old man with short dark brown hair, thick dark eyebrows, light stubble, hazel eyes, a blue denim jacket over a white t-shirt.",
+  "padreviejo": "A tender 72-year-old man with short white hair, thick white eyebrows, white stubble, hazel eyes, a mustard yellow knitted cardigan over a white shirt.",
+  "hijo": "A 40-year-old man with light brown hair, a short light brown beard, big hazel eyes, a few freckles on the nose, a dark green knitted jumper.",
+  "perro": "An adorable shaggy light brown dog, not a person, with floppy ears, a white patch on the chest, big shiny dark eyes, a blue collar, sitting."
+ },
+ "modelo": {
+  "nino": "lucia",
+  "padre": "julian",
+  "padreviejo": "julian",
+  "hijo": "julian",
+  "perro": "lucia"
+ },
+ "portada": {
+  "quien": [
+   "padreviejo",
+   "hijo"
+  ],
+  "dibujo": "The old man with the mustard cardigan and the man with the dark green jumper side by side very close, both with happy tears, the old man with a knowing tender smile, warm golden light. Very large faces in the upper half of the frame. Close-up, closed mouths, no hands visible."
+ },
+ "escenas": [
+  {
+   "quien": [
+    "padre"
+   ],
+   "dibujo": "The father with the denim jacket in a home hallway at dawn, puzzled face, looking down at the floor, one eyebrow raised. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The father with the denim jacket looks from one side of the floor to the other, puzzled. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "perro"
+   ],
+   "dibujo": "The shaggy light brown dog with the blue collar sitting on a living room rug, innocent guilty look, big eyes looking up, warm morning light, no people. Full dog head and chest in frame, closed mouth. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The dog tilts its head slowly to one side, ears moving a little. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "nino"
+   ],
+   "dibujo": "The little boy with the red jumper next to a rainy window, very sad face, looking outside, grey morning light. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The little boy with the red jumper looks out of the window and slowly lowers his eyes, sad. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "padre"
+   ],
+   "dibujo": "The father with the denim jacket peeking over the back of a sofa, amused curious face, eyes looking to the side, cosy living room. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The father with the denim jacket peeks from behind the sofa and looks sideways, curious. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "padre",
+    "nino"
+   ],
+   "dibujo": "Tight close-up of two faces, the father with the denim jacket on the left and the little boy with the red jumper on the right, side by side, the boy very serious, the father looking at him with a tender smile, cosy living room blurred. Only heads and shoulders in frame, no arms, no hands, closed mouths.",
+   "movimiento": "The father with the denim jacket turns his eyes to the boy and smiles tenderly. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "nino"
+   ],
+   "dibujo": "The little boy with the red jumper in his bedroom hugging an old brown leather shoe against his chest with both arms, mischievous closed-mouth smile, waist up, warm light. Closed mouth.",
+   "movimiento": "The little boy with the red jumper hugs the shoe tighter and smiles mischievously. One single gentle gesture. Lips stay pressed together all the time.",
+   "manos": true
+  },
+  {
+   "quien": [
+    "perro"
+   ],
+   "dibujo": "The shaggy light brown dog with the blue collar lying on a rug, chin on the floor, resigned sweet look, big shiny eyes, warm light, no people. Dog head close-up, closed mouth. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The dog sighs softly and looks up with its eyes. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "hijo",
+    "padreviejo"
+   ],
+   "dibujo": "The man with the dark green jumper with an embarrassed shy face and the old man with the mustard cardigan looking at him with curiosity, sitting side by side on a sofa, warm afternoon light. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The man with the dark green jumper lowers his eyes, embarrassed. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "padreviejo"
+   ],
+   "dibujo": "The old man with the mustard cardigan on a sofa, laughing with his mouth closed, eyes squeezed with joy, cheeks up, warm light. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The old man with the mustard cardigan laughs softly with his mouth closed, his shoulders shake a little. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "hijo"
+   ],
+   "dibujo": "The man with the dark green jumper astonished, eyes wide open, eyebrows up, mouth closed, warm living room. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The eyes of the man with the dark green jumper open wide with surprise. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "padreviejo"
+   ],
+   "dibujo": "The old man with the mustard cardigan looking at us with infinite tenderness, tears on his cheeks, trembling closed-mouth smile, golden light. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The chin of the old man with the mustard cardigan trembles and a tender smile grows. One single gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "hijo"
+   ],
+   "dibujo": "The man with the dark green jumper at the front door of an old warm home, looking down at the floor, laughing with a closed mouth and happy tears on his cheeks. Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The man with the dark green jumper looks up from the floor and smiles, deeply moved. One single gentle gesture. Lips stay pressed together all the time."
+  }
+ ]
+}
