@@ -1,0 +1,145 @@
+{
+ "nombre": "2026-12-31-2-audifono-c",
+ "formato": "vertical",
+ "personajes": {
+  "abuelo": "A sweet 65-year-old man with thick wavy grey hair combed back, a big grey moustache, dark grey eyebrows, hazel eyes, a sky blue knitted jumper over a white shirt collar, a small beige hearing aid on his ear.",
+  "abuela": "A 64-year-old woman with short straight silver hair, thin eyebrows, blue eyes, a pearl necklace, a burgundy wool dress.",
+  "alba": "A 6-year-old little girl with light brown hair in two short pigtails, small round face, big hazel eyes, freckles, yellow dungarees over a white t-shirt, a small pink hearing aid on her ear.",
+  "albamayor": "A 27-year-old woman with light brown hair tucked behind her ears, big hazel eyes, freckles, a yellow knitted jumper, a small pink hearing aid on her ear.",
+  "abuelomayor": "A very old 86-year-old man with thin wavy white hair combed back, a big white moustache, white eyebrows, hazel eyes, deep wrinkles, a sky blue knitted cardigan over a white shirt."
+ },
+ "modelo": {
+  "abuelo": "julian",
+  "abuela": "carmen",
+  "alba": "lucia",
+  "albamayor": "lucia",
+  "abuelomayor": "julian"
+ },
+ "portada": {
+  "quien": [
+   "albamayor",
+   "abuelomayor"
+  ],
+  "dibujo": "The young woman with the yellow jumper and the very old man with the blue cardigan side by side with their heads leaning together, both whole faces visible and very large in the upper half of the frame, looking at us, happy tears on their cheeks, tender closed-mouth smiles, a small pink hearing aid on her ear and a small beige hearing aid on his ear, golden soft window light, plain warm background. No hands visible."
+ },
+ "escenas": [
+  {
+   "quien": [
+    "abuelo"
+   ],
+   "dibujo": "The grandfather with the sky blue jumper, very large close-up of his head turned three quarters to the left so that his ear is near us, a big beige behind-the-ear hearing aid clearly visible on his ear, he looks at us sideways with a calm proud smile, sunny kitchen Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The grandfather with the sky blue jumper smiles proudly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 1
+  },
+  {
+   "quien": [
+    "abuelo"
+   ],
+   "dibujo": "The grandfather with the sky blue jumper walking in a sunny village street, a small beige hearing aid on his ear, chin up, proud happy closed-mouth smile Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The grandfather with the sky blue jumper smiles proudly, breathing the fresh air. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 2
+  },
+  {
+   "quien": [
+    "abuela",
+    "abuelo"
+   ],
+   "dibujo": "The grandmother with the burgundy dress looks sideways with a funny disapproving face at the grandfather with the sky blue jumper, who smiles innocently looking at us, cozy kitchen Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "She frowns slightly, he smiles innocently. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 3
+  },
+  {
+   "quien": [
+    "alba"
+   ],
+   "dibujo": "The little girl with the yellow dungarees, a small pink hearing aid clearly visible on her ear, shy sad face, looking at us, soft light bedroom Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The little girl with the yellow dungarees breathes softly, shy and sad. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 4
+  },
+  {
+   "quien": [
+    "alba"
+   ],
+   "dibujo": "The little girl with the yellow dungarees alone at a school playground, looking down with teary eyes, sad closed mouth, blurred children far behind Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The little girl with the yellow dungarees lowers her eyes sadly, her chin trembles slightly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 5
+  },
+  {
+   "quien": [
+    "alba",
+    "abuelo"
+   ],
+   "dibujo": "The grandfather with the sky blue jumper at the same height as the little girl with the yellow dungarees, his head turned a little so that the small beige hearing aid on his ear is clearly visible, tender smile; the little girl looks at his ear with wide surprised eyes, sunny school gate Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The little girl looks amazed, the old man smiles tenderly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 6
+  },
+  {
+   "quien": [
+    "abuelo",
+    "alba"
+   ],
+   "dibujo": "The grandfather with the sky blue jumper and the little girl with the yellow dungarees side by side with their heads leaning together, faces towards us, looking sideways at each other with tender closed-mouth smiles, his eyes shining, a small beige hearing aid clearly visible on his ear and a small pink hearing aid clearly visible on her ear, sunny school gate Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They smile at each other tenderly. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 7
+  },
+  {
+   "quien": [
+    "alba",
+    "abuelo"
+   ],
+   "dibujo": "The little girl with the yellow dungarees and the grandfather with the sky blue jumper side by side looking at us with the same proud happy smile, each with a small hearing aid on the ear, sunny street Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They smile proudly together. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 8
+  },
+  {
+   "quien": [
+    "albamayor"
+   ],
+   "dibujo": "The young woman with the yellow jumper looking to the side with a surprised moved face, wide open shining eyes, lips pressed together, small pink hearing aid visible on her ear, soft lamp light, bedroom Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young woman with the yellow jumper breathes slowly, moved, her eyes shine. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 9
+  },
+  {
+   "quien": [
+    "abuelo"
+   ],
+   "dibujo": "The grandfather with the sky blue jumper in a dim cozy bedroom, soft lamp light, small beige hearing aid on his ear, looking to the side with infinite tenderness, eyes shining, humble smile Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The grandfather with the sky blue jumper smiles tenderly, his eyes shine. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 10
+  },
+  {
+   "quien": [
+    "abuelomayor"
+   ],
+   "dibujo": "The very old man with the blue cardigan in an armchair, no hearing aid, lost lonely sad eyes, looking to the side, grey window light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The very old man with the blue cardigan breathes slowly, sad and lost. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 11
+  },
+  {
+   "quien": [
+    "abuelomayor"
+   ],
+   "dibujo": "The very old man with the blue cardigan beside a window, looking down with ashamed sad eyes, closed curtains behind, soft grey light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The very old man with the blue cardigan lowers his eyes, ashamed. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 12
+  },
+  {
+   "quien": [
+    "abuelomayor",
+    "albamayor"
+   ],
+   "dibujo": "The young woman with the yellow jumper turns her head a little so that the small pink hearing aid on her ear is clearly visible, tender smile with teary eyes; the very old man with the blue cardigan beside her looks at her with surprise and shining eyes, living room, warm light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "The young woman smiles tenderly, the old man looks at her moved. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 13
+  },
+  {
+   "quien": [
+    "albamayor",
+    "abuelomayor"
+   ],
+   "dibujo": "The young woman with the yellow jumper and the very old man with the blue cardigan with their foreheads together, eyes closed, tears on their cheeks, big tender closed-mouth smiles, small hearing aids on their ears, golden window light Close-up, chest up, closed mouths, no hands visible.",
+   "movimiento": "They breathe softly with their foreheads together, smiling. Lips stay pressed together all the time, only the eyes and eyebrows move slightly.",
+   "hasta": 14
+  }
+ ]
+}
