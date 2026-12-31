@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-31T17:23:06+00:00",
+  "fecha": "2026-12-31T17:29:25+00:00",
   "buffer_fecha": "2026-12-31T16:01:16+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -40,9 +40,9 @@
     "long": {
       "youtube": {
         "videos": 1,
-        "visitas": 1,
-        "mediana": 1,
-        "likes": 1,
+        "visitas": 0,
+        "mediana": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0
@@ -744,8 +744,8 @@
       {
         "dia": "2026-12-31",
         "videos": 1,
-        "mediana": 1,
-        "mejor": 1,
+        "mediana": 0,
+        "mejor": 0,
         "cerrado": false
       }
     ]
@@ -839,8 +839,8 @@
   ],
   "observa": {
     "videos": 0,
-    "visitas": 3010,
-    "gestos": 77,
+    "visitas": 3009,
+    "gestos": 76,
     "comentarios": 0,
     "curvas": 0,
     "horas": 69,
@@ -1316,7 +1316,7 @@
       "text": "Cada lunes, antes de irse con el camión, a mi padre le faltaba un zapato. Y cada lunes le echaba la culpa al perro. Mi padre pasaba toda la semana fuera, y yo tenía siete años. Lo buscaba debajo de la cama, detrás del sofá y hasta dentro del horno. Yo le ayudaba muy serio. Y así se quedaba conmigo una hora más. Nunca le dije que el zapato lo escondía yo. El pobre perro cargó con la culpa toda su vida. Treinta años después, por fin, se lo confesé. Él se echó a reír. «Estaba siempre en el cesto de tu ropa, hijo.» «Lo encontraba a la primera.» «Pero era la única hora de la semana que no quería que se acabara.» Ayer fui a verle. Y, cuando me iba, me faltaba un zapato.",
       "networks": {
         "youtube": {
-          "days": 0.01,
+          "days": 0.02,
           "views": 0,
           "likes": 0,
           "comments": 0,
@@ -1358,7 +1358,7 @@
       "text": "Mi madre me llamaba todos los días porque no sabía poner la tele. «El botón verde, mamá», le repetía yo, cada vez con menos paciencia. Y al día siguiente se le había vuelto a olvidar. Un martes salí antes del trabajo y fui a verla sin avisar. No estaba en casa. La encontré en el centro de mayores, delante de un ordenador. Era la profesora. Enseñaba a los demás a hacer videollamadas. Me quedé en la puerta sin saber qué decir. Al verme, se puso colorada como una niña. «Si te llamo solo para hablar, siempre tienes prisa», me dijo. «Pero si no sé poner la tele, te quedas conmigo hasta que se enciende.» Ahora la llamo yo todas las noches. «Mamá, se me ha vuelto a olvidar cómo se hacían tus lentejas.»",
       "networks": {
         "youtube": {
-          "days": 0.03,
+          "days": 0.04,
           "views": 0,
           "likes": 0,
           "comments": 0,
@@ -1400,7 +1400,7 @@
       "text": "Cada noche, a las nueve, mi vecina llamaba a mi puerta para quejarse del ruido. Y yo vivía solo y en silencio, desde que murió mi mujer. «Arrastra usted los muebles», me decía muy seria. Yo le juraba que no, y acabábamos hablando un buen rato en la escalera. Algunas noches, era la única voz que yo oía en todo el día. Un invierno caí enfermo, y no pude levantarme a abrir. Ella no se marchó. Buscó ayuda, entró y me trajo un caldo caliente. Le pregunté, por fin, qué ruido era ese que tanto le molestaba. «Ninguno», me dijo. «Antes les oía reír a los dos. Y de pronto dejé de oír nada.» «Lo que no me dejaba dormir era su silencio.» Ahora es ella la que apenas hace ruido. Y cada noche, a las nueve, bajo yo a quejarme.",
       "networks": {
         "youtube": {
-          "days": 0.05,
+          "days": 0.06,
           "views": 0,
           "likes": 0,
           "comments": 0,
@@ -1445,8 +1445,8 @@
       "networks": {
         "youtube": {
           "days": 0.06,
-          "views": 1,
-          "likes": 1,
+          "views": 0,
+          "likes": 0,
           "comments": 0,
           "sent": "2026-12-31T16:02:16Z",
           "public": true,
@@ -1494,7 +1494,7 @@
           "url": "https://youtu.be/eWUcmrcl0kw"
         },
         "tiktok": {
-          "days": 0.3,
+          "days": 0.4,
           "views": 17,
           "sent": "2026-12-31T09:01:57.265Z",
           "updated": "2026-12-31T09:17:07.158Z",
@@ -1615,7 +1615,7 @@
       "text": "El abuelo de Alba oía perfectamente, y llevaba un audífono. Se lo ponía cada mañana, y salía a la calle tan orgulloso. Su mujer decía que era una tontería de viejo. Alba tenía seis años, y a ella sí le hacía falta uno. Pero no quería ponérselo, porque en el colegio la miraban raro. Una tarde, su abuelo fue a buscarla y le enseñó la oreja. Mira, Alba, le dijo. Yo también llevo uno. Ahora somos iguales. Desde aquel día se lo puso siempre, para parecerse a él. De mayor descubrió que el de su abuelo estaba apagado. Lo llevó quince años solo para que su nieta no se sintiera distinta. Ahora el abuelo se ha quedado sordo de verdad. Le daba tanta vergüenza ponerse el audífono que no quería salir de casa. Así que Alba se sentó a su lado y le enseñó el suyo. Mira, abuelo, le dijo ella. Ahora somos iguales.",
       "networks": {
         "youtube": {
-          "days": 0.39,
+          "days": 0.4,
           "views": 1,
           "likes": 0,
           "comments": 0,

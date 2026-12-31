@@ -1289,12 +1289,12 @@
     "instagram:ehAZB0_SmKg": 403,
     "instagram:mJHbecR4K4Y": 555,
     "instagram:eWUcmrcl0kw": 589,
-    "youtube:WRg6M3UiBoQ": 1,
+    "youtube:WRg6M3UiBoQ": 0,
     "youtube:6GOtAs_DdpY": 0,
     "youtube:toh_SfXCi_M": 0,
     "youtube:znQput_ZmpI": 0
   },
-  "fecha": "2026-12-31T17:23:06+00:00",
+  "fecha": "2026-12-31T17:29:25+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -1660,7 +1660,7 @@
     "WRg6M3UiBoQ": {
       "dia": "2026-12-31",
       "forma": "long",
-      "vistas": 1,
+      "vistas": 0,
       "cerrado": false
     },
     "6GOtAs_DdpY": {
