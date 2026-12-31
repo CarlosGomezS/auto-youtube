@@ -1,0 +1,126 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "fiction": true,
+ "topic": "abuelo celebra la Nochevieja a las seis de la tarde",
+ "original_angle": "Un abuelo adelanta la Nochevieja a las seis de la tarde para que su hija, que trabaja de noche en un horno de pan, no empiece ningún año sola",
+ "title_variants": [
+  "Por qué mi abuelo celebraba la Nochevieja a las seis de la tarde",
+  "Mi abuelo daba las campanadas a las seis de la tarde",
+  "La Nochevieja de mi casa siempre era a las seis de la tarde"
+ ],
+ "title": "Por qué mi abuelo celebraba la Nochevieja a las seis de la tarde",
+ "description": "Las uvas, la mesa puesta y las campanadas con una cacerola. Todo a las seis de la tarde.\n\nUn relato animado sobre un abuelo, una hija que trabajaba de noche y la Nochevieja más temprana del barrio.\n\n¿Quién falta en tu mesa esta noche porque está trabajando?\n#nochevieja #abuelos #historiasemotivas",
+ "tags": [
+  "nochevieja",
+  "campanadas",
+  "fin de año",
+  "historias emotivas",
+  "abuelos",
+  "padres e hijas",
+  "familia",
+  "relato corto",
+  "animación",
+  "historias que emocionan",
+  "uvas"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "Hoy no tienes que irte",
+ "field": "padres e hijos",
+ "style": "recuerdo",
+ "apuesta": "Texto de Claude. Gesto absurdo que cabe entero en el título, y sale el mismo día del que habla. Se quedarán más de la mitad; si va muy bien, puede ser por la fecha y no por la historia",
+ "scenes": [
+  {
+   "narration": "Cada treinta y uno de diciembre, mi abuelo celebraba la Nochevieja a las seis de la tarde.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-1-campanadas/001.mp4"
+   ]
+  },
+  {
+   "narration": "Nos sentaba a todos con doce uvas delante.",
+   "visual_query": "young woman portrait",
+   "clips": [
+    "d:clips-2026-12-31-1-campanadas/002.mp4"
+   ]
+  },
+  {
+   "narration": "Y daba las campanadas golpeando una cacerola.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-1-campanadas/003.mp4"
+   ]
+  },
+  {
+   "narration": "Los vecinos decían que se le había ido la cabeza.",
+   "visual_query": "old woman portrait",
+   "clips": [
+    "d:clips-2026-12-31-1-campanadas/004.mp4"
+   ]
+  },
+  {
+   "narration": "Un año le pregunté por qué no esperábamos a las doce, como todos.",
+   "visual_query": "young woman portrait",
+   "clips": [
+    "d:clips-2026-12-31-1-campanadas/005.mp4"
+   ]
+  },
+  {
+   "narration": "Mi abuelo miró a mi madre, que ya se ponía el abrigo.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-1-campanadas/006.mp4"
+   ]
+  },
+  {
+   "narration": "Mi madre era panadera, y todas las Nocheviejas trabajaba de noche en el horno.",
+   "visual_query": "young woman portrait",
+   "clips": [
+    "d:clips-2026-12-31-1-campanadas/007.mp4"
+   ]
+  },
+  {
+   "narration": "A las doce, tu madre está sola, me dijo.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-1-campanadas/008.mp4"
+   ]
+  },
+  {
+   "narration": "Y yo no quiero que mi hija empiece ningún año sin su familia.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-1-campanadas/009.mp4"
+   ]
+  },
+  {
+   "narration": "Por eso, en mi casa, el año nuevo llegaba seis horas antes.",
+   "visual_query": "young woman portrait",
+   "clips": [
+    "d:clips-2026-12-31-1-campanadas/010.mp4"
+   ]
+  },
+  {
+   "narration": "El año pasado mi madre se jubiló, y por fin oyó las campanadas de verdad.",
+   "visual_query": "old woman portrait",
+   "clips": [
+    "d:clips-2026-12-31-1-campanadas/011.mp4"
+   ]
+  },
+  {
+   "narration": "No pudo comerse ni una uva, de tanto llorar.",
+   "visual_query": "old woman portrait",
+   "clips": [
+    "d:clips-2026-12-31-1-campanadas/012.mp4"
+   ]
+  },
+  {
+   "narration": "Mi abuelo la abrazó y le dijo: feliz año, hija. Hoy no tienes que irte.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-1-campanadas/013.mp4"
+   ]
+  }
+ ],
+ "cover": "d:dibujos-2026-12-31-1-campanadas/portada.png"
+}
