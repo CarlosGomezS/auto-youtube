@@ -1,0 +1,119 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "fiction": true,
+ "extra": true,
+ "topic": "madre finge no saber poner la tele",
+ "original_angle": "Una madre finge cada día que no sabe encender la tele, aunque da clases de informática, porque es la única forma de que su hijo se quede hablando",
+ "title_variants": [
+  "Mi madre decía que no sabía poner la tele. Hasta que la pillé",
+  "Lo que mi madre hacía cuando yo no la veía",
+  "Mi madre me llamaba cada día por la tele, y era mentira"
+ ],
+ "title": "Mi madre decía que no sabía poner la tele. Hasta que la pillé",
+ "description": "Mi madre me llamaba todos los días porque no sabía poner la tele. Un martes fui a verla sin avisar.\n\nUn relato animado sobre las llamadas que contestamos con prisa.\n\n¿Hace cuánto que no llamas a tu madre?\n#madres #familia #historiasemotivas",
+ "tags": [
+  "historias emotivas",
+  "animación",
+  "relato corto",
+  "historias que emocionan",
+  "cortometraje animado",
+  "madres e hijos",
+  "familia",
+  "soledad",
+  "llamar a mamá",
+  "amor de madre"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "«No sé poner la tele»",
+ "field": "madres e hijos",
+ "style": "recuerdo",
+ "apuesta": "Situación que vive casi todo el mundo y que da ganas de mandársela a alguien. Se mira en los compartidos, más que en las visitas",
+ "scenes": [
+  {
+   "narration": "Mi madre me llamaba todos los días porque no sabía poner la tele.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-7-tele/001.mp4"
+   ]
+  },
+  {
+   "narration": "«El botón verde, mamá», le repetía yo, cada vez con menos paciencia.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-7-tele/002.mp4"
+   ]
+  },
+  {
+   "narration": "Y al día siguiente se le había vuelto a olvidar.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-7-tele/003.mp4"
+   ]
+  },
+  {
+   "narration": "Un martes salí antes del trabajo y fui a verla sin avisar.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-7-tele/004.mp4"
+   ]
+  },
+  {
+   "narration": "No estaba en casa. La encontré en el centro de mayores, delante de un ordenador.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-7-tele/005.mp4"
+   ]
+  },
+  {
+   "narration": "Era la profesora. Enseñaba a los demás a hacer videollamadas.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-7-tele/006.mp4"
+   ]
+  },
+  {
+   "narration": "Me quedé en la puerta sin saber qué decir.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-7-tele/007.mp4"
+   ]
+  },
+  {
+   "narration": "Al verme, se puso colorada como una niña.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-7-tele/008.mp4"
+   ]
+  },
+  {
+   "narration": "«Si te llamo solo para hablar, siempre tienes prisa», me dijo.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-7-tele/009.mp4"
+   ]
+  },
+  {
+   "narration": "«Pero si no sé poner la tele, te quedas conmigo hasta que se enciende.»",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-7-tele/010.mp4"
+   ]
+  },
+  {
+   "narration": "Ahora la llamo yo todas las noches.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-7-tele/011.mp4"
+   ]
+  },
+  {
+   "narration": "«Mamá, se me ha vuelto a olvidar cómo se hacían tus lentejas.»",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-7-tele/012.mp4"
+   ]
+  }
+ ],
+ "cover": "d:dibujos-2026-12-31-7-tele/portada.png"
+}
