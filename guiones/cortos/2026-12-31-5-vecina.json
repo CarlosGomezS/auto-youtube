@@ -1,0 +1,119 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "fiction": true,
+ "extra": true,
+ "topic": "vecina se queja del ruido de un viudo callado",
+ "original_angle": "Una vecina sube cada noche a quejarse de un ruido que no existe, porque lo que no la deja dormir es el silencio de un viudo que antes reía",
+ "title_variants": [
+  "Mi vecina se quejaba cada noche del ruido. Yo vivía solo y en silencio",
+  "El ruido que tanto molestaba a mi vecina no existía",
+  "Por qué mi vecina subía cada noche a las nueve"
+ ],
+ "title": "Mi vecina se quejaba cada noche del ruido. Yo vivía solo y en silencio",
+ "description": "Cada noche, a las nueve, mi vecina llamaba a mi puerta para quejarse del ruido. Y yo no hacía ninguno.\n\nUn relato animado sobre un viudo, una vecina gruñona y el silencio de una casa.\n\n¿Quién se dio cuenta de que tú no estabas bien?\n#vecinos #soledad #historiasemotivas",
+ "tags": [
+  "historias emotivas",
+  "animación",
+  "relato corto",
+  "historias que emocionan",
+  "cortometraje animado",
+  "vecinos",
+  "soledad",
+  "amistad",
+  "viudo",
+  "empatía"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "«¡No me deja dormir!»",
+ "field": "vecinos",
+ "style": "recuerdo",
+ "apuesta": "Título con una contradicción clara y vecinos, como el de la acera, que fue el más visto. Si falla, no era el tema",
+ "scenes": [
+  {
+   "narration": "Cada noche, a las nueve, mi vecina llamaba a mi puerta para quejarse del ruido.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-5-vecina/001.mp4"
+   ]
+  },
+  {
+   "narration": "Y yo vivía solo y en silencio, desde que murió mi mujer.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-5-vecina/002.mp4"
+   ]
+  },
+  {
+   "narration": "«Arrastra usted los muebles», me decía muy seria.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-5-vecina/003.mp4"
+   ]
+  },
+  {
+   "narration": "Yo le juraba que no, y acabábamos hablando un buen rato en la escalera.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-5-vecina/004.mp4"
+   ]
+  },
+  {
+   "narration": "Algunas noches, era la única voz que yo oía en todo el día.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-5-vecina/005.mp4"
+   ]
+  },
+  {
+   "narration": "Un invierno caí enfermo, y no pude levantarme a abrir.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-5-vecina/006.mp4"
+   ]
+  },
+  {
+   "narration": "Ella no se marchó. Buscó ayuda, entró y me trajo un caldo caliente.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-5-vecina/007.mp4"
+   ]
+  },
+  {
+   "narration": "Le pregunté, por fin, qué ruido era ese que tanto le molestaba.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-5-vecina/008.mp4"
+   ]
+  },
+  {
+   "narration": "«Ninguno», me dijo. «Antes les oía reír a los dos. Y de pronto dejé de oír nada.»",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-5-vecina/009.mp4"
+   ]
+  },
+  {
+   "narration": "«Lo que no me dejaba dormir era su silencio.»",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-5-vecina/010.mp4"
+   ]
+  },
+  {
+   "narration": "Ahora es ella la que apenas hace ruido.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-5-vecina/011.mp4"
+   ]
+  },
+  {
+   "narration": "Y cada noche, a las nueve, bajo yo a quejarme.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2026-12-31-5-vecina/012.mp4"
+   ]
+  }
+ ],
+ "cover": "d:dibujos-2026-12-31-5-vecina/portada.png"
+}
