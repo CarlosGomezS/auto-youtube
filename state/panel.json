@@ -1,5 +1,5 @@
 {
-  "fecha": "2027-01-01T12:39:35+00:00",
+  "fecha": "2027-01-01T13:14:39+00:00",
   "buffer_fecha": "2027-01-01T12:28:41+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,8 +11,8 @@
     "short": {
       "youtube": {
         "videos": 8,
-        "visitas": 745,
-        "mediana": 21.5,
+        "visitas": 766,
+        "mediana": 22.5,
         "likes": 33,
         "comments": 0,
         "shares": 0,
@@ -39,9 +39,9 @@
     },
     "long": {
       "youtube": {
-        "videos": 1,
-        "visitas": 2,
-        "mediana": 2,
+        "videos": 2,
+        "visitas": 3,
+        "mediana": 1.5,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -80,7 +80,7 @@
       "suscriptores": 2330
     },
     "2027-01-01": {
-      "youtube": 181,
+      "youtube": 203,
       "tiktok": 1853,
       "instagram": 2301,
       "suscriptores": 2330
@@ -98,7 +98,7 @@
     "11": 1106.0,
     "12": 660.0,
     "13": 1518.0,
-    "14": 49.0,
+    "14": 71.0,
     "15": 1999.0,
     "16": 2239.0,
     "00": 2707.7,
@@ -130,30 +130,30 @@
           "videos": 0
         },
         "11": {
-          "valor": -0.158,
+          "valor": -0.156,
           "partida": 0.1,
           "audiencia": -0.225,
-          "resultado": -0.034,
+          "resultado": -0.03,
           "videos": 0
         },
         "12": {
-          "valor": -0.047,
+          "valor": -0.039,
           "partida": 0.2,
           "audiencia": -0.159,
-          "resultado": -0.088,
+          "resultado": -0.08,
           "videos": 2
         },
         "13": {
-          "valor": 0.155,
+          "valor": 0.162,
           "partida": 0.45,
-          "audiencia": -0.261,
-          "resultado": -0.034,
+          "audiencia": -0.257,
+          "resultado": -0.03,
           "videos": 0
         },
         "14": {
-          "valor": 0.272,
+          "valor": 0.275,
           "partida": 0.45,
-          "audiencia": -0.178,
+          "audiencia": -0.175,
           "resultado": 0.0,
           "videos": 0
         },
@@ -186,9 +186,9 @@
           "videos": 0
         },
         "19": {
-          "valor": 0.846,
+          "valor": 0.845,
           "partida": 0.6,
-          "audiencia": 0.246,
+          "audiencia": 0.245,
           "resultado": 0.0,
           "videos": 0
         },
@@ -251,16 +251,16 @@
           "videos": 0
         },
         "13": {
-          "valor": 0.189,
+          "valor": 0.193,
           "partida": 0.45,
-          "audiencia": -0.261,
+          "audiencia": -0.257,
           "resultado": 0.0,
           "videos": 0
         },
         "14": {
-          "valor": 0.272,
+          "valor": 0.275,
           "partida": 0.45,
-          "audiencia": -0.178,
+          "audiencia": -0.175,
           "resultado": 0.0,
           "videos": 0
         },
@@ -293,9 +293,9 @@
           "videos": 0
         },
         "19": {
-          "valor": 0.846,
+          "valor": 0.845,
           "partida": 0.6,
-          "audiencia": 0.246,
+          "audiencia": 0.245,
           "resultado": 0.0,
           "videos": 0
         },
@@ -344,7 +344,7 @@
           "videos": 1
         },
         "11": {
-          "valor": -0.118,
+          "valor": -0.119,
           "partida": 0.1,
           "audiencia": -0.225,
           "resultado": 0.007,
@@ -358,16 +358,16 @@
           "videos": 0
         },
         "13": {
-          "valor": 0.189,
+          "valor": 0.193,
           "partida": 0.45,
-          "audiencia": -0.261,
+          "audiencia": -0.257,
           "resultado": 0.0,
           "videos": 0
         },
         "14": {
-          "valor": 0.272,
+          "valor": 0.275,
           "partida": 0.45,
-          "audiencia": -0.178,
+          "audiencia": -0.175,
           "resultado": 0.0,
           "videos": 0
         },
@@ -400,9 +400,9 @@
           "videos": 0
         },
         "19": {
-          "valor": 0.846,
+          "valor": 0.845,
           "partida": 0.6,
-          "audiencia": 0.246,
+          "audiencia": 0.245,
           "resultado": 0.0,
           "videos": 0
         },
@@ -467,16 +467,16 @@
           "videos": 0
         },
         "13": {
-          "valor": 0.189,
+          "valor": 0.193,
           "partida": 0.45,
-          "audiencia": -0.261,
+          "audiencia": -0.257,
           "resultado": 0.0,
           "videos": 0
         },
         "14": {
-          "valor": 0.272,
+          "valor": 0.275,
           "partida": 0.45,
-          "audiencia": -0.178,
+          "audiencia": -0.175,
           "resultado": 0.0,
           "videos": 0
         },
@@ -509,9 +509,9 @@
           "videos": 0
         },
         "19": {
-          "valor": 0.846,
+          "valor": 0.845,
           "partida": 0.6,
-          "audiencia": 0.246,
+          "audiencia": 0.245,
           "resultado": 0.0,
           "videos": 0
         },
@@ -634,38 +634,38 @@
   },
   "lecciones": {
     "short": {
-      "resumen": "Con solo un vídeo en el canal (nota 0.0 y 135 visitas), la tabla de ventajas está vacía, por lo que no hay datos propios suficientes para fijar pautas definitivas de repetir o evitar. La apuesta del autor falló: los muñecos animados no mejoraron las métricas por sí solos frente al material de archivo. Las recomendaciones de prueba se basan en los mecanismos observados en vídeos ajenos con alto rendimiento en YouTube.",
+      "resumen": "Con 2 vídeos en el canal y la tabla de ventajas vacía al no alcanzar el mínimo de 3 vídeos por rasgo, no existen datos propios suficientes para definir patrones fijos de repetir o evitar. En las apuestas del creador: acertó con el vídeo de las campanadas (+0,502 de nota), demostrando que alinear la temática con la fecha exacta y un comportamiento llamativo en el título atrae más visualizaciones; sin embargo, falló en el vídeo del abuelo con Alzheimer (nota 0,0), confirmando que los muñecos animados no mejoran las métricas por sí solos. El apartado probar se apoya en los mecanismos de éxito detectados en vídeos ajenos de YouTube.",
       "repetir": [],
       "evitar": [],
       "probar": [
-        "Historias de conflictos de herencia o reparto entre hermanos donde la decisión parece injusta pero busca proteger un secreto.",
-        "Reencuentros emotivos propiciados por un animal o un objeto antiguo que revela la verdadera relación entre dos personas.",
-        "Decisiones drásticas o prohibiciones de un progenitor que parecen crueles pero ocultan un sacrificio por el futuro del hijo.",
-        "Un personaje acomodado que ayuda en secreto a cumplir el último deseo de una persona mayor vulnerable.",
-        "Rutinas diarias o promesas mantenidas durante años por un familiar que encierran una muestra de amor silenciosa."
+        "Abrir con un testamento donde un hermano recibe un objeto en apariencia inútil mientras los demás reciben bienes materiales.",
+        "Mostrar a un progenitor imponiendo una prohibición severa a un hijo que años después se revela como un sacrificio guardado en secreto.",
+        "Presentar un reencuentro emotivo entre dos personas distanciadas propiciado por el comportamiento inesperado de un animal.",
+        "Contar la historia de una persona adinerada que ayuda de forma anónima a cumplir el deseo final de un anciano en situación vulnerable.",
+        "Plantear una disputa del pasado entre dos familiares que acaba dando origen a un logro o institución compartida en el presente."
       ],
       "nuevo": [],
       "confirmado": [],
       "descartado": [],
-      "videos": 1,
-      "date": "2026-12-31"
+      "videos": 2,
+      "date": "2027-01-01"
     },
     "long": {
-      "resumen": "No hay vídeos propios puntuados ni ventajas registradas en la base de datos para medir el rendimiento del canal. El análisis se fundamenta en los vídeos ajenos de larga duración (15 a 30 minutos) de mayor éxito y en las decisiones de títulos fijadas por el dueño, centradas en secretos familiares prolongados y justicia moral.",
+      "resumen": "Al no disponer de vídeos propios puntuados ni datos en la sección de ventajas, no es posible evaluar el rendimiento histórico del canal. El análisis actual se basa en los patrones de éxito identificados en vídeos ajenos de larga duración y en las decisiones de títulos tomadas por el dueño.",
       "repetir": [],
       "evitar": [],
       "probar": [
-        "Enmarcar el título en una frase de rechazo familiar directo entre comillas seguida de una respuesta drástica e irreversible, porque despierta indignación inmediata y necesidad de ver la resolución.",
-        "Plantear el enigma central sobre un sacrificio oculto sostenido por muchos años, como pagar un inmueble deshabitado o enviar recursos no aprovechados, porque genera un clímax de alta potencia emotiva.",
-        "Introducir el punto de giro mediante una conversación telefónica escuchada por casualidad donde se revela una traición, porque engancha de inmediato al espectador buscando justicia.",
-        "Centrar la trama entrañable en un hábito incomprensible de una persona mayor revelado al final por su nieta o hijo, porque conecta profundamente con el afecto familiar y la nostalgia.",
-        "Resolver el conflicto mediante una retirada de apoyo financiero o un cambio testamentario silencioso y definitivo, porque ofrece una satisfacción de justicia moral limpia sin caer en agresividad."
+        "Usar títulos con una frase directa de rechazo familiar entre comillas seguida de una respuesta drástica, para despertar indignación e intriga inmediata.",
+        "Estructurar historias sobre sacrificios económicos o secretos mantenidos en silencio durante años, porque generan un fuerte impacto emocional en el desenlace.",
+        "Introducir revelaciones mediante llamadas telefónicas escuchadas por casualidad, ya que activan rápidamente el conflicto y el deseo de justicia.",
+        "Explorar misterios centrados en conductas extrañas de abuelos explicadas al final por sus nietos, pues refuerzan el vínculo afectivo y la nostalgia.",
+        "Finalizar los conflictos con decisiones contundentes pero pacíficas sobre propiedades o testamentos, lo que otorga una satisfacción moral clara al espectador."
       ],
       "nuevo": [],
       "confirmado": [],
       "descartado": [],
       "videos": 0,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     }
   },
   "progreso": {
@@ -702,7 +702,7 @@
         "dia": "2026-12-31",
         "videos": 10,
         "mediana": 638.0,
-        "mejor": 2620,
+        "mejor": 2621,
         "cerrado": false
       }
     ],
@@ -738,8 +738,15 @@
       {
         "dia": "2026-12-31",
         "videos": 1,
-        "mediana": 2,
-        "mejor": 2,
+        "mediana": 3,
+        "mejor": 3,
+        "cerrado": false
+      },
+      {
+        "dia": "2027-01-01",
+        "videos": 1,
+        "mediana": 0,
+        "mejor": 0,
         "cerrado": false
       }
     ]
@@ -834,11 +841,11 @@
   ],
   "observa": {
     "videos": 5,
-    "visitas": 11915,
+    "visitas": 11937,
     "gestos": 295,
     "comentarios": 0,
     "curvas": 0,
-    "horas": 74,
+    "horas": 75,
     "titulos": 4,
     "canales": 0,
     "decisiones": 6
@@ -951,7 +958,7 @@
   },
   "pedidos": {},
   "voz": {
-    "usadas": 0,
+    "usadas": 1,
     "tope": 20,
     "agotada": false
   },
@@ -995,119 +1002,119 @@
     "short": {
       "style": {
         "gesto": [
-          -0.29,
+          -0.282,
           3
         ],
         "recuerdo": [
-          -0.317,
+          -0.299,
           2
         ]
       },
       "field": {
         "amor de toda la vida": [
-          -0.015,
+          -0.013,
           1
         ],
         "padres e hijos": [
-          0.112,
+          0.113,
           1
         ],
         "abuelos y nietos": [
-          -0.576,
+          -0.577,
           1
         ],
         "un matrimonio de muchos años": [
-          0.155,
+          0.167,
           1
         ],
         "un maestro y su alumno": [
-          -0.508,
+          -0.486,
           1
         ]
       },
       "sound": {
         "celesta y cuerdas": [
-          -0.015,
+          -0.013,
           1
         ],
         "caja de música": [
-          -0.317,
+          -0.299,
           2
         ],
         "guitarra y cuerdas": [
-          -0.576,
+          -0.577,
           1
         ],
         "piano y coro": [
-          0.155,
+          0.167,
           1
         ]
       },
       "mecanismo": {
         "alguien hace algo raro a la vista": [
-          -0.564,
+          -0.551,
           4
         ],
         "otra cosa": [
-          0.155,
+          0.167,
           1
         ]
       },
       "titulo": {
         "otro comienzo": [
-          -0.416,
+          -0.398,
           5
         ]
       },
       "titulo_largo": {
         "título de 7 a 10 palabras": [
-          -0.015,
+          -0.013,
           1
         ],
         "título de más de 10 palabras": [
-          -0.467,
+          -0.448,
           4
         ]
       },
       "arranque": {
         "una costumbre extraña": [
-          -0.015,
+          -0.013,
           1
         ],
         "un recuerdo en primera persona": [
-          -0.161,
+          -0.138,
           3
         ],
         "una escena": [
-          -0.576,
+          -0.577,
           1
         ]
       },
       "protagonista": {
         "abuelos": [
-          -0.185,
+          -0.177,
           4
         ],
         "un oficio": [
-          -0.508,
+          -0.486,
           1
         ]
       },
       "duracion": {
         "más de 45 segundos": [
-          -0.416,
+          -0.398,
           5
         ]
       },
       "hora": {
         "por la mañana": [
-          -0.416,
+          -0.398,
           5
         ]
       },
       "dia": {
         "entre semana": [
-          -0.416,
+          -0.398,
           5
         ]
       }
@@ -1128,13 +1135,6 @@
   },
   "tendencias": {
     "short": [
-      {
-        "titulo": "George Strait was at a farm store, watching a 74 year old farmer pacing by the shoe",
-        "vistas": 91001,
-        "veces_lo_normal": 137.67,
-        "fecha": "2026-12-22",
-        "duracion": 71
-      },
       {
         "titulo": "❤️‍🔥Él rompió su carta; cinco años después la acorrala, pero la rechaza en frío #drama",
         "vistas": 77564,
@@ -1158,8 +1158,8 @@
       },
       {
         "titulo": "This Emotional Reunion Will Make You Cry Tears Of Joy! 😭 #shorts #heartwarming #trending",
-        "vistas": 141201,
-        "veces_lo_normal": 142.34,
+        "vistas": 141485,
+        "veces_lo_normal": 126.67,
         "fecha": "2026-12-27",
         "duracion": 38
       },
@@ -1179,15 +1179,15 @@
       },
       {
         "titulo": "A Billionaire Helped a Poor Old Woman Fulfill Her Last Wish ❤️😭 | Alex Emotional Story",
-        "vistas": 90633,
-        "veces_lo_normal": 71.96,
+        "vistas": 90747,
+        "veces_lo_normal": 148.04,
         "fecha": "2026-12-27",
         "duracion": 98
       },
       {
         "titulo": "Aurora, el verdadero Amor. Tráiler 1, suscríbete la historia pronto en mi canal de YouTube.",
-        "vistas": 21156,
-        "veces_lo_normal": 14104.0,
+        "vistas": 21690,
+        "veces_lo_normal": 14460.0,
         "fecha": "2026-12-27",
         "duracion": 181
       },
@@ -1214,22 +1214,22 @@
       },
       {
         "titulo": "Dos HERMANOS Dividieron sus Hoteles de CANCÚN… y se PELEARON por un Terreno SIN MAR",
-        "vistas": 69277,
-        "veces_lo_normal": 30.65,
+        "vistas": 72860,
+        "veces_lo_normal": 32.2,
         "fecha": "2026-12-22",
         "duracion": 1407
       },
       {
         "titulo": "Ella iba todos los días. Su hermano, cuando podía",
-        "vistas": 515353,
-        "veces_lo_normal": 10.75,
+        "vistas": 608464,
+        "veces_lo_normal": 11.17,
         "fecha": "2026-12-28",
         "duracion": 51
       },
       {
         "titulo": "El pleito de hermanos que creó Adidas y Puma",
-        "vistas": 24113,
-        "veces_lo_normal": 131.77,
+        "vistas": 24152,
+        "veces_lo_normal": 114.46,
         "fecha": "2026-12-27",
         "duracion": 98
       },
@@ -1242,22 +1242,22 @@
       },
       {
         "titulo": "\"EL MILLONARIO QUE SE ENAMORO DE SU EMPLEADA\"              #AmorVerdadero.    #FinalInesperado",
-        "vistas": 25900,
-        "veces_lo_normal": 82.48,
+        "vistas": 29763,
+        "veces_lo_normal": 86.52,
         "fecha": "2026-12-29",
         "duracion": 181
       },
       {
         "titulo": "Le prohibió estudiar para que criara a sus hermanos… y un día la hija se fue.",
-        "vistas": 768618,
-        "veces_lo_normal": 48.32,
+        "vistas": 842012,
+        "veces_lo_normal": 43.71,
         "fecha": "2026-12-26",
         "duracion": 89
       },
       {
         "titulo": "Sus hermanos heredaron la casa y él una llave vieja #reflexionesdeldia",
-        "vistas": 71908,
-        "veces_lo_normal": 971.73,
+        "vistas": 72005,
+        "veces_lo_normal": 973.04,
         "fecha": "2026-12-26",
         "duracion": 177
       },
@@ -1267,6 +1267,13 @@
         "veces_lo_normal": 44.81,
         "fecha": "2026-12-20",
         "duracion": 36
+      },
+      {
+        "titulo": "¡Se fue al extranjero con su amiga! 3 años después, me vio con mi nueva familia y se quedó helado！",
+        "vistas": 238533,
+        "veces_lo_normal": 84.05,
+        "fecha": "2026-12-22",
+        "duracion": 7197
       }
     ],
     "long": [
@@ -1431,7 +1438,17 @@
       ],
       "date": "2026-12-31T23:25:17+00:00",
       "text": "Remedios llama cada noche a la pared que ella misma mandó levantar. Lo que se dijeron las hermanas el día del entierro. Cómo se vive diecinueve años en media casa. Llega Noa con un papel que tienen que firmar las dos. Noa oye los golpes a un lado de la pared, y luego al otro. Noa mide la casa, y las cuentas no salen. El albañil cuenta lo que juró dos veces no contar. Cada hermana le confiesa a Noa lo que calló aquel día. Noa y Fermín abren la pared, y dan las diez. Lo que se dijeron, y lo que hicieron con la pared.",
-      "networks": {},
+      "networks": {
+        "youtube": {
+          "days": 0.02,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "sent": "2027-01-01T12:40:04Z",
+          "public": true,
+          "url": "https://youtu.be/fDdDcXM5VDk"
+        }
+      },
       "style": "segunda_oportunidad",
       "field": "hermanas",
       "sound": "celesta y cuerdas",
@@ -1441,7 +1458,9 @@
         "mecanismo": "alguien hace algo raro a la vista",
         "arranque": "una costumbre extraña",
         "duracion": "de 35 a 45 segundos",
-        "protagonista": "hermanos"
+        "protagonista": "hermanos",
+        "hora": "a mediodía",
+        "dia": "entre semana"
       },
       "score": null,
       "form": "long"
@@ -1463,7 +1482,7 @@
       "text": "Cada lunes, antes de irse con el camión, a mi padre le faltaba un zapato. Y cada lunes le echaba la culpa al perro. Mi padre pasaba toda la semana fuera, y yo tenía siete años. Lo buscaba debajo de la cama, detrás del sofá y hasta dentro del horno. Yo le ayudaba muy serio. Y así se quedaba conmigo una hora más. Nunca le dije que el zapato lo escondía yo. El pobre perro cargó con la culpa toda su vida. Treinta años después, por fin, se lo confesé. Él se echó a reír. «Estaba siempre en el cesto de tu ropa, hijo.» «Lo encontraba a la primera.» «Pero era la única hora de la semana que no quería que se acabara.» Ayer fui a verle. Y, cuando me iba, me faltaba un zapato.",
       "networks": {
         "youtube": {
-          "days": 0.82,
+          "days": 0.84,
           "views": 8,
           "likes": 0,
           "comments": 0,
@@ -1529,8 +1548,8 @@
       "text": "Mi madre me llamaba todos los días porque no sabía poner la tele. «El botón verde, mamá», le repetía yo, cada vez con menos paciencia. Y al día siguiente se le había vuelto a olvidar. Un martes salí antes del trabajo y fui a verla sin avisar. No estaba en casa. La encontré en el centro de mayores, delante de un ordenador. Era la profesora. Enseñaba a los demás a hacer videollamadas. Me quedé en la puerta sin saber qué decir. Al verme, se puso colorada como una niña. «Si te llamo solo para hablar, siempre tienes prisa», me dijo. «Pero si no sé poner la tele, te quedas conmigo hasta que se enciende.» Ahora la llamo yo todas las noches. «Mamá, se me ha vuelto a olvidar cómo se hacían tus lentejas.»",
       "networks": {
         "youtube": {
-          "days": 0.84,
-          "views": 14,
+          "days": 0.86,
+          "views": 15,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-31T16:34:24Z",
@@ -1538,7 +1557,7 @@
           "url": "https://youtu.be/toh_SfXCi_M"
         },
         "tiktok": {
-          "days": 0.8,
+          "days": 0.9,
           "views": 1,
           "sent": "2026-12-31T16:39:17.989Z",
           "updated": "2027-01-01T08:22:57.064Z",
@@ -1550,7 +1569,7 @@
           "watch": 62.52
         },
         "instagram": {
-          "days": 0.8,
+          "days": 0.9,
           "views": 1613,
           "sent": "2026-12-31T16:37:03.551Z",
           "updated": "2027-01-01T09:50:43.324Z",
@@ -1595,8 +1614,8 @@
       "text": "Cada noche, a las nueve, mi vecina llamaba a mi puerta para quejarse del ruido. Y yo vivía solo y en silencio, desde que murió mi mujer. «Arrastra usted los muebles», me decía muy seria. Yo le juraba que no, y acabábamos hablando un buen rato en la escalera. Algunas noches, era la única voz que yo oía en todo el día. Un invierno caí enfermo, y no pude levantarme a abrir. Ella no se marchó. Buscó ayuda, entró y me trajo un caldo caliente. Le pregunté, por fin, qué ruido era ese que tanto le molestaba. «Ninguno», me dijo. «Antes les oía reír a los dos. Y de pronto dejé de oír nada.» «Lo que no me dejaba dormir era su silencio.» Ahora es ella la que apenas hace ruido. Y cada noche, a las nueve, bajo yo a quejarme.",
       "networks": {
         "youtube": {
-          "days": 0.86,
-          "views": 29,
+          "days": 0.88,
+          "views": 30,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-31T16:06:05Z",
@@ -1663,8 +1682,8 @@
       "text": "Silvia presenta a su padre como el señor que limpia, y Amador no la corrige. Quién es Amador, y lo que su hija ha conseguido. Lo que pasó aquel sábado de octubre. Amador vuelve el lunes con una factura y empieza a tratar de usted a su hija. El niño repite la mentira, y a Amador deja de hacerle gracia. Silvia le recuerda quién fue el primero que mintió. Lo que Silvia no le había contado a nadie, y lo que él sí vio. Doña Elvira llama a Amador, y resulta que sabía la verdad desde el primer minuto. Mateo tiene que llevar a alguien al colegio, y elige. Silvia le pasa la cuenta a su padre, y él la paga a plazos.",
       "networks": {
         "youtube": {
-          "days": 0.86,
-          "views": 2,
+          "days": 0.88,
+          "views": 3,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-31T16:02:16Z",
@@ -1704,14 +1723,14 @@
       "text": "Mi maestra escribía mal aquella suma muy fácil, y los demás niños se reían. En aquella clase yo era el único que nunca abría la boca delante de nadie. Cada mañana ella cometía el mismo fallo absurdo con los números. Y cada mañana yo bajaba la mirada para no ver las risas de los demás. Hasta que un día no pude aguantar más y dije el resultado correcto en voz alta. Fueron mis primeras palabras en todo el curso escolar. Ella se giró despacio y me miró con los ojos llenos de lágrimas. Aquel error nunca fue un despiste; lo hacía solo para que yo me atreviera a hablar. Hoy soy yo el que enseña en esa misma escuela. Tengo una alumna que nunca habla. Y hoy, al llegar a la pizarra, me he equivocado a propósito.",
       "networks": {
         "youtube": {
-          "days": 1.05,
-          "views": 11,
+          "days": 1.07,
+          "views": 13,
           "likes": 2,
           "comments": 0,
           "sent": "2026-12-31T11:27:12Z",
           "public": true,
           "url": "https://youtu.be/eWUcmrcl0kw",
-          "mark": -2.031
+          "mark": -1.946
         },
         "tiktok": {
           "days": 1.2,
@@ -1727,7 +1746,7 @@
           "mark": 1.961
         },
         "instagram": {
-          "days": 1.1,
+          "days": 1.2,
           "views": 1148,
           "sent": "2026-12-31T09:23:06.849Z",
           "updated": "2027-01-01T09:50:43.324Z",
@@ -1753,7 +1772,7 @@
         "hora": "por la mañana",
         "dia": "entre semana"
       },
-      "score": -2.031,
+      "score": -1.946,
       "form": "short"
     },
     {
@@ -1772,14 +1791,14 @@
       "text": "Mi abuela soltaba un cable oculto de la vieja radio mientras mi abuelo dormía profundamente en la cama. Al amanecer ella decía que ya no sonaba, y él la desmontaba muy serio sobre la mesa. Yo la pillé una madrugada con las manos torpes junto al aparato de madera. Mi abuelo había sido electricista toda la vida, y desde que se jubiló se sentía inútil. Con cada soldadura recuperaba el pulso firme y el brillo exacto de su juventud. Años después se lo conté sonriendo despacio frente a un café caliente en la cocina. Él me miró con calma y me dijo que ya lo sabía desde el primer día de todos. Callaba porque le gustaba verla tan contenta al llevársela arreglada cada mañana.",
       "networks": {
         "youtube": {
-          "days": 1.05,
-          "views": 288,
+          "days": 1.07,
+          "views": 304,
           "likes": 13,
           "comments": 0,
           "sent": "2026-12-31T11:27:04Z",
           "public": true,
           "url": "https://youtu.be/mJHbecR4K4Y",
-          "mark": 0.622
+          "mark": 0.668
         },
         "tiktok": {
           "days": 1.2,
@@ -1821,7 +1840,7 @@
         "hora": "por la mañana",
         "dia": "entre semana"
       },
-      "score": 0.622,
+      "score": 0.668,
       "form": "short"
     },
     {
@@ -1840,14 +1859,14 @@
       "text": "El abuelo de Alba oía perfectamente, y llevaba un audífono. Se lo ponía cada mañana, y salía a la calle tan orgulloso. Su mujer decía que era una tontería de viejo. Alba tenía seis años, y a ella sí le hacía falta uno. Pero no quería ponérselo, porque en el colegio la miraban raro. Una tarde, su abuelo fue a buscarla y le enseñó la oreja. Mira, Alba, le dijo. Yo también llevo uno. Ahora somos iguales. Desde aquel día se lo puso siempre, para parecerse a él. De mayor descubrió que el de su abuelo estaba apagado. Lo llevó quince años solo para que su nieta no se sintiera distinta. Ahora el abuelo se ha quedado sordo de verdad. Le daba tanta vergüenza ponerse el audífono que no quería salir de casa. Así que Alba se sentó a su lado y le enseñó el suyo. Mira, abuelo, le dijo ella. Ahora somos iguales.",
       "networks": {
         "youtube": {
-          "days": 1.2,
+          "days": 1.22,
           "views": 6,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-31T07:57:38Z",
           "public": true,
           "url": "https://youtu.be/ehAZB0_SmKg",
-          "mark": -2.303
+          "mark": -2.309
         },
         "tiktok": {
           "days": 1.2,
@@ -1889,7 +1908,7 @@
         "hora": "por la mañana",
         "dia": "entre semana"
       },
-      "score": -2.303,
+      "score": -2.309,
       "form": "short"
     },
     {
@@ -1908,14 +1927,14 @@
       "text": "Cada treinta y uno de diciembre, mi abuelo celebraba la Nochevieja a las seis de la tarde. Nos sentaba a todos con doce uvas delante. Y daba las campanadas golpeando una cacerola. Los vecinos decían que se le había ido la cabeza. Un año le pregunté por qué no esperábamos a las doce, como todos. Mi abuelo miró a mi madre, que ya se ponía el abrigo. Mi madre era panadera, y todas las Nocheviejas trabajaba de noche en el horno. A las doce, tu madre está sola, me dijo. Y yo no quiero que mi hija empiece ningún año sin su familia. Por eso, en mi casa, el año nuevo llegaba seis horas antes. El año pasado mi madre se jubiló, y por fin oyó las campanadas de verdad. No pudo comerse ni una uva, de tanto llorar. Mi abuelo la abrazó y le dijo: feliz año, hija. Hoy no tienes que irte.",
       "networks": {
         "youtube": {
-          "days": 1.29,
+          "days": 1.32,
           "views": 239,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-31T05:39:26Z",
           "public": true,
           "url": "https://youtu.be/O1JXIXIqr-g",
-          "mark": 0.446
+          "mark": 0.451
         },
         "tiktok": {
           "days": 1.3,
@@ -1957,7 +1976,7 @@
         "hora": "por la mañana",
         "dia": "entre semana"
       },
-      "score": 0.446,
+      "score": 0.451,
       "form": "short"
     },
     {
@@ -1977,14 +1996,14 @@
       "text": "Cada mañana, mi abuelo se presentaba a su propia mujer. Se peinaba, se ponía pajarita y cogía una margarita. Buenos días, le decía. Me llamo Julián. ¿Puedo sentarme con usted? Llevaban cincuenta años casados, pero mi abuela Carmen había perdido la memoria. No sabía quién era aquel señor tan elegante. Él le contaba chistes, y ella se reía como una niña. Luego mi abuelo salía al pasillo a llorar, para que ella no lo viera. Le pregunté por qué no le decía que era su marido. Porque se asusta, me dijo. Prefiero que me conozca otra vez, cada día. Un día se puso enfermo y no pudo ir a verla. A la mañana siguiente volvió con su margarita y empezó: Buenos días, me llamo... Julián, dijo ella. Ayer no vino usted. Y lo eché mucho de menos. Mi abuela nunca recordó que aquel hombre era su marido. Pero se había vuelto a enamorar de él.",
       "networks": {
         "youtube": {
-          "days": 1.52,
-          "views": 150,
+          "days": 1.55,
+          "views": 151,
           "likes": 5,
           "comments": 0,
           "sent": "2026-12-31T00:09:22Z",
           "public": true,
           "url": "https://youtu.be/EgTeWX8VC0c",
-          "mark": -0.06
+          "mark": -0.05
         },
         "tiktok": {
           "days": 1.5,
@@ -2026,7 +2045,7 @@
         "hora": "por la mañana",
         "dia": "entre semana"
       },
-      "score": -0.06,
+      "score": -0.05,
       "form": "short"
     },
     {
