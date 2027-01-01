@@ -1,5 +1,5 @@
 {
-  "fecha": "2027-01-01T14:37:28+00:00",
+  "fecha": "2027-01-01T14:39:06+00:00",
   "buffer_fecha": "2027-01-01T14:27:05+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -80,7 +80,7 @@
       "suscriptores": 2330
     },
     "2027-01-01": {
-      "youtube": 272,
+      "youtube": 275,
       "tiktok": 1853,
       "instagram": 2537,
       "suscriptores": 2330
@@ -99,7 +99,7 @@
     "12": 660.0,
     "13": 1518.0,
     "14": 111.0,
-    "15": 2028.0,
+    "15": 2031.0,
     "16": 2239.0,
     "00": 2707.7,
     "01": 1493.7,
@@ -140,11 +140,11 @@
           "valor": -0.039,
           "partida": 0.2,
           "audiencia": -0.159,
-          "resultado": -0.079,
+          "resultado": -0.08,
           "videos": 2
         },
         "13": {
-          "valor": 0.17,
+          "valor": 0.169,
           "partida": 0.45,
           "audiencia": -0.25,
           "resultado": -0.03,
@@ -172,9 +172,9 @@
           "videos": 0
         },
         "17": {
-          "valor": 0.496,
+          "valor": 0.495,
           "partida": 0.4,
-          "audiencia": 0.096,
+          "audiencia": 0.095,
           "resultado": 0.0,
           "videos": 0
         },
@@ -279,9 +279,9 @@
           "videos": 0
         },
         "17": {
-          "valor": 0.496,
+          "valor": 0.495,
           "partida": 0.4,
-          "audiencia": 0.096,
+          "audiencia": 0.095,
           "resultado": 0.0,
           "videos": 0
         },
@@ -386,9 +386,9 @@
           "videos": 0
         },
         "17": {
-          "valor": 0.496,
+          "valor": 0.495,
           "partida": 0.4,
-          "audiencia": 0.096,
+          "audiencia": 0.095,
           "resultado": 0.0,
           "videos": 0
         },
@@ -495,9 +495,9 @@
           "videos": 0
         },
         "17": {
-          "valor": 0.496,
+          "valor": 0.495,
           "partida": 0.4,
-          "audiencia": 0.096,
+          "audiencia": 0.095,
           "resultado": 0.0,
           "videos": 0
         },
@@ -702,14 +702,14 @@
         "dia": "2026-12-31",
         "videos": 10,
         "mediana": 638.0,
-        "mejor": 2658,
+        "mejor": 2659,
         "cerrado": false
       },
       {
         "dia": "2027-01-01",
         "videos": 2,
-        "mediana": 16.5,
-        "mejor": 33,
+        "mediana": 17.5,
+        "mejor": 35,
         "cerrado": false
       }
     ],
@@ -855,7 +855,7 @@
     "horas": 76,
     "titulos": 4,
     "canales": 0,
-    "decisiones": 6
+    "decisiones": 7
   },
   "trozos": {
     "esperan": 0,
@@ -1009,7 +1009,7 @@
     "short": {
       "style": {
         "gesto": [
-          -0.283,
+          -0.284,
           3
         ],
         "recuerdo": [
@@ -1031,7 +1031,7 @@
           1
         ],
         "un matrimonio de muchos años": [
-          0.169,
+          0.168,
           1
         ],
         "un maestro y su alumno": [
@@ -1053,7 +1053,7 @@
           1
         ],
         "piano y coro": [
-          0.169,
+          0.168,
           1
         ]
       },
@@ -1063,13 +1063,13 @@
           4
         ],
         "otra cosa": [
-          0.169,
+          0.168,
           1
         ]
       },
       "titulo": {
         "otro comienzo": [
-          -0.401,
+          -0.402,
           5
         ]
       },
@@ -1079,7 +1079,7 @@
           1
         ],
         "título de más de 10 palabras": [
-          -0.449,
+          -0.45,
           4
         ]
       },
@@ -1089,7 +1089,7 @@
           1
         ],
         "un recuerdo en primera persona": [
-          -0.139,
+          -0.14,
           3
         ],
         "una escena": [
@@ -1099,7 +1099,7 @@
       },
       "protagonista": {
         "abuelos": [
-          -0.18,
+          -0.181,
           4
         ],
         "un oficio": [
@@ -1109,19 +1109,19 @@
       },
       "duracion": {
         "más de 45 segundos": [
-          -0.401,
+          -0.402,
           5
         ]
       },
       "hora": {
         "por la mañana": [
-          -0.401,
+          -0.402,
           5
         ]
       },
       "dia": {
         "entre semana": [
-          -0.401,
+          -0.402,
           5
         ]
       }
@@ -1543,8 +1543,8 @@
       "text": "El chico nuevo del bar siempre me servía dos platos en vez de uno. El dueño le gritaba en la barra y amenazaba con echarlo a la calle. Pero el chaval se quitaba el delantal, pagaba el plato y se sentaba enfrente. Decía que la cocina no aceptaba devoluciones y que prefería aprovecharlo. Yo acababa de jubilarme y me ahogaba el silencio de la casa vacía. Almorzábamos juntos despacio, charlando del frío, del pan y del barrio. Quince años después, aquel chico abrió su propio mesón en la plaza. En la mesa del rincón puso dos platos hondos y me llamó por mi nombre. Me confesó que jamás se equivocó con la comanda. Solo quería que aquel viejo triste tuviera a alguien mirándole a los ojos.",
       "networks": {
         "youtube": {
-          "days": 0.05,
-          "views": 18,
+          "days": 0.06,
+          "views": 20,
           "likes": 3,
           "comments": 0,
           "sent": "2027-01-01T13:19:48Z",
@@ -1720,7 +1720,7 @@
       "networks": {
         "youtube": {
           "days": 0.92,
-          "views": 17,
+          "views": 15,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-31T16:34:24Z",
@@ -1786,7 +1786,7 @@
       "networks": {
         "youtube": {
           "days": 0.94,
-          "views": 32,
+          "views": 33,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-31T16:06:05Z",
@@ -1963,13 +1963,13 @@
       "networks": {
         "youtube": {
           "days": 1.13,
-          "views": 306,
+          "views": 305,
           "likes": 14,
           "comments": 0,
           "sent": "2026-12-31T11:27:04Z",
           "public": true,
           "url": "https://youtu.be/mJHbecR4K4Y",
-          "mark": 0.674
+          "mark": 0.671
         },
         "tiktok": {
           "days": 1.3,
@@ -2011,7 +2011,7 @@
         "hora": "por la mañana",
         "dia": "entre semana"
       },
-      "score": 0.674,
+      "score": 0.671,
       "form": "short"
     },
     {
@@ -2174,7 +2174,7 @@
           "sent": "2026-12-31T00:09:22Z",
           "public": true,
           "url": "https://youtu.be/EgTeWX8VC0c",
-          "mark": -0.064
+          "mark": -0.065
         },
         "tiktok": {
           "days": 1.6,
@@ -2216,7 +2216,7 @@
         "hora": "por la mañana",
         "dia": "entre semana"
       },
-      "score": -0.064,
+      "score": -0.065,
       "form": "short"
     },
     {
