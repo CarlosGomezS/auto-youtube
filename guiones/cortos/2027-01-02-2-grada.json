@@ -1,0 +1,85 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "fiction": true,
+ "topic": "un padre aplaude al portero rival en los partidos de su hijo",
+ "original_angle": "Un niño se enfada porque su padre anima al portero contrario, hasta que mira la grada y entiende que a ese niño no iba a verlo nadie",
+ "title_variants": [
+  "Por qué mi padre animaba siempre al equipo contrario",
+  "Mi padre aplaudía al portero que me paraba los goles",
+  "Yo metía los goles y mi padre aplaudía al otro equipo"
+ ],
+ "title": "Por qué mi padre animaba siempre al equipo contrario",
+ "description": "Mi padre venía cada sábado a verme jugar al fútbol, y animaba al equipo contrario.\n\nUn relato animado sobre un padre, dos niños de diez años y una grada donde faltaba alguien.\n\n¿Quién te aplaudía a ti cuando eras pequeño?\n#padres #infancia #historiasemotivas",
+ "tags": [
+  "historias emotivas",
+  "animación",
+  "relato corto",
+  "padres e hijos",
+  "fútbol",
+  "infancia",
+  "historias que emocionan",
+  "cortometraje animado",
+  "amistad",
+  "bondad"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "«¿Por qué aplaudes a él?»",
+ "field": "padres e hijos",
+ "style": "gesto",
+ "apuesta": "Texto de Claude con «Por qué» y gesto absurdo entero en el título. Ayer los dos con «Por qué» eran de Gemini y salieron a mediodía: si este también va bien, lo que tira es el título y no quién lo escribe",
+ "scenes": [
+  {
+   "narration": "Mi padre venía cada sábado a verme jugar al fútbol, y animaba al equipo contrario.",
+   "visual_query": "father football stands"
+  },
+  {
+   "narration": "Jugábamos siempre contra los niños de la calle de al lado.",
+   "visual_query": "boys football"
+  },
+  {
+   "narration": "Yo metía un gol, y mi padre se quedaba callado.",
+   "visual_query": "father serious"
+  },
+  {
+   "narration": "Pero si Dani, el portero contrario, paraba un balón, mi padre se ponía a aplaudir.",
+   "visual_query": "goalkeeper boy"
+  },
+  {
+   "narration": "Yo volvía a casa enfadado, sin hablarle.",
+   "visual_query": "boy angry"
+  },
+  {
+   "narration": "Un día se lo pregunté llorando. ¿Por qué le aplaudes a él?",
+   "visual_query": "boy crying"
+  },
+  {
+   "narration": "Mi padre se agachó y me dijo: mira la grada.",
+   "visual_query": "father son"
+  },
+  {
+   "narration": "Habían venido los padres de todos. Los de Dani, no.",
+   "visual_query": "empty stands"
+  },
+  {
+   "narration": "A Dani lo cuidaba su abuela, que ya no podía salir de casa.",
+   "visual_query": "boy alone"
+  },
+  {
+   "narration": "A ti te aplaude mamá, me dijo. A él, si no aplaudo yo, no le aplaude nadie.",
+   "visual_query": "father tender"
+  },
+  {
+   "narration": "El sábado siguiente, Dani paró mi mejor tiro. Y el primero en aplaudirle fui yo.",
+   "visual_query": "boys smiling"
+  },
+  {
+   "narration": "Han pasado treinta años. Ahora juega mi padre, a la petanca.",
+   "visual_query": "old man petanque"
+  },
+  {
+   "narration": "Y cada sábado vamos dos a aplaudirle: Dani y yo.",
+   "visual_query": "two men friends"
+  }
+ ]
+}

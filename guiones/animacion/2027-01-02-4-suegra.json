@@ -1,0 +1,129 @@
+{
+ "nombre": "2027-01-02-4-suegra",
+ "formato": "vertical",
+ "fotogramas": 21,
+ "personajes": {
+  "suegra": "A proud 72-year-old lady with short curly silver hair, thin arched grey eyebrows, big green eyes, small red glasses, gold earrings, a plum purple blouse with a brooch.",
+  "yerno": "A good-natured chubby 42-year-old man with short dark brown hair with a side parting, thick brown eyebrows, a brown moustache, big brown eyes, a sky blue shirt with a white kitchen apron.",
+  "mujer": "A lively 40-year-old woman with long ginger hair in a side plait, ginger eyebrows, big green eyes, freckles, an emerald green knitted dress."
+ },
+ "modelo": {
+  "suegra": "carmen",
+  "yerno": "julian",
+  "mujer": "lucia"
+ },
+ "portada": {
+  "quien": [
+   "suegra",
+   "yerno"
+  ],
+  "dibujo": "The old lady with the silver short curls and the plum purple blouse blushing with guilty shining eyes looking at us, and just behind her the man with the brown moustache and the sky blue shirt looking at her with a tender surprised face, warm sunny kitchen blurred behind. Very large faces in the upper half of the frame, simple soft background. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible."
+ },
+ "escenas": [
+  {
+   "quien": [
+    "suegra",
+    "yerno"
+   ],
+   "dibujo": "The old lady with the silver short curls and the plum purple blouse on the left with a disgusted critical face, one eyebrow raised, and the man with the brown moustache and the sky blue shirt on the right, offended, a plate of lentil stew on the table in front of them, sunny family dining room with a table and a white tablecloth. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old lady raises one eyebrow slowly, critical, while the man looks at her offended. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "suegra"
+   ],
+   "dibujo": "Portrait of the old lady with the silver short curls and the plum purple blouse looking down with narrowed eyes and wrinkled nose at a big pan of yellow rice on the table, sunny family dining room with a table and a white tablecloth. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old lady wrinkles her nose slowly, unconvinced. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "mujer"
+   ],
+   "dibujo": "The woman with the long ginger plait and the green dress looking sideways with wide warning eyes, eyebrows up, lips tight, sunny family dining room with a table and a white tablecloth. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The woman opens her eyes wider, warning someone with her look. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "suegra"
+   ],
+   "dibujo": "The old lady with the silver short curls and the plum purple blouse at the front door of a flat wearing her purple blouse, holding a closed plastic food container with lentils against her chest with both hands, dignified innocent face, looking to the side. Waist up, closed mouths, lips gently sealed, both eyes visible, no other people.",
+   "movimiento": "The old lady lifts her chin slowly, dignified, holding the container still. One single slow gentle gesture. Lips stay pressed together all the time.",
+   "manos": true
+  },
+  {
+   "quien": [
+    "yerno"
+   ],
+   "dibujo": "Portrait of the man with the brown moustache and the sky blue shirt in the sunny hallway, trying to be patient, cheeks puffed, lips tight, eyes looking up. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The man looks up slowly and breathes in, patient. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "yerno"
+   ],
+   "dibujo": "The man with the brown moustache and the sky blue shirt without apron, a wrench in his shirt pocket, in the small old-fashioned living room of an old lady, curious friendly face, looking down to the side as if searching for a pet. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The man looks slowly from one side to the other, searching. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "yerno"
+   ],
+   "dibujo": "Portrait of the man with the brown moustache and the sky blue shirt without apron, very confused, eyebrows up, next to an empty spotless rug in the small old-fashioned living room. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The man raises his eyebrows slowly, confused. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "yerno"
+   ],
+   "dibujo": "The man with the brown moustache and the sky blue shirt without apron in a small old kitchen looking down surprised at a little table with one single plate of brown lentil stew on a flowered tablecloth and one glass of water. Waist up, closed mouths, lips gently sealed, both eyes visible, no other people.",
+   "movimiento": "The man looks down at the plate and his face softens slowly. One single slow gentle gesture. Lips stay pressed together all the time.",
+   "manos": true
+  },
+  {
+   "quien": [
+    "suegra"
+   ],
+   "dibujo": "Portrait of the old lady with the silver short curls and the plum purple blouse with very red blushing cheeks, caught, embarrassed eyes looking to the side, small old kitchen. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old lady looks away slowly, embarrassed. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "suegra"
+   ],
+   "dibujo": "The old lady with the silver short curls and the plum purple blouse sitting alone in her small old kitchen, an empty wooden chair beside her, sad lonely eyes looking at the chair, soft window light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old lady looks slowly at the empty chair, sad. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "suegra"
+   ],
+   "dibujo": "Portrait of the old lady with the silver short curls and the plum purple blouse, shining eyes, a small tear on her cheek, small tender smile, small old kitchen, warm light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old lady's eyes shine and she smiles very softly. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "suegra",
+    "yerno"
+   ],
+   "dibujo": "The old lady with the silver short curls and the plum purple blouse on the left, shy, eyes lowered, and the man with the brown moustache and the sky blue shirt without apron on the right looking at her deeply moved, small old kitchen, warm light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The man looks at the old lady with tenderness while she lowers her eyes. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "yerno",
+    "suegra",
+    "mujer"
+   ],
+   "dibujo": "The man with the brown moustache and the sky blue shirt, the old lady with the silver short curls and the plum purple blouse in the middle and the woman with the long ginger plait and the green dress, the three together behind a table with three plates, happy small smiles, the old lady moved, sunny family dining room with a table and a white tablecloth. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old lady looks at them and smiles slowly, moved. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "suegra",
+    "yerno"
+   ],
+   "dibujo": "The old lady with the silver short curls and the plum purple blouse on the left with one eyebrow raised and a mischievous small smile, and the man with the brown moustache and the sky blue shirt on the right holding back a laugh, a plate of lentils on the table, sunny family dining room with a table and a white tablecloth. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old lady raises one eyebrow and smiles mischievously. One single slow gentle gesture. Lips stay pressed together all the time."
+  }
+ ]
+}

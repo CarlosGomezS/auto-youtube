@@ -1,0 +1,127 @@
+{
+ "nombre": "2027-01-02-2-grada",
+ "formato": "vertical",
+ "fotogramas": 21,
+ "personajes": {
+  "padre": "A warm 38-year-old man with thick wavy chestnut brown hair, thick brown eyebrows, a short brown stubble beard, hazel eyes, a forest green knitted jumper over a cream shirt collar.",
+  "hijo": "A 10-year-old boy with straight short blond hair with a fringe, blond eyebrows, big blue eyes, freckles on the nose, a red and white striped football shirt without letters or numbers.",
+  "dani": "A skinny shy 10-year-old boy with very curly black hair, brown skin, thick black eyebrows, big dark brown eyes, a plain bright yellow goalkeeper shirt without letters or numbers.",
+  "padremayor": "A sweet 70-year-old man with thick wavy white hair, thick white eyebrows, a short white beard, hazel eyes, a forest green knitted cardigan over a cream shirt.",
+  "hijomayor": "A kind 40-year-old man with straight short blond hair, blond eyebrows, big blue eyes, freckles on the nose, clean-shaven, a brick red corduroy jacket over a white t-shirt.",
+  "danimayor": "A kind 40-year-old man with very curly black hair, brown skin, thick black eyebrows, big dark brown eyes, a short trimmed black beard, a mustard yellow knitted jumper."
+ },
+ "modelo": {
+  "padre": "julian",
+  "hijo": "lucia",
+  "dani": "lucia",
+  "padremayor": "julian",
+  "hijomayor": "julian",
+  "danimayor": "julian"
+ },
+ "portada": {
+  "quien": [
+   "hijo",
+   "padre"
+  ],
+  "dibujo": "The boy with the blond fringe and the red striped football shirt in the foreground with sad teary eyes looking at us, and behind him, close, the father with the chestnut wavy hair and the forest green jumper looking at him with tenderness, sunny football field blurred behind. Very large faces in the upper half of the frame, simple soft background. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible."
+ },
+ "escenas": [
+  {
+   "quien": [
+    "padre"
+   ],
+   "dibujo": "The father with the chestnut wavy hair and the forest green jumper standing in the small wooden stands of a sunny neighbourhood football field, excited proud face, looking at the field out of frame. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The father raises his eyebrows and his smile slowly grows. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "hijo",
+    "dani"
+   ],
+   "dibujo": "The boy with the blond fringe and the red striped football shirt on the left and the goalkeeper boy with the curly black hair and the yellow shirt on the right, face to face like friendly rivals, sunny neighbourhood football field, a goal net blurred behind. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The blond boy narrows his eyes slowly, determined, while the other boy looks at him. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "padre"
+   ],
+   "dibujo": "The father with the chestnut wavy hair and the forest green jumper sitting in the small wooden stands of a sunny neighbourhood football field, arms down, very serious quiet face, lips tight, looking to the side. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The father lowers his eyes slowly, serious. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "dani"
+   ],
+   "dibujo": "The goalkeeper boy with the curly black hair and the yellow shirt in front of a goal net hugging a white football against his chest with both hands in big goalkeeper gloves, proud surprised face, sunny field. Waist up, closed mouths, lips gently sealed, both eyes visible, no other people.",
+   "movimiento": "The goalkeeper boy slowly smiles, proud, holding the ball still. One single slow gentle gesture. Lips stay pressed together all the time.",
+   "manos": true
+  },
+  {
+   "quien": [
+    "hijo",
+    "padre"
+   ],
+   "dibujo": "The boy with the blond fringe and the red striped football shirt walking home in front, angry and hurt, frowning, looking away, and the father with the chestnut wavy hair and the forest green jumper behind him looking at him with a worried face, sunny street of a humble neighbourhood. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The boy frowns more and looks away from his father. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "hijo"
+   ],
+   "dibujo": "Portrait of the boy with the blond fringe and the red striped football shirt looking up, crying, tears on his cheeks, hurt eyes, sunny football field blurred behind. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The boy's chin trembles slightly, hurt. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "padre",
+    "hijo"
+   ],
+   "dibujo": "The father with the chestnut wavy hair and the forest green jumper at the same height as the boy with the blond fringe and the red striped football shirt, face to face, the father looks at the boy with great tenderness, the boy with tears on his cheeks looks at him, sunny football field. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The father smiles softly at the boy with tenderness. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "hijo"
+   ],
+   "dibujo": "The boy with the blond fringe and the red striped football shirt looking to the side with surprised sad eyes, an empty wooden bench in the stands behind him, sunny football field. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The boy turns his eyes slowly to the side and his face becomes sad. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "dani"
+   ],
+   "dibujo": "The goalkeeper boy with the curly black hair and the yellow shirt alone sitting on a wooden bench, lonely sad face, looking down, empty stands behind him, soft afternoon light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The goalkeeper boy lowers his eyes slowly, lonely. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "padre"
+   ],
+   "dibujo": "Portrait of the father with the chestnut wavy hair and the forest green jumper, shining eyes, honest tender face, looking down to the side at his son out of frame, sunny football field blurred behind. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The father's eyes shine and he smiles very softly. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "hijo",
+    "dani"
+   ],
+   "dibujo": "The boy with the blond fringe and the red striped football shirt and the goalkeeper boy with the curly black hair and the yellow shirt side by side, shoulder to shoulder, looking at each other with friendship, small tender smiles, goal net behind, golden afternoon light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The two boys look at each other and smile slowly. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "padremayor"
+   ],
+   "dibujo": "The old man with the white wavy hair and the forest green cardigan in a sunny park with a sand petanque court and trees behind, happy concentrated face, one eyebrow raised, looking ahead. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man raises one eyebrow and smiles playfully. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "hijomayor",
+    "danimayor"
+   ],
+   "dibujo": "The grown man with the short blond hair and the red jacket on the left and the grown man with the curly black hair and the yellow jumper on the right sitting together on a park bench, proud moved faces with shining eyes, small tender smiles, looking ahead, golden light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The two men smile slowly, proud and moved. One single slow gentle gesture. Lips stay pressed together all the time."
+  }
+ ]
+}

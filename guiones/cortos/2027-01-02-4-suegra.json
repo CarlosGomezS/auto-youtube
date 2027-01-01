@@ -1,0 +1,89 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "fiction": true,
+ "topic": "una suegra critica la comida de su yerno y se lleva las sobras",
+ "original_angle": "Un yerno descubre que su suegra no tiene perro y que la comida que critica cada domingo es la única que come a gusto",
+ "title_variants": [
+  "Mi suegra decía que yo cocinaba fatal. Y siempre pedía las sobras",
+  "Las sobras eran para el perro de mi suegra. Mi suegra no tenía perro",
+  "Mi suegra criticaba mi comida cada domingo"
+ ],
+ "title": "Mi suegra decía que yo cocinaba fatal. Y siempre pedía las sobras",
+ "description": "A las lentejas les faltaba sal y la paella estaba pasada. Y aun así, mi suegra nunca se iba con las manos vacías.\n\nUn relato animado sobre un yerno con mucha paciencia, una suegra muy orgullosa y un perro que no aparecía por ninguna parte.\n\n¿En tu casa también hay alguien que dice que le falta sal?\n#suegras #familia #historiasemotivas",
+ "tags": [
+  "historias emotivas",
+  "animación",
+  "relato corto",
+  "suegras",
+  "familia",
+  "yerno",
+  "historias que emocionan",
+  "cortometraje animado",
+  "humor y ternura",
+  "soledad"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "«Son para el perro»",
+ "field": "familia",
+ "style": "gesto",
+ "apuesta": "Texto de Claude. El experimento: empieza con humor y acaba con ternura, con una suegra y un yerno. Más comentarios y compartidos que los demás del día; dudo de que el título sin «Por qué» arranque igual",
+ "scenes": [
+  {
+   "narration": "Mi suegra venía a comer cada domingo, y siempre decía que yo cocinaba fatal.",
+   "visual_query": "mother in law lunch"
+  },
+  {
+   "narration": "A las lentejas les faltaba sal, y la paella siempre estaba pasada.",
+   "visual_query": "old lady disgusted"
+  },
+  {
+   "narration": "Mi mujer me miraba fijamente, para que no le contestara.",
+   "visual_query": "woman look"
+  },
+  {
+   "narration": "Y al marcharse, siempre me pedía las sobras. Son para el perro, decía.",
+   "visual_query": "old lady container"
+  },
+  {
+   "narration": "Yo se las daba mordiéndome la lengua.",
+   "visual_query": "man annoyed"
+  },
+  {
+   "narration": "Un martes fui a su casa a arreglarle un grifo, y busqué al perro.",
+   "visual_query": "man looking"
+  },
+  {
+   "narration": "Allí no había ningún perro.",
+   "visual_query": "man surprised"
+  },
+  {
+   "narration": "En la cocina había un solo plato, y dentro estaban mis lentejas.",
+   "visual_query": "lentils plate"
+  },
+  {
+   "narration": "Mi suegra se puso colorada como un tomate.",
+   "visual_query": "old lady blushing"
+  },
+  {
+   "narration": "Desde que murió mi marido, me cuesta comer sola, me confesó.",
+   "visual_query": "old lady sad"
+  },
+  {
+   "narration": "Pero con tu comida parece que sigo sentada a vuestra mesa.",
+   "visual_query": "old lady moved"
+  },
+  {
+   "narration": "Y me daba vergüenza pediros venir más días.",
+   "visual_query": "old lady shy"
+  },
+  {
+   "narration": "Aquel martes puse un plato más en casa, y ya no lo hemos quitado.",
+   "visual_query": "family table"
+  },
+  {
+   "narration": "Ahora come con nosotros todos los días. Y sigue diciendo que le falta sal.",
+   "visual_query": "old lady funny"
+  }
+ ]
+}
