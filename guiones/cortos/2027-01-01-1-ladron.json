@@ -1,0 +1,132 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "fiction": true,
+ "topic": "una perra roba la ropa del tendedero para abrigar a sus cachorros",
+ "original_angle": "Un hombre vigila su tendedero convencido de que el ladrón es su vecino y descubre a una perra que se lleva la ropa para tapar a sus cachorros",
+ "title_variants": [
+  "Cada noche me robaban la ropa del tendedero. Hasta que pillé al ladrón",
+  "El ladrón del tendedero no era mi vecino",
+  "Me faltaba ropa cada noche y culpé a mi vecino"
+ ],
+ "title": "Cada noche me robaban la ropa del tendedero. Hasta que pillé al ladrón",
+ "description": "Un calcetín, una bufanda, mi jersey azul. Cada noche me faltaba algo del tendedero, y yo ya tenía un culpable.\n\nUn relato animado sobre un vecino, una noche de mucho frío y un ladrón con cuatro patas.\n\n¿Tú qué habrías hecho con el ladrón?\n#perros #animales #historiasemotivas",
+ "tags": [
+  "historias emotivas",
+  "animación",
+  "relato corto",
+  "historias que emocionan",
+  "cortometraje animado",
+  "perros",
+  "animales",
+  "perra callejera",
+  "cachorros",
+  "vecinos"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "«Pillé al ladrón»",
+ "field": "animales",
+ "style": "recuerdo",
+ "apuesta": "Misterio y animales: más me gusta por visita que los de abuelos del 31/12. Duda: si el título deja adivinar el final",
+ "scenes": [
+  {
+   "narration": "En mi pueblo, cada noche, alguien me robaba la ropa del tendedero.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-1-ladron/001.mp4"
+   ]
+  },
+  {
+   "narration": "Primero fue un calcetín. Luego una bufanda. Y luego, mi jersey azul favorito.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-1-ladron/002.mp4"
+   ]
+  },
+  {
+   "narration": "Yo lo tenía claro: había sido mi vecino. Llevábamos diez años sin hablarnos.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-1-ladron/003.mp4"
+   ]
+  },
+  {
+   "narration": "Se lo solté a la cara. Y él me contestó que a él también le faltaba una manta.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-1-ladron/004.mp4"
+   ]
+  },
+  {
+   "narration": "Así que una noche me quedé despierto, vigilando desde la cocina.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-1-ladron/005.mp4"
+   ]
+  },
+  {
+   "narration": "A las tres de la mañana apareció el ladrón. Tenía cuatro patas.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-1-ladron/006.mp4"
+   ]
+  },
+  {
+   "narration": "Era una perra callejera, muy flaca, y se llevaba la ropa con muchísimo cuidado.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-1-ladron/007.mp4"
+   ]
+  },
+  {
+   "narration": "La seguí, sin hacer ruido, hasta un cobertizo abandonado.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-1-ladron/008.mp4"
+   ]
+  },
+  {
+   "narration": "Y allí dentro estaba toda nuestra ropa, convertida en un nido.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-1-ladron/009.mp4"
+   ]
+  },
+  {
+   "narration": "Era la noche más fría del año, y con ella tapaba a sus cachorros.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-1-ladron/010.mp4"
+   ]
+  },
+  {
+   "narration": "Me miró como si me pidiera perdón.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-1-ladron/011.mp4"
+   ]
+  },
+  {
+   "narration": "Aquella noche no recuperé mi jersey. Me los llevé a todos a casa.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-1-ladron/012.mp4"
+   ]
+  },
+  {
+   "narration": "Mi vecino se quedó con un cachorro. Y desde entonces, volvemos a hablarnos.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-1-ladron/013.mp4"
+   ]
+  },
+  {
+   "narration": "Ella duerme aquí, junto a la estufa, encima de mi jersey azul. El mejor robo de mi vida.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-1-ladron/014.mp4"
+   ]
+  }
+ ],
+ "cover": "d:dibujos-2027-01-01-1-ladron/portada.png"
+}
