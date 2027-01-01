@@ -25,6 +25,30 @@
       "sent": "2027-01-01T14:34:39.384Z"
     },
     {
+      "id": "6b37b538bb0f54f22d759868",
+      "updated": "2027-01-01T14:16:24.349Z",
+      "network": "tiktok",
+      "title": "con siete años pedí a los reyes unas botas del 43 nadie entendió por qué",
+      "url": "https://tiktok.com/@unminparasentir/video/7725931896294608161",
+      "sent": "2027-01-01T20:02:25.492Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    },
+    {
+      "id": "6b37b5374ded4d9c91f95546",
+      "updated": "2027-01-01T14:16:23.856Z",
+      "network": "instagram",
+      "title": "con siete años pedí a los reyes unas botas del 43 nadie entendió por qué",
+      "url": "https://www.instagram.com/reel/DhqpYLjhFer/",
+      "sent": "2027-01-01T20:23:02.880Z"
+    },
+    {
       "id": "6b37ad9d57624d7ef7c24a47",
       "updated": "2027-01-01T13:43:57.451Z",
       "network": "instagram",
@@ -1330,7 +1354,7 @@
       "averageTimeWatched": 3.97
     }
   ],
-  "buffer_fecha": "2027-01-01T18:19:07+00:00",
+  "buffer_fecha": "2027-01-01T20:27:57+00:00",
   "dias": {
     "2026-12-27": {
       "youtube": 863,
@@ -1362,7 +1386,7 @@
       "suscriptores": 2330
     },
     "2027-01-01": {
-      "youtube": 1018,
+      "youtube": 1320,
       "tiktok": 1853,
       "instagram": 2537,
       "suscriptores": 2340
@@ -1468,7 +1492,7 @@
     "tiktok:2fdd9fd98d8c58c644c8abe5": 17,
     "tiktok:mJHbecR4K4Y": 973,
     "tiktok:eWUcmrcl0kw": 1009,
-    "youtube:mJHbecR4K4Y": 329,
+    "youtube:mJHbecR4K4Y": 326,
     "youtube:eWUcmrcl0kw": 12,
     "instagram:EgTeWX8VC0c": 604,
     "instagram:O1JXIXIqr-g": 434,
@@ -1476,22 +1500,23 @@
     "instagram:mJHbecR4K4Y": 1523,
     "instagram:eWUcmrcl0kw": 1150,
     "youtube:WRg6M3UiBoQ": 2,
-    "youtube:6GOtAs_DdpY": 58,
-    "youtube:toh_SfXCi_M": 16,
-    "youtube:znQput_ZmpI": 8,
+    "youtube:6GOtAs_DdpY": 55,
+    "youtube:toh_SfXCi_M": 19,
+    "youtube:znQput_ZmpI": 11,
     "tiktok:6GOtAs_DdpY": 831,
     "tiktok:toh_SfXCi_M": 1,
     "tiktok:znQput_ZmpI": 3,
     "instagram:6GOtAs_DdpY": 1795,
     "instagram:toh_SfXCi_M": 1707,
     "instagram:znQput_ZmpI": 303,
-    "youtube:fDdDcXM5VDk": 3,
-    "youtube:rkvryFPNW04": 510,
+    "youtube:fDdDcXM5VDk": 2,
+    "youtube:rkvryFPNW04": 731,
     "instagram:rkvryFPNW04": 15,
-    "youtube:QFLpbaIa2JA": 190,
-    "youtube:Xv7MsGV-SUw": 0
+    "youtube:QFLpbaIa2JA": 263,
+    "youtube:Xv7MsGV-SUw": 1,
+    "youtube:rUT9_uxbi5c": 1
   },
-  "fecha": "2027-01-01T18:19:07+00:00",
+  "fecha": "2027-01-01T20:27:57+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -1568,7 +1593,9 @@
     "2026-12-31T23": 36.5,
     "2027-01-01T00": 55.0,
     "2027-01-01T14": 62.0,
-    "2027-01-01T15": 32.0
+    "2027-01-01T15": 32.0,
+    "2027-01-01T20": 151.0,
+    "2027-01-01T21": 151.0
   },
   "desconectadas": [],
   "avisados": {},
@@ -1888,25 +1915,31 @@
     "fDdDcXM5VDk": {
       "dia": "2027-01-01",
       "forma": "long",
-      "vistas": 3,
+      "vistas": 2,
       "cerrado": false
     },
     "rkvryFPNW04": {
       "dia": "2027-01-01",
       "forma": "short",
-      "vistas": 525,
+      "vistas": 746,
       "cerrado": false
     },
     "QFLpbaIa2JA": {
       "dia": "2027-01-01",
       "forma": "short",
-      "vistas": 190,
+      "vistas": 263,
       "cerrado": false
     },
     "Xv7MsGV-SUw": {
       "dia": "2027-01-01",
       "forma": "short",
-      "vistas": 0,
+      "vistas": 1,
+      "cerrado": false
+    },
+    "rUT9_uxbi5c": {
+      "dia": "2027-01-01",
+      "forma": "short",
+      "vistas": 1,
       "cerrado": false
     }
   }
