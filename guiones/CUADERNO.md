@@ -1,11 +1,12 @@
 # Cuaderno de lo aprendido
 
 Lo pone al día Claude cada noche, antes de escribir (ver COMO_SE_ESCRIBEN.md). Sospecha: 1 o 2 vídeos. Pista: de 3 a 5. Regla: 6 o más, sin
-contraejemplos claros. Última puesta al día: 31/12/2026 a las 0:30, con 31 cortos y 4 largos de historias que tienen visitas.
+contraejemplos claros. Última puesta al día: 1/1/2027 a las 0:30. El 31/12 se borraron los vídeos de fotos:
+sus cifras de abajo son las de entonces. Con muñecos hay 8 cortos y 1 largo, todos con menos de un día.
 
 ## En una frase
 
-**Lo que más se ve son gestos que parecen no tener sentido ya desde el título:** barrer la acera del que no te habla, soltar
+**Hoy no hay regla nueva: los vídeos con muñecos llevan menos de un día. Lo que más se vio hasta ahora son gestos que parecen no tener sentido ya desde el título:** barrer la acera del que no te habla, soltar
 todo lo que pescas o, ayer mismo, cortarle el pelo a un calvo y bajar en pijama a quitar el coche. Los que solo son amables o misteriosos se quedan muy atrás.
 
 ## Reglas
@@ -44,6 +45,7 @@ Todavía ninguna. La pista del gesto absurdo ya ha acertado hacia delante dos ve
 
 ## Dudas que hay que resolver
 
+0. **¿Instagram premia otra cosa que YouTube?** El 31/12 la maestra fue la primera en Instagram (589) y casi la última en YouTube (6). Puede ser solo el reparto a tandas: mirar a las 48 horas.
 1. ¿Basta el gesto absurdo, o hace falta también un enfado? De momento basta: el del timbre, el único con enfado del 30/12, va por detrás del
    barbero y del pijama, que no lo llevan.
 2. ¿Hace falta «Por qué» en el título? El café, sin él, se ha quedado en 431, pero su gesto era amable, no absurdo. El experimento del 30/12 es un gesto
@@ -62,25 +64,21 @@ Todavía ninguna. La pista del gesto absurdo ya ha acertado hacia delante dos ve
 
 ## Apuestas pendientes de comprobar
 
-- **31/12, corto de la Nochevieja a las seis** (Claude). Gesto absurdo entero en el título, y sale el mismo día del que habla: se quedará a verlo más de la mitad. Si arrasa,
-  puede ser por la fecha.
-- **31/12, corto del audífono** (Claude). La contradicción cabe en el título, y la frase del final vuelve con los papeles cambiados: más me gusta por visita que el de la Nochevieja.
-- **31/12, corto de la radio** (texto de Gemini). Más me gusta por visita que el de la maestra.
-- **31/12, corto de la maestra** (texto de Gemini). **Es el experimento:** niños y colegio, sin abuelos ni vecinos.
-- **31/12, largo de la factura.** Lo mejor que sabemos: un padre cuenta en primera persona una injusticia, con la frase exacta, y una decisión que no se espera.
-- **31/12, largo de la pared. Es el experimento:** el gesto absurdo de los cortos llevado a un largo, en tercera persona y con dos hermanas mayores.
-- **30/12, corto del timbre** (la madre de ochenta años que llama y se esconde). Será el más visto de los cuatro, porque lleva gesto absurdo y enfado. Si gana
-  otro sin enfado, el enfado no hacía falta.
-- **30/12, corto del barbero** (le corta el pelo a un hombre calvo). La contradicción cabe entera en el título: se quedará a verlo más gente que el 54 % del hermano, y
-  gustará mucho por visita.
-- **30/12, corto del cartero** (le lleva cartas a un perro). Más me gusta por visita que el del timbre, como el perro y el caballo.
-- **30/12, corto del abuelo que suspendía. Es el experimento:** sin «Por qué» en el título. Si a los dos días anda cerca de los otros tres, el «Por qué» no hace falta. Lleva
-  también humor y amor, así que, si falla, no se sabrá del todo la causa.
-- **30/12, largo de la casa en venta.** Lo mejor que sabemos: un padre cuenta en primera persona una injusticia y lo que decidió. Se compara por el porcentaje de clics con el
-  perro y el piso, y solo si los tres pasan de 300 impresiones.
-- **30/12, largo de la cocinera de la boda. Es el experimento:** en tercera persona, con humor y casi todo en un solo día. Si a los siete días tiene más clics que el de la casa,
-  la ironía del título pesa más que la injusticia.
-- **29/12, los largos del perro y del piso.** Llevaban ocho horas y 1 visita cada uno. Con más de 300 impresiones, mirar el porcentaje de clics.
+Ninguna de las del 31/12 ha cumplido un día: no se da por buena ni por mala todavía. Así iban a las pocas horas (YouTube / TikTok / Instagram):
+
+- **31/12, la Nochevieja a las seis** (Claude): 233 / 1 / 335, 11 me gusta. Se apostó a que se quedaría a verlo más de la mitad; aún no hay dato de aguante.
+- **31/12, el audífono** (Claude): 2 / 0 / 403, ningún me gusta. Se apostó a más me gusta por visita que el de la Nochevieja. De momento va al revés, pero con 2 visitas no dice nada.
+- **31/12, la radio** (Gemini): 186 / 119 / 555, 9 me gusta. Es el que más visitas suma. Se apostó a que gustaría más que la maestra.
+- **31/12, la maestra** (Gemini; el experimento, sin abuelos): 6 / 17 / 589, 1 me gusta. En Instagram, el primero; en YouTube, casi sin enseñar.
+- **31/12, Julián y Carmen** (Claude): 122 / 135 / 445, 5 me gusta.
+- **31/12, la vecina, la tele y el zapato** (Claude, extras de la tarde): entre 5 y 10 visitas en YouTube a las pocas horas.
+- **31/12, largo de la factura:** 2 visitas en siete horas. Mirar las impresiones antes de juzgarlo.
+- **1/1, largo de la pared.** El experimento: el gesto absurdo de los cortos llevado a un largo, en tercera persona y con dos hermanas mayores.
+- **1/1, corto del ladrón del tendedero** (Claude). Misterio y animales: más me gusta por visita que los de abuelos del 31/12. Duda: si el título deja adivinar el final.
+- **1/1, corto de las botas de los Reyes** (Claude). **Es el experimento:** una niña y una fecha, sin manías ni abuelos. Más compartidos que los demás del día. Si arrasa, puede ser por la fecha.
+- **1/1, corto de los dos platos** (texto de Gemini). Una torpeza que no cuadra, entera en el título. Más visitas que el del autobús.
+- **1/1, corto del autobús** (texto de Gemini). Gesto raro a la vista de todos, en la calle y con «Por qué». Con el anterior, dos textos de Gemini frente a dos de Claude.
+- **Las del 29 y el 30/12** (timbre, barbero, cartero, examen, casa en venta, cocinera, perro y piso) se quedan sin comprobar: esos vídeos ya no están.
 
 ## Para tener en cuenta
 
