@@ -1,0 +1,132 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "fiction": true,
+ "topic": "una niña pide a los Reyes unas botas del 43",
+ "original_angle": "Una niña de siete años pide a los Reyes unas botas de adulto y llora al recibir una muñeca, porque eran para su padre, que barre las calles con los pies empapados",
+ "title_variants": [
+  "Con siete años pedí a los Reyes unas botas del 43. Nadie entendió por qué",
+  "La carta a los Reyes que hizo llorar a mi padre",
+  "Pedí unas botas del 43 y me trajeron una muñeca"
+ ],
+ "title": "Con siete años pedí a los Reyes unas botas del 43. Nadie entendió por qué",
+ "description": "Solo pedí una cosa a los Reyes Magos, y la escribí dos veces: unas botas del número cuarenta y tres.\n\nUn relato animado sobre una niña, su padre y una carta que nadie entendió.\n\n¿Qué fue lo más bonito que pediste para otra persona?\n#reyesmagos #padres #historiasemotivas",
+ "tags": [
+  "historias emotivas",
+  "animación",
+  "relato corto",
+  "historias que emocionan",
+  "cortometraje animado",
+  "Reyes Magos",
+  "carta a los Reyes",
+  "padre e hija",
+  "infancia",
+  "Navidad"
+ ],
+ "thumbnail_prompt": "",
+ "thumbnail_text": "«No eran para mí»",
+ "field": "padres e hijos",
+ "style": "recuerdo",
+ "apuesta": "El experimento: una niña y una fecha, sin manías ni abuelos. Más compartidos que los demás del día. Si arrasa, puede ser por la fecha",
+ "scenes": [
+  {
+   "narration": "Con siete años, pedí a los Reyes unas botas del número cuarenta y tres.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-2-botas/001.mp4"
+   ]
+  },
+  {
+   "narration": "Solo eso. Lo escribí dos veces, para que no hubiera dudas.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-2-botas/002.mp4"
+   ]
+  },
+  {
+   "narration": "Mis padres pensaron que era una broma.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-2-botas/003.mp4"
+   ]
+  },
+  {
+   "narration": "«¿No prefieres una muñeca?», me preguntó mi padre. Yo le dije que no.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-2-botas/004.mp4"
+   ]
+  },
+  {
+   "narration": "La mañana de Reyes, debajo del árbol, había una muñeca.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-2-botas/005.mp4"
+   ]
+  },
+  {
+   "narration": "Y me eché a llorar.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-2-botas/006.mp4"
+   ]
+  },
+  {
+   "narration": "«Pero, hija, si es preciosa», me dijo él, sin entender nada.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-2-botas/007.mp4"
+   ]
+  },
+  {
+   "narration": "«Es que las botas no eran para mí, papá. Eran para ti.»",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-2-botas/008.mp4"
+   ]
+  },
+  {
+   "narration": "Mi padre barría las calles del pueblo de madrugada, aunque nevara.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-2-botas/009.mp4"
+   ]
+  },
+  {
+   "narration": "En casa siempre decía que no pasaba frío.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-2-botas/010.mp4"
+   ]
+  },
+  {
+   "narration": "Pero yo veía cada noche sus calcetines empapados, secándose junto a la estufa.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-2-botas/011.mp4"
+   ]
+  },
+  {
+   "narration": "Nunca había visto llorar a mi padre. Hasta ese día.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-2-botas/012.mp4"
+   ]
+  },
+  {
+   "narration": "Aquella misma semana fuimos juntos a por las botas.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-2-botas/013.mp4"
+   ]
+  },
+  {
+   "narration": "Han pasado veinte años. Él todavía las guarda. Y dentro está sentada la muñeca.",
+   "visual_query": "old man portrait",
+   "clips": [
+    "d:clips-2027-01-01-2-botas/014.mp4"
+   ]
+  }
+ ],
+ "cover": "d:dibujos-2027-01-01-2-botas/portada.png"
+}
