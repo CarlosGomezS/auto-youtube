@@ -1386,7 +1386,7 @@
       "suscriptores": 2330
     },
     "2027-01-01": {
-      "youtube": 1320,
+      "youtube": 1352,
       "tiktok": 1853,
       "instagram": 2537,
       "suscriptores": 2340
@@ -1492,7 +1492,7 @@
     "tiktok:2fdd9fd98d8c58c644c8abe5": 17,
     "tiktok:mJHbecR4K4Y": 973,
     "tiktok:eWUcmrcl0kw": 1009,
-    "youtube:mJHbecR4K4Y": 326,
+    "youtube:mJHbecR4K4Y": 329,
     "youtube:eWUcmrcl0kw": 12,
     "instagram:EgTeWX8VC0c": 604,
     "instagram:O1JXIXIqr-g": 434,
@@ -1500,7 +1500,7 @@
     "instagram:mJHbecR4K4Y": 1523,
     "instagram:eWUcmrcl0kw": 1150,
     "youtube:WRg6M3UiBoQ": 2,
-    "youtube:6GOtAs_DdpY": 55,
+    "youtube:6GOtAs_DdpY": 73,
     "youtube:toh_SfXCi_M": 19,
     "youtube:znQput_ZmpI": 11,
     "tiktok:6GOtAs_DdpY": 831,
@@ -1509,14 +1509,14 @@
     "instagram:6GOtAs_DdpY": 1795,
     "instagram:toh_SfXCi_M": 1707,
     "instagram:znQput_ZmpI": 303,
-    "youtube:fDdDcXM5VDk": 2,
+    "youtube:fDdDcXM5VDk": 3,
     "youtube:rkvryFPNW04": 731,
     "instagram:rkvryFPNW04": 15,
-    "youtube:QFLpbaIa2JA": 263,
-    "youtube:Xv7MsGV-SUw": 1,
+    "youtube:QFLpbaIa2JA": 266,
+    "youtube:Xv7MsGV-SUw": 8,
     "youtube:rUT9_uxbi5c": 1
   },
-  "fecha": "2027-01-01T20:27:57+00:00",
+  "fecha": "2027-01-01T20:30:15+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -1595,7 +1595,7 @@
     "2027-01-01T14": 62.0,
     "2027-01-01T15": 32.0,
     "2027-01-01T20": 151.0,
-    "2027-01-01T21": 151.0
+    "2027-01-01T21": 183.0
   },
   "desconectadas": [],
   "avisados": {},
@@ -1915,7 +1915,7 @@
     "fDdDcXM5VDk": {
       "dia": "2027-01-01",
       "forma": "long",
-      "vistas": 2,
+      "vistas": 3,
       "cerrado": false
     },
     "rkvryFPNW04": {
@@ -1927,13 +1927,13 @@
     "QFLpbaIa2JA": {
       "dia": "2027-01-01",
       "forma": "short",
-      "vistas": 263,
+      "vistas": 266,
       "cerrado": false
     },
     "Xv7MsGV-SUw": {
       "dia": "2027-01-01",
       "forma": "short",
-      "vistas": 1,
+      "vistas": 8,
       "cerrado": false
     },
     "rUT9_uxbi5c": {
