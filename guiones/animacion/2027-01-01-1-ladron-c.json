@@ -1,0 +1,127 @@
+{
+ "nombre": "2027-01-01-1-ladron-c",
+ "formato": "vertical",
+ "personajes": {
+  "dueno": "A grumpy but good-hearted 52-year-old man with curly black hair greying at the temples, a full curly black beard, thick black eyebrows, big brown eyes, a chunky burnt orange knitted jumper.",
+  "vecino": "A chubby 60-year-old man, completely bald, with a big grey moustache, thick grey eyebrows, big blue eyes, a green quilted vest over a checked cream shirt.",
+  "perra": "A thin sweet stray female dog, not a person, short cream-coloured felt fur, one brown ear and one cream ear, both floppy, a small brown patch around one eye, big shiny dark eyes, no collar, sitting.",
+  "cachorro": "A tiny fluffy newborn puppy, not a person, short cream-coloured felt fur, two brown floppy ears, small pink nose, big shiny dark eyes, no collar, sitting."
+ },
+ "modelo": {
+  "dueno": "julian",
+  "vecino": "julian",
+  "perra": "lucia",
+  "cachorro": "lucia"
+ },
+ "portada": {
+  "quien": [
+   "dueno",
+   "cachorro"
+  ],
+  "dibujo": "The man with the curly black beard and the orange jumper with a tiny cream puppy with brown ears tucked inside his jumper under his beard, both with big open eyes looking straight at us, the man very moved with one tear on each cheek, eyebrows raised in the middle, tender closed-mouth smile, warm golden light. Very large faces in the upper half of the frame, simple soft background. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible."
+ },
+ "escenas": [
+  {
+   "quien": [
+    "dueno"
+   ],
+   "dibujo": "The man with the curly black beard and the orange jumper in a sunny village backyard, an almost empty clothesline with one white sheet behind him, puzzled face, one eyebrow raised. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The man looks slowly from one side to the other, puzzled. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "dueno"
+   ],
+   "dibujo": "The man with the curly black beard and the orange jumper in a sunny village backyard next to two wooden clothes pegs on an empty rope, annoyed face, frowning. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The man frowns more and more, annoyed. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "dueno"
+   ],
+   "dibujo": "The man with the curly black beard and the orange jumper behind a low wooden garden fence, looking sideways with suspicious narrowed eyes, green garden, morning light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The man slides his eyes to the side, suspicious. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "dueno",
+    "vecino"
+   ],
+   "dibujo": "The man with the curly black beard and the orange jumper on the left and the bald neighbour with the green quilted vest on the right, a wooden garden fence between them, both offended and serious, looking away from each other, daylight. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The bald neighbour lifts his chin slowly, offended, while the bearded man looks away. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "dueno"
+   ],
+   "dibujo": "The man with the curly black beard and the orange jumper inside a cosy kitchen at night next to a beige curtain and a window with a dark blue sky, bright warm lamp light fully on his face, rosy natural skin colour, alert wide eyes looking to the side. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The man leans a little toward the window and his eyes widen, alert. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "perra"
+   ],
+   "dibujo": "The thin cream-coloured dog with one brown ear standing in a village backyard at night under a clothesline with a hanging white sheet, warm porch light, alert timid look at us, ears low. Animal close-up, closed mouth, no people.",
+   "movimiento": "The dog lifts its ears slowly, alert. One single slow gentle gesture. Mouth stays closed."
+  },
+  {
+   "quien": [
+    "perra"
+   ],
+   "dibujo": "The thin cream-coloured dog with one brown ear holding a folded blue knitted jumper in its mouth, head and chest portrait, only the head, neck and chest in frame, no legs, no paws, in a field at night, soft warm light on its face, big shiny eyes. Animal close-up, closed mouth, no people.",
+   "movimiento": "The dog turns its eyes slowly to the side while the blue jumper hangs still from its mouth. One single slow gentle gesture. Mouth stays closed."
+  },
+  {
+   "quien": [
+    "dueno"
+   ],
+   "dibujo": "The man with the curly black beard and the orange jumper outdoors at night in front of an old wooden shed, warm lantern light on his face with natural skin colour, curious worried eyes looking ahead. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The man leans forward slowly, curious, looking ahead. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "cachorro"
+   ],
+   "dibujo": "Three identical tiny cream puppies with brown floppy ears sleeping close together in a nest made of a blue knitted jumper and a red woollen scarf, inside an old wooden shed with straw, warm lantern light, eyes closed, peaceful. Animal close-up, closed mouth, no people.",
+   "movimiento": "The three puppies breathe softly while sleeping. One single slow gentle gesture. Mouth stays closed."
+  },
+  {
+   "quien": [
+    "perra",
+    "cachorro"
+   ],
+   "dibujo": "The thin cream-coloured dog with one brown ear, adult and big, lying curled around one much smaller sleeping cream puppy with two brown ears, both on a big red woollen blanket, old wooden shed, straw, bright warm lantern light, the mother dog looks at the puppy with tenderness, nothing on their faces, no clothes on the dogs. Animal close-up, closed mouth, no people.",
+   "movimiento": "The mother dog moves its head a little closer to the sleeping puppy. One single slow gentle gesture. Mouth stays closed."
+  },
+  {
+   "quien": [
+    "perra"
+   ],
+   "dibujo": "Tight head portrait of the thin cream-coloured dog with one brown ear, the head fills the frame, short neck, very big shiny wet eyes looking up at us with a humble sad pleading look, ears down, old wooden shed, bright warm lantern light, no paws. Animal close-up, closed mouth, no people.",
+   "movimiento": "The dog looks up slowly with its big shiny eyes. One single slow gentle gesture. Mouth stays closed."
+  },
+  {
+   "quien": [
+    "dueno",
+    "cachorro"
+   ],
+   "dibujo": "The man with the curly black beard and the orange jumper at night, a tiny cream puppy with brown ears peeking out of the neck of his jumper, the man looks down at the puppy with a small tender smile and shining eyes, warm lantern light, natural skin colour. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The man lowers his eyes to the puppy and smiles tenderly. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "vecino",
+    "cachorro"
+   ],
+   "dibujo": "The bald neighbour with the green quilted vest and big bushy grey handlebar moustache in a sunny garden with a tiny cream puppy with brown ears peeking out of his green vest, delighted tender face, small tender smile. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The bald neighbour smiles softly under his moustache and the puppy looks up at him. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "perra"
+   ],
+   "dibujo": "The thin cream-coloured dog with one brown ear sleeping peacefully on a folded blue knitted jumper next to a glowing cast-iron stove in a cosy living room, chin on the jumper, eyes closed, warm golden light. Animal close-up, closed mouth, no people.",
+   "movimiento": "The dog breathes deeply and calmly while sleeping. One single slow gentle gesture. Mouth stays closed."
+  }
+ ]
+}
