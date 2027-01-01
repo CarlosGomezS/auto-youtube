@@ -1,0 +1,114 @@
+{
+ "nombre": "2027-01-01-4-autobus-c",
+ "formato": "vertical",
+ "personajes": {
+  "chofer": "A calm kind 58-year-old man with short grey hair, a small grey goatee, thick grey eyebrows, big hazel eyes, a sky blue uniform shirt with a dark blue tie and a dark blue flat cap.",
+  "viajero": "A tired impatient 40-year-old man with short straight blond hair, blond eyebrows, big blue eyes, light blond stubble, a dark green wool coat and a beige scarf.",
+  "viajera": "A cross 50-year-old woman with short curly brown hair, brown eyebrows, big brown eyes, a mustard yellow raincoat.",
+  "mujer": "An elegant sweet 82-year-old woman with silver hair in a neat bun, thin silver eyebrows, big violet blue eyes, small pearl earrings, a touch of pink on the lips, a royal blue wool coat with big buttons.",
+  "mujerjoven": "A cheerful 24-year-old woman with dark brown hair in a neat bun, dark thin eyebrows, big violet blue eyes, small pearl earrings, a royal blue wool coat with big buttons."
+ },
+ "modelo": {
+  "chofer": "julian",
+  "viajero": "julian",
+  "viajera": "carmen",
+  "mujer": "carmen",
+  "mujerjoven": "lucia"
+ },
+ "portada": {
+  "quien": [
+   "mujer"
+  ],
+  "dibujo": "The elderly woman with the silver bun and the royal blue coat looking out through an open window with a white lace curtain beside her, one single small tear on her cheek, shining eyes, tender happy closed-mouth smile, soft golden morning light. Very large faces in the upper half of the frame, simple soft background. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible."
+ },
+ "escenas": [
+  {
+   "quien": [
+    "chofer"
+   ],
+   "dibujo": "The bus driver with the grey goatee and the sky blue shirt sitting at the wheel, seen from the front, bus window with an empty stone bus shelter behind him, serene face, inside a small village bus, morning light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The driver turns his eyes calmly to the window. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "viajero",
+    "viajera"
+   ],
+   "dibujo": "The passenger with the short blond hair and the dark green coat and the curly-haired woman with the mustard raincoat sitting side by side on bus seats, both annoyed, frowning, inside a small village bus, morning light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The two passengers look at each other, annoyed, and frown. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "chofer"
+   ],
+   "dibujo": "The bus driver with the grey goatee and the sky blue shirt at the wheel, patient face, looking down toward his wrist out of frame, inside a small village bus, morning light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The driver lowers his eyes slowly, patient. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "viajero"
+   ],
+   "dibujo": "The passenger with the short blond hair and the dark green coat standing in the aisle of the bus, determined angry face, eyebrows down, inside a small village bus, morning light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The passenger leans forward slowly, angry and determined. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "viajero",
+    "chofer"
+   ],
+   "dibujo": "The bus driver with the grey goatee and the sky blue shirt in the foreground in three-quarter view looking up and to the side through the window, tender eyes; the passenger with the short blond hair and the dark green coat just behind him looking at him surprised, inside a small village bus, morning light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The passenger raises his eyebrows, surprised, while the driver keeps looking up through the window. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "chofer"
+   ],
+   "dibujo": "Portrait of the bus driver with the grey goatee and the sky blue shirt sitting in the bus with the side window open, looking up to the side with tenderness, small tender smile, a white village house blurred in the background, clear morning light, no glass and no reflections in front of him. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "A small tender smile grows slowly on the driver's face. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "mujer"
+   ],
+   "dibujo": "The elderly woman with the silver bun and the royal blue coat behind a window with a white lace curtain, one hand raised next to her face with the open palm saying hello, five fingers, tender happy smile, morning light, stone village house. Waist up, closed mouths, lips gently sealed, no other people.",
+   "movimiento": "The elderly woman waves her raised hand very slowly from side to side. One single slow gentle gesture. Lips stay pressed together all the time.",
+   "manos": true
+  },
+  {
+   "quien": [
+    "mujer"
+   ],
+   "dibujo": "Portrait of the elderly woman with the silver bun and the royal blue coat, elegant and proud, chin up, small tender smile, next to a white lace curtain and a bright window. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The elderly woman lifts her chin slowly, elegant and proud. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "chofer",
+    "viajero"
+   ],
+   "dibujo": "The bus driver with the grey goatee and the sky blue shirt and the passenger with the short blond hair and the dark green coat side by side, the driver looks at the passenger with sad kind eyes, the passenger looks down ashamed, inside a small village bus, morning light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The passenger lowers his eyes slowly, ashamed. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "mujerjoven"
+   ],
+   "dibujo": "The young woman with the dark bun and the royal blue coat sitting by the window of an old vintage bus, happy hopeful look through the window, small smile, golden nostalgic light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The young woman looks through the window and smiles, hopeful. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "mujer"
+   ],
+   "dibujo": "The elderly woman with the silver bun and the royal blue coat at home in a cosy bedroom in front of a bright window, adjusting mood, happy expectant eyes looking to the side, small smile, morning light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The elderly woman turns her eyes to the window and her face lights up with joy. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "viajero"
+   ],
+   "dibujo": "The passenger with the short blond hair and the dark green coat sitting on a bus seat by the window, moved, shining big blue eyes, light blond beard stubble on his chin and cheeks, small tender smile, looking up to the side, clean dry skin, no drops, clear golden morning light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The passenger breathes in slowly, moved, and smiles softly looking up through the window. One single slow gentle gesture. Lips stay pressed together all the time."
+  }
+ ]
+}
