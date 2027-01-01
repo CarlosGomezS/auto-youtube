@@ -1390,6 +1390,12 @@
       "tiktok": 1853,
       "instagram": 2537,
       "suscriptores": 2340
+    },
+    "2027-01-02": {
+      "youtube": 55,
+      "tiktok": 0,
+      "instagram": 0,
+      "suscriptores": 2340
     }
   },
   "ultimas": {
@@ -1492,15 +1498,15 @@
     "tiktok:2fdd9fd98d8c58c644c8abe5": 17,
     "tiktok:mJHbecR4K4Y": 973,
     "tiktok:eWUcmrcl0kw": 1009,
-    "youtube:mJHbecR4K4Y": 346,
-    "youtube:eWUcmrcl0kw": 12,
+    "youtube:mJHbecR4K4Y": 339,
+    "youtube:eWUcmrcl0kw": 14,
     "instagram:EgTeWX8VC0c": 604,
     "instagram:O1JXIXIqr-g": 434,
     "instagram:ehAZB0_SmKg": 919,
     "instagram:mJHbecR4K4Y": 1523,
     "instagram:eWUcmrcl0kw": 1150,
     "youtube:WRg6M3UiBoQ": 2,
-    "youtube:6GOtAs_DdpY": 76,
+    "youtube:6GOtAs_DdpY": 73,
     "youtube:toh_SfXCi_M": 20,
     "youtube:znQput_ZmpI": 15,
     "tiktok:6GOtAs_DdpY": 831,
@@ -1509,14 +1515,14 @@
     "instagram:6GOtAs_DdpY": 1795,
     "instagram:toh_SfXCi_M": 1707,
     "instagram:znQput_ZmpI": 303,
-    "youtube:fDdDcXM5VDk": 5,
-    "youtube:rkvryFPNW04": 806,
+    "youtube:fDdDcXM5VDk": 8,
+    "youtube:rkvryFPNW04": 856,
     "instagram:rkvryFPNW04": 15,
     "youtube:QFLpbaIa2JA": 333,
-    "youtube:Xv7MsGV-SUw": 13,
+    "youtube:Xv7MsGV-SUw": 8,
     "youtube:rUT9_uxbi5c": 1
   },
-  "fecha": "2027-01-01T22:29:09+00:00",
+  "fecha": "2027-01-01T23:31:18+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -1597,7 +1603,8 @@
     "2027-01-01T20": 151.0,
     "2027-01-01T21": 189.0,
     "2027-01-01T22": 101.0,
-    "2027-01-01T23": 101.0
+    "2027-01-01T23": 101.0,
+    "2027-01-02T00": 55.0
   },
   "desconectadas": [],
   "avisados": {},
@@ -1917,13 +1924,13 @@
     "fDdDcXM5VDk": {
       "dia": "2027-01-01",
       "forma": "long",
-      "vistas": 5,
+      "vistas": 8,
       "cerrado": false
     },
     "rkvryFPNW04": {
       "dia": "2027-01-01",
       "forma": "short",
-      "vistas": 821,
+      "vistas": 871,
       "cerrado": false
     },
     "QFLpbaIa2JA": {
@@ -1935,7 +1942,7 @@
     "Xv7MsGV-SUw": {
       "dia": "2027-01-01",
       "forma": "short",
-      "vistas": 13,
+      "vistas": 8,
       "cerrado": false
     },
     "rUT9_uxbi5c": {
