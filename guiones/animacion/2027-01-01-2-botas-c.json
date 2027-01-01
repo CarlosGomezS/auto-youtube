@@ -1,0 +1,129 @@
+{
+ "nombre": "2027-01-01-2-botas-c",
+ "formato": "vertical",
+ "personajes": {
+  "padre": "A kind 36-year-old man with short wavy reddish hair, a short reddish beard, thick reddish eyebrows, big green eyes, tired gentle face, a navy blue knitted jumper with a round neck.",
+  "nina": "A sweet 7-year-old girl with two long black braids tied with red ribbons, thin black eyebrows, very big green eyes, freckles, a sunny yellow knitted jumper.",
+  "madre": "A cheerful 35-year-old woman with straight black hair in a low ponytail, black eyebrows, big dark brown eyes, small gold earrings, a raspberry pink knitted cardigan over a white t-shirt.",
+  "padreviejo": "A kind 56-year-old man with short wavy reddish hair turning grey, a short grey and reddish beard, thick reddish grey eyebrows, big green eyes, wrinkles around the eyes, a navy blue knitted jumper with a round neck.",
+  "hija": "A 27-year-old woman with long loose black hair, thin black eyebrows, very big green eyes, freckles, a sunny yellow knitted jumper."
+ },
+ "modelo": {
+  "padre": "julian",
+  "nina": "lucia",
+  "madre": "lucia",
+  "padreviejo": "julian",
+  "hija": "lucia"
+ },
+ "portada": {
+  "quien": [
+   "padre",
+   "nina"
+  ],
+  "dibujo": "The father with the reddish beard and the navy blue jumper and the little girl with two black braids and the yellow jumper cheek to cheek, he has tears on his cheeks and a tender closed-mouth smile, she looks at him with love, blurred Christmas tree lights behind, warm golden light. Very large faces in the upper half of the frame, simple soft background. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible."
+ },
+ "escenas": [
+  {
+   "quien": [
+    "nina"
+   ],
+   "dibujo": "The little girl with two black braids and the yellow jumper at a kitchen table with a blank sheet of paper and a pencil lying on the table in front of her, very serious and determined look, small Christmas lights blurred behind, warm light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The girl looks up slowly from the paper, determined. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "nina"
+   ],
+   "dibujo": "Portrait of the little girl with two black braids and the yellow jumper, chin up, very sure of herself, small proud smile, cosy kitchen, warm light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The girl nods once slowly, very sure. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "padre",
+    "madre"
+   ],
+   "dibujo": "The father with the reddish beard and the navy blue jumper and the mother with the black ponytail and the raspberry cardigan side by side in a cosy kitchen, looking at each other amused, small smiles, eyebrows raised. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The mother and the father look at each other and smile, amused. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "padre",
+    "nina"
+   ],
+   "dibujo": "The father with the reddish beard and the navy blue jumper sitting on a sofa on the left and the little girl with two black braids and the yellow jumper sitting next to him on the right, only heads and shoulders in frame, he looks at her curious, she looks at him very serious, bright cosy living room, natural skin colour. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The father raises his eyebrows slowly, curious, looking at the girl. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "nina"
+   ],
+   "dibujo": "The little girl with two black braids and the yellow jumper next to a decorated Christmas tree in the morning, a small rag doll with orange wool hair, two small black button eyes, a stitched smile and a green dress, sitting under the tree beside her, the girl surprised with wide eyes. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The girl's eyes open wide with surprise. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "nina"
+   ],
+   "dibujo": "Portrait of the little girl with two black braids and the yellow jumper alone, crying, tears on her cheeks, sad eyes open looking down to the side, trembling closed mouth, wrapped gift boxes and a decorated Christmas tree blurred behind, bright morning light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The girl's chin trembles slightly and she lowers her eyes, sad. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "padre"
+   ],
+   "dibujo": "Portrait of the father with the reddish beard and the navy blue jumper, alone, worried tender face, eyes open looking slightly to the left, blurred Christmas tree behind, bright morning light, empty foreground. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The father tilts his head a little, worried. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "nina"
+   ],
+   "dibujo": "Portrait of the little girl with two black braids and the yellow jumper alone, big eyes looking up, small tears on her cheeks, very sweet honest look, tiny shy smile, blurred Christmas tree behind, bright morning light, empty foreground. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The girl raises her eyes slowly, looking up with love. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "padre"
+   ],
+   "dibujo": "The father with the reddish beard and the navy blue jumper wearing a bright orange work vest over the navy blue jumper, in an empty snowy village street at dawn, a wooden broom handle leaning on the wall behind him, cold red nose, tired face. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The father shivers softly from the cold and breathes out. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "padre"
+   ],
+   "dibujo": "The father with the reddish beard and the navy blue jumper alone in a cosy kitchen in the evening, bright warm lamp light on his face, rosy natural skin colour, worried sad face, eyes open looking down to the side. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The father lowers his eyes slowly, worried. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "nina"
+   ],
+   "dibujo": "The little girl with two black braids and the yellow jumper peeking from behind a door frame at night, warm light on her face, worried big eyes looking to the side, grey woollen socks hanging to dry near a stove blurred in the background. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The girl peeks a little more from behind the door, worried. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "padre"
+   ],
+   "dibujo": "Portrait of the father with the reddish beard and the navy blue jumper, deeply moved, tears on his cheeks, small tender smile, eyes full of love, blurred Christmas tree behind, warm golden light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The father's chin trembles slightly and his eyes shine, moved. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "padre",
+    "nina"
+   ],
+   "dibujo": "The father with the reddish beard and the navy blue jumper and the little girl with two black braids and the yellow jumper side by side, happy, exactly two brown leather boots, one left and one right, standing together on a wooden counter in front of them, plain cosy shoe shop wall, warm light, small tender smiles. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The girl turns her eyes to her father and smiles proudly. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "padreviejo",
+    "hija"
+   ],
+   "dibujo": "The older father with the grey and reddish beard and the navy blue jumper and the young woman with long black hair and the yellow jumper leaning head against head on a sofa, small tender smiles, Christmas tree lights blurred behind, warm golden light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The young woman rests her head softly on her father's shoulder, smiling. One single slow gentle gesture. Lips stay pressed together all the time."
+  }
+ ]
+}
