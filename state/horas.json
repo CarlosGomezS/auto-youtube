@@ -2,10 +2,10 @@
   "short": {
     "youtube": {
       "9": {
-        "valor": 0.055,
+        "valor": -0.001,
         "partida": 0.05,
         "audiencia": 0.005,
-        "resultado": 0.0,
+        "resultado": -0.056,
         "videos": 0
       },
       "10": {
@@ -16,24 +16,24 @@
         "videos": 0
       },
       "11": {
-        "valor": -0.125,
+        "valor": -0.157,
         "partida": 0.1,
         "audiencia": -0.225,
-        "resultado": 0.0,
+        "resultado": -0.032,
         "videos": 0
       },
       "12": {
-        "valor": 0.041,
+        "valor": -0.042,
         "partida": 0.2,
         "audiencia": -0.159,
-        "resultado": 0.0,
-        "videos": 0
+        "resultado": -0.083,
+        "videos": 2
       },
       "13": {
-        "valor": 0.189,
+        "valor": 0.157,
         "partida": 0.45,
         "audiencia": -0.261,
-        "resultado": 0.0,
+        "resultado": -0.032,
         "videos": 0
       },
       "14": {
@@ -109,24 +109,24 @@
     },
     "tiktok": {
       "9": {
-        "valor": 0.055,
+        "valor": 0.062,
         "partida": 0.05,
         "audiencia": 0.005,
-        "resultado": 0.0,
-        "videos": 0
+        "resultado": 0.007,
+        "videos": 2
       },
       "10": {
-        "valor": -0.106,
+        "valor": 0.006,
         "partida": 0.05,
         "audiencia": -0.156,
-        "resultado": 0.0,
-        "videos": 0
+        "resultado": 0.112,
+        "videos": 1
       },
       "11": {
-        "valor": -0.125,
+        "valor": -0.077,
         "partida": 0.1,
         "audiencia": -0.225,
-        "resultado": 0.0,
+        "resultado": 0.048,
         "videos": 0
       },
       "12": {
@@ -216,24 +216,24 @@
     },
     "instagram": {
       "9": {
-        "valor": 0.055,
+        "valor": 0.092,
         "partida": 0.05,
         "audiencia": 0.005,
-        "resultado": 0.0,
-        "videos": 0
+        "resultado": 0.037,
+        "videos": 1
       },
       "10": {
-        "valor": -0.106,
+        "valor": -0.077,
         "partida": 0.05,
         "audiencia": -0.156,
-        "resultado": 0.0,
-        "videos": 0
+        "resultado": 0.029,
+        "videos": 1
       },
       "11": {
-        "valor": -0.125,
+        "valor": -0.118,
         "partida": 0.1,
         "audiencia": -0.225,
-        "resultado": 0.0,
+        "resultado": 0.007,
         "videos": 0
       },
       "12": {
