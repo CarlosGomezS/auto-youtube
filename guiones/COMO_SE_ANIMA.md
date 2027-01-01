@@ -142,3 +142,10 @@ rellena con dibujos quietos: antes, menos escenas y cada clip cubriendo más fra
   aparecen por abajo hacia el fotograma 7-12), y recortar con `unavez` antes de que abran la boca o salgan las manos: 7 fotogramas buenos bastan. Tarda 5 min por clip y se hace uno detrás de otro mientras acaban los demás.
   «laughing», «wide smile» y «happy tears» sacan dientes y gotas por la cara: pedir «small tender smile, lips gently sealed». El azul de noche tiñe la piel: pedir «natural skin». Perros: salen muy bien.
   Guardar los recortes en otra carpeta: al volver a traer la rama se pisan. Si una máquina va lenta, lanzar lo que falta en un plan copiado y cortar el turno viejo: lo ya hecho se guarda.
+- **1/1: se agotó el uso de Claude a las 4:13 con todos los clips hechos y los guiones sin subir: hubo que reescribir dos historias.** Cada guion se sube a `main` nada más escribirlo (sin clips todavía), y los
+  recortes se apuntan en su plan según se revisan. Así, si se corta, la sesión de las 9:40 termina sin rehacer nada.
+- 1/1: recortar en GitHub, no aquí: `gh api -X POST repos/CarlosGomezS/auto-youtube/actions/workflows/recortes.yml/dispatches -f ref=main -f 'inputs[plan]=PLAN' -f 'inputs[cortes]=001:0-10 004:0-5'`.
+  Reparte entre 7 máquinas (cuentan para el máximo de 14), tarda de 5 a 8 min y deja los recortados en `clips-PLAN` con los crudos al lado (`NNN-crudo.mp4`).
+- 1/1: un clip solo se estira hasta unos 9 segundos. Si la frase dura más, el plano se parte en dos, el gesto vuelve a empezar y se ve un fantasma en el cambio. Ninguna frase de más de 20 palabras, y la última, corta.
+- 1/1: el texto de un corto, de 80 a 155 palabras (lo dice `comprobar`).
+- 1/1: un turno de cortos se lleva el primer guion con clips que no haya salido. Si se da salida de uno en uno, que en `main` solo haya uno listo.
