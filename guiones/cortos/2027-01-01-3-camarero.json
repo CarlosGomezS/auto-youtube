@@ -1,0 +1,124 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "topic": "El camarero que servía dos platos",
+ "analysis": {
+  "why_it_worked": "Transforma un supuesto despiste laboral en un amparo discreto frente a la soledad del retiro laboral.",
+  "curiosity_gap": "Entender por qué un empleado nuevo arriesgaba su sueldo trayendo comida de más a un cliente solitario.",
+  "pacing": "Arranca con la torpeza visible en el bar, avanza con la complicidad cotidiana y cierra años después con el impacto duradero del gesto.",
+  "title_structure": "Pregunta de causa íntima en primera persona centrada en un detalle cotidiano y tangible."
+ },
+ "fiction": true,
+ "original_angle": "El relato culmina tiempo después, mostrando cómo el gesto inicial de compañía transformó la vejez del protagonista y forjó un vínculo de por vida.",
+ "title_variants": [
+  "Por qué el camarero siempre me servía dos platos",
+  "El camarero que se equivocaba con mi comida",
+  "Por qué aquel camarero me traía ración doble"
+ ],
+ "title": "Por qué el camarero siempre me servía dos platos",
+ "description": "El camarero del bar siempre me traía dos platos cuando yo pedía solo uno.\n\nUna historia sobre la soledad de la jubilación y los gestos silenciosos que nos salvan de la tristeza sin hacer ruido.\n\n¿Tienes a alguien con quien compartir mesa hoy?\n\n#soledad #abuelos #historiasdevida\n\nRelato de ficción. Guion, voz y algunas imágenes creados con ayuda de inteligencia artificial.",
+ "tags": [
+  "camarero del bar",
+  "historias de vida",
+  "soledad en mayores",
+  "relatos cortos",
+  "jubilacion",
+  "historias humanas",
+  "empatia",
+  "cortos emotivos",
+  "abuelos de espana",
+  "gestos de bondad",
+  "relato breve"
+ ],
+ "scenes": [
+  {
+   "narration": "El chico nuevo del bar siempre me servía dos platos en vez de uno.",
+   "visual_query": "waiter serving two plates",
+   "clips": [
+    "d:clips-2027-01-01-3-camarero/001.mp4"
+   ]
+  },
+  {
+   "narration": "El dueño le gritaba en la barra y amenazaba con echarlo a la calle.",
+   "visual_query": "angry restaurant manager shouting",
+   "clips": [
+    "d:clips-2027-01-01-3-camarero/002.mp4"
+   ]
+  },
+  {
+   "narration": "Pero el chaval se quitaba el delantal, pagaba el plato y se sentaba enfrente.",
+   "visual_query": "waiter taking off apron",
+   "clips": [
+    "d:clips-2027-01-01-3-camarero/003.mp4"
+   ]
+  },
+  {
+   "narration": "Decía que la cocina no aceptaba devoluciones y que prefería aprovecharlo.",
+   "visual_query": "soup plate restaurant table",
+   "clips": [
+    "d:clips-2027-01-01-3-camarero/004.mp4"
+   ]
+  },
+  {
+   "narration": "Yo acababa de jubilarme y me ahogaba el silencio de la casa vacía.",
+   "visual_query": "elderly man alone window",
+   "clips": [
+    "d:clips-2027-01-01-3-camarero/005.mp4"
+   ]
+  },
+  {
+   "narration": "Almorzábamos juntos despacio, charlando del frío, del pan y del barrio.",
+   "visual_query": "two men eating lunch",
+   "clips": [
+    "d:clips-2027-01-01-3-camarero/006.mp4"
+   ]
+  },
+  {
+   "narration": "Quince años después, aquel chico abrió su propio mesón en la plaza.",
+   "visual_query": "cozy spanish tavern exterior",
+   "clips": [
+    "d:clips-2027-01-01-3-camarero/007.mp4"
+   ]
+  },
+  {
+   "narration": "En la mesa del rincón puso dos platos hondos y me llamó por mi nombre.",
+   "visual_query": "table set two plates",
+   "clips": [
+    "d:clips-2027-01-01-3-camarero/008.mp4"
+   ]
+  },
+  {
+   "narration": "Me confesó que jamás se equivocó con la comanda.",
+   "visual_query": "man talking restaurant table",
+   "clips": [
+    "d:clips-2027-01-01-3-camarero/009.mp4"
+   ]
+  },
+  {
+   "narration": "Solo quería que aquel viejo triste tuviera a alguien mirándole a los ojos.",
+   "visual_query": "elderly man smiling restaurant",
+   "clips": [
+    "d:clips-2027-01-01-3-camarero/010.mp4"
+   ]
+  }
+ ],
+ "thumbnail_prompt": "Cinematic vertical photography, an elderly retired man sitting across a young Spanish waiter in a cozy neighborhood bar, two warm bowls on a rustic wooden table, natural soft daylight through the window, intimate and touching mood",
+ "thumbnail_text": "«Siempre me ponía dos platos»",
+ "narration_script": "El chico nuevo del bar siempre me servía dos platos en vez de uno. El dueño le gritaba en la barra y amenazaba con echarlo a la calle. Pero el chaval se quitaba el delantal, pagaba el plato y se sentaba enfrente. Decía que la cocina no aceptaba devoluciones y que prefería aprovecharlo. Yo acababa de jubilarme y me ahogaba el silencio de la casa vacía. Almorzábamos juntos despacio, charlando del frío, del pan y del barrio. Quince años después, aquel chico abrió su propio mesón en la plaza. En la mesa del rincón puso dos platos hondos y me llamó por mi nombre. Me confesó que jamás se equivocó con la comanda. Solo quería que aquel viejo triste tuviera a alguien mirándole a los ojos.",
+ "visual_queries": [
+  "waiter serving two plates",
+  "angry restaurant manager shouting",
+  "waiter taking off apron",
+  "soup plate restaurant table",
+  "elderly man alone window",
+  "two men eating lunch",
+  "cozy spanish tavern exterior",
+  "table set two plates",
+  "man talking restaurant table",
+  "elderly man smiling restaurant"
+ ],
+ "field": "segundas oportunidades",
+ "style": "gesto",
+ "apuesta": "Una torpeza que no cuadra, entera en el título (texto de Gemini). Más visitas que el del autobús",
+ "cover": "d:dibujos-2027-01-01-3-camarero/portada.png"
+}
