@@ -44,7 +44,7 @@
    ]
   },
   {
-   "narration": "Mis padres pensaron que era una broma.",
+   "narration": "Mis padres leyeron la carta y creyeron que era una broma.",
    "visual_query": "old man portrait",
    "clips": [
     "d:clips-2027-01-01-2-botas/003.mp4"
@@ -65,14 +65,14 @@
    ]
   },
   {
-   "narration": "Y me eché a llorar.",
+   "narration": "Y yo me eché a llorar.",
    "visual_query": "old man portrait",
    "clips": [
     "d:clips-2027-01-01-2-botas/006.mp4"
    ]
   },
   {
-   "narration": "«Pero, hija, si es preciosa», me dijo él, sin entender nada.",
+   "narration": "«Pero, hija, si es preciosa», me dijo mi padre, sin entender nada.",
    "visual_query": "old man portrait",
    "clips": [
     "d:clips-2027-01-01-2-botas/007.mp4"
