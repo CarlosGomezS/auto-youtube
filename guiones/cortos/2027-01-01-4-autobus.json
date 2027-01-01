@@ -1,0 +1,139 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "topic": "El autobús que paraba en una parada vacía",
+ "analysis": {
+  "why_it_worked": "Funciona porque transforma un retraso cotidiano molesto en una revelación íntima de cuidado hacia alguien que vive en soledad.",
+  "curiosity_gap": "Plantea por qué un chófer pierde el tiempo a diario en un sitio donde jamás sube nadie, aguantando las quejas del pasaje.",
+  "pacing": "Arranca con la queja y el malestar colectivo, frena en seco al cambiar el foco a la ventana y termina con una calma reflexiva.",
+  "title_structure": "Usa la fórmula directa 'Por qué...' con un elemento cotidiano desconcertante en menos de diez palabras."
+ },
+ "fiction": true,
+ "original_angle": "El narrador es un pasajero enfadado que va a recriminar la tardanza y descubre en directo el motivo del chófer.",
+ "title_variants": [
+  "Por qué el autobús paraba cada mañana en una parada vacía",
+  "Por qué el autobús paraba en una parada vacía",
+  "El chófer que esperaba dos minutos en una parada vacía"
+ ],
+ "title": "Por qué el autobús paraba cada mañana en una parada vacía",
+ "description": "La razón por la que el autobús paraba en una parada vacía cada mañana.\n\nUna historia sobre la soledad y la delicadeza de quienes cuidan sin hacer ruido.\n\n¿A quién te ha recordado este gesto?\n\n#historiasdevida #abuelos #empatia\n\nRelato de ficción. Guion, voz y algunas imágenes creados con ayuda de inteligencia artificial.",
+ "tags": [
+  "autobus parada vacia",
+  "parada vacia",
+  "chofer de autobus",
+  "relatos de pueblo",
+  "historias emotivas",
+  "anciana ventana",
+  "historias cotidianas",
+  "cuidar a mayores",
+  "solidaridad silenciosa",
+  "relatos breves"
+ ],
+ "scenes": [
+  {
+   "narration": "El autobús del pueblo se paraba dos minutos en una parada vacía.",
+   "visual_query": "empty bus stop sign",
+   "clips": [
+    "d:clips-2027-01-01-4-autobus/001.mp4"
+   ]
+  },
+  {
+   "narration": "No subía nadie, y los viajeros empezábamos a refunfuñar enfadados.",
+   "visual_query": "restless bus passengers",
+   "clips": [
+    "d:clips-2027-01-01-4-autobus/002.mp4"
+   ]
+  },
+  {
+   "narration": "El chófer miraba el reloj de pulsera y no metía la marcha.",
+   "visual_query": "driver wrist watch",
+   "clips": [
+    "d:clips-2027-01-01-4-autobus/003.mp4"
+   ]
+  },
+  {
+   "narration": "Un martes me levanté del asiento para pedirle explicaciones.",
+   "visual_query": "passenger walking bus aisle",
+   "clips": [
+    "d:clips-2027-01-01-4-autobus/004.mp4"
+   ]
+  },
+  {
+   "narration": "Al llegar a su altura, vi que no miraba a la carretera.",
+   "visual_query": "bus driver side profile",
+   "clips": [
+    "d:clips-2027-01-01-4-autobus/005.mp4"
+   ]
+  },
+  {
+   "narration": "Tenía los ojos puestos en la ventana de un segundo piso.",
+   "visual_query": "building facade window",
+   "clips": [
+    "d:clips-2027-01-01-4-autobus/006.mp4"
+   ]
+  },
+  {
+   "narration": "Tras el visillo blanco, una mujer mayor saludaba con la mano.",
+   "visual_query": "elderly hand waving curtain",
+   "clips": [
+    "d:clips-2027-01-01-4-autobus/007.mp4"
+   ]
+  },
+  {
+   "narration": "Llevaba puesto su abrigo azul de los domingos y el pelo recogido.",
+   "visual_query": "elderly woman blue coat",
+   "clips": [
+    "d:clips-2027-01-01-4-autobus/008.mp4"
+   ]
+  },
+  {
+   "narration": "El conductor me dijo que ella ya no podía bajar las escaleras.",
+   "visual_query": "old apartment stairs",
+   "clips": [
+    "d:clips-2027-01-01-4-autobus/009.mp4"
+   ]
+  },
+  {
+   "narration": "Esa línea era la que cogía de joven para coser en el taller.",
+   "visual_query": "vintage sewing machine table",
+   "clips": [
+    "d:clips-2027-01-01-4-autobus/010.mp4"
+   ]
+  },
+  {
+   "narration": "Se arreglaba a diario solo para vernos pasar.",
+   "visual_query": "elderly hands adjusting collar",
+   "clips": [
+    "d:clips-2027-01-01-4-autobus/011.mp4"
+   ]
+  },
+  {
+   "narration": "Regresé a mi asiento despacio, sin prisa por llegar a ninguna parte.",
+   "visual_query": "bus driving morning road",
+   "clips": [
+    "d:clips-2027-01-01-4-autobus/012.mp4"
+   ]
+  }
+ ],
+ "thumbnail_prompt": "Cinematic shot from inside a rural bus looking out at a lonely bus stop shelter at sunrise, melancholic warm morning light, photorealistic",
+ "thumbnail_text": "«Aquí no sube nadie»",
+ "narration_script": "El autobús del pueblo se paraba dos minutos en una parada vacía. No subía nadie, y los viajeros empezábamos a refunfuñar enfadados. El chófer miraba el reloj de pulsera y no metía la marcha. Un martes me levanté del asiento para pedirle explicaciones. Al llegar a su altura, vi que no miraba a la carretera. Tenía los ojos puestos en la ventana de un segundo piso. Tras el visillo blanco, una mujer mayor saludaba con la mano. Llevaba puesto su abrigo azul de los domingos y el pelo recogido. El conductor me dijo que ella ya no podía bajar las escaleras. Esa línea era la que cogía de joven para coser en el taller. Se arreglaba a diario solo para vernos pasar. Regresé a mi asiento despacio, sin prisa por llegar a ninguna parte.",
+ "visual_queries": [
+  "empty bus stop sign",
+  "restless bus passengers",
+  "driver wrist watch",
+  "passenger walking bus aisle",
+  "bus driver side profile",
+  "building facade window",
+  "elderly hand waving curtain",
+  "elderly woman blue coat",
+  "old apartment stairs",
+  "vintage sewing machine table",
+  "elderly hands adjusting collar",
+  "bus driving morning road"
+ ],
+ "field": "trenes y viajes",
+ "style": "historia",
+ "apuesta": "Gesto raro a la vista de todos, en la calle y con «Por qué» (texto de Gemini)",
+ "cover": "d:dibujos-2027-01-01-4-autobus/portada.png"
+}
