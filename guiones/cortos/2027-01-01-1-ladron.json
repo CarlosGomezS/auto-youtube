@@ -30,35 +30,35 @@
  "apuesta": "Misterio y animales: más me gusta por visita que los de abuelos del 31/12. Duda: si el título deja adivinar el final",
  "scenes": [
   {
-   "narration": "En mi pueblo, cada noche, alguien me robaba la ropa del tendedero.",
+   "narration": "Cada noche, alguien me robaba la ropa del tendedero.",
    "visual_query": "old man portrait",
    "clips": [
     "d:clips-2027-01-01-1-ladron/001.mp4"
    ]
   },
   {
-   "narration": "Primero fue un calcetín. Luego una bufanda. Y luego, mi jersey azul favorito.",
+   "narration": "Primero un calcetín. Luego una bufanda. Y luego, mi jersey azul favorito.",
    "visual_query": "old man portrait",
    "clips": [
     "d:clips-2027-01-01-1-ladron/002.mp4"
    ]
   },
   {
-   "narration": "Yo lo tenía claro: había sido mi vecino. Llevábamos diez años sin hablarnos.",
+   "narration": "Yo lo tenía claro: mi vecino. Llevábamos diez años sin hablarnos.",
    "visual_query": "old man portrait",
    "clips": [
     "d:clips-2027-01-01-1-ladron/003.mp4"
    ]
   },
   {
-   "narration": "Se lo solté a la cara. Y él me contestó que a él también le faltaba una manta.",
+   "narration": "Se lo solté a la cara. Y a él también le faltaba una manta.",
    "visual_query": "old man portrait",
    "clips": [
     "d:clips-2027-01-01-1-ladron/004.mp4"
    ]
   },
   {
-   "narration": "Así que una noche me quedé despierto, vigilando desde la cocina.",
+   "narration": "Así que una noche me quedé despierto, vigilando.",
    "visual_query": "old man portrait",
    "clips": [
     "d:clips-2027-01-01-1-ladron/005.mp4"
@@ -72,7 +72,7 @@
    ]
   },
   {
-   "narration": "Era una perra callejera, muy flaca, y se llevaba la ropa con muchísimo cuidado.",
+   "narration": "Era una perra callejera, muy flaca, y llevaba mi ropa con muchísimo cuidado.",
    "visual_query": "old man portrait",
    "clips": [
     "d:clips-2027-01-01-1-ladron/007.mp4"
@@ -93,7 +93,7 @@
    ]
   },
   {
-   "narration": "Era la noche más fría del año, y con ella tapaba a sus cachorros.",
+   "narration": "Era la noche más fría del año, y tapaba con ella a sus cachorros.",
    "visual_query": "old man portrait",
    "clips": [
     "d:clips-2027-01-01-1-ladron/010.mp4"
@@ -107,21 +107,21 @@
    ]
   },
   {
-   "narration": "Aquella noche no recuperé mi jersey. Me los llevé a todos a casa.",
+   "narration": "No recuperé mi jersey. Me los llevé a todos a casa.",
    "visual_query": "old man portrait",
    "clips": [
     "d:clips-2027-01-01-1-ladron/012.mp4"
    ]
   },
   {
-   "narration": "Mi vecino se quedó con un cachorro. Y desde entonces, volvemos a hablarnos.",
+   "narration": "Mi vecino se quedó con un cachorro. Ahora volvemos a hablarnos.",
    "visual_query": "old man portrait",
    "clips": [
     "d:clips-2027-01-01-1-ladron/013.mp4"
    ]
   },
   {
-   "narration": "Ella duerme aquí, junto a la estufa, encima de mi jersey azul. El mejor robo de mi vida.",
+   "narration": "Y ella duerme junto a la estufa, encima de mi jersey azul.",
    "visual_query": "old man portrait",
    "clips": [
     "d:clips-2027-01-01-1-ladron/014.mp4"
