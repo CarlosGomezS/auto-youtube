@@ -1,6 +1,39 @@
 {
   "buffer": [
     {
+      "id": "6b37a837392b2fb2d3b2fe67",
+      "updated": "2027-01-01T13:20:55.341Z",
+      "network": "tiktok",
+      "title": "por qué el camarero siempre me servía dos platos",
+      "url": "https://tiktok.com/@unminparasentir/video/7725828686334676257",
+      "sent": "2027-01-01T13:22:37.901Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    },
+    {
+      "id": "6b37a7dc4ded4d9c91f2f662",
+      "updated": "2027-01-01T13:50:41.220Z",
+      "network": "instagram",
+      "title": "por qué el camarero siempre me servía dos platos",
+      "url": "https://www.instagram.com/reel/Dhp5NXfhajA/",
+      "sent": "2027-01-01T13:20:22.236Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 15,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0,
+      "reach": 0
+    },
+    {
       "id": "6b368b90e2ea5b483666b93f",
       "updated": "2027-01-01T08:22:57.064Z",
       "network": "tiktok",
@@ -18,20 +51,20 @@
     },
     {
       "id": "6b368abcbb0f54f22dfa6490",
-      "updated": "2027-01-01T09:50:43.324Z",
+      "updated": "2027-01-01T13:50:41.217Z",
       "network": "instagram",
       "title": "a mi padre le faltaba un zapato cada lunes y no era cosa del perro",
       "url": "https://www.instagram.com/reel/DhnuLIeO9KJ/",
       "sent": "2026-12-31T17:06:53.074Z",
-      "reactions": 3,
+      "reactions": 4,
       "comments": 0,
-      "engagementRate": 1.8,
-      "views": 213,
+      "engagementRate": 2.23,
+      "views": 303,
       "shares": 0,
-      "saves": 0,
-      "totalTimeWatched": 62.69,
-      "averageTimeWatched": 21.87,
-      "reach": 167
+      "saves": 1,
+      "totalTimeWatched": 97.83,
+      "averageTimeWatched": 25.52,
+      "reach": 224
     },
     {
       "id": "6b3684cf1ce30ac4b79191a0",
@@ -51,20 +84,20 @@
     },
     {
       "id": "6b3683fb5ba8f613238d7293",
-      "updated": "2027-01-01T09:50:43.324Z",
+      "updated": "2027-01-01T13:50:41.219Z",
       "network": "instagram",
       "title": "mi madre decía que no sabía poner la tele hasta que la pillé",
       "url": "https://www.instagram.com/reel/Dhnq7N0TKCm/",
       "sent": "2026-12-31T16:37:03.551Z",
-      "reactions": 50,
+      "reactions": 52,
       "comments": 0,
-      "engagementRate": 4.46,
-      "views": 1613,
+      "engagementRate": 4.45,
+      "views": 1707,
       "shares": 1,
       "saves": 3,
-      "totalTimeWatched": 612,
-      "averageTimeWatched": 29.88,
-      "reach": 1232
+      "totalTimeWatched": 647.09,
+      "averageTimeWatched": 29.91,
+      "reach": 1302
     },
     {
       "id": "6b367e205871fb99d5f1d3a3",
@@ -84,20 +117,20 @@
     },
     {
       "id": "6b367d4c2d966fc1e3455f85",
-      "updated": "2027-01-01T09:50:43.324Z",
+      "updated": "2027-01-01T13:50:41.218Z",
       "network": "instagram",
       "title": "mi vecina se quejaba cada noche del ruido yo vivía solo y en silencio",
       "url": "https://www.instagram.com/reel/Dhnn1edhliw/",
       "sent": "2026-12-31T16:14:34.887Z",
-      "reactions": 38,
+      "reactions": 39,
       "comments": 0,
-      "engagementRate": 3.31,
-      "views": 1760,
+      "engagementRate": 3.34,
+      "views": 1795,
       "shares": 0,
       "saves": 1,
-      "totalTimeWatched": 801.49,
-      "averageTimeWatched": 38.53,
-      "reach": 1240
+      "totalTimeWatched": 811.9,
+      "averageTimeWatched": 38.45,
+      "reach": 1258
     },
     {
       "id": "6b3611ed2d966fc1e313489e",
@@ -117,20 +150,20 @@
     },
     {
       "id": "6b3611ed0ddb17bb3e508a18",
-      "updated": "2027-01-01T09:50:43.324Z",
+      "updated": "2027-01-01T13:50:41.215Z",
       "network": "instagram",
       "title": "toda la clase se reía de la maestra que no sabía sumar",
       "url": "https://www.instagram.com/reel/Dhm5GyPPDQe/",
       "sent": "2026-12-31T09:23:06.849Z",
       "reactions": 28,
       "comments": 0,
-      "engagementRate": 3.86,
-      "views": 1148,
+      "engagementRate": 3.85,
+      "views": 1150,
       "shares": 0,
       "saves": 3,
-      "totalTimeWatched": 450.31,
+      "totalTimeWatched": 451.29,
       "averageTimeWatched": 31.97,
-      "reach": 829
+      "reach": 831
     },
     {
       "id": "6b360f6c1ce30ac4b75c636e",
@@ -150,7 +183,7 @@
     },
     {
       "id": "6b360f120ddb17bb3e4f52c4",
-      "updated": "2027-01-01T09:50:43.324Z",
+      "updated": "2027-01-01T13:50:41.211Z",
       "network": "instagram",
       "title": "pillé a mi abuela rompiendo la radio de mi abuelo de madrugada",
       "url": "https://www.instagram.com/reel/DhmxnLCvEPR/",
@@ -183,7 +216,7 @@
     },
     {
       "id": "6b360ad5bb0f54f22dbdd190",
-      "updated": "2027-01-01T09:50:43.324Z",
+      "updated": "2027-01-01T13:50:41.213Z",
       "network": "instagram",
       "title": "llevó quince años un audífono apagado su nieta descubrió por qué",
       "url": "https://www.instagram.com/reel/DhmviTmJT_1/",
@@ -216,7 +249,7 @@
     },
     {
       "id": "6b35ea832d966fc1e30310b3",
-      "updated": "2027-01-01T09:50:43.324Z",
+      "updated": "2027-01-01T13:50:41.214Z",
       "network": "instagram",
       "title": "decían que mi abuelo estaba loco daba las campanadas a las seis",
       "url": "https://www.instagram.com/reel/DhmfwT1I853/",
@@ -249,7 +282,7 @@
     },
     {
       "id": "6b359d16897ea29066c94103",
-      "updated": "2027-01-01T09:50:43.324Z",
+      "updated": "2027-01-01T13:50:41.212Z",
       "network": "instagram",
       "title": "cada mañana mi abuelo se presentaba a su propia mujer",
       "url": "https://www.instagram.com/reel/Dhl6MX4h5R4/",
@@ -1249,7 +1282,7 @@
       "averageTimeWatched": 3.97
     }
   ],
-  "buffer_fecha": "2027-01-01T12:28:41+00:00",
+  "buffer_fecha": "2027-01-01T14:27:05+00:00",
   "dias": {
     "2026-12-27": {
       "youtube": 863,
@@ -1281,9 +1314,9 @@
       "suscriptores": 2330
     },
     "2027-01-01": {
-      "youtube": 249,
+      "youtube": 254,
       "tiktok": 1853,
-      "instagram": 2301,
+      "instagram": 2537,
       "suscriptores": 2330
     }
   },
@@ -1387,27 +1420,28 @@
     "tiktok:2fdd9fd98d8c58c644c8abe5": 17,
     "tiktok:mJHbecR4K4Y": 973,
     "tiktok:eWUcmrcl0kw": 1009,
-    "youtube:mJHbecR4K4Y": 305,
+    "youtube:mJHbecR4K4Y": 306,
     "youtube:eWUcmrcl0kw": 13,
     "instagram:EgTeWX8VC0c": 604,
     "instagram:O1JXIXIqr-g": 434,
     "instagram:ehAZB0_SmKg": 919,
     "instagram:mJHbecR4K4Y": 1523,
-    "instagram:eWUcmrcl0kw": 1148,
+    "instagram:eWUcmrcl0kw": 1150,
     "youtube:WRg6M3UiBoQ": 3,
-    "youtube:6GOtAs_DdpY": 30,
-    "youtube:toh_SfXCi_M": 15,
+    "youtube:6GOtAs_DdpY": 32,
+    "youtube:toh_SfXCi_M": 17,
     "youtube:znQput_ZmpI": 8,
     "tiktok:6GOtAs_DdpY": 831,
     "tiktok:toh_SfXCi_M": 1,
     "tiktok:znQput_ZmpI": 3,
-    "instagram:6GOtAs_DdpY": 1760,
-    "instagram:toh_SfXCi_M": 1613,
-    "instagram:znQput_ZmpI": 213,
+    "instagram:6GOtAs_DdpY": 1795,
+    "instagram:toh_SfXCi_M": 1707,
+    "instagram:znQput_ZmpI": 303,
     "youtube:fDdDcXM5VDk": 1,
-    "youtube:rkvryFPNW04": 1
+    "youtube:rkvryFPNW04": 0,
+    "instagram:rkvryFPNW04": 15
   },
-  "fecha": "2027-01-01T14:17:27+00:00",
+  "fecha": "2027-01-01T14:27:05+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -1484,7 +1518,7 @@
     "2026-12-31T23": 36.5,
     "2027-01-01T00": 55.0,
     "2027-01-01T14": 62.0,
-    "2027-01-01T15": 6.0
+    "2027-01-01T15": 11.0
   },
   "desconectadas": [],
   "avisados": {},
@@ -1786,19 +1820,19 @@
     "6GOtAs_DdpY": {
       "dia": "2026-12-31",
       "forma": "short",
-      "vistas": 2621,
+      "vistas": 2658,
       "cerrado": false
     },
     "toh_SfXCi_M": {
       "dia": "2026-12-31",
       "forma": "short",
-      "vistas": 1629,
+      "vistas": 1725,
       "cerrado": false
     },
     "znQput_ZmpI": {
       "dia": "2026-12-31",
       "forma": "short",
-      "vistas": 224,
+      "vistas": 314,
       "cerrado": false
     },
     "fDdDcXM5VDk": {
@@ -1810,7 +1844,7 @@
     "rkvryFPNW04": {
       "dia": "2027-01-01",
       "forma": "short",
-      "vistas": 1,
+      "vistas": 15,
       "cerrado": false
     }
   }
