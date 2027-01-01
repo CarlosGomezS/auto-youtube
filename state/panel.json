@@ -1,5 +1,5 @@
 {
-  "fecha": "2027-01-01T12:28:41+00:00",
+  "fecha": "2027-01-01T12:39:35+00:00",
   "buffer_fecha": "2027-01-01T12:28:41+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,7 +11,7 @@
     "short": {
       "youtube": {
         "videos": 8,
-        "visitas": 748,
+        "visitas": 745,
         "mediana": 21.5,
         "likes": 33,
         "comments": 0,
@@ -130,24 +130,24 @@
           "videos": 0
         },
         "11": {
-          "valor": -0.157,
+          "valor": -0.158,
           "partida": 0.1,
           "audiencia": -0.225,
-          "resultado": -0.032,
+          "resultado": -0.034,
           "videos": 0
         },
         "12": {
-          "valor": -0.042,
+          "valor": -0.047,
           "partida": 0.2,
           "audiencia": -0.159,
-          "resultado": -0.083,
+          "resultado": -0.088,
           "videos": 2
         },
         "13": {
-          "valor": 0.157,
+          "valor": 0.155,
           "partida": 0.45,
           "audiencia": -0.261,
-          "resultado": -0.032,
+          "resultado": -0.034,
           "videos": 0
         },
         "14": {
@@ -834,7 +834,7 @@
   ],
   "observa": {
     "videos": 5,
-    "visitas": 11918,
+    "visitas": 11915,
     "gestos": 295,
     "comentarios": 0,
     "curvas": 0,
@@ -995,11 +995,11 @@
     "short": {
       "style": {
         "gesto": [
-          -0.293,
+          -0.29,
           3
         ],
         "recuerdo": [
-          -0.301,
+          -0.317,
           2
         ]
       },
@@ -1009,19 +1009,19 @@
           1
         ],
         "padres e hijos": [
-          0.11,
+          0.112,
           1
         ],
         "abuelos y nietos": [
-          -0.577,
+          -0.576,
           1
         ],
         "un matrimonio de muchos años": [
-          0.154,
+          0.155,
           1
         ],
         "un maestro y su alumno": [
-          -0.486,
+          -0.508,
           1
         ]
       },
@@ -1031,31 +1031,31 @@
           1
         ],
         "caja de música": [
-          -0.301,
+          -0.317,
           2
         ],
         "guitarra y cuerdas": [
-          -0.577,
+          -0.576,
           1
         ],
         "piano y coro": [
-          0.154,
+          0.155,
           1
         ]
       },
       "mecanismo": {
         "alguien hace algo raro a la vista": [
-          -0.554,
+          -0.564,
           4
         ],
         "otra cosa": [
-          0.154,
+          0.155,
           1
         ]
       },
       "titulo": {
         "otro comienzo": [
-          -0.408,
+          -0.416,
           5
         ]
       },
@@ -1065,7 +1065,7 @@
           1
         ],
         "título de más de 10 palabras": [
-          -0.457,
+          -0.467,
           4
         ]
       },
@@ -1075,39 +1075,39 @@
           1
         ],
         "un recuerdo en primera persona": [
-          -0.148,
+          -0.161,
           3
         ],
         "una escena": [
-          -0.577,
+          -0.576,
           1
         ]
       },
       "protagonista": {
         "abuelos": [
-          -0.188,
+          -0.185,
           4
         ],
         "un oficio": [
-          -0.486,
+          -0.508,
           1
         ]
       },
       "duracion": {
         "más de 45 segundos": [
-          -0.408,
+          -0.416,
           5
         ]
       },
       "hora": {
         "por la mañana": [
-          -0.408,
+          -0.416,
           5
         ]
       },
       "dia": {
         "entre semana": [
-          -0.408,
+          -0.416,
           5
         ]
       }
@@ -1463,7 +1463,7 @@
       "text": "Cada lunes, antes de irse con el camión, a mi padre le faltaba un zapato. Y cada lunes le echaba la culpa al perro. Mi padre pasaba toda la semana fuera, y yo tenía siete años. Lo buscaba debajo de la cama, detrás del sofá y hasta dentro del horno. Yo le ayudaba muy serio. Y así se quedaba conmigo una hora más. Nunca le dije que el zapato lo escondía yo. El pobre perro cargó con la culpa toda su vida. Treinta años después, por fin, se lo confesé. Él se echó a reír. «Estaba siempre en el cesto de tu ropa, hijo.» «Lo encontraba a la primera.» «Pero era la única hora de la semana que no quería que se acabara.» Ayer fui a verle. Y, cuando me iba, me faltaba un zapato.",
       "networks": {
         "youtube": {
-          "days": 0.81,
+          "days": 0.82,
           "views": 8,
           "likes": 0,
           "comments": 0,
@@ -1529,7 +1529,7 @@
       "text": "Mi madre me llamaba todos los días porque no sabía poner la tele. «El botón verde, mamá», le repetía yo, cada vez con menos paciencia. Y al día siguiente se le había vuelto a olvidar. Un martes salí antes del trabajo y fui a verla sin avisar. No estaba en casa. La encontré en el centro de mayores, delante de un ordenador. Era la profesora. Enseñaba a los demás a hacer videollamadas. Me quedé en la puerta sin saber qué decir. Al verme, se puso colorada como una niña. «Si te llamo solo para hablar, siempre tienes prisa», me dijo. «Pero si no sé poner la tele, te quedas conmigo hasta que se enciende.» Ahora la llamo yo todas las noches. «Mamá, se me ha vuelto a olvidar cómo se hacían tus lentejas.»",
       "networks": {
         "youtube": {
-          "days": 0.83,
+          "days": 0.84,
           "views": 14,
           "likes": 1,
           "comments": 0,
@@ -1595,7 +1595,7 @@
       "text": "Cada noche, a las nueve, mi vecina llamaba a mi puerta para quejarse del ruido. Y yo vivía solo y en silencio, desde que murió mi mujer. «Arrastra usted los muebles», me decía muy seria. Yo le juraba que no, y acabábamos hablando un buen rato en la escalera. Algunas noches, era la única voz que yo oía en todo el día. Un invierno caí enfermo, y no pude levantarme a abrir. Ella no se marchó. Buscó ayuda, entró y me trajo un caldo caliente. Le pregunté, por fin, qué ruido era ese que tanto le molestaba. «Ninguno», me dijo. «Antes les oía reír a los dos. Y de pronto dejé de oír nada.» «Lo que no me dejaba dormir era su silencio.» Ahora es ella la que apenas hace ruido. Y cada noche, a las nueve, bajo yo a quejarme.",
       "networks": {
         "youtube": {
-          "days": 0.85,
+          "days": 0.86,
           "views": 29,
           "likes": 1,
           "comments": 0,
@@ -1604,7 +1604,7 @@
           "url": "https://youtu.be/6GOtAs_DdpY"
         },
         "tiktok": {
-          "days": 0.8,
+          "days": 0.9,
           "views": 831,
           "sent": "2026-12-31T16:10:03.256Z",
           "updated": "2027-01-01T08:22:57.064Z",
@@ -1616,7 +1616,7 @@
           "watch": 24.38
         },
         "instagram": {
-          "days": 0.8,
+          "days": 0.9,
           "views": 1760,
           "sent": "2026-12-31T16:14:34.887Z",
           "updated": "2027-01-01T09:50:43.324Z",
@@ -1663,7 +1663,7 @@
       "text": "Silvia presenta a su padre como el señor que limpia, y Amador no la corrige. Quién es Amador, y lo que su hija ha conseguido. Lo que pasó aquel sábado de octubre. Amador vuelve el lunes con una factura y empieza a tratar de usted a su hija. El niño repite la mentira, y a Amador deja de hacerle gracia. Silvia le recuerda quién fue el primero que mintió. Lo que Silvia no le había contado a nadie, y lo que él sí vio. Doña Elvira llama a Amador, y resulta que sabía la verdad desde el primer minuto. Mateo tiene que llevar a alguien al colegio, y elige. Silvia le pasa la cuenta a su padre, y él la paga a plazos.",
       "networks": {
         "youtube": {
-          "days": 0.85,
+          "days": 0.86,
           "views": 2,
           "likes": 0,
           "comments": 0,
@@ -1704,17 +1704,17 @@
       "text": "Mi maestra escribía mal aquella suma muy fácil, y los demás niños se reían. En aquella clase yo era el único que nunca abría la boca delante de nadie. Cada mañana ella cometía el mismo fallo absurdo con los números. Y cada mañana yo bajaba la mirada para no ver las risas de los demás. Hasta que un día no pude aguantar más y dije el resultado correcto en voz alta. Fueron mis primeras palabras en todo el curso escolar. Ella se giró despacio y me miró con los ojos llenos de lágrimas. Aquel error nunca fue un despiste; lo hacía solo para que yo me atreviera a hablar. Hoy soy yo el que enseña en esa misma escuela. Tengo una alumna que nunca habla. Y hoy, al llegar a la pizarra, me he equivocado a propósito.",
       "networks": {
         "youtube": {
-          "days": 1.04,
-          "views": 13,
+          "days": 1.05,
+          "views": 11,
           "likes": 2,
           "comments": 0,
           "sent": "2026-12-31T11:27:12Z",
           "public": true,
           "url": "https://youtu.be/eWUcmrcl0kw",
-          "mark": -1.946
+          "mark": -2.031
         },
         "tiktok": {
-          "days": 1.1,
+          "days": 1.2,
           "views": 1009,
           "sent": "2026-12-31T09:01:57.265Z",
           "updated": "2027-01-01T08:22:57.064Z",
@@ -1753,7 +1753,7 @@
         "hora": "por la mañana",
         "dia": "entre semana"
       },
-      "score": -1.946,
+      "score": -2.031,
       "form": "short"
     },
     {
@@ -1772,14 +1772,14 @@
       "text": "Mi abuela soltaba un cable oculto de la vieja radio mientras mi abuelo dormía profundamente en la cama. Al amanecer ella decía que ya no sonaba, y él la desmontaba muy serio sobre la mesa. Yo la pillé una madrugada con las manos torpes junto al aparato de madera. Mi abuelo había sido electricista toda la vida, y desde que se jubiló se sentía inútil. Con cada soldadura recuperaba el pulso firme y el brillo exacto de su juventud. Años después se lo conté sonriendo despacio frente a un café caliente en la cocina. Él me miró con calma y me dijo que ya lo sabía desde el primer día de todos. Callaba porque le gustaba verla tan contenta al llevársela arreglada cada mañana.",
       "networks": {
         "youtube": {
-          "days": 1.04,
+          "days": 1.05,
           "views": 288,
           "likes": 13,
           "comments": 0,
           "sent": "2026-12-31T11:27:04Z",
           "public": true,
           "url": "https://youtu.be/mJHbecR4K4Y",
-          "mark": 0.616
+          "mark": 0.622
         },
         "tiktok": {
           "days": 1.2,
@@ -1821,7 +1821,7 @@
         "hora": "por la mañana",
         "dia": "entre semana"
       },
-      "score": 0.616,
+      "score": 0.622,
       "form": "short"
     },
     {
@@ -1840,14 +1840,14 @@
       "text": "El abuelo de Alba oía perfectamente, y llevaba un audífono. Se lo ponía cada mañana, y salía a la calle tan orgulloso. Su mujer decía que era una tontería de viejo. Alba tenía seis años, y a ella sí le hacía falta uno. Pero no quería ponérselo, porque en el colegio la miraban raro. Una tarde, su abuelo fue a buscarla y le enseñó la oreja. Mira, Alba, le dijo. Yo también llevo uno. Ahora somos iguales. Desde aquel día se lo puso siempre, para parecerse a él. De mayor descubrió que el de su abuelo estaba apagado. Lo llevó quince años solo para que su nieta no se sintiera distinta. Ahora el abuelo se ha quedado sordo de verdad. Le daba tanta vergüenza ponerse el audífono que no quería salir de casa. Así que Alba se sentó a su lado y le enseñó el suyo. Mira, abuelo, le dijo ella. Ahora somos iguales.",
       "networks": {
         "youtube": {
-          "days": 1.19,
+          "days": 1.2,
           "views": 6,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-31T07:57:38Z",
           "public": true,
           "url": "https://youtu.be/ehAZB0_SmKg",
-          "mark": -2.309
+          "mark": -2.303
         },
         "tiktok": {
           "days": 1.2,
@@ -1889,7 +1889,7 @@
         "hora": "por la mañana",
         "dia": "entre semana"
       },
-      "score": -2.309,
+      "score": -2.303,
       "form": "short"
     },
     {
@@ -1908,14 +1908,14 @@
       "text": "Cada treinta y uno de diciembre, mi abuelo celebraba la Nochevieja a las seis de la tarde. Nos sentaba a todos con doce uvas delante. Y daba las campanadas golpeando una cacerola. Los vecinos decían que se le había ido la cabeza. Un año le pregunté por qué no esperábamos a las doce, como todos. Mi abuelo miró a mi madre, que ya se ponía el abrigo. Mi madre era panadera, y todas las Nocheviejas trabajaba de noche en el horno. A las doce, tu madre está sola, me dijo. Y yo no quiero que mi hija empiece ningún año sin su familia. Por eso, en mi casa, el año nuevo llegaba seis horas antes. El año pasado mi madre se jubiló, y por fin oyó las campanadas de verdad. No pudo comerse ni una uva, de tanto llorar. Mi abuelo la abrazó y le dijo: feliz año, hija. Hoy no tienes que irte.",
       "networks": {
         "youtube": {
-          "days": 1.28,
+          "days": 1.29,
           "views": 239,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-31T05:39:26Z",
           "public": true,
           "url": "https://youtu.be/O1JXIXIqr-g",
-          "mark": 0.44
+          "mark": 0.446
         },
         "tiktok": {
           "days": 1.3,
@@ -1957,7 +1957,7 @@
         "hora": "por la mañana",
         "dia": "entre semana"
       },
-      "score": 0.44,
+      "score": 0.446,
       "form": "short"
     },
     {
@@ -1977,14 +1977,14 @@
       "text": "Cada mañana, mi abuelo se presentaba a su propia mujer. Se peinaba, se ponía pajarita y cogía una margarita. Buenos días, le decía. Me llamo Julián. ¿Puedo sentarme con usted? Llevaban cincuenta años casados, pero mi abuela Carmen había perdido la memoria. No sabía quién era aquel señor tan elegante. Él le contaba chistes, y ella se reía como una niña. Luego mi abuelo salía al pasillo a llorar, para que ella no lo viera. Le pregunté por qué no le decía que era su marido. Porque se asusta, me dijo. Prefiero que me conozca otra vez, cada día. Un día se puso enfermo y no pudo ir a verla. A la mañana siguiente volvió con su margarita y empezó: Buenos días, me llamo... Julián, dijo ella. Ayer no vino usted. Y lo eché mucho de menos. Mi abuela nunca recordó que aquel hombre era su marido. Pero se había vuelto a enamorar de él.",
       "networks": {
         "youtube": {
-          "days": 1.51,
-          "views": 151,
+          "days": 1.52,
+          "views": 150,
           "likes": 5,
           "comments": 0,
           "sent": "2026-12-31T00:09:22Z",
           "public": true,
           "url": "https://youtu.be/EgTeWX8VC0c",
-          "mark": -0.062
+          "mark": -0.06
         },
         "tiktok": {
           "days": 1.5,
@@ -2026,7 +2026,7 @@
         "hora": "por la mañana",
         "dia": "entre semana"
       },
-      "score": -0.062,
+      "score": -0.06,
       "form": "short"
     },
     {
