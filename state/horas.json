@@ -2,7 +2,7 @@
   "short": {
     "youtube": {
       "9": {
-        "valor": -0.001,
+        "valor": -0.002,
         "partida": 0.05,
         "audiencia": 0.005,
         "resultado": -0.056,
@@ -16,30 +16,30 @@
         "videos": 0
       },
       "11": {
-        "valor": -0.156,
+        "valor": -0.157,
         "partida": 0.1,
         "audiencia": -0.225,
-        "resultado": -0.03,
+        "resultado": -0.032,
         "videos": 0
       },
       "12": {
-        "valor": -0.039,
+        "valor": -0.042,
         "partida": 0.2,
         "audiencia": -0.159,
-        "resultado": -0.08,
+        "resultado": -0.083,
         "videos": 2
       },
       "13": {
-        "valor": 0.166,
+        "valor": 0.165,
         "partida": 0.45,
         "audiencia": -0.254,
-        "resultado": -0.03,
+        "resultado": -0.032,
         "videos": 0
       },
       "14": {
-        "valor": 0.277,
+        "valor": 0.278,
         "partida": 0.45,
-        "audiencia": -0.173,
+        "audiencia": -0.172,
         "resultado": 0.0,
         "videos": 0
       },
@@ -109,7 +109,7 @@
     },
     "tiktok": {
       "9": {
-        "valor": 0.062,
+        "valor": 0.061,
         "partida": 0.05,
         "audiencia": 0.005,
         "resultado": 0.007,
@@ -144,9 +144,9 @@
         "videos": 0
       },
       "14": {
-        "valor": 0.277,
+        "valor": 0.278,
         "partida": 0.45,
-        "audiencia": -0.173,
+        "audiencia": -0.172,
         "resultado": 0.0,
         "videos": 0
       },
@@ -251,9 +251,9 @@
         "videos": 0
       },
       "14": {
-        "valor": 0.277,
+        "valor": 0.278,
         "partida": 0.45,
-        "audiencia": -0.173,
+        "audiencia": -0.172,
         "resultado": 0.0,
         "videos": 0
       },
@@ -360,9 +360,9 @@
         "videos": 0
       },
       "14": {
-        "valor": 0.277,
+        "valor": 0.278,
         "partida": 0.45,
-        "audiencia": -0.173,
+        "audiencia": -0.172,
         "resultado": 0.0,
         "videos": 0
       },
