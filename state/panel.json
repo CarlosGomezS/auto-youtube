@@ -1,5 +1,5 @@
 {
-  "fecha": "2027-01-01T14:10:16+00:00",
+  "fecha": "2027-01-01T14:17:27+00:00",
   "buffer_fecha": "2027-01-01T12:28:41+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,8 +11,8 @@
     "short": {
       "youtube": {
         "videos": 9,
-        "visitas": 769,
-        "mediana": 17,
+        "visitas": 768,
+        "mediana": 15,
         "likes": 35,
         "comments": 0,
         "shares": 0,
@@ -40,8 +40,8 @@
     "long": {
       "youtube": {
         "videos": 2,
-        "visitas": 3,
-        "mediana": 1.5,
+        "visitas": 4,
+        "mediana": 2.0,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -80,7 +80,7 @@
       "suscriptores": 2330
     },
     "2027-01-01": {
-      "youtube": 247,
+      "youtube": 249,
       "tiktok": 1853,
       "instagram": 2301,
       "suscriptores": 2330
@@ -99,7 +99,7 @@
     "12": 660.0,
     "13": 1518.0,
     "14": 111.0,
-    "15": 2003.0,
+    "15": 2005.0,
     "16": 2239.0,
     "00": 2707.7,
     "01": 1493.7,
@@ -151,9 +151,9 @@
           "videos": 0
         },
         "14": {
-          "valor": 0.281,
+          "valor": 0.282,
           "partida": 0.45,
-          "audiencia": -0.169,
+          "audiencia": -0.168,
           "resultado": 0.0,
           "videos": 0
         },
@@ -258,9 +258,9 @@
           "videos": 0
         },
         "14": {
-          "valor": 0.281,
+          "valor": 0.282,
           "partida": 0.45,
-          "audiencia": -0.169,
+          "audiencia": -0.168,
           "resultado": 0.0,
           "videos": 0
         },
@@ -365,9 +365,9 @@
           "videos": 0
         },
         "14": {
-          "valor": 0.281,
+          "valor": 0.282,
           "partida": 0.45,
-          "audiencia": -0.169,
+          "audiencia": -0.168,
           "resultado": 0.0,
           "videos": 0
         },
@@ -474,9 +474,9 @@
           "videos": 0
         },
         "14": {
-          "valor": 0.281,
+          "valor": 0.282,
           "partida": 0.45,
-          "audiencia": -0.169,
+          "audiencia": -0.168,
           "resultado": 0.0,
           "videos": 0
         },
@@ -708,8 +708,8 @@
       {
         "dia": "2027-01-01",
         "videos": 1,
-        "mediana": 0,
-        "mejor": 0,
+        "mediana": 1,
+        "mejor": 1,
         "cerrado": false
       }
     ],
@@ -752,8 +752,8 @@
       {
         "dia": "2027-01-01",
         "videos": 1,
-        "mediana": 0,
-        "mejor": 0,
+        "mediana": 1,
+        "mejor": 1,
         "cerrado": false
       }
     ]
@@ -1429,6 +1429,35 @@
   "pendientes": [],
   "videos": [
     {
+      "id": "rUT9_uxbi5c",
+      "plan": {
+        "youtube": "2027-01-01T20:10:00+00:00",
+        "tiktok": "2027-01-01T20:00:00+00:00",
+        "instagram": "2027-01-01T20:20:00+00:00"
+      },
+      "youtube_id": "rUT9_uxbi5c",
+      "title": "Con siete años pedí a los Reyes unas botas del 43. Nadie entendió por qué",
+      "cancelled": false,
+      "like": null,
+      "apuesta": "El experimento: una niña y una fecha, sin manías ni abuelos. Más compartidos que los demás del día. Si arrasa, puede ser por la fecha",
+      "date": "2027-01-01T14:16:19+00:00",
+      "text": "Con siete años, pedí a los Reyes unas botas del número cuarenta y tres. Solo eso. Lo escribí dos veces, para que no hubiera dudas. Mis padres leyeron la carta y creyeron que era una broma. «¿No prefieres una muñeca?», me preguntó mi padre. Yo le dije que no. La mañana de Reyes, debajo del árbol, había una muñeca. Y yo me eché a llorar. «Pero, hija, si es preciosa», me dijo mi padre, sin entender nada. «Es que las botas no eran para mí, papá. Eran para ti.» Mi padre barría las calles del pueblo de madrugada, aunque nevara. En casa siempre decía que no pasaba frío. Pero yo veía cada noche sus calcetines empapados, secándose junto a la estufa. Nunca había visto llorar a mi padre. Hasta ese día. Aquella misma semana fuimos juntos a por las botas. Han pasado veinte años, y todavía las guarda, con la muñeca dentro.",
+      "networks": {},
+      "style": "recuerdo",
+      "field": "padres e hijos",
+      "sound": "arpa y chelo",
+      "rasgos": {
+        "titulo": "otro comienzo",
+        "titulo_largo": "título de más de 10 palabras",
+        "mecanismo": "otra cosa",
+        "arranque": "una escena",
+        "duracion": "más de 45 segundos",
+        "protagonista": "padres"
+      },
+      "score": null,
+      "form": "short"
+    },
+    {
       "id": "Xv7MsGV-SUw",
       "plan": {
         "youtube": "2027-01-01T17:10:00+00:00",
@@ -1474,7 +1503,7 @@
       "networks": {
         "youtube": {
           "days": 0.04,
-          "views": 0,
+          "views": 1,
           "likes": 1,
           "comments": 0,
           "sent": "2027-01-01T13:19:48Z",
@@ -1517,8 +1546,8 @@
       "text": "Remedios llama cada noche a la pared que ella misma mandó levantar. Lo que se dijeron las hermanas el día del entierro. Cómo se vive diecinueve años en media casa. Llega Noa con un papel que tienen que firmar las dos. Noa oye los golpes a un lado de la pared, y luego al otro. Noa mide la casa, y las cuentas no salen. El albañil cuenta lo que juró dos veces no contar. Cada hermana le confiesa a Noa lo que calló aquel día. Noa y Fermín abren la pared, y dan las diez. Lo que se dijeron, y lo que hicieron con la pared.",
       "networks": {
         "youtube": {
-          "days": 0.06,
-          "views": 0,
+          "days": 0.07,
+          "views": 1,
           "likes": 0,
           "comments": 0,
           "sent": "2027-01-01T12:40:04Z",
@@ -1626,7 +1655,7 @@
       "networks": {
         "youtube": {
           "days": 0.9,
-          "views": 17,
+          "views": 15,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-31T16:34:24Z",
@@ -1759,7 +1788,7 @@
       "text": "Silvia presenta a su padre como el señor que limpia, y Amador no la corrige. Quién es Amador, y lo que su hija ha conseguido. Lo que pasó aquel sábado de octubre. Amador vuelve el lunes con una factura y empieza a tratar de usted a su hija. El niño repite la mentira, y a Amador deja de hacerle gracia. Silvia le recuerda quién fue el primero que mintió. Lo que Silvia no le había contado a nadie, y lo que él sí vio. Doña Elvira llama a Amador, y resulta que sabía la verdad desde el primer minuto. Mateo tiene que llevar a alguien al colegio, y elige. Silvia le pasa la cuenta a su padre, y él la paga a plazos.",
       "networks": {
         "youtube": {
-          "days": 0.92,
+          "days": 0.93,
           "views": 3,
           "likes": 0,
           "comments": 0,
@@ -1800,7 +1829,7 @@
       "text": "Mi maestra escribía mal aquella suma muy fácil, y los demás niños se reían. En aquella clase yo era el único que nunca abría la boca delante de nadie. Cada mañana ella cometía el mismo fallo absurdo con los números. Y cada mañana yo bajaba la mirada para no ver las risas de los demás. Hasta que un día no pude aguantar más y dije el resultado correcto en voz alta. Fueron mis primeras palabras en todo el curso escolar. Ella se giró despacio y me miró con los ojos llenos de lágrimas. Aquel error nunca fue un despiste; lo hacía solo para que yo me atreviera a hablar. Hoy soy yo el que enseña en esa misma escuela. Tengo una alumna que nunca habla. Y hoy, al llegar a la pizarra, me he equivocado a propósito.",
       "networks": {
         "youtube": {
-          "days": 1.11,
+          "days": 1.12,
           "views": 13,
           "likes": 2,
           "comments": 0,
@@ -1868,7 +1897,7 @@
       "text": "Mi abuela soltaba un cable oculto de la vieja radio mientras mi abuelo dormía profundamente en la cama. Al amanecer ella decía que ya no sonaba, y él la desmontaba muy serio sobre la mesa. Yo la pillé una madrugada con las manos torpes junto al aparato de madera. Mi abuelo había sido electricista toda la vida, y desde que se jubiló se sentía inútil. Con cada soldadura recuperaba el pulso firme y el brillo exacto de su juventud. Años después se lo conté sonriendo despacio frente a un café caliente en la cocina. Él me miró con calma y me dijo que ya lo sabía desde el primer día de todos. Callaba porque le gustaba verla tan contenta al llevársela arreglada cada mañana.",
       "networks": {
         "youtube": {
-          "days": 1.11,
+          "days": 1.12,
           "views": 305,
           "likes": 14,
           "comments": 0,
@@ -1891,7 +1920,7 @@
           "mark": 1.923
         },
         "instagram": {
-          "days": 1.2,
+          "days": 1.3,
           "views": 1523,
           "sent": "2026-12-31T08:16:30.058Z",
           "updated": "2027-01-01T09:50:43.324Z",
@@ -2004,7 +2033,7 @@
       "text": "Cada treinta y uno de diciembre, mi abuelo celebraba la Nochevieja a las seis de la tarde. Nos sentaba a todos con doce uvas delante. Y daba las campanadas golpeando una cacerola. Los vecinos decían que se le había ido la cabeza. Un año le pregunté por qué no esperábamos a las doce, como todos. Mi abuelo miró a mi madre, que ya se ponía el abrigo. Mi madre era panadera, y todas las Nocheviejas trabajaba de noche en el horno. A las doce, tu madre está sola, me dijo. Y yo no quiero que mi hija empiece ningún año sin su familia. Por eso, en mi casa, el año nuevo llegaba seis horas antes. El año pasado mi madre se jubiló, y por fin oyó las campanadas de verdad. No pudo comerse ni una uva, de tanto llorar. Mi abuelo la abrazó y le dijo: feliz año, hija. Hoy no tienes que irte.",
       "networks": {
         "youtube": {
-          "days": 1.35,
+          "days": 1.36,
           "views": 239,
           "likes": 11,
           "comments": 0,
@@ -2073,7 +2102,7 @@
       "text": "Cada mañana, mi abuelo se presentaba a su propia mujer. Se peinaba, se ponía pajarita y cogía una margarita. Buenos días, le decía. Me llamo Julián. ¿Puedo sentarme con usted? Llevaban cincuenta años casados, pero mi abuela Carmen había perdido la memoria. No sabía quién era aquel señor tan elegante. Él le contaba chistes, y ella se reía como una niña. Luego mi abuelo salía al pasillo a llorar, para que ella no lo viera. Le pregunté por qué no le decía que era su marido. Porque se asusta, me dijo. Prefiero que me conozca otra vez, cada día. Un día se puso enfermo y no pudo ir a verla. A la mañana siguiente volvió con su margarita y empezó: Buenos días, me llamo... Julián, dijo ella. Ayer no vino usted. Y lo eché mucho de menos. Mi abuela nunca recordó que aquel hombre era su marido. Pero se había vuelto a enamorar de él.",
       "networks": {
         "youtube": {
-          "days": 1.58,
+          "days": 1.59,
           "views": 151,
           "likes": 5,
           "comments": 0,
