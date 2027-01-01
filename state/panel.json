@@ -1,5 +1,5 @@
 {
-  "fecha": "2027-01-01T13:26:55+00:00",
+  "fecha": "2027-01-01T13:30:49+00:00",
   "buffer_fecha": "2027-01-01T12:28:41+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,8 +11,8 @@
     "short": {
       "youtube": {
         "videos": 9,
-        "visitas": 749,
-        "mediana": 14,
+        "visitas": 766,
+        "mediana": 15,
         "likes": 33,
         "comments": 0,
         "shares": 0,
@@ -80,7 +80,7 @@
       "suscriptores": 2330
     },
     "2027-01-01": {
-      "youtube": 203,
+      "youtube": 220,
       "tiktok": 1853,
       "instagram": 2301,
       "suscriptores": 2330
@@ -98,7 +98,7 @@
     "11": 1106.0,
     "12": 660.0,
     "13": 1518.0,
-    "14": 71.0,
+    "14": 88.0,
     "15": 1999.0,
     "16": 2239.0,
     "00": 2707.7,
@@ -130,30 +130,30 @@
           "videos": 0
         },
         "11": {
-          "valor": -0.157,
+          "valor": -0.156,
           "partida": 0.1,
           "audiencia": -0.225,
-          "resultado": -0.032,
+          "resultado": -0.03,
           "videos": 0
         },
         "12": {
-          "valor": -0.042,
+          "valor": -0.039,
           "partida": 0.2,
           "audiencia": -0.159,
-          "resultado": -0.083,
+          "resultado": -0.08,
           "videos": 2
         },
         "13": {
-          "valor": 0.161,
+          "valor": 0.166,
           "partida": 0.45,
-          "audiencia": -0.257,
-          "resultado": -0.032,
+          "audiencia": -0.254,
+          "resultado": -0.03,
           "videos": 0
         },
         "14": {
-          "valor": 0.275,
+          "valor": 0.277,
           "partida": 0.45,
-          "audiencia": -0.175,
+          "audiencia": -0.173,
           "resultado": 0.0,
           "videos": 0
         },
@@ -251,16 +251,16 @@
           "videos": 0
         },
         "13": {
-          "valor": 0.193,
+          "valor": 0.196,
           "partida": 0.45,
-          "audiencia": -0.257,
+          "audiencia": -0.254,
           "resultado": 0.0,
           "videos": 0
         },
         "14": {
-          "valor": 0.275,
+          "valor": 0.277,
           "partida": 0.45,
-          "audiencia": -0.175,
+          "audiencia": -0.173,
           "resultado": 0.0,
           "videos": 0
         },
@@ -358,16 +358,16 @@
           "videos": 0
         },
         "13": {
-          "valor": 0.193,
+          "valor": 0.196,
           "partida": 0.45,
-          "audiencia": -0.257,
+          "audiencia": -0.254,
           "resultado": 0.0,
           "videos": 0
         },
         "14": {
-          "valor": 0.275,
+          "valor": 0.277,
           "partida": 0.45,
-          "audiencia": -0.175,
+          "audiencia": -0.173,
           "resultado": 0.0,
           "videos": 0
         },
@@ -467,16 +467,16 @@
           "videos": 0
         },
         "13": {
-          "valor": 0.193,
+          "valor": 0.196,
           "partida": 0.45,
-          "audiencia": -0.257,
+          "audiencia": -0.254,
           "resultado": 0.0,
           "videos": 0
         },
         "14": {
-          "valor": 0.275,
+          "valor": 0.277,
           "partida": 0.45,
-          "audiencia": -0.175,
+          "audiencia": -0.173,
           "resultado": 0.0,
           "videos": 0
         },
@@ -848,7 +848,7 @@
   ],
   "observa": {
     "videos": 5,
-    "visitas": 11920,
+    "visitas": 11937,
     "gestos": 295,
     "comentarios": 0,
     "curvas": 0,
@@ -1009,21 +1009,21 @@
     "short": {
       "style": {
         "gesto": [
-          -0.293,
+          -0.282,
           3
         ],
         "recuerdo": [
-          -0.301,
+          -0.299,
           2
         ]
       },
       "field": {
         "amor de toda la vida": [
-          -0.015,
+          -0.013,
           1
         ],
         "padres e hijos": [
-          0.11,
+          0.113,
           1
         ],
         "abuelos y nietos": [
@@ -1031,7 +1031,7 @@
           1
         ],
         "un matrimonio de muchos años": [
-          0.154,
+          0.167,
           1
         ],
         "un maestro y su alumno": [
@@ -1041,11 +1041,11 @@
       },
       "sound": {
         "celesta y cuerdas": [
-          -0.015,
+          -0.013,
           1
         ],
         "caja de música": [
-          -0.301,
+          -0.299,
           2
         ],
         "guitarra y cuerdas": [
@@ -1053,43 +1053,43 @@
           1
         ],
         "piano y coro": [
-          0.154,
+          0.167,
           1
         ]
       },
       "mecanismo": {
         "alguien hace algo raro a la vista": [
-          -0.554,
+          -0.551,
           4
         ],
         "otra cosa": [
-          0.154,
+          0.167,
           1
         ]
       },
       "titulo": {
         "otro comienzo": [
-          -0.408,
+          -0.398,
           5
         ]
       },
       "titulo_largo": {
         "título de 7 a 10 palabras": [
-          -0.015,
+          -0.013,
           1
         ],
         "título de más de 10 palabras": [
-          -0.457,
+          -0.448,
           4
         ]
       },
       "arranque": {
         "una costumbre extraña": [
-          -0.015,
+          -0.013,
           1
         ],
         "un recuerdo en primera persona": [
-          -0.148,
+          -0.138,
           3
         ],
         "una escena": [
@@ -1099,7 +1099,7 @@
       },
       "protagonista": {
         "abuelos": [
-          -0.188,
+          -0.177,
           4
         ],
         "un oficio": [
@@ -1109,19 +1109,19 @@
       },
       "duracion": {
         "más de 45 segundos": [
-          -0.408,
+          -0.398,
           5
         ]
       },
       "hora": {
         "por la mañana": [
-          -0.408,
+          -0.398,
           5
         ]
       },
       "dia": {
         "entre semana": [
-          -0.408,
+          -0.398,
           5
         ]
       }
@@ -1166,7 +1166,7 @@
       {
         "titulo": "This Emotional Reunion Will Make You Cry Tears Of Joy! 😭 #shorts #heartwarming #trending",
         "vistas": 141485,
-        "veces_lo_normal": 126.44,
+        "veces_lo_normal": 126.21,
         "fecha": "2026-12-27",
         "duracion": 38
       },
@@ -1221,14 +1221,14 @@
       },
       {
         "titulo": "Dos HERMANOS Dividieron sus Hoteles de CANCÚN… y se PELEARON por un Terreno SIN MAR",
-        "vistas": 72860,
-        "veces_lo_normal": 32.2,
+        "vistas": 72928,
+        "veces_lo_normal": 32.23,
         "fecha": "2026-12-22",
         "duracion": 1407
       },
       {
         "titulo": "Ella iba todos los días. Su hermano, cuando podía",
-        "vistas": 608546,
+        "vistas": 608825,
         "veces_lo_normal": 11.17,
         "fecha": "2026-12-28",
         "duracion": 51
@@ -1256,8 +1256,8 @@
       },
       {
         "titulo": "Le prohibió estudiar para que criara a sus hermanos… y un día la hija se fue.",
-        "vistas": 842167,
-        "veces_lo_normal": 43.72,
+        "vistas": 842386,
+        "veces_lo_normal": 43.73,
         "fecha": "2026-12-26",
         "duracion": 89
       },
@@ -1277,8 +1277,8 @@
       },
       {
         "titulo": "¡Se fue al extranjero con su amiga! 3 años después, me vio con mi nueva familia y se quedó helado！",
-        "vistas": 238570,
-        "veces_lo_normal": 84.06,
+        "vistas": 238635,
+        "veces_lo_normal": 84.09,
         "fecha": "2026-12-22",
         "duracion": 7197
       }
@@ -1488,7 +1488,7 @@
       "text": "Remedios llama cada noche a la pared que ella misma mandó levantar. Lo que se dijeron las hermanas el día del entierro. Cómo se vive diecinueve años en media casa. Llega Noa con un papel que tienen que firmar las dos. Noa oye los golpes a un lado de la pared, y luego al otro. Noa mide la casa, y las cuentas no salen. El albañil cuenta lo que juró dos veces no contar. Cada hermana le confiesa a Noa lo que calló aquel día. Noa y Fermín abren la pared, y dan las diez. Lo que se dijeron, y lo que hicieron con la pared.",
       "networks": {
         "youtube": {
-          "days": 0.03,
+          "days": 0.04,
           "views": 0,
           "likes": 0,
           "comments": 0,
@@ -1597,7 +1597,7 @@
       "networks": {
         "youtube": {
           "days": 0.87,
-          "views": 14,
+          "views": 15,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-31T16:34:24Z",
@@ -1771,7 +1771,7 @@
       "text": "Mi maestra escribía mal aquella suma muy fácil, y los demás niños se reían. En aquella clase yo era el único que nunca abría la boca delante de nadie. Cada mañana ella cometía el mismo fallo absurdo con los números. Y cada mañana yo bajaba la mirada para no ver las risas de los demás. Hasta que un día no pude aguantar más y dije el resultado correcto en voz alta. Fueron mis primeras palabras en todo el curso escolar. Ella se giró despacio y me miró con los ojos llenos de lágrimas. Aquel error nunca fue un despiste; lo hacía solo para que yo me atreviera a hablar. Hoy soy yo el que enseña en esa misma escuela. Tengo una alumna que nunca habla. Y hoy, al llegar a la pizarra, me he equivocado a propósito.",
       "networks": {
         "youtube": {
-          "days": 1.08,
+          "days": 1.09,
           "views": 13,
           "likes": 2,
           "comments": 0,
@@ -1839,14 +1839,14 @@
       "text": "Mi abuela soltaba un cable oculto de la vieja radio mientras mi abuelo dormía profundamente en la cama. Al amanecer ella decía que ya no sonaba, y él la desmontaba muy serio sobre la mesa. Yo la pillé una madrugada con las manos torpes junto al aparato de madera. Mi abuelo había sido electricista toda la vida, y desde que se jubiló se sentía inútil. Con cada soldadura recuperaba el pulso firme y el brillo exacto de su juventud. Años después se lo conté sonriendo despacio frente a un café caliente en la cocina. Él me miró con calma y me dijo que ya lo sabía desde el primer día de todos. Callaba porque le gustaba verla tan contenta al llevársela arreglada cada mañana.",
       "networks": {
         "youtube": {
-          "days": 1.08,
-          "views": 288,
+          "days": 1.09,
+          "views": 304,
           "likes": 13,
           "comments": 0,
           "sent": "2026-12-31T11:27:04Z",
           "public": true,
           "url": "https://youtu.be/mJHbecR4K4Y",
-          "mark": 0.616
+          "mark": 0.668
         },
         "tiktok": {
           "days": 1.2,
@@ -1888,7 +1888,7 @@
         "hora": "por la mañana",
         "dia": "entre semana"
       },
-      "score": 0.616,
+      "score": 0.668,
       "form": "short"
     },
     {
@@ -1975,14 +1975,14 @@
       "text": "Cada treinta y uno de diciembre, mi abuelo celebraba la Nochevieja a las seis de la tarde. Nos sentaba a todos con doce uvas delante. Y daba las campanadas golpeando una cacerola. Los vecinos decían que se le había ido la cabeza. Un año le pregunté por qué no esperábamos a las doce, como todos. Mi abuelo miró a mi madre, que ya se ponía el abrigo. Mi madre era panadera, y todas las Nocheviejas trabajaba de noche en el horno. A las doce, tu madre está sola, me dijo. Y yo no quiero que mi hija empiece ningún año sin su familia. Por eso, en mi casa, el año nuevo llegaba seis horas antes. El año pasado mi madre se jubiló, y por fin oyó las campanadas de verdad. No pudo comerse ni una uva, de tanto llorar. Mi abuelo la abrazó y le dijo: feliz año, hija. Hoy no tienes que irte.",
       "networks": {
         "youtube": {
-          "days": 1.32,
+          "days": 1.33,
           "views": 239,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-31T05:39:26Z",
           "public": true,
           "url": "https://youtu.be/O1JXIXIqr-g",
-          "mark": 0.44
+          "mark": 0.451
         },
         "tiktok": {
           "days": 1.3,
@@ -2024,7 +2024,7 @@
         "hora": "por la mañana",
         "dia": "entre semana"
       },
-      "score": 0.44,
+      "score": 0.451,
       "form": "short"
     },
     {
@@ -2044,14 +2044,14 @@
       "text": "Cada mañana, mi abuelo se presentaba a su propia mujer. Se peinaba, se ponía pajarita y cogía una margarita. Buenos días, le decía. Me llamo Julián. ¿Puedo sentarme con usted? Llevaban cincuenta años casados, pero mi abuela Carmen había perdido la memoria. No sabía quién era aquel señor tan elegante. Él le contaba chistes, y ella se reía como una niña. Luego mi abuelo salía al pasillo a llorar, para que ella no lo viera. Le pregunté por qué no le decía que era su marido. Porque se asusta, me dijo. Prefiero que me conozca otra vez, cada día. Un día se puso enfermo y no pudo ir a verla. A la mañana siguiente volvió con su margarita y empezó: Buenos días, me llamo... Julián, dijo ella. Ayer no vino usted. Y lo eché mucho de menos. Mi abuela nunca recordó que aquel hombre era su marido. Pero se había vuelto a enamorar de él.",
       "networks": {
         "youtube": {
-          "days": 1.55,
+          "days": 1.56,
           "views": 151,
           "likes": 5,
           "comments": 0,
           "sent": "2026-12-31T00:09:22Z",
           "public": true,
           "url": "https://youtu.be/EgTeWX8VC0c",
-          "mark": -0.062
+          "mark": -0.05
         },
         "tiktok": {
           "days": 1.6,
@@ -2093,7 +2093,7 @@
         "hora": "por la mañana",
         "dia": "entre semana"
       },
-      "score": -0.062,
+      "score": -0.05,
       "form": "short"
     },
     {
