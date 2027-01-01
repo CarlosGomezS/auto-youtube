@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-31T23:53:29+00:00",
-  "buffer_fecha": "2026-12-31T22:11:16+00:00",
+  "fecha": "2027-01-01T03:41:39+00:00",
+  "buffer_fecha": "2027-01-01T03:41:39+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
     "nombre": "Un Minuto para Sentir",
@@ -11,18 +11,18 @@
     "short": {
       "youtube": {
         "videos": 8,
-        "visitas": 622,
-        "mediana": 10.5,
-        "likes": 30,
+        "visitas": 666,
+        "mediana": 14.0,
+        "likes": 31,
         "comments": 0,
         "shares": 0,
         "saves": 0
       },
       "tiktok": {
-        "videos": 5,
-        "visitas": 272,
-        "mediana": 17,
-        "likes": 3,
+        "videos": 8,
+        "visitas": 1200,
+        "mediana": 54.5,
+        "likes": 38,
         "comments": 0,
         "shares": 0,
         "saves": 0
@@ -80,8 +80,8 @@
       "suscriptores": 2330
     },
     "2027-01-01": {
-      "youtube": 55,
-      "tiktok": 0,
+      "youtube": 99,
+      "tiktok": 99,
       "instagram": 0,
       "suscriptores": 2330
     }
@@ -701,8 +701,8 @@
       {
         "dia": "2026-12-31",
         "videos": 10,
-        "mediana": 262.0,
-        "mejor": 892,
+        "mediana": 488.5,
+        "mejor": 928,
         "cerrado": false
       }
     ],
@@ -832,9 +832,9 @@
     }
   ],
   "observa": {
-    "videos": 0,
-    "visitas": 3223,
-    "gestos": 88,
+    "videos": 1,
+    "visitas": 4195,
+    "gestos": 124,
     "comentarios": 0,
     "curvas": 0,
     "horas": 74,
@@ -992,17 +992,72 @@
   ],
   "ventajas": {
     "short": {
-      "style": {},
-      "field": {},
-      "sound": {},
-      "mecanismo": {},
-      "titulo": {},
-      "titulo_largo": {},
-      "arranque": {},
-      "protagonista": {},
-      "duracion": {},
-      "hora": {},
-      "dia": {}
+      "style": {
+        "gesto": [
+          0.0,
+          1
+        ]
+      },
+      "field": {
+        "amor de toda la vida": [
+          0.0,
+          1
+        ]
+      },
+      "sound": {
+        "celesta y cuerdas": [
+          0.0,
+          1
+        ]
+      },
+      "mecanismo": {
+        "alguien hace algo raro a la vista": [
+          0.0,
+          1
+        ]
+      },
+      "titulo": {
+        "otro comienzo": [
+          0.0,
+          1
+        ]
+      },
+      "titulo_largo": {
+        "título de 7 a 10 palabras": [
+          0.0,
+          1
+        ]
+      },
+      "arranque": {
+        "una costumbre extraña": [
+          0.0,
+          1
+        ]
+      },
+      "protagonista": {
+        "abuelos": [
+          0.0,
+          1
+        ]
+      },
+      "duracion": {
+        "más de 45 segundos": [
+          0.0,
+          1
+        ]
+      },
+      "hora": {
+        "por la mañana": [
+          0.0,
+          1
+        ]
+      },
+      "dia": {
+        "entre semana": [
+          0.0,
+          1
+        ]
+      }
     },
     "long": {
       "style": {},
@@ -1355,7 +1410,7 @@
       "text": "Cada lunes, antes de irse con el camión, a mi padre le faltaba un zapato. Y cada lunes le echaba la culpa al perro. Mi padre pasaba toda la semana fuera, y yo tenía siete años. Lo buscaba debajo de la cama, detrás del sofá y hasta dentro del horno. Yo le ayudaba muy serio. Y así se quedaba conmigo una hora más. Nunca le dije que el zapato lo escondía yo. El pobre perro cargó con la culpa toda su vida. Treinta años después, por fin, se lo confesé. Él se echó a reír. «Estaba siempre en el cesto de tu ropa, hijo.» «Lo encontraba a la primera.» «Pero era la única hora de la semana que no quería que se acabara.» Ayer fui a verle. Y, cuando me iba, me faltaba un zapato.",
       "networks": {
         "youtube": {
-          "days": 0.28,
+          "days": 0.44,
           "views": 6,
           "likes": 0,
           "comments": 0,
@@ -1364,19 +1419,19 @@
           "url": "https://youtu.be/znQput_ZmpI"
         },
         "tiktok": {
-          "days": 0.3,
-          "views": null,
+          "days": 0.4,
+          "views": 3,
           "sent": "2026-12-31T17:08:56.917Z",
-          "updated": "2026-12-31T17:06:24.233Z",
-          "url": "https://tiktok.com/@unminparasentir/video/7725515879269616929",
+          "updated": "2027-01-01T01:06:01.571Z",
+          "url": "https://www.tiktok.com/@unminparasentir/video/7725515879269616929?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 0
+          "watch": 1.2
         },
         "instagram": {
-          "days": 0.3,
+          "days": 0.4,
           "views": null,
           "sent": "2026-12-31T17:06:53.074Z",
           "updated": "2026-12-31T17:02:52.645Z",
@@ -1421,8 +1476,8 @@
       "text": "Mi madre me llamaba todos los días porque no sabía poner la tele. «El botón verde, mamá», le repetía yo, cada vez con menos paciencia. Y al día siguiente se le había vuelto a olvidar. Un martes salí antes del trabajo y fui a verla sin avisar. No estaba en casa. La encontré en el centro de mayores, delante de un ordenador. Era la profesora. Enseñaba a los demás a hacer videollamadas. Me quedé en la puerta sin saber qué decir. Al verme, se puso colorada como una niña. «Si te llamo solo para hablar, siempre tienes prisa», me dijo. «Pero si no sé poner la tele, te quedas conmigo hasta que se enciende.» Ahora la llamo yo todas las noches. «Mamá, se me ha vuelto a olvidar cómo se hacían tus lentejas.»",
       "networks": {
         "youtube": {
-          "days": 0.3,
-          "views": 8,
+          "days": 0.46,
+          "views": 12,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-31T16:34:24Z",
@@ -1430,19 +1485,19 @@
           "url": "https://youtu.be/toh_SfXCi_M"
         },
         "tiktok": {
-          "days": 0.3,
-          "views": null,
+          "days": 0.5,
+          "views": 1,
           "sent": "2026-12-31T16:39:17.989Z",
-          "updated": "2026-12-31T16:37:35.364Z",
-          "url": "https://tiktok.com/@unminparasentir/video/7725508322446544167",
+          "updated": "2027-01-01T01:06:01.579Z",
+          "url": "https://www.tiktok.com/@unminparasentir/video/7725508322446544167?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
           "likes": 0,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 0
+          "watch": 62.52
         },
         "instagram": {
-          "days": 0.3,
+          "days": 0.5,
           "views": null,
           "sent": "2026-12-31T16:37:03.551Z",
           "updated": "2026-12-31T16:34:03.962Z",
@@ -1487,8 +1542,8 @@
       "text": "Cada noche, a las nueve, mi vecina llamaba a mi puerta para quejarse del ruido. Y yo vivía solo y en silencio, desde que murió mi mujer. «Arrastra usted los muebles», me decía muy seria. Yo le juraba que no, y acabábamos hablando un buen rato en la escalera. Algunas noches, era la única voz que yo oía en todo el día. Un invierno caí enfermo, y no pude levantarme a abrir. Ella no se marchó. Buscó ayuda, entró y me trajo un caldo caliente. Le pregunté, por fin, qué ruido era ese que tanto le molestaba. «Ninguno», me dijo. «Antes les oía reír a los dos. Y de pronto dejé de oír nada.» «Lo que no me dejaba dormir era su silencio.» Ahora es ella la que apenas hace ruido. Y cada noche, a las nueve, bajo yo a quejarme.",
       "networks": {
         "youtube": {
-          "days": 0.32,
-          "views": 13,
+          "days": 0.48,
+          "views": 16,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-31T16:06:05Z",
@@ -1496,19 +1551,19 @@
           "url": "https://youtu.be/6GOtAs_DdpY"
         },
         "tiktok": {
-          "days": 0.3,
-          "views": null,
+          "days": 0.5,
+          "views": 825,
           "sent": "2026-12-31T16:10:03.256Z",
-          "updated": "2026-12-31T16:09:04.675Z",
-          "url": "https://tiktok.com/@unminparasentir/video/7725500872796458273",
-          "likes": 0,
+          "updated": "2027-01-01T01:06:01.635Z",
+          "url": "https://www.tiktok.com/@unminparasentir/video/7725500872796458273?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+          "likes": 33,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 0
+          "watch": 24.44
         },
         "instagram": {
-          "days": 0.3,
+          "days": 0.5,
           "views": null,
           "sent": "2026-12-31T16:14:34.887Z",
           "updated": "2026-12-31T16:05:32.980Z",
@@ -1555,7 +1610,7 @@
       "text": "Silvia presenta a su padre como el señor que limpia, y Amador no la corrige. Quién es Amador, y lo que su hija ha conseguido. Lo que pasó aquel sábado de octubre. Amador vuelve el lunes con una factura y empieza a tratar de usted a su hija. El niño repite la mentira, y a Amador deja de hacerle gracia. Silvia le recuerda quién fue el primero que mintió. Lo que Silvia no le había contado a nadie, y lo que él sí vio. Doña Elvira llama a Amador, y resulta que sabía la verdad desde el primer minuto. Mateo tiene que llevar a alguien al colegio, y elige. Silvia le pasa la cuenta a su padre, y él la paga a plazos.",
       "networks": {
         "youtube": {
-          "days": 0.33,
+          "days": 0.49,
           "views": 2,
           "likes": 0,
           "comments": 0,
@@ -1596,8 +1651,8 @@
       "text": "Mi maestra escribía mal aquella suma muy fácil, y los demás niños se reían. En aquella clase yo era el único que nunca abría la boca delante de nadie. Cada mañana ella cometía el mismo fallo absurdo con los números. Y cada mañana yo bajaba la mirada para no ver las risas de los demás. Hasta que un día no pude aguantar más y dije el resultado correcto en voz alta. Fueron mis primeras palabras en todo el curso escolar. Ella se giró despacio y me miró con los ojos llenos de lágrimas. Aquel error nunca fue un despiste; lo hacía solo para que yo me atreviera a hablar. Hoy soy yo el que enseña en esa misma escuela. Tengo una alumna que nunca habla. Y hoy, al llegar a la pizarra, me he equivocado a propósito.",
       "networks": {
         "youtube": {
-          "days": 0.52,
-          "views": 7,
+          "days": 0.68,
+          "views": 9,
           "likes": 2,
           "comments": 0,
           "sent": "2026-12-31T11:27:12Z",
@@ -1605,19 +1660,19 @@
           "url": "https://youtu.be/eWUcmrcl0kw"
         },
         "tiktok": {
-          "days": 0.6,
-          "views": 17,
+          "days": 0.8,
+          "views": 106,
           "sent": "2026-12-31T09:01:57.265Z",
-          "updated": "2026-12-31T09:17:07.158Z",
-          "url": "https://tiktok.com/@unminparasentir/video/7725390411430186279",
-          "likes": 0,
+          "updated": "2027-01-01T01:06:01.576Z",
+          "url": "https://www.tiktok.com/@unminparasentir/video/7725390411430186279?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+          "likes": 2,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 0
+          "watch": 14.02
         },
         "instagram": {
-          "days": 0.6,
+          "days": 0.8,
           "views": 589,
           "sent": "2026-12-31T09:23:06.849Z",
           "updated": "2026-12-31T13:50:31.754Z",
@@ -1661,28 +1716,28 @@
       "text": "Mi abuela soltaba un cable oculto de la vieja radio mientras mi abuelo dormía profundamente en la cama. Al amanecer ella decía que ya no sonaba, y él la desmontaba muy serio sobre la mesa. Yo la pillé una madrugada con las manos torpes junto al aparato de madera. Mi abuelo había sido electricista toda la vida, y desde que se jubiló se sentía inútil. Con cada soldadura recuperaba el pulso firme y el brillo exacto de su juventud. Años después se lo conté sonriendo despacio frente a un café caliente en la cocina. Él me miró con calma y me dijo que ya lo sabía desde el primer día de todos. Callaba porque le gustaba verla tan contenta al llevársela arreglada cada mañana.",
       "networks": {
         "youtube": {
-          "days": 0.52,
-          "views": 218,
-          "likes": 10,
+          "days": 0.68,
+          "views": 245,
+          "likes": 11,
           "comments": 0,
           "sent": "2026-12-31T11:27:04Z",
           "public": true,
           "url": "https://youtu.be/mJHbecR4K4Y"
         },
         "tiktok": {
-          "days": 0.6,
-          "views": 119,
+          "days": 0.8,
+          "views": 128,
           "sent": "2026-12-31T08:18:27.305Z",
-          "updated": "2026-12-31T09:17:07.158Z",
-          "url": "https://tiktok.com/@unminparasentir/video/7725379130295979297",
+          "updated": "2027-01-01T01:06:01.559Z",
+          "url": "https://www.tiktok.com/@unminparasentir/video/7725379130295979297?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
           "likes": 2,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 18.91
+          "watch": 18.95
         },
         "instagram": {
-          "days": 0.7,
+          "days": 0.8,
           "views": 555,
           "sent": "2026-12-31T08:16:30.058Z",
           "updated": "2026-12-31T13:50:31.745Z",
@@ -1726,7 +1781,7 @@
       "text": "El abuelo de Alba oía perfectamente, y llevaba un audífono. Se lo ponía cada mañana, y salía a la calle tan orgulloso. Su mujer decía que era una tontería de viejo. Alba tenía seis años, y a ella sí le hacía falta uno. Pero no quería ponérselo, porque en el colegio la miraban raro. Una tarde, su abuelo fue a buscarla y le enseñó la oreja. Mira, Alba, le dijo. Yo también llevo uno. Ahora somos iguales. Desde aquel día se lo puso siempre, para parecerse a él. De mayor descubrió que el de su abuelo estaba apagado. Lo llevó quince años solo para que su nieta no se sintiera distinta. Ahora el abuelo se ha quedado sordo de verdad. Le daba tanta vergüenza ponerse el audífono que no quería salir de casa. Así que Alba se sentó a su lado y le enseñó el suyo. Mira, abuelo, le dijo ella. Ahora somos iguales.",
       "networks": {
         "youtube": {
-          "days": 0.66,
+          "days": 0.82,
           "views": 2,
           "likes": 0,
           "comments": 0,
@@ -1735,11 +1790,11 @@
           "url": "https://youtu.be/ehAZB0_SmKg"
         },
         "tiktok": {
-          "days": 0.7,
+          "days": 0.8,
           "views": 0,
           "sent": "2026-12-31T08:00:22.823Z",
-          "updated": "2026-12-31T09:17:07.158Z",
-          "url": "https://tiktok.com/@unminparasentir/video/7725374515215093025",
+          "updated": "2027-01-01T01:06:01.562Z",
+          "url": "https://www.tiktok.com/@unminparasentir/video/7725374515215093025?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
           "likes": 0,
           "shares": 0,
           "saves": 0,
@@ -1747,7 +1802,7 @@
           "watch": 0
         },
         "instagram": {
-          "days": 0.7,
+          "days": 0.8,
           "views": 403,
           "sent": "2026-12-31T07:58:06.051Z",
           "updated": "2026-12-31T13:50:31.752Z",
@@ -1791,8 +1846,8 @@
       "text": "Cada treinta y uno de diciembre, mi abuelo celebraba la Nochevieja a las seis de la tarde. Nos sentaba a todos con doce uvas delante. Y daba las campanadas golpeando una cacerola. Los vecinos decían que se le había ido la cabeza. Un año le pregunté por qué no esperábamos a las doce, como todos. Mi abuelo miró a mi madre, que ya se ponía el abrigo. Mi madre era panadera, y todas las Nocheviejas trabajaba de noche en el horno. A las doce, tu madre está sola, me dijo. Y yo no quiero que mi hija empiece ningún año sin su familia. Por eso, en mi casa, el año nuevo llegaba seis horas antes. El año pasado mi madre se jubiló, y por fin oyó las campanadas de verdad. No pudo comerse ni una uva, de tanto llorar. Mi abuelo la abrazó y le dijo: feliz año, hija. Hoy no tienes que irte.",
       "networks": {
         "youtube": {
-          "days": 0.76,
-          "views": 233,
+          "days": 0.92,
+          "views": 236,
           "likes": 11,
           "comments": 0,
           "sent": "2026-12-31T05:39:26Z",
@@ -1800,11 +1855,11 @@
           "url": "https://youtu.be/O1JXIXIqr-g"
         },
         "tiktok": {
-          "days": 0.8,
+          "days": 0.9,
           "views": 1,
           "sent": "2026-12-31T05:42:29.581Z",
-          "updated": "2026-12-31T09:17:07.158Z",
-          "url": "https://tiktok.com/@unminparasentir/video/7725338880588713255",
+          "updated": "2027-01-01T01:06:01.569Z",
+          "url": "https://www.tiktok.com/@unminparasentir/video/7725338880588713255?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
           "likes": 0,
           "shares": 0,
           "saves": 0,
@@ -1812,7 +1867,7 @@
           "watch": 1.67
         },
         "instagram": {
-          "days": 0.8,
+          "days": 0.9,
           "views": 335,
           "sent": "2026-12-31T05:40:11.638Z",
           "updated": "2026-12-31T13:50:31.750Z",
@@ -1857,29 +1912,30 @@
       "text": "Cada mañana, mi abuelo se presentaba a su propia mujer. Se peinaba, se ponía pajarita y cogía una margarita. Buenos días, le decía. Me llamo Julián. ¿Puedo sentarme con usted? Llevaban cincuenta años casados, pero mi abuela Carmen había perdido la memoria. No sabía quién era aquel señor tan elegante. Él le contaba chistes, y ella se reía como una niña. Luego mi abuelo salía al pasillo a llorar, para que ella no lo viera. Le pregunté por qué no le decía que era su marido. Porque se asusta, me dijo. Prefiero que me conozca otra vez, cada día. Un día se puso enfermo y no pudo ir a verla. A la mañana siguiente volvió con su margarita y empezó: Buenos días, me llamo... Julián, dijo ella. Ayer no vino usted. Y lo eché mucho de menos. Mi abuela nunca recordó que aquel hombre era su marido. Pero se había vuelto a enamorar de él.",
       "networks": {
         "youtube": {
-          "days": 0.99,
-          "views": 135,
+          "days": 1.15,
+          "views": 140,
           "likes": 5,
           "comments": 0,
           "sent": "2026-12-31T00:09:22Z",
           "public": true,
-          "url": "https://youtu.be/EgTeWX8VC0c"
+          "url": "https://youtu.be/EgTeWX8VC0c",
+          "mark": 0.0
         },
         "tiktok": {
-          "days": 1.0,
-          "views": 135,
+          "days": 1.1,
+          "views": 136,
           "sent": "2026-12-31T00:14:09.628Z",
-          "updated": "2026-12-31T09:17:07.158Z",
-          "url": "https://tiktok.com/@unminparasentir/video/7725254411961781543",
+          "updated": "2027-01-01T01:06:01.637Z",
+          "url": "https://www.tiktok.com/@unminparasentir/video/7725254411961781543?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
           "likes": 1,
           "shares": 0,
           "saves": 0,
           "comments": 0,
-          "watch": 12.44,
+          "watch": 12.2,
           "mark": 0.0
         },
         "instagram": {
-          "days": 1.0,
+          "days": 1.1,
           "views": 445,
           "sent": "2026-12-31T00:13:37.437Z",
           "updated": "2026-12-31T13:50:31.751Z",
@@ -1905,7 +1961,7 @@
         "hora": "por la mañana",
         "dia": "entre semana"
       },
-      "score": null,
+      "score": 0.0,
       "form": "short"
     },
     {
@@ -1924,7 +1980,7 @@
       "text": "Cada mañana, mi abuelo se presentaba a su propia mujer. Se peinaba, se ponía pajarita y cogía una margarita. Buenos días, le decía. Me llamo Julián. ¿Puedo sentarme con usted? Llevaban cincuenta años casados, pero mi abuela Carmen había perdido la memoria. No sabía quién era aquel señor tan elegante. Él le contaba chistes, y ella se reía como una niña. Luego mi abuelo salía al pasillo a llorar, para que ella no lo viera. Le pregunté por qué no le decía que era su marido. Porque se asusta, me dijo. Prefiero que me conozca otra vez, cada día. Un día se puso enfermo y no pudo ir a verla. A la mañana siguiente volvió con su margarita y empezó: Buenos días, me llamo... Julián, dijo ella. Ayer no vino usted. Y lo eché mucho de menos. Mi abuela nunca recordó que aquel hombre era su marido. Pero se había vuelto a enamorar de él.",
       "networks": {
         "tiktok": {
-          "days": 1.1,
+          "days": 1.3,
           "views": null,
           "sent": "2026-12-30T20:42:16.146Z",
           "updated": "2026-12-30T20:40:33.406Z",
@@ -1936,7 +1992,7 @@
           "watch": 0
         },
         "instagram": {
-          "days": 1.1,
+          "days": 1.3,
           "views": null,
           "sent": "2026-12-30T20:40:00.614Z",
           "updated": "2026-12-30T20:39:02.481Z",
