@@ -1,0 +1,79 @@
+name: Recortes
+# Recorta a la vez, en varias máquinas, los clips revisados: se quedan solo los fotogramas buenos y el gesto se hace una vez. Ver guiones/COMO_SE_ANIMA.md.
+
+on:
+  workflow_dispatch:
+    inputs:
+      plan:
+        description: "Nombre del plan: coge los crudos de la rama clips-PLAN y deja ahí los recortados"
+        type: string
+        required: true
+      cortes:
+        description: "Clip y fotogramas buenos, separados por espacios: 001:0-10 004:0-5"
+        type: string
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: animacion-${{ inputs.plan }}
+  cancel-in-progress: false
+
+env:
+  PLAN: ${{ inputs.plan }}
+  CORTES: ${{ inputs.cortes }}
+
+jobs:
+  repartir:
+    runs-on: ubuntu-latest
+    outputs:
+      partes: ${{ steps.r.outputs.partes }}
+    steps:
+      - id: r
+        run: |
+          [[ "$PLAN" =~ ^[a-z0-9-]+$ && "$CORTES" =~ ^([0-9]{3}:[0-9]+-[0-9]+ ?)+$ ]]
+          python3 -c "
+          import json,os
+          c=os.environ['CORTES'].split(); n=7
+          print('partes='+json.dumps([' '.join(c[i::n]) for i in range(min(n,len(c)))]))" >> "$GITHUB_OUTPUT"
+
+  recortar:
+    needs: repartir
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 7
+      matrix:
+        parte: ${{ fromJSON(needs.repartir.outputs.partes) }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Recortar
+        env:
+          PARTE: ${{ matrix.parte }}
+        run: |
+          for i in 1 2 3; do sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libvulkan1 && break; sleep 20; done
+          git clone -q --depth 1 -b "clips-$PLAN" "https://github.com/$GITHUB_REPOSITORY" crudos; mkdir -p hecho
+          for c in $PARTE; do python3 -m src.animation unavez "crudos/${c%%:*}-crudo.mp4" "hecho/${c%%:*}.mp4" "${c##*:}"; done
+      - uses: actions/upload-artifact@v7
+        with:
+          name: recorte-${{ strategy.job-index }}
+          path: hecho
+          retention-days: 2
+
+  juntar:
+    needs: recortar
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: clips-${{ inputs.plan }}
+      - uses: actions/download-artifact@v7
+        with:
+          pattern: recorte-*
+          merge-multiple: true
+          path: /tmp/hecho
+      - run: |
+          cp /tmp/hecho/*.mp4 . && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "Clips recortados" && git push -q
