@@ -1,13 +1,13 @@
 # Cuaderno de lo aprendido
 
 Lo pone al día Claude cada noche, antes de escribir (ver COMO_SE_ESCRIBEN.md). Sospecha: 1 o 2 vídeos. Pista: de 3 a 5. Regla: 6 o más, sin
-contraejemplos claros. Última puesta al día: 1/1/2027 a las 0:30. El 31/12 se borraron los vídeos de fotos:
-sus cifras de abajo son las de entonces. Con muñecos hay 8 cortos y 1 largo, todos con menos de un día.
+contraejemplos claros. Última puesta al día: 2/1/2027 a las 0:15. El 31/12 se borraron los vídeos de fotos:
+sus cifras de abajo son las de entonces. Con muñecos hay 12 cortos y 2 largos, ninguno con dos días cumplidos.
 
 ## En una frase
 
-**Hoy no hay regla nueva: los vídeos con muñecos llevan menos de un día. Lo que más se vio hasta ahora son gestos que parecen no tener sentido ya desde el título:** barrer la acera del que no te habla, soltar
-todo lo que pescas o, ayer mismo, cortarle el pelo a un calvo y bajar en pijama a quitar el coche. Los que solo son amables o misteriosos se quedan muy atrás.
+**Los dos cortos que mejor arrancaron ayer en YouTube fueron «Por qué el camarero siempre me servía dos platos» (806 visitas y 40 me gusta en medio día) y «Por qué el autobús paraba en una parada vacía»
+(333 en siete horas).** Los dos llevan «Por qué», los escribió Gemini y salieron a mediodía: todavía no se sabe cuál de las tres cosas tira. Hoy se separan.
 
 ## Reglas
 
@@ -30,8 +30,9 @@ Todavía ninguna. La pista del gesto absurdo ya ha acertado hacia delante dos ve
 
 - **Contarlo claro y con más tiempo no espanta.** El pijama dura 65 segundos, se entiende entero y gusta mucho a quien lo ve (49 me gusta en 1.117 visitas, un 4,4 %;
   el vecino, un 2,2 %). Es un solo vídeo.
-- **Los textos de Gemini van por detrás, de momento.** El leño (236) y el taxi (174), frente al pijama (1.117) y el barbero (1.005) de Claude. Pero también eran ideas
-  más flojas. El 31/12 los dos de Gemini parten de una idea de Claude: así se compara cómo escriben, no qué se les ocurre.
+- **Los textos de Gemini ya no van por detrás.** Con muñecos, los tres más vistos en YouTube son suyos: el camarero (806), la radio (346) y el autobús (333). El mejor de Claude, la Nochevieja (238).
+  Contraejemplo: la maestra (12), también de Gemini. Dos de ellos partían de ideas de Claude.
+- **Un desconocido que cuida a otro en un sitio público gusta mucho.** El camarero lleva un 5 % de me gusta. Es uno solo; el autobús, parecido, un 2,7 %.
 - **El enfado entre dos personas ayuda, pero no es la explicación.** Hasta ayer era la favorita. Baja porque el pescador, sin ningún enfado, es ya el segundo más
   visto, y los dos impresores, con veinte años sin hablarse, se quedaron en 434. El timbre, con gesto absurdo y enfado, tampoco arranca (233 en nueve horas). El vecino, además, lleva las dos cosas: enfado y gesto absurdo.
 - **El título tiene que enseñar la rareza entera.** La hermana que llegaba la última (227) era la más rápida del pueblo, y eso el título no lo decía. Leído solo,
@@ -45,6 +46,7 @@ Todavía ninguna. La pista del gesto absurdo ya ha acertado hacia delante dos ve
 
 ## Dudas que hay que resolver
 
+- **El experimento del 2/1: ¿tira el «Por qué», quien lo escribe o la hora?** Hay un corto con «Por qué» y otro sin él de cada autor, repartidos entre mañana y tarde. Mirarlo el 4/1, a las 48 horas.
 0. **¿Instagram premia otra cosa que YouTube?** El 31/12 la maestra fue la primera en Instagram (589) y casi la última en YouTube (6). Puede ser solo el reparto a tandas: mirar a las 48 horas.
 1. ¿Basta el gesto absurdo, o hace falta también un enfado? De momento basta: el del timbre, el único con enfado del 30/12, va por detrás del
    barbero y del pijama, que no lo llevan.
@@ -64,20 +66,21 @@ Todavía ninguna. La pista del gesto absurdo ya ha acertado hacia delante dos ve
 
 ## Apuestas pendientes de comprobar
 
-Ninguna de las del 31/12 ha cumplido un día: no se da por buena ni por mala todavía. Así iban a las pocas horas (YouTube / TikTok / Instagram):
+Visitas en YouTube (lo que cuenta) el 1/1 a las 23:30. Ninguno ha cumplido dos días: nada es definitivo.
 
-- **31/12, la Nochevieja a las seis** (Claude): 233 / 1 / 335, 11 me gusta. Se apostó a que se quedaría a verlo más de la mitad; aún no hay dato de aguante.
-- **31/12, el audífono** (Claude): 2 / 0 / 403, ningún me gusta. Se apostó a más me gusta por visita que el de la Nochevieja. De momento va al revés, pero con 2 visitas no dice nada.
-- **31/12, la radio** (Gemini): 186 / 119 / 555, 9 me gusta. Es el que más visitas suma. Se apostó a que gustaría más que la maestra.
-- **31/12, la maestra** (Gemini; el experimento, sin abuelos): 6 / 17 / 589, 1 me gusta. En Instagram, el primero; en YouTube, casi sin enseñar.
-- **31/12, Julián y Carmen** (Claude): 122 / 135 / 445, 5 me gusta.
-- **31/12, la vecina, la tele y el zapato** (Claude, extras de la tarde): entre 5 y 10 visitas en YouTube a las pocas horas.
-- **31/12, largo de la factura:** 2 visitas en siete horas. Mirar las impresiones antes de juzgarlo.
-- **1/1, largo de la pared.** El experimento: el gesto absurdo de los cortos llevado a un largo, en tercera persona y con dos hermanas mayores.
-- **1/1, corto del ladrón del tendedero** (Claude). Misterio y animales: más me gusta por visita que los de abuelos del 31/12. Duda: si el título deja adivinar el final.
-- **1/1, corto de las botas de los Reyes** (Claude). **Es el experimento:** una niña y una fecha, sin manías ni abuelos. Más compartidos que los demás del día. Si arrasa, puede ser por la fecha.
-- **1/1, corto de los dos platos** (texto de Gemini). Una torpeza que no cuadra, entera en el título. Más visitas que el del autobús.
-- **1/1, corto del autobús** (texto de Gemini). Gesto raro a la vista de todos, en la calle y con «Por qué». Con el anterior, dos textos de Gemini frente a dos de Claude.
+- **31/12, la radio** (Gemini): 346, 14 me gusta. Se apostó a que gustaría más que la maestra: **acierta de largo**.
+- **31/12, la Nochevieja a las seis** (Claude): 238, 11 me gusta. Se paró al pasar la fecha.
+- **31/12, Julián y Carmen** (Claude): 162, 5 me gusta. Se apostó a que los muñecos por sí solos traerían mucha más gente: **de momento, no**.
+- **31/12, la vecina del ruido** (Claude): 76, 3 me gusta. El título con contradicción no ha bastado.
+- **31/12, la maestra** (Gemini): 12. **La tele** (Claude): 20. **El zapato** (Claude): 15. **El audífono** (Claude): 5; se apostó a más me gusta que la Nochevieja: **falla**.
+  Los cuatro enseñan la rareza en el título y ninguno arranca: el gesto raro, solo, no es suficiente.
+- **1/1, los dos platos** (Gemini): 806, 40 me gusta en medio día. Se apostó a más visitas que el autobús: **va acertando**.
+- **1/1, el autobús** (Gemini): 333, 9 me gusta en siete horas.
+- **1/1, el ladrón del tendedero** (Claude): 13 en cuatro horas y media. **Las botas de los Reyes** (Claude, el experimento): 1 en dos horas. Demasiado pronto.
+- **31/12, largo de la factura:** 2 visitas. **1/1, largo de la pared:** 5. Mirar las impresiones antes de juzgarlos.
+- **2/1, la grada** (Claude, con «Por qué»), **la suegra** (Claude, sin él; empieza con humor) y dos de Gemini, uno de cada: el experimento de arriba.
+- **2/1, largo del sorteo.** Lo mejor que sabemos: un padre oye a sus hijos sortear quién se queda con él. Más impresiones que la factura, porque el título es la escena entera.
+- **2/1, largo de los ahorros.** El experimento: dos amigos, dinero, y quien cuenta la historia es quien se portó mal. Más comentarios que el otro.
 - **Las del 29 y el 30/12** (timbre, barbero, cartero, examen, casa en venta, cocinera, perro y piso) se quedan sin comprobar: esos vídeos ya no están.
 
 ## Para tener en cuenta
