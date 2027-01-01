@@ -1,0 +1,79 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "topic": "El panadero y la barra quemada",
+ "analysis": {
+  "why_it_worked": "Transforma un fallo absurdo de taller en un acto cotidiano de respeto hacia la dignidad ajena, emocionando por la inteligencia y sutileza de la bondad.",
+  "curiosity_gap": "Se plantea la duda de por qué un artesano profesional arruinaría a propósito su propio trabajo todas las mañanas.",
+  "pacing": "Comienza con la extrañeza del trabajo en el obrador, muestra la escena de la compra matutina y concluye con la revelación del calor interior y la continuidad del gesto.",
+  "title_structure": "Enuncia el comportamiento extraño y deliberado en tercera persona, generando intriga inmediata sin revelar la intención."
+ },
+ "fiction": true,
+ "original_angle": "Está contado desde la voz del aprendiz que juzgaba la torpeza de su maestro y que al madurar comprende el valor de proteger el orgullo de un vecino.",
+ "title_variants": [
+  "El panadero quemaba una barra de pan cada día. Y lo hacía a propósito",
+  "Mi maestro quemaba una barra de pan a propósito cada mañana",
+  "El secreto del panadero que quemaba una barra cada día"
+ ],
+ "title": "El panadero quemaba una barra de pan cada día. Y lo hacía a propósito",
+ "description": "Una barra de pan quemada cada mañana guardaba el gesto más generoso de mi maestro panadero.\n\nHay favores tan delicados que jamás buscan aplausos, solo cuidar la dignidad de quien más lo necesita.\n\n¿Conociste a alguien que ayudara a los demás sin presumir de ello?\n\n#barradepan #historiasdevida #abuelos\n\nRelato de ficción. Guion, voz y algunas imágenes creados con ayuda de inteligencia artificial.",
+ "tags": [
+  "barra de pan",
+  "panadero",
+  "historias humanas",
+  "relatos de vida",
+  "emocionante",
+  "lecciones de vida",
+  "obrador",
+  "solidaridad",
+  "respeto",
+  "historias de barrio"
+ ],
+ "scenes": [
+  {
+   "narration": "Mi maestro quemaba a propósito una barra de pan cada mañana.",
+   "visual_query": "baker shovel oven bread"
+  },
+  {
+   "narration": "Yo era su joven ayudante y creía que aquello era un descuido.",
+   "visual_query": "young baker assistant dough"
+  },
+  {
+   "narration": "A las siete entraba don Manuel, arropado en su abrigo gastado.",
+   "visual_query": "elderly man wool coat"
+  },
+  {
+   "narration": "Sacaba un puñado de monedas con la vergüenza de quien no llega a fin de mes.",
+   "visual_query": "hands counting small coins"
+  },
+  {
+   "narration": "Pero mi maestro retiraba las monedas y le entregaba la pieza chamuscada.",
+   "visual_query": "hand offering burnt bread"
+  },
+  {
+   "narration": "«Esta la tengo que tirar a la basura; me hace un favor llevándosela».",
+   "visual_query": "wrapping bread brown paper"
+  },
+  {
+   "narration": "Porque don Manuel nunca habría aceptado una limosna.",
+   "visual_query": "proud old man"
+  },
+  {
+   "narration": "El viejo la aceptaba sonriendo, con la dignidad del cliente y no del necesitado.",
+   "visual_query": "elderly man walking street"
+  },
+  {
+   "narration": "Tras la corteza negra, el pan por dentro siempre olía a tierno.",
+   "visual_query": "breaking warm crusty bread"
+  },
+  {
+   "narration": "Hoy el obrador es mío, y sigo carbonizando una corteza cada madrugada.",
+   "visual_query": "baker sliding bread oven"
+  }
+ ],
+ "thumbnail_prompt": "Cinematic close-up of a baker's flour-covered hands holding a loaf of bread with one dark burnt side, warm morning lighting in an old bakery, highly detailed",
+ "thumbnail_text": "«Me hace un favor»",
+ "field": "promesas cumplidas",
+ "style": "conversacion",
+ "apuesta": "Texto de Gemini sobre una idea de Claude (con una frase añadida para que se entienda), sin «Por qué». Un comerciante que cuida a un cliente sin que se note, como el camarero de ayer: más me gusta por visita que el de la grada"
+}

@@ -1,0 +1,95 @@
+{
+ "nombre": "2027-01-02-3-socorrista",
+ "formato": "vertical",
+ "fotogramas": 21,
+ "personajes": {
+  "martin": "A noble 29-year-old man with a red knitted woollen hat, light brown hair showing on the forehead, thick light brown eyebrows, big green eyes, a short light brown beard, a thick red padded jacket with a grey scarf, a whistle on a cord.",
+  "narrador": "A friendly 50-year-old man with short black hair greying at the sides, a neat black moustache, thick black eyebrows, big brown eyes, a dark green parka over an orange jumper.",
+  "antonio": "A thin fragile dignified 82-year-old man with white tousled hair, thin white eyebrows, big pale blue eyes, rosy nose, wrinkled gentle face, clean-shaven, a thick royal blue bathrobe.",
+  "vecina": "A gossipy 58-year-old woman with a short brown bob, arched brown eyebrows, brown eyes, rosy cheeks, pearl earrings, a violet coat with a cream scarf."
+ },
+ "modelo": {
+  "martin": "julian",
+  "narrador": "julian",
+  "antonio": "julian",
+  "vecina": "carmen"
+ },
+ "portada": {
+  "quien": [
+   "martin",
+   "antonio"
+  ],
+  "dibujo": "The lifeguard with the red woollen hat and the red jacket in the foreground looking ahead with worried tender shining eyes, and behind his shoulder the thin old man with the white tousled hair and the blue bathrobe with a peaceful grateful face, grey winter sea blurred behind. Very large faces in the upper half of the frame, simple soft background. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible."
+ },
+ "escenas": [
+  {
+   "quien": [
+    "vecina",
+    "narrador"
+   ],
+   "dibujo": "The woman with the brown bob and the violet coat and the man with the black moustache and the dark green parka on a seaside promenade, holding back a mocking laugh, looking at someone far away, empty winter beach with a calm grey sea behind, cold morning light, natural skin colour. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The woman and the man look at each other holding back a laugh. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "martin"
+   ],
+   "dibujo": "The lifeguard with the red woollen hat and the red jacket sitting high on a white wooden lifeguard chair, only head and chest in frame, cold red nose, serious, empty winter beach with a calm grey sea behind, cold morning light, natural skin colour. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The lifeguard breathes in slowly, cold, looking ahead. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "martin"
+   ],
+   "dibujo": "Portrait of the lifeguard with the red woollen hat and the red jacket, attentive worried eyes looking at the sea, empty winter beach with a calm grey sea behind, cold morning light, natural skin colour. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The lifeguard moves his eyes slowly along the horizon, attentive. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "narrador",
+    "martin"
+   ],
+   "dibujo": "The man with the black moustache and the dark green parka on the left looking up curious and the lifeguard with the red woollen hat and the red jacket on the right looking at him calm, white wooden posts of a lifeguard tower beside them, empty winter beach with a calm grey sea behind, cold morning light, natural skin colour. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The man with the moustache raises his eyebrows, curious. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "antonio"
+   ],
+   "dibujo": "The thin old man with the white tousled hair and the blue bathrobe walking alone toward the sea, peaceful determined face, white towel around his neck, empty winter beach with a calm grey sea behind, cold morning light, natural skin colour. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man looks at the sea and breathes in slowly, peaceful. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "antonio"
+   ],
+   "dibujo": "The thin old man with the white tousled hair and the blue bathrobe without bathrobe, wearing an old-fashioned navy blue striped long-sleeved bathing shirt, standing in the calm sea with water up to his chest, eyes looking up at the sky with a nostalgic tender smile, empty winter beach with a calm grey sea behind, cold morning light, natural skin colour. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man looks up slowly at the sky and smiles with nostalgia. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "antonio",
+    "martin"
+   ],
+   "dibujo": "The thin old man with the white tousled hair and the blue bathrobe wearing the blue bathrobe, hair wet, looking up with a grateful innocent small smile at the lifeguard with the red woollen hat and the red jacket, who pretends to be very serious and professional, empty winter beach with a calm grey sea behind, cold morning light, natural skin colour. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man smiles gratefully at the lifeguard, who stays very serious. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "martin",
+    "narrador"
+   ],
+   "dibujo": "The lifeguard with the red woollen hat and the red jacket very close to the man with the black moustache and the dark green parka, confiding a secret with honest shining eyes, the man with the moustache moved, empty winter beach with a calm grey sea behind, cold morning light, natural skin colour. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The lifeguard looks at the man with honest eyes, and the man's face softens slowly. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "antonio",
+    "narrador",
+    "martin"
+   ],
+   "dibujo": "The thin old man with the white tousled hair and the blue bathrobe in the middle with wet hair and a white towel over his shoulders, the man with the black moustache and the dark green parka on the left and the lifeguard with the red woollen hat and the red jacket on the right, the three close together, warm happy small smiles, empty winter beach with a calm grey sea behind, cold morning light, natural skin colour, golden sun coming out. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The three look at each other and smile slowly. One single slow gentle gesture. Lips stay pressed together all the time."
+  }
+ ]
+}

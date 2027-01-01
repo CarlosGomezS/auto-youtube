@@ -1,0 +1,76 @@
+{
+ "suitable": true,
+ "unsuitable_reason": "",
+ "topic": "El socorrista que vigilaba en enero",
+ "analysis": {
+  "why_it_worked": "El choque entre un oficio puramente veraniego y el frío del invierno atrapa al espectador, revelando una discreta lealtad hacia un vecino anciano.",
+  "curiosity_gap": "Nadie comprende por qué alguien pasaría horas aterido de frío en una playa desierta sin cobrar ni tener público.",
+  "pacing": "Comienza exponiendo la burla colectiva, se frena en una breve conversación íntima al pie de la torre y concluye con un gesto compartido.",
+  "title_structure": "Plantea una contradicción intrigante que empieza por 'Por qué' y despierta el deseo de conocer el motivo."
+ },
+ "fiction": true,
+ "original_angle": "El favor nunca se le revela al beneficiario para proteger su dignidad e independencia frente al duelo.",
+ "title_variants": [
+  "Por qué el socorrista vigilaba una playa vacía en enero",
+  "Todo el pueblo se reía del socorrista que vigilaba en enero",
+  "El socorrista que vigilaba una playa helada"
+ ],
+ "title": "Por qué el socorrista vigilaba una playa vacía en enero",
+ "description": "Descubre por qué un socorrista vigilaba la playa en enero cuando no había nadie. Una historia sobre la soledad y la lealtad silenciosa.\n\nA veces los gestos más puros ocurren lejos de las miradas, cuidando a quien ya no tiene a nadie a su lado.\n\n¿Conoces a alguien capaz de cuidar así sin pedir nada a cambio?\n\n#historiasdevida #lealtad #empatia\n\nRelato de ficción. Guion, voz y algunas imágenes creados con ayuda de inteligencia artificial.",
+ "tags": [
+  "socorrista en invierno",
+  "playa en enero",
+  "historias humanas",
+  "relatos de ancianos",
+  "cuidar a los demas",
+  "historias de pueblo",
+  "solidaridad silenciosa",
+  "vejez y soledad",
+  "historias cortas",
+  "relatos que emocionan",
+  "bondad cotidiana"
+ ],
+ "scenes": [
+  {
+   "narration": "Todo el pueblo se reía del socorrista que vigilaba en enero.",
+   "visual_query": "lifeguard tower winter beach"
+  },
+  {
+   "narration": "Subía a la torre helada con abrigo, gorro y guantes, sin cobrar un céntimo.",
+   "visual_query": "man climbing wooden tower"
+  },
+  {
+   "narration": "La orilla estaba desierta, pero él no apartaba la vista de las olas.",
+   "visual_query": "rough winter waves sea"
+  },
+  {
+   "narration": "Una mañana me acerqué a los pies de la madera para preguntarle qué hacía allí.",
+   "visual_query": "two men talking beach"
+  },
+  {
+   "narration": "Martín me señaló la orilla en silencio: a las ocho en punto llegaba don Antonio.",
+   "visual_query": "elderly man walking sand"
+  },
+  {
+   "narration": "Era un viudo de ochenta años que se bañaba en el mar como hacía con su mujer.",
+   "visual_query": "old man swimming sea"
+  },
+  {
+   "narration": "El anciano creía que el ayuntamiento mantenía aquel puesto abierto todo el año.",
+   "visual_query": "binoculars on wooden railing"
+  },
+  {
+   "narration": "«No voy a dejar que se meta solo en ese frío», me susurró Martín.",
+   "visual_query": "older man warm smile"
+  },
+  {
+   "narration": "Desde aquel día, yo también bajo a las ocho con una toalla seca y otro café.",
+   "visual_query": "thermos pouring hot coffee"
+  }
+ ],
+ "thumbnail_prompt": "Cinematic shot of an empty cold winter beach with a wooden lifeguard chair in the foreground, morning mist, photorealistic 8k.",
+ "thumbnail_text": "«No se baña solo»",
+ "field": "el último día en un oficio",
+ "style": "conversacion",
+ "apuesta": "Texto de Gemini sobre una idea de Claude, con «Por qué» y un gesto absurdo a la vista de todos. Más visitas que el del panadero a la misma edad, si lo que tira es el título"
+}
