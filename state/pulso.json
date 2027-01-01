@@ -1395,7 +1395,7 @@
     "instagram:mJHbecR4K4Y": 1523,
     "instagram:eWUcmrcl0kw": 1148,
     "youtube:WRg6M3UiBoQ": 3,
-    "youtube:6GOtAs_DdpY": 32,
+    "youtube:6GOtAs_DdpY": 30,
     "youtube:toh_SfXCi_M": 17,
     "youtube:znQput_ZmpI": 8,
     "tiktok:6GOtAs_DdpY": 831,
@@ -1407,7 +1407,7 @@
     "youtube:fDdDcXM5VDk": 0,
     "youtube:rkvryFPNW04": 0
   },
-  "fecha": "2027-01-01T14:04:37+00:00",
+  "fecha": "2027-01-01T14:10:16+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -1786,7 +1786,7 @@
     "6GOtAs_DdpY": {
       "dia": "2026-12-31",
       "forma": "short",
-      "vistas": 2623,
+      "vistas": 2621,
       "cerrado": false
     },
     "toh_SfXCi_M": {
