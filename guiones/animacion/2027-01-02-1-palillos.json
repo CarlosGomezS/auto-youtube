@@ -1,0 +1,551 @@
+{
+ "nombre": "2027-01-02-1-palillos",
+ "formato": "horizontal",
+ "fotogramas": 17,
+ "personajes": {
+  "leandro": "A dignified 78-year-old man with white hair combed back, a big white moustache, thick white eyebrows, grey-blue eyes, wrinkled rosy face, a navy blue knitted jumper over a beige shirt collar.",
+  "teresa": "An organised 52-year-old woman with a short chestnut brown bob with a grey streak, brown eyebrows, round tortoiseshell glasses, big brown eyes, a teal cardigan over a white blouse.",
+  "andres": "A burly 49-year-old man with very short dark brown hair, a full dark brown beard, thick dark eyebrows, big brown eyes, a red and black checked flannel shirt.",
+  "nuria": "A tired sweet 44-year-old woman with wavy dark blond hair in a low ponytail, blond eyebrows, big grey-blue eyes, a mustard yellow knitted cardigan over a white t-shirt.",
+  "bruno": "A curious 12-year-old boy with messy dark brown hair, thick dark eyebrows, big grey-blue eyes, a few freckles, a purple hoodie.",
+  "celso": "A grumpy good-hearted 74-year-old man, completely bald, with a thick round white beard, bushy white eyebrows, small round nose, dark eyes, a bottle green thick knitted jumper.",
+  "pilar": "A cheerful 36-year-old woman with black hair in a low bun, black eyebrows, big dark brown eyes, rosy cheeks, a red dress with small white polka dots.",
+  "leandrojoven": "A cheerful 38-year-old man with black hair combed back, a big black moustache, thick black eyebrows, grey-blue eyes, navy blue work overalls over a beige shirt.",
+  "teresanina": "A bossy 10-year-old girl with a short chestnut brown bob with a fringe, big brown eyes, small round glasses, a teal dress.",
+  "andresnino": "A chubby stubborn 8-year-old boy with short dark brown hair, thick dark eyebrows, big brown eyes, a red and black checked shirt.",
+  "nurianina": "A sweet small 5-year-old girl with dark blond hair in two little pigtails, big grey-blue eyes, chubby cheeks, a mustard yellow dress."
+ },
+ "modelo": {
+  "leandro": "julian",
+  "teresa": "lucia",
+  "andres": "julian",
+  "nuria": "lucia",
+  "bruno": "lucia",
+  "celso": "julian",
+  "pilar": "lucia",
+  "leandrojoven": "julian",
+  "teresanina": "lucia",
+  "andresnino": "lucia",
+  "nurianina": "lucia"
+ },
+ "portada": {
+  "quien": [
+   "leandro",
+   "teresa",
+   "andres"
+  ],
+  "dibujo": "Wide horizontal scene. On the right side of the frame, very large close-up of the old man with the white moustache and the navy blue jumper, face fully visible, deeply hurt teary eyes looking at us; just behind him, smaller, the woman with the chestnut bob, glasses and the teal cardigan and the burly man with the dark beard and the red checked shirt looking at him with worried guilty faces. Plain dark warm brown wall filling the whole left half, empty. Closed mouths, lips gently sealed, no other people, no hands visible."
+ },
+ "escenas": [
+  {
+   "quien": [
+    "leandro"
+   ],
+   "dibujo": "The old man with the white moustache and the navy blue jumper lying awake in bed in the dark, head on a white pillow, wearing the navy blue jumper, warm light from a door crack on his face, hurt wide open eyes, natural skin colour. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man's eyes move slowly to the side, listening. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "andres",
+    "teresa",
+    "nuria"
+   ],
+   "dibujo": "The burly man with the dark beard and the red checked shirt, the woman with the chestnut bob, glasses and the teal cardigan and the woman with the blond ponytail and the mustard cardigan around a kitchen table, tense serious faces looking at each other, warm family kitchen with white tiles at night. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The three siblings look at each other slowly, tense. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "teresa"
+   ],
+   "dibujo": "Portrait of the woman with the chestnut bob, glasses and the teal cardigan, very serious, tight lips, looking straight ahead, warm family kitchen with white tiles at night. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The woman breathes in slowly, very serious. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro"
+   ],
+   "dibujo": "Portrait of the old man with the white moustache and the navy blue jumper lying on a white pillow, one tear on his cheek, looking up at the ceiling, warm dim bedside light, natural skin colour. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man blinks once slowly, very hurt. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "andres"
+   ],
+   "dibujo": "Portrait of the burly man with the dark beard and the red checked shirt with reddened eyes, jaw tight, looking down, warm family kitchen with white tiles at night. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The burly man lowers his eyes slowly, upset. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "teresa",
+    "nuria"
+   ],
+   "dibujo": "The woman with the chestnut bob, glasses and the teal cardigan crying silently, tears on her cheeks, looking away, the woman with the blond ponytail and the mustard cardigan next to her looking down, warm family kitchen with white tiles at night. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The woman with glasses turns her eyes away slowly, crying silently. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro"
+   ],
+   "dibujo": "The old man with the white moustache and the navy blue jumper in a dark brown coat over the navy blue jumper, next to an old brown suitcase, standing by a front door at dawn, proud hurt face. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man lifts his chin slowly, proud and hurt. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro"
+   ],
+   "dibujo": "The old man with the white moustache and the navy blue jumper in a dark brown coat over the navy blue jumper walking alone in an empty street at dawn, soft pink light, sad eyes looking ahead. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man looks ahead slowly, sad. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro"
+   ],
+   "dibujo": "The old man with the white moustache and the navy blue jumper sitting by a sunny window, looking straight at us, honest melancholic face, a small old photograph of a train on the wall behind. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man breathes slowly and smiles a little, melancholic. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandrojoven"
+   ],
+   "dibujo": "The young train driver with the black moustache and the navy blue overalls in the cab of an old blue train at night, warm control panel light on his face, attentive eyes looking ahead. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The train driver looks ahead attentively and smiles slightly. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "pilar",
+    "leandrojoven"
+   ],
+   "dibujo": "The young mother with the black bun and the red polka dot dress on the left and the young train driver with the black moustache and the navy blue overalls on the right in a sunny kitchen, she looks at him amused with one eyebrow raised, he looks away embarrassed. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The woman raises one eyebrow slowly, amused. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro"
+   ],
+   "dibujo": "The old man with the white moustache and the navy blue jumper standing alone in a dim kitchen in front of an open fridge, cold and warm light on his face, lonely tired face. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man lowers his eyes slowly, lonely. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "nuria",
+    "leandro"
+   ],
+   "dibujo": "The woman with the blond ponytail and the mustard cardigan on the right looking with great worry at the old man with the white moustache and the navy blue jumper on the left, pale and embarrassed, hallway of an old flat, daylight. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The woman looks at the old man with growing worry. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "teresa"
+   ],
+   "dibujo": "Portrait of the woman with the chestnut bob, glasses and the teal cardigan in a bright pharmacy with shelves of white boxes blurred behind, determined face, one eyebrow raised. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The woman raises one eyebrow, determined. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "andres"
+   ],
+   "dibujo": "Portrait of the burly man with the dark beard and the red checked shirt in the cab of a truck, daylight, frowning with worried eyes. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The burly man frowns slowly, worried. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "nuria",
+    "bruno"
+   ],
+   "dibujo": "The woman with the blond ponytail and the mustard cardigan and the boy with the messy dark hair and the purple hoodie side by side, she looks tired but smiles tenderly at the boy, small humble living room, evening lamp light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The woman smiles slowly at the boy. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro",
+    "teresa",
+    "andres"
+   ],
+   "dibujo": "The old man with the white moustache and the navy blue jumper at the head of a dinner table between the woman with the chestnut bob, glasses and the teal cardigan and the burly man with the dark beard and the red checked shirt, all three uncomfortable and silent, looking down at their soup plates, warm family kitchen with white tiles at night. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man looks slowly from one to the other, uncomfortable. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro"
+   ],
+   "dibujo": "The old man with the white moustache and the navy blue jumper in a dark brown coat sitting by a train window, countryside passing in the morning light, sad eyes looking out. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man looks slowly out of the window, sad. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro"
+   ],
+   "dibujo": "The old man with the white moustache and the navy blue jumper in a dark brown coat standing alone, on the platform of a tiny old village railway station, mountains behind, cold bright morning, lost face. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man looks slowly from one side to the other, lost. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "celso"
+   ],
+   "dibujo": "Portrait of the bald old man with the white beard and the green jumper wearing a red station master cap, grumpy face, one bushy eyebrow raised, on the platform of a tiny old village railway station, mountains behind. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The bald old man with the cap raises one eyebrow slowly, grumpy. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "celso",
+    "leandro"
+   ],
+   "dibujo": "The bald old man with the white beard and the green jumper wearing a red station master cap on the left and the old man with the white moustache and the navy blue jumper in a dark brown coat on the right, face to face, serious, looking at each other, on the platform of a tiny old village railway station, mountains behind. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The two old men look at each other, and the one with the cap nods slowly once. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro",
+    "celso"
+   ],
+   "dibujo": "The old man with the white moustache and the navy blue jumper and the bald old man with the white beard and the green jumper sitting side by side, humble cosy old railway station house with an iron stove, warm orange light on their faces, both serious, looking ahead. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The two old men look ahead in silence, and the bald one glances at the other. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro"
+   ],
+   "dibujo": "Portrait of the old man with the white moustache and the navy blue jumper, humble cosy old railway station house with an iron stove, proud stubborn face, frowning, looking to the side. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man frowns slowly, stubborn. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro"
+   ],
+   "dibujo": "The old man with the white moustache and the navy blue jumper next to an old black wall telephone, humble cosy old railway station house with an iron stove, cold proud face, looking away from the phone. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man looks away slowly from the telephone, proud. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "teresa"
+   ],
+   "dibujo": "The woman with the chestnut bob, glasses and the teal cardigan in the doorway, humble cosy old railway station house with an iron stove, swollen teary eyes, hopeful worried face, looking at someone out of frame. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The woman looks ahead with teary hopeful eyes. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro",
+    "teresa"
+   ],
+   "dibujo": "The old man with the white moustache and the navy blue jumper on the left, cold and hurt, and the woman with the chestnut bob, glasses and the teal cardigan on the right, pale and ashamed, face to face, humble cosy old railway station house with an iron stove. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man looks hard at the woman, and she lowers her eyes slowly. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "teresa"
+   ],
+   "dibujo": "Portrait of the woman with the chestnut bob, glasses and the teal cardigan with tears on her cheeks, pleading eyes, looking up at someone, humble cosy old railway station house with an iron stove. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The woman's chin trembles slightly, pleading. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "teresa"
+   ],
+   "dibujo": "The woman with the chestnut bob, glasses and the teal cardigan sitting by a train window at dusk, crying silently, looking out, warm train light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The woman lowers her eyes slowly, crying silently. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "celso",
+    "leandro"
+   ],
+   "dibujo": "The bald old man with the white beard and the green jumper looking with reproach at the old man with the white moustache and the navy blue jumper, who looks down ashamed, two soup bowls on the table in front of them, humble cosy old railway station house with an iron stove. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The bald old man looks at the other with reproach, and the other lowers his eyes. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "celso"
+   ],
+   "dibujo": "Portrait of the bald old man with the white beard and the green jumper, lonely shining eyes, looking at the fire, humble cosy old railway station house with an iron stove, warm orange light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The bald old man looks slowly down, lonely. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "andres"
+   ],
+   "dibujo": "The burly man with the dark beard and the red checked shirt standing in the doorway of the old station house, grey winter daylight, hurt angry face, tears held back. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The burly man breathes in slowly, holding back his tears. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "andres",
+    "leandro"
+   ],
+   "dibujo": "The burly man with the dark beard and the red checked shirt on the right, angry and hurt, and the old man with the white moustache and the navy blue jumper on the left, stubborn, face to face at the door of the old station house, grey winter daylight. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The burly man frowns with pain while the old man looks at him stubbornly. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro"
+   ],
+   "dibujo": "Portrait of the old man with the white moustache and the navy blue jumper outdoors in grey winter daylight, old stone station wall behind, confused, eyebrows raised. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man raises his eyebrows slowly, confused. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "andres"
+   ],
+   "dibujo": "The burly man with the dark beard and the red checked shirt alone in an empty freshly painted blue bedroom with a bed, sad disappointed face, looking around, soft window light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The burly man looks slowly around the room, sad. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "andres"
+   ],
+   "dibujo": "Portrait of the burly man with the dark beard and the red checked shirt in the cab of a truck, tears on his cheeks, looking straight ahead, grey winter light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The burly man looks ahead, crying silently. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro"
+   ],
+   "dibujo": "The old man with the white moustache and the navy blue jumper lying in a narrow bed under a brown blanket, awake, thoughtful, head on the pillow, warm light of the stove, natural skin colour. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man looks up slowly, thoughtful. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "celso"
+   ],
+   "dibujo": "The bald old man with the white beard and the green jumper lying in bed with a grey blanket up to his chest, one eye open, grumpy amused face, warm dim light, natural skin colour. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The bald old man looks to the side slowly, amused. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro"
+   ],
+   "dibujo": "The old man with the white moustache and the navy blue jumper looking at an old black wall telephone, humble cosy old railway station house with an iron stove, doubtful, tempted to call. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man looks at the telephone slowly, doubtful. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "celso",
+    "leandro"
+   ],
+   "dibujo": "The bald old man with the white beard and the green jumper and the old man with the white moustache and the navy blue jumper at a small table with a red candle and two plates of sardines, humble cosy old railway station house with an iron stove, both trying to smile, sad eyes. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The two old men look at each other with small sad smiles. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "teresa",
+    "andres",
+    "bruno"
+   ],
+   "dibujo": "The woman with the chestnut bob, glasses and the teal cardigan, the burly man with the dark beard and the red checked shirt and the boy with the messy dark hair and the purple hoodie behind a Christmas dinner table with one empty wooden chair in front, sad small smiles, looking at us, warm lights. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The three look at us with small sad smiles. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro"
+   ],
+   "dibujo": "Portrait of the old man with the white moustache and the navy blue jumper, humble cosy old railway station house with an iron stove, one tear on his cheek, regretful eyes looking down. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man lowers his eyes slowly, regretful. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "celso"
+   ],
+   "dibujo": "The bald old man with the white beard and the green jumper next to an old black wall telephone, nervous hopeful face, shining eyes, humble cosy old railway station house with an iron stove. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The bald old man looks at the telephone slowly, nervous. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "nuria",
+    "bruno"
+   ],
+   "dibujo": "The woman with the blond ponytail and the mustard cardigan in a beige coat over the mustard cardigan and the boy with the messy dark hair and the purple hoodie standing together, on the platform of a tiny old village railway station, mountains behind, cold bright winter day, shy hopeful faces. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The woman smiles shyly and the boy looks ahead. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "bruno",
+    "leandro"
+   ],
+   "dibujo": "The boy with the messy dark hair and the purple hoodie on the left and the old man with the white moustache and the navy blue jumper on the right sitting together next to the stove, humble cosy old railway station house with an iron stove, the boy looks at him very seriously. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The boy looks up at the old man, curious and serious. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "bruno"
+   ],
+   "dibujo": "Portrait of the boy with the messy dark hair and the purple hoodie, humble cosy old railway station house with an iron stove, frank curious face, eyebrows raised, looking up. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The boy raises his eyebrows slowly, puzzled. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro"
+   ],
+   "dibujo": "Portrait of the old man with the white moustache and the navy blue jumper, humble cosy old railway station house with an iron stove, very surprised, wide eyes, eyebrows up. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man's eyes open wider, surprised. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "bruno"
+   ],
+   "dibujo": "Portrait of the boy with the messy dark hair and the purple hoodie, humble cosy old railway station house with an iron stove, gentle small smile, warm orange light on his face. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The boy smiles gently. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro"
+   ],
+   "dibujo": "Portrait of the old man with the white moustache and the navy blue jumper deeply moved, far away look, eyes full of tears, warm golden light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man's eyes fill with emotion and he looks far away. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "teresanina",
+    "andresnino",
+    "nurianina"
+   ],
+   "dibujo": "The girl with the chestnut bob and the teal dress, the boy with the short dark hair and the red checked shirt and the little girl with the two blond pigtails and the yellow dress sitting together by a big train window, sunny countryside outside, angry pouting faces. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The three children look at each other, pouting. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandrojoven",
+    "andresnino",
+    "teresanina"
+   ],
+   "dibujo": "The young train driver with the black moustache and the navy blue overalls leaning toward the boy with the short dark hair and the red checked shirt and the girl with the chestnut bob and the teal dress inside a sunny old train carriage, patient amused smile, the children look up at him. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The father smiles slowly at the children. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "bruno",
+    "leandro"
+   ],
+   "dibujo": "The boy with the messy dark hair and the purple hoodie leaning his head on the shoulder of the old man with the white moustache and the navy blue jumper, who cries silently with a tender smile, humble cosy old railway station house with an iron stove, warm orange light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man leans his head slowly toward the boy, moved. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "pilar"
+   ],
+   "dibujo": "Portrait of the young mother with the black bun and the red polka dot dress in a sunny old train carriage, wise tender smile, looking to the side. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The young mother smiles tenderly. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "nurianina"
+   ],
+   "dibujo": "The little girl with the two blond pigtails and the yellow dress by a big train window, delighted face, golden sun on her cheeks, small happy closed-mouth smile. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The little girl smiles slowly, delighted. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "nuria"
+   ],
+   "dibujo": "The woman with the blond ponytail and the mustard cardigan in a beige coat over the mustard cardigan, alone, on the platform of a tiny old village railway station, mountains behind, looking away at the tracks, melancholic face, golden winter light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The woman looks slowly into the distance, melancholic. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro",
+    "nuria"
+   ],
+   "dibujo": "The old man with the white moustache and the navy blue jumper on the left with teary humble eyes and the woman with the blond ponytail and the mustard cardigan in a beige coat on the right, face to face, on the platform of a tiny old village railway station, mountains behind, golden winter light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man looks at the woman humbly, his eyes shine. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "nuria"
+   ],
+   "dibujo": "Portrait of the woman with the blond ponytail and the mustard cardigan in a beige coat, guilty shy face, teary eyes looking up, on the platform of a tiny old village railway station, mountains behind, golden winter light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The woman looks up slowly, guilty and shy. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro"
+   ],
+   "dibujo": "Portrait of the old man with the white moustache and the navy blue jumper outdoors, on the platform of a tiny old village railway station, mountains behind, astonished tender face, eyebrows raised. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man raises his eyebrows slowly, astonished. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "nuria"
+   ],
+   "dibujo": "Portrait of the woman with the blond ponytail and the mustard cardigan in a beige coat, tears on her cheeks, small brave smile, on the platform of a tiny old village railway station, mountains behind, golden winter light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The woman smiles bravely, crying silently. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro",
+    "nuria"
+   ],
+   "dibujo": "The old man with the white moustache and the navy blue jumper and the woman with the blond ponytail and the mustard cardigan in a beige coat with their foreheads together, moved, small tender smiles, tears on their cheeks, on the platform of a tiny old village railway station, mountains behind, golden winter light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The two smile softly with their foreheads together. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "celso"
+   ],
+   "dibujo": "The bald old man with the white beard and the green jumper wearing a red station master cap, moved, shining eyes, small smile, on the platform of a tiny old village railway station, mountains behind, golden light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The bald old man with the cap nods slowly once, moved. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "bruno",
+    "leandro"
+   ],
+   "dibujo": "The boy with the messy dark hair and the purple hoodie sitting by a train window, happy, and the old man with the white moustache and the navy blue jumper next to him looking at him with tenderness, golden sunset light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The boy looks out of the window and the old man smiles at him. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "andres",
+    "teresa"
+   ],
+   "dibujo": "The burly man with the dark beard and the red checked shirt and the woman with the chestnut bob, glasses and the teal cardigan sitting at the kitchen table, nervous ashamed faces, looking up at someone out of frame, warm family kitchen with white tiles, daylight. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The two siblings look up slowly, nervous. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro"
+   ],
+   "dibujo": "Portrait of the old man with the white moustache and the navy blue jumper standing in a warm family kitchen with white tiles, daylight, humble honest face, looking at us. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man breathes in slowly, humble. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "andres",
+    "teresa",
+    "nuria"
+   ],
+   "dibujo": "The burly man with the dark beard and the red checked shirt, the woman with the chestnut bob, glasses and the teal cardigan and the woman with the blond ponytail and the mustard cardigan close together in a warm family kitchen with white tiles, daylight, surprised moved faces with tears and small smiles. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The three siblings look at each other and smile slowly, moved. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "nuria",
+    "andres"
+   ],
+   "dibujo": "The woman with the blond ponytail and the mustard cardigan on the left, guilty and shy, and the burly man with the dark beard and the red checked shirt on the right looking at her with exaggerated indignation, warm family kitchen with white tiles, daylight. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The burly man opens his eyes wider, indignant, while the woman looks away shyly. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "nuria",
+    "leandro"
+   ],
+   "dibujo": "The woman with the blond ponytail and the mustard cardigan and the old man with the white moustache and the navy blue jumper sitting together in a small humble living room, evening lamp light, she talks with her eyes, tired and happy, he looks at her with attention and tenderness. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The old man looks at the woman with tenderness and she smiles. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "leandro",
+    "andres"
+   ],
+   "dibujo": "The old man with the white moustache and the navy blue jumper sitting in a cosy blue bedroom, happy peaceful face, and the burly man with the dark beard and the red checked shirt next to him, proud. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The burly man smiles slowly, proud, and the old man looks at him. One single slow gentle gesture. Lips stay pressed together all the time."
+  },
+  {
+   "quien": [
+    "teresa",
+    "leandro",
+    "celso"
+   ],
+   "dibujo": "The woman with the chestnut bob, glasses and the teal cardigan, the old man with the white moustache and the navy blue jumper and the bald old man with the white beard and the green jumper at a sunny Sunday dining table with a big paella, happy small smiles, garden window behind. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
+   "movimiento": "The three smile slowly, happy. One single slow gentle gesture. Lips stay pressed together all the time."
+  }
+ ]
+}
