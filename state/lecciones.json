@@ -1,36 +1,36 @@
 {
   "short": {
-    "resumen": "Con solo un vídeo en el canal (nota 0.0 y 135 visitas), la tabla de ventajas está vacía, por lo que no hay datos propios suficientes para fijar pautas definitivas de repetir o evitar. La apuesta del autor falló: los muñecos animados no mejoraron las métricas por sí solos frente al material de archivo. Las recomendaciones de prueba se basan en los mecanismos observados en vídeos ajenos con alto rendimiento en YouTube.",
+    "resumen": "Con 2 vídeos en el canal y la tabla de ventajas vacía al no alcanzar el mínimo de 3 vídeos por rasgo, no existen datos propios suficientes para definir patrones fijos de repetir o evitar. En las apuestas del creador: acertó con el vídeo de las campanadas (+0,502 de nota), demostrando que alinear la temática con la fecha exacta y un comportamiento llamativo en el título atrae más visualizaciones; sin embargo, falló en el vídeo del abuelo con Alzheimer (nota 0,0), confirmando que los muñecos animados no mejoran las métricas por sí solos. El apartado probar se apoya en los mecanismos de éxito detectados en vídeos ajenos de YouTube.",
     "repetir": [],
     "evitar": [],
     "probar": [
-      "Historias de conflictos de herencia o reparto entre hermanos donde la decisión parece injusta pero busca proteger un secreto.",
-      "Reencuentros emotivos propiciados por un animal o un objeto antiguo que revela la verdadera relación entre dos personas.",
-      "Decisiones drásticas o prohibiciones de un progenitor que parecen crueles pero ocultan un sacrificio por el futuro del hijo.",
-      "Un personaje acomodado que ayuda en secreto a cumplir el último deseo de una persona mayor vulnerable.",
-      "Rutinas diarias o promesas mantenidas durante años por un familiar que encierran una muestra de amor silenciosa."
+      "Abrir con un testamento donde un hermano recibe un objeto en apariencia inútil mientras los demás reciben bienes materiales.",
+      "Mostrar a un progenitor imponiendo una prohibición severa a un hijo que años después se revela como un sacrificio guardado en secreto.",
+      "Presentar un reencuentro emotivo entre dos personas distanciadas propiciado por el comportamiento inesperado de un animal.",
+      "Contar la historia de una persona adinerada que ayuda de forma anónima a cumplir el deseo final de un anciano en situación vulnerable.",
+      "Plantear una disputa del pasado entre dos familiares que acaba dando origen a un logro o institución compartida en el presente."
     ],
     "nuevo": [],
     "confirmado": [],
     "descartado": [],
-    "videos": 1,
-    "date": "2026-12-31"
+    "videos": 2,
+    "date": "2027-01-01"
   },
   "long": {
-    "resumen": "No hay vídeos propios puntuados ni ventajas registradas en la base de datos para medir el rendimiento del canal. El análisis se fundamenta en los vídeos ajenos de larga duración (15 a 30 minutos) de mayor éxito y en las decisiones de títulos fijadas por el dueño, centradas en secretos familiares prolongados y justicia moral.",
+    "resumen": "Al no disponer de vídeos propios puntuados ni datos en la sección de ventajas, no es posible evaluar el rendimiento histórico del canal. El análisis actual se basa en los patrones de éxito identificados en vídeos ajenos de larga duración y en las decisiones de títulos tomadas por el dueño.",
     "repetir": [],
     "evitar": [],
     "probar": [
-      "Enmarcar el título en una frase de rechazo familiar directo entre comillas seguida de una respuesta drástica e irreversible, porque despierta indignación inmediata y necesidad de ver la resolución.",
-      "Plantear el enigma central sobre un sacrificio oculto sostenido por muchos años, como pagar un inmueble deshabitado o enviar recursos no aprovechados, porque genera un clímax de alta potencia emotiva.",
-      "Introducir el punto de giro mediante una conversación telefónica escuchada por casualidad donde se revela una traición, porque engancha de inmediato al espectador buscando justicia.",
-      "Centrar la trama entrañable en un hábito incomprensible de una persona mayor revelado al final por su nieta o hijo, porque conecta profundamente con el afecto familiar y la nostalgia.",
-      "Resolver el conflicto mediante una retirada de apoyo financiero o un cambio testamentario silencioso y definitivo, porque ofrece una satisfacción de justicia moral limpia sin caer en agresividad."
+      "Usar títulos con una frase directa de rechazo familiar entre comillas seguida de una respuesta drástica, para despertar indignación e intriga inmediata.",
+      "Estructurar historias sobre sacrificios económicos o secretos mantenidos en silencio durante años, porque generan un fuerte impacto emocional en el desenlace.",
+      "Introducir revelaciones mediante llamadas telefónicas escuchadas por casualidad, ya que activan rápidamente el conflicto y el deseo de justicia.",
+      "Explorar misterios centrados en conductas extrañas de abuelos explicadas al final por sus nietos, pues refuerzan el vínculo afectivo y la nostalgia.",
+      "Finalizar los conflictos con decisiones contundentes pero pacíficas sobre propiedades o testamentos, lo que otorga una satisfacción moral clara al espectador."
     ],
     "nuevo": [],
     "confirmado": [],
     "descartado": [],
     "videos": 0,
-    "date": "2026-12-31"
+    "date": "2027-01-01"
   }
 }
