@@ -1,31 +1,31 @@
 {
   "short": {
-    "resumen": "Con 2 vídeos en el canal y la tabla de ventajas vacía al no alcanzar el mínimo de 3 vídeos por rasgo, no existen datos propios suficientes para definir patrones fijos de repetir o evitar. En las apuestas del creador: acertó con el vídeo de las campanadas (+0,502 de nota), demostrando que alinear la temática con la fecha exacta y un comportamiento llamativo en el título atrae más visualizaciones; sin embargo, falló en el vídeo del abuelo con Alzheimer (nota 0,0), confirmando que los muñecos animados no mejoran las métricas por sí solos. El apartado probar se apoya en los mecanismos de éxito detectados en vídeos ajenos de YouTube.",
+    "resumen": "Con 3 vídeos ya puntuados, los datos empiezan a mostrar tendencias claras en YouTube. El mejor rendimiento lo obtuvo 'Decían que mi abuelo estaba loco: daba las campanadas a las seis' (nota 1.5, 238 visitas y 11 'me gusta'), donde el autor acertó plenamente en su apuesta: el gesto desconcertante y comprensible en el título sumado a la fecha clave funcionó con fuerza. En 'Cada mañana, mi abuelo se presentaba a su propia mujer' (nota 1.054, 162 visitas), la apuesta no se cumplió del todo: la animación mantuvo un nivel correcto pero no disparó la interacción por encima del resto (5 'me gusta'). En 'Mi vecina se quejaba cada noche del ruido' (nota 0.381, 73 visitas), el autor acertó en su descarte: la contradicción sobre vecinos no atrajo al público y fue el peor registro. No hay datos detallados de aguante ni comentarios para analizar caídas por segundo.",
     "repetir": [],
     "evitar": [],
     "probar": [
-      "Abrir con un testamento donde un hermano recibe un objeto en apariencia inútil mientras los demás reciben bienes materiales.",
-      "Mostrar a un progenitor imponiendo una prohibición severa a un hijo que años después se revela como un sacrificio guardado en secreto.",
-      "Presentar un reencuentro emotivo entre dos personas distanciadas propiciado por el comportamiento inesperado de un animal.",
-      "Contar la historia de una persona adinerada que ayuda de forma anónima a cumplir el deseo final de un anciano en situación vulnerable.",
-      "Plantear una disputa del pasado entre dos familiares que acaba dando origen a un logro o institución compartida en el presente."
+      "Abrir con un reparto desigual en una herencia donde el protagonista recibe un objeto aparentemente inservible (llave vieja, caja rota) frente al dinero de los demás.",
+      "Mostrar a un progenitor imponiendo una disciplina o prohibición severa que años después se revela como una protección silenciosa.",
+      "Plantear la división entre dos hermanos donde uno cumple diariamente un deber familiar y el otro solo aparece por conveniencia.",
+      "Comenzar con un desconocido de alto estatus ayudando anónimamente a cumplir el último deseo de un anciano desamparado.",
+      "Probar historias de vecindad únicamente cuando la intriga inicial involucre un objeto o acción física fuera de lugar, no solo quejas verbales."
     ],
     "nuevo": [],
     "confirmado": [],
     "descartado": [],
-    "videos": 2,
+    "videos": 3,
     "date": "2027-01-01"
   },
   "long": {
-    "resumen": "Al no disponer de vídeos propios puntuados ni datos en la sección de ventajas, no es posible evaluar el rendimiento histórico del canal. El análisis actual se basa en los patrones de éxito identificados en vídeos ajenos de larga duración y en las decisiones de títulos tomadas por el dueño.",
+    "resumen": "Seguimos sin vídeos propios puntuados ni datos en el bloque de ventajas, por lo que no es posible medir retención, aguante ni efectividad real en el canal. Las propuestas se basan exclusivamente en los patrones de los vídeos ajenos de larga duración con alto rendimiento y en las elecciones de títulos del dueño.",
     "repetir": [],
     "evitar": [],
     "probar": [
-      "Usar títulos con una frase directa de rechazo familiar entre comillas seguida de una respuesta drástica, para despertar indignación e intriga inmediata.",
-      "Estructurar historias sobre sacrificios económicos o secretos mantenidos en silencio durante años, porque generan un fuerte impacto emocional en el desenlace.",
-      "Introducir revelaciones mediante llamadas telefónicas escuchadas por casualidad, ya que activan rápidamente el conflicto y el deseo de justicia.",
-      "Explorar misterios centrados en conductas extrañas de abuelos explicadas al final por sus nietos, pues refuerzan el vínculo afectivo y la nostalgia.",
-      "Finalizar los conflictos con decisiones contundentes pero pacíficas sobre propiedades o testamentos, lo que otorga una satisfacción moral clara al espectador."
+      "Abrir con una cita textual de desprecio familiar entre comillas («No vendrás, gracias por pagar»), porque genera indignación inmediata y empatía con el protagonista.",
+      "Plantear un hábito enigmático sostenido durante años por amor abnegado (como pagar un piso vacío o fingir sordera), porque mantiene la intriga limpia a lo largo de quince minutos o más.",
+      "Desencadenar el giro mediante una conversación escuchada por casualidad, porque destapa la hipocresía de los allegados de forma directa y orgánica.",
+      "Cerrar la trama con una respuesta patrimonial contundente y digna (vender la propiedad o revocar un testamento), porque satisface el sentido de justicia del espectador sin caer en agresividad.",
+      "Incluir la lealtad protectora de un perro frente al cálculo frío de familiares, porque eleva la emoción sentimental y refuerza el contraste moral."
     ],
     "nuevo": [],
     "confirmado": [],
