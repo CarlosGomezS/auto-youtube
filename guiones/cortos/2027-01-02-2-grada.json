@@ -31,55 +31,95 @@
  "scenes": [
   {
    "narration": "Mi padre venía cada sábado a verme jugar al fútbol, y animaba al equipo contrario.",
-   "visual_query": "father football stands"
+   "visual_query": "father football stands",
+   "clips": [
+    "d:clips-2027-01-02-2-grada/001.mp4"
+   ]
   },
   {
    "narration": "Jugábamos contra los niños de la calle de al lado.",
-   "visual_query": "boys football"
+   "visual_query": "boys football",
+   "clips": [
+    "d:clips-2027-01-02-2-grada/002.mp4"
+   ]
   },
   {
    "narration": "Yo metía un gol, y mi padre se quedaba callado.",
-   "visual_query": "father serious"
+   "visual_query": "father serious",
+   "clips": [
+    "d:clips-2027-01-02-2-grada/003.mp4"
+   ]
   },
   {
    "narration": "Pero si Dani, el portero contrario, paraba un balón, mi padre se ponía a aplaudir.",
-   "visual_query": "goalkeeper boy"
+   "visual_query": "goalkeeper boy",
+   "clips": [
+    "d:clips-2027-01-02-2-grada/004.mp4"
+   ]
   },
   {
    "narration": "Yo volvía a casa enfadado, sin hablarle.",
-   "visual_query": "boy angry"
+   "visual_query": "boy angry",
+   "clips": [
+    "d:clips-2027-01-02-2-grada/005.mp4"
+   ]
   },
   {
    "narration": "Un día se lo pregunté llorando. ¿Por qué le aplaudes a él?",
-   "visual_query": "boy crying"
+   "visual_query": "boy crying",
+   "clips": [
+    "d:clips-2027-01-02-2-grada/006.mp4"
+   ]
   },
   {
    "narration": "Mi padre se agachó y me dijo: mira la grada.",
-   "visual_query": "father son"
+   "visual_query": "father son",
+   "clips": [
+    "d:clips-2027-01-02-2-grada/007.mp4"
+   ]
   },
   {
    "narration": "Habían venido los padres de todos. Los de Dani, no.",
-   "visual_query": "empty stands"
+   "visual_query": "empty stands",
+   "clips": [
+    "d:clips-2027-01-02-2-grada/008.mp4"
+   ]
   },
   {
    "narration": "A Dani lo cuidaba su abuela, que ya no podía salir de casa.",
-   "visual_query": "boy alone"
+   "visual_query": "boy alone",
+   "clips": [
+    "d:clips-2027-01-02-2-grada/009.mp4"
+   ]
   },
   {
    "narration": "A ti te aplaude mamá, me dijo. A él, si no aplaudo yo, no le aplaude nadie.",
-   "visual_query": "father tender"
+   "visual_query": "father tender",
+   "clips": [
+    "d:clips-2027-01-02-2-grada/010.mp4"
+   ]
   },
   {
    "narration": "El sábado siguiente, Dani paró mi mejor tiro. Y el primero en aplaudirle fui yo.",
-   "visual_query": "boys smiling"
+   "visual_query": "boys smiling",
+   "clips": [
+    "d:clips-2027-01-02-2-grada/011.mp4"
+   ]
   },
   {
    "narration": "Han pasado treinta años. Ahora juega mi padre, a la petanca.",
-   "visual_query": "old man petanque"
+   "visual_query": "old man petanque",
+   "clips": [
+    "d:clips-2027-01-02-2-grada/012.mp4"
+   ]
   },
   {
    "narration": "Y cada sábado vamos dos a aplaudirle: Dani y yo.",
-   "visual_query": "two men friends"
+   "visual_query": "two men friends",
+   "clips": [
+    "d:clips-2027-01-02-2-grada/013.mp4"
+   ]
   }
- ]
+ ],
+ "cover": "d:dibujos-2027-01-02-2-grada/portada.png"
 }
