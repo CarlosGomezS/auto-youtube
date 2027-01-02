@@ -1,6 +1,54 @@
 {
   "buffer": [
     {
+      "id": "6b3925b385d68a419ce18b78",
+      "updated": "2027-01-02T16:28:35.190Z",
+      "network": "tiktok",
+      "title": "por qué el socorrista vigilaba una playa vacía en enero",
+      "url": "https://tiktok.com/@unminparasentir/video/7726248133553851687",
+      "sent": "2027-01-02T16:30:22.167Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    },
+    {
+      "id": "6b3925586f411e80c727855b",
+      "updated": "2027-01-02T16:27:04.196Z",
+      "network": "instagram",
+      "title": "por qué el socorrista vigilaba una playa vacía en enero",
+      "url": "https://www.instagram.com/reel/DhszeuPBi1J/",
+      "sent": "2027-01-02T16:28:00.355Z"
+    },
+    {
+      "id": "6b3916ad4ded4d9c9196bba5",
+      "updated": "2027-01-02T15:24:29.584Z",
+      "network": "tiktok",
+      "title": "por qué mi padre animaba siempre al equipo contrario",
+      "url": "https://tiktok.com/@unminparasentir/video/7726231618293173543",
+      "sent": "2027-01-02T15:26:12.462Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    },
+    {
+      "id": "6b3916527dc5efb273dfa716",
+      "updated": "2027-01-02T15:22:58.651Z",
+      "network": "instagram",
+      "title": "por qué mi padre animaba siempre al equipo contrario",
+      "url": "https://www.instagram.com/reel/DhssJjfKPfr/",
+      "sent": "2027-01-02T15:23:55.481Z"
+    },
+    {
       "id": "6b37b9827dc5efb27343bb6f",
       "updated": "2027-01-02T07:26:42.182Z",
       "network": "tiktok",
@@ -1381,7 +1429,7 @@
       "averageTimeWatched": 3.97
     }
   ],
-  "buffer_fecha": "2027-01-02T15:18:33+00:00",
+  "buffer_fecha": "2027-01-02T17:11:39+00:00",
   "dias": {
     "2026-12-27": {
       "youtube": 863,
@@ -1419,7 +1467,7 @@
       "suscriptores": 2340
     },
     "2027-01-02": {
-      "youtube": 1064,
+      "youtube": 1176,
       "tiktok": 47,
       "instagram": 2216,
       "suscriptores": 2340
@@ -1542,12 +1590,12 @@
     "instagram:6GOtAs_DdpY": 1871,
     "instagram:toh_SfXCi_M": 1894,
     "instagram:znQput_ZmpI": 675,
-    "youtube:fDdDcXM5VDk": 8,
-    "youtube:rkvryFPNW04": 1365,
+    "youtube:fDdDcXM5VDk": 7,
+    "youtube:rkvryFPNW04": 1476,
     "instagram:rkvryFPNW04": 1569,
     "youtube:QFLpbaIa2JA": 696,
-    "youtube:Xv7MsGV-SUw": 25,
-    "youtube:rUT9_uxbi5c": 2,
+    "youtube:Xv7MsGV-SUw": 26,
+    "youtube:rUT9_uxbi5c": 1,
     "tiktok:rkvryFPNW04": 875,
     "tiktok:Xv7MsGV-SUw": 773,
     "tiktok:rUT9_uxbi5c": 1927,
@@ -1558,7 +1606,7 @@
     "youtube:HhGUjBDAITw": 0,
     "youtube:D97DalXc0Vk": 2
   },
-  "fecha": "2027-01-02T17:03:22+00:00",
+  "fecha": "2027-01-02T17:11:39+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -1644,7 +1692,7 @@
     "2027-01-02T01": 263.0,
     "2027-01-02T02": 59.0,
     "2027-01-02T17": 30.0,
-    "2027-01-02T18": 5.0
+    "2027-01-02T18": 117.0
   },
   "desconectadas": [],
   "avisados": {},
@@ -1983,12 +2031,12 @@
       "dia": "2027-01-01",
       "forma": "short",
       "vistas": 2051,
-      "cerrado": false
+      "cerrado": true
     },
     "rUT9_uxbi5c": {
       "dia": "2027-01-01",
       "forma": "short",
-      "vistas": 3655,
+      "vistas": 3654,
       "cerrado": false
     },
     "HhGUjBDAITw": {
