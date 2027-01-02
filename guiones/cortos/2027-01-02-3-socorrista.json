@@ -33,44 +33,72 @@
  "scenes": [
   {
    "narration": "Todo el pueblo se reía del socorrista que vigilaba en enero.",
-   "visual_query": "lifeguard tower winter beach"
+   "visual_query": "lifeguard tower winter beach",
+   "clips": [
+    "d:clips-2027-01-02-3-socorrista/001.mp4"
+   ]
   },
   {
    "narration": "Subía a la torre helada con abrigo, gorro y guantes, sin cobrar un céntimo.",
-   "visual_query": "man climbing wooden tower"
+   "visual_query": "man climbing wooden tower",
+   "clips": [
+    "d:clips-2027-01-02-3-socorrista/002.mp4"
+   ]
   },
   {
    "narration": "La orilla estaba desierta, pero él no apartaba la vista de las olas.",
-   "visual_query": "rough winter waves sea"
+   "visual_query": "rough winter waves sea",
+   "clips": [
+    "d:clips-2027-01-02-3-socorrista/003.mp4"
+   ]
   },
   {
    "narration": "Una mañana me acerqué a los pies de la madera para preguntarle qué hacía allí.",
-   "visual_query": "two men talking beach"
+   "visual_query": "two men talking beach",
+   "clips": [
+    "d:clips-2027-01-02-3-socorrista/004.mp4"
+   ]
   },
   {
    "narration": "Martín me señaló la orilla en silencio: a las ocho en punto llegaba don Antonio.",
-   "visual_query": "elderly man walking sand"
+   "visual_query": "elderly man walking sand",
+   "clips": [
+    "d:clips-2027-01-02-3-socorrista/005.mp4"
+   ]
   },
   {
    "narration": "Era un viudo de ochenta años que se bañaba en el mar como hacía con su mujer.",
-   "visual_query": "old man swimming sea"
+   "visual_query": "old man swimming sea",
+   "clips": [
+    "d:clips-2027-01-02-3-socorrista/006.mp4"
+   ]
   },
   {
    "narration": "El anciano creía que el ayuntamiento mantenía aquel puesto abierto todo el año.",
-   "visual_query": "binoculars on wooden railing"
+   "visual_query": "binoculars on wooden railing",
+   "clips": [
+    "d:clips-2027-01-02-3-socorrista/007.mp4"
+   ]
   },
   {
    "narration": "«No voy a dejar que se meta solo en ese frío», me susurró Martín.",
-   "visual_query": "older man warm smile"
+   "visual_query": "older man warm smile",
+   "clips": [
+    "d:clips-2027-01-02-3-socorrista/008.mp4"
+   ]
   },
   {
    "narration": "Desde aquel día, yo también bajo a las ocho con una toalla seca y otro café.",
-   "visual_query": "thermos pouring hot coffee"
+   "visual_query": "thermos pouring hot coffee",
+   "clips": [
+    "d:clips-2027-01-02-3-socorrista/009.mp4"
+   ]
   }
  ],
  "thumbnail_prompt": "Cinematic shot of an empty cold winter beach with a wooden lifeguard chair in the foreground, morning mist, photorealistic 8k.",
  "thumbnail_text": "«No se baña solo»",
  "field": "el último día en un oficio",
  "style": "conversacion",
- "apuesta": "Texto de Gemini sobre una idea de Claude, con «Por qué» y un gesto absurdo a la vista de todos. Más visitas que el del panadero a la misma edad, si lo que tira es el título"
+ "apuesta": "Texto de Gemini sobre una idea de Claude, con «Por qué» y un gesto absurdo a la vista de todos. Más visitas que el del panadero a la misma edad, si lo que tira es el título",
+ "cover": "d:dibujos-2027-01-02-3-socorrista/portada.png"
 }
