@@ -1419,7 +1419,7 @@
       "suscriptores": 2340
     },
     "2027-01-02": {
-      "youtube": 1054,
+      "youtube": 1059,
       "tiktok": 47,
       "instagram": 2216,
       "suscriptores": 2340
@@ -1533,7 +1533,7 @@
     "instagram:mJHbecR4K4Y": 1531,
     "instagram:eWUcmrcl0kw": 1152,
     "youtube:WRg6M3UiBoQ": 2,
-    "youtube:6GOtAs_DdpY": 96,
+    "youtube:6GOtAs_DdpY": 97,
     "youtube:toh_SfXCi_M": 23,
     "youtube:znQput_ZmpI": 17,
     "tiktok:6GOtAs_DdpY": 835,
@@ -1542,12 +1542,12 @@
     "instagram:6GOtAs_DdpY": 1871,
     "instagram:toh_SfXCi_M": 1894,
     "instagram:znQput_ZmpI": 675,
-    "youtube:fDdDcXM5VDk": 7,
-    "youtube:rkvryFPNW04": 1363,
+    "youtube:fDdDcXM5VDk": 8,
+    "youtube:rkvryFPNW04": 1365,
     "instagram:rkvryFPNW04": 1569,
-    "youtube:QFLpbaIa2JA": 696,
+    "youtube:QFLpbaIa2JA": 693,
     "youtube:Xv7MsGV-SUw": 26,
-    "youtube:rUT9_uxbi5c": 1,
+    "youtube:rUT9_uxbi5c": 2,
     "tiktok:rkvryFPNW04": 875,
     "tiktok:Xv7MsGV-SUw": 773,
     "tiktok:rUT9_uxbi5c": 1927,
@@ -1555,9 +1555,10 @@
     "instagram:Xv7MsGV-SUw": 1253,
     "instagram:rUT9_uxbi5c": 1726,
     "instagram:QFLpbaIa2JA": 2238,
-    "youtube:HhGUjBDAITw": 0
+    "youtube:HhGUjBDAITw": 0,
+    "youtube:D97DalXc0Vk": 0
   },
-  "fecha": "2027-01-02T16:22:35+00:00",
+  "fecha": "2027-01-02T16:33:26+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -1642,7 +1643,7 @@
     "2027-01-02T00": 55.0,
     "2027-01-02T01": 263.0,
     "2027-01-02T02": 59.0,
-    "2027-01-02T17": 25.0
+    "2027-01-02T17": 30.0
   },
   "desconectadas": [],
   "avisados": {},
@@ -1986,10 +1987,16 @@
     "rUT9_uxbi5c": {
       "dia": "2027-01-01",
       "forma": "short",
-      "vistas": 3654,
+      "vistas": 3655,
       "cerrado": false
     },
     "HhGUjBDAITw": {
+      "dia": "2027-01-02",
+      "forma": "short",
+      "vistas": 0,
+      "cerrado": false
+    },
+    "D97DalXc0Vk": {
       "dia": "2027-01-02",
       "forma": "short",
       "vistas": 0,
