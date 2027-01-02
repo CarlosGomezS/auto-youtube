@@ -1,17 +1,17 @@
 {
-  "fecha": "2027-01-02T17:19:14+00:00",
+  "fecha": "2027-01-02T17:27:03+00:00",
   "buffer_fecha": "2027-01-02T17:11:39+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
     "nombre": "Un Minuto para Sentir",
     "suscriptores": 2340,
-    "visitas": 2186
+    "visitas": 2943
   },
   "resumen": {
     "short": {
       "youtube": {
         "videos": 14,
-        "visitas": 3010,
+        "visitas": 3143,
         "mediana": 24.0,
         "likes": 106,
         "comments": 1,
@@ -40,8 +40,8 @@
     "long": {
       "youtube": {
         "videos": 2,
-        "visitas": 10,
-        "mediana": 5.0,
+        "visitas": 9,
+        "mediana": 4.5,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -86,7 +86,7 @@
       "suscriptores": 2340
     },
     "2027-01-02": {
-      "youtube": 1178,
+      "youtube": 1311,
       "tiktok": 47,
       "instagram": 2216,
       "suscriptores": 2340
@@ -94,7 +94,7 @@
   },
   "curva": {
     "17": 1591.0,
-    "18": 3068.0,
+    "18": 3201.0,
     "19": 3742.0,
     "20": 3085.5,
     "21": 2403.5,
@@ -122,321 +122,321 @@
     "short": {
       "youtube": {
         "9": {
-          "valor": -0.003,
+          "valor": -0.004,
           "partida": 0.05,
-          "audiencia": -0.005,
+          "audiencia": -0.007,
           "resultado": -0.048,
           "videos": 0
         },
         "10": {
-          "valor": -0.142,
+          "valor": -0.143,
           "partida": 0.05,
-          "audiencia": -0.192,
+          "audiencia": -0.193,
           "resultado": 0.0,
           "videos": 0
         },
         "11": {
-          "valor": -0.177,
+          "valor": -0.178,
           "partida": 0.1,
-          "audiencia": -0.272,
+          "audiencia": -0.273,
           "resultado": -0.005,
           "videos": 0
         },
         "12": {
-          "valor": -0.007,
+          "valor": -0.008,
           "partida": 0.2,
-          "audiencia": -0.195,
+          "audiencia": -0.197,
           "resultado": -0.012,
           "videos": 2
         },
         "13": {
-          "valor": 0.203,
+          "valor": 0.202,
           "partida": 0.45,
-          "audiencia": -0.301,
+          "audiencia": -0.302,
           "resultado": 0.054,
           "videos": 0
         },
         "14": {
-          "valor": 0.45,
+          "valor": 0.449,
           "partida": 0.45,
-          "audiencia": -0.202,
+          "audiencia": -0.203,
           "resultado": 0.202,
           "videos": 1
         },
         "15": {
-          "valor": 0.546,
+          "valor": 0.545,
           "partida": 0.3,
-          "audiencia": 0.077,
-          "resultado": 0.169,
+          "audiencia": 0.076,
+          "resultado": 0.17,
           "videos": 1
         },
         "16": {
-          "valor": 0.292,
+          "valor": 0.291,
           "partida": 0.25,
-          "audiencia": 0.031,
+          "audiencia": 0.029,
           "resultado": 0.011,
           "videos": 0
         },
         "17": {
-          "valor": 0.388,
+          "valor": 0.399,
           "partida": 0.4,
-          "audiencia": 0.115,
+          "audiencia": 0.125,
           "resultado": -0.126,
           "videos": 2
         },
         "18": {
-          "valor": 0.759,
+          "valor": 0.766,
           "partida": 0.65,
-          "audiencia": 0.283,
+          "audiencia": 0.29,
           "resultado": -0.174,
           "videos": 2
         },
         "19": {
-          "valor": 0.825,
+          "valor": 0.824,
           "partida": 0.6,
-          "audiencia": 0.284,
+          "audiencia": 0.283,
           "resultado": -0.059,
           "videos": 0
         },
         "20": {
-          "valor": 0.786,
+          "valor": 0.785,
           "partida": 0.6,
-          "audiencia": 0.186,
+          "audiencia": 0.185,
           "resultado": 0.0,
           "videos": 0
         },
         "21": {
-          "valor": 0.817,
+          "valor": 0.816,
           "partida": 0.65,
-          "audiencia": 0.167,
+          "audiencia": 0.166,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.602,
+          "valor": 0.601,
           "partida": 0.4,
-          "audiencia": 0.202,
+          "audiencia": 0.201,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.295,
+          "valor": 0.294,
           "partida": 0.1,
-          "audiencia": 0.195,
+          "audiencia": 0.194,
           "resultado": 0.0,
           "videos": 0
         }
       },
       "tiktok": {
         "9": {
-          "valor": -0.117,
+          "valor": -0.118,
           "partida": 0.05,
-          "audiencia": -0.005,
+          "audiencia": -0.007,
           "resultado": -0.162,
           "videos": 2
         },
         "10": {
-          "valor": -0.208,
+          "valor": -0.209,
           "partida": 0.05,
-          "audiencia": -0.192,
+          "audiencia": -0.193,
           "resultado": -0.066,
           "videos": 1
         },
         "11": {
-          "valor": -0.175,
+          "valor": -0.176,
           "partida": 0.1,
-          "audiencia": -0.272,
+          "audiencia": -0.273,
           "resultado": -0.003,
           "videos": 0
         },
         "12": {
-          "valor": 0.005,
+          "valor": 0.003,
           "partida": 0.2,
-          "audiencia": -0.195,
+          "audiencia": -0.197,
           "resultado": 0.0,
           "videos": 0
         },
         "13": {
-          "valor": 0.158,
+          "valor": 0.157,
           "partida": 0.45,
-          "audiencia": -0.301,
+          "audiencia": -0.302,
           "resultado": 0.009,
           "videos": 0
         },
         "14": {
-          "valor": 0.282,
+          "valor": 0.281,
           "partida": 0.45,
-          "audiencia": -0.202,
+          "audiencia": -0.203,
           "resultado": 0.033,
           "videos": 1
         },
         "15": {
-          "valor": 0.411,
+          "valor": 0.41,
           "partida": 0.3,
-          "audiencia": 0.077,
+          "audiencia": 0.076,
           "resultado": 0.034,
           "videos": 1
         },
         "16": {
-          "valor": 0.242,
+          "valor": 0.241,
           "partida": 0.25,
-          "audiencia": 0.031,
+          "audiencia": 0.029,
           "resultado": -0.039,
           "videos": 0
         },
         "17": {
-          "valor": 0.346,
+          "valor": 0.357,
           "partida": 0.4,
-          "audiencia": 0.115,
+          "audiencia": 0.125,
           "resultado": -0.169,
           "videos": 2
         },
         "18": {
-          "valor": 0.76,
+          "valor": 0.768,
           "partida": 0.65,
-          "audiencia": 0.283,
+          "audiencia": 0.29,
           "resultado": -0.173,
           "videos": 2
         },
         "19": {
-          "valor": 0.833,
+          "valor": 0.831,
           "partida": 0.6,
-          "audiencia": 0.284,
+          "audiencia": 0.283,
           "resultado": -0.051,
           "videos": 0
         },
         "20": {
-          "valor": 0.786,
+          "valor": 0.785,
           "partida": 0.6,
-          "audiencia": 0.186,
+          "audiencia": 0.185,
           "resultado": 0.0,
           "videos": 0
         },
         "21": {
-          "valor": 0.817,
+          "valor": 0.816,
           "partida": 0.65,
-          "audiencia": 0.167,
+          "audiencia": 0.166,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.602,
+          "valor": 0.601,
           "partida": 0.4,
-          "audiencia": 0.202,
+          "audiencia": 0.201,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.295,
+          "valor": 0.294,
           "partida": 0.1,
-          "audiencia": 0.195,
+          "audiencia": 0.194,
           "resultado": 0.0,
           "videos": 0
         }
       },
       "instagram": {
         "9": {
-          "valor": 0.046,
+          "valor": 0.045,
           "partida": 0.05,
-          "audiencia": -0.005,
+          "audiencia": -0.007,
           "resultado": 0.002,
           "videos": 1
         },
         "10": {
-          "valor": -0.142,
+          "valor": -0.144,
           "partida": 0.05,
-          "audiencia": -0.192,
+          "audiencia": -0.193,
           "resultado": -0.0,
           "videos": 1
         },
         "11": {
-          "valor": -0.174,
+          "valor": -0.175,
           "partida": 0.1,
-          "audiencia": -0.272,
+          "audiencia": -0.273,
           "resultado": -0.001,
           "videos": 0
         },
         "12": {
-          "valor": 0.005,
+          "valor": 0.003,
           "partida": 0.2,
-          "audiencia": -0.195,
+          "audiencia": -0.197,
           "resultado": 0.0,
           "videos": 0
         },
         "13": {
-          "valor": 0.155,
+          "valor": 0.154,
           "partida": 0.45,
-          "audiencia": -0.301,
+          "audiencia": -0.302,
           "resultado": 0.006,
           "videos": 0
         },
         "14": {
-          "valor": 0.279,
+          "valor": 0.278,
           "partida": 0.45,
-          "audiencia": -0.202,
+          "audiencia": -0.203,
           "resultado": 0.03,
           "videos": 1
         },
         "15": {
-          "valor": 0.426,
+          "valor": 0.424,
           "partida": 0.3,
-          "audiencia": 0.077,
+          "audiencia": 0.076,
           "resultado": 0.049,
           "videos": 1
         },
         "16": {
-          "valor": 0.317,
+          "valor": 0.315,
           "partida": 0.25,
-          "audiencia": 0.031,
+          "audiencia": 0.029,
           "resultado": 0.036,
           "videos": 0
         },
         "17": {
-          "valor": 0.556,
+          "valor": 0.567,
           "partida": 0.4,
-          "audiencia": 0.115,
+          "audiencia": 0.125,
           "resultado": 0.041,
           "videos": 2
         },
         "18": {
-          "valor": 0.919,
+          "valor": 0.926,
           "partida": 0.65,
-          "audiencia": 0.283,
+          "audiencia": 0.29,
           "resultado": -0.014,
           "videos": 2
         },
         "19": {
-          "valor": 0.871,
+          "valor": 0.87,
           "partida": 0.6,
-          "audiencia": 0.284,
+          "audiencia": 0.283,
           "resultado": -0.013,
           "videos": 0
         },
         "20": {
-          "valor": 0.786,
+          "valor": 0.785,
           "partida": 0.6,
-          "audiencia": 0.186,
+          "audiencia": 0.185,
           "resultado": 0.0,
           "videos": 0
         },
         "21": {
-          "valor": 0.817,
+          "valor": 0.816,
           "partida": 0.65,
-          "audiencia": 0.167,
+          "audiencia": 0.166,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.602,
+          "valor": 0.601,
           "partida": 0.4,
-          "audiencia": 0.202,
+          "audiencia": 0.201,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.295,
+          "valor": 0.294,
           "partida": 0.1,
-          "audiencia": 0.195,
+          "audiencia": 0.194,
           "resultado": 0.0,
           "videos": 0
         }
@@ -445,107 +445,107 @@
     "long": {
       "youtube": {
         "9": {
-          "valor": 0.045,
+          "valor": 0.043,
           "partida": 0.05,
-          "audiencia": -0.005,
+          "audiencia": -0.007,
           "resultado": 0.0,
           "videos": 0
         },
         "10": {
-          "valor": -0.142,
+          "valor": -0.143,
           "partida": 0.05,
-          "audiencia": -0.192,
+          "audiencia": -0.193,
           "resultado": 0.0,
           "videos": 0
         },
         "11": {
-          "valor": -0.172,
+          "valor": -0.173,
           "partida": 0.1,
-          "audiencia": -0.272,
+          "audiencia": -0.273,
           "resultado": 0.0,
           "videos": 0
         },
         "12": {
-          "valor": 0.009,
+          "valor": 0.007,
           "partida": 0.2,
-          "audiencia": -0.195,
+          "audiencia": -0.197,
           "resultado": 0.004,
           "videos": 0
         },
         "13": {
-          "valor": 0.161,
+          "valor": 0.159,
           "partida": 0.45,
-          "audiencia": -0.301,
-          "resultado": 0.012,
+          "audiencia": -0.302,
+          "resultado": 0.011,
           "videos": 1
         },
         "14": {
-          "valor": 0.253,
+          "valor": 0.251,
           "partida": 0.45,
-          "audiencia": -0.202,
+          "audiencia": -0.203,
           "resultado": 0.004,
           "videos": 0
         },
         "15": {
-          "valor": 0.377,
+          "valor": 0.376,
           "partida": 0.3,
-          "audiencia": 0.077,
+          "audiencia": 0.076,
           "resultado": 0.0,
           "videos": 0
         },
         "16": {
           "valor": 0.275,
           "partida": 0.25,
-          "audiencia": 0.031,
+          "audiencia": 0.029,
           "resultado": -0.005,
           "videos": 0
         },
         "17": {
-          "valor": 0.5,
+          "valor": 0.513,
           "partida": 0.4,
-          "audiencia": 0.115,
-          "resultado": -0.015,
+          "audiencia": 0.125,
+          "resultado": -0.013,
           "videos": 1
         },
         "18": {
-          "valor": 0.927,
+          "valor": 0.936,
           "partida": 0.65,
-          "audiencia": 0.283,
+          "audiencia": 0.29,
           "resultado": -0.005,
           "videos": 0
         },
         "19": {
-          "valor": 0.884,
+          "valor": 0.883,
           "partida": 0.6,
-          "audiencia": 0.284,
+          "audiencia": 0.283,
           "resultado": 0.0,
           "videos": 0
         },
         "20": {
-          "valor": 0.786,
+          "valor": 0.785,
           "partida": 0.6,
-          "audiencia": 0.186,
+          "audiencia": 0.185,
           "resultado": 0.0,
           "videos": 0
         },
         "21": {
-          "valor": 0.817,
+          "valor": 0.816,
           "partida": 0.65,
-          "audiencia": 0.167,
+          "audiencia": 0.166,
           "resultado": 0.0,
           "videos": 0
         },
         "22": {
-          "valor": 0.602,
+          "valor": 0.601,
           "partida": 0.4,
-          "audiencia": 0.202,
+          "audiencia": 0.201,
           "resultado": 0.0,
           "videos": 0
         },
         "23": {
-          "valor": 0.295,
+          "valor": 0.294,
           "partida": 0.1,
-          "audiencia": 0.195,
+          "audiencia": 0.194,
           "resultado": 0.0,
           "videos": 0
         }
@@ -862,7 +862,7 @@
   ],
   "observa": {
     "videos": 13,
-    "visitas": 26399,
+    "visitas": 26531,
     "gestos": 787,
     "comentarios": 4,
     "curvas": 2,
@@ -981,7 +981,7 @@
   },
   "pedidos": {},
   "voz": {
-    "usadas": 3,
+    "usadas": 4,
     "tope": 20,
     "agotada": false
   },
@@ -1033,7 +1033,7 @@
           6
         ],
         "historia": [
-          0.429,
+          0.432,
           1
         ]
       },
@@ -1075,7 +1075,7 @@
           1
         ],
         "trenes y viajes": [
-          0.429,
+          0.432,
           1
         ]
       },
@@ -1101,13 +1101,13 @@
           2
         ],
         "piano y chelo": [
-          0.843,
+          0.846,
           2
         ]
       },
       "mecanismo": {
         "alguien hace algo raro a la vista": [
-          -0.129,
+          -0.128,
           10
         ],
         "otra cosa": [
@@ -1125,7 +1125,7 @@
           2
         ],
         "empieza por «Por qué»": [
-          0.843,
+          0.846,
           2
         ]
       },
@@ -1135,7 +1135,7 @@
           2
         ],
         "título de más de 10 palabras": [
-          -0.275,
+          -0.274,
           9
         ]
       },
@@ -1149,7 +1149,7 @@
           4
         ],
         "una escena": [
-          -0.048,
+          -0.045,
           2
         ]
       },
@@ -1179,13 +1179,13 @@
           1
         ],
         "parejas": [
-          0.429,
+          0.432,
           1
         ]
       },
       "duracion": {
         "más de 45 segundos": [
-          -0.027,
+          -0.026,
           11
         ]
       },
@@ -1199,13 +1199,13 @@
           4
         ],
         "a mediodía": [
-          0.843,
+          0.846,
           2
         ]
       },
       "dia": {
         "entre semana": [
-          -0.027,
+          -0.026,
           11
         ]
       }
@@ -1213,103 +1213,103 @@
     "long": {
       "style": {
         "secreto": [
-          -0.056,
+          -0.047,
           1
         ],
         "segunda_oportunidad": [
-          0.045,
+          0.04,
           1
         ]
       },
       "field": {
         "padres e hijas": [
-          -0.056,
+          -0.047,
           1
         ],
         "hermanas": [
-          0.045,
+          0.04,
           1
         ]
       },
       "sound": {
         "arpa y chelo": [
-          -0.056,
+          -0.047,
           1
         ],
         "celesta y cuerdas": [
-          0.045,
+          0.04,
           1
         ]
       },
       "mecanismo": {
         "otra cosa": [
-          -0.056,
+          -0.047,
           1
         ],
         "alguien hace algo raro a la vista": [
-          0.045,
+          0.04,
           1
         ]
       },
       "titulo": {
         "nombra a una persona o un objeto": [
-          -0.056,
+          -0.047,
           1
         ],
         "otro comienzo": [
-          0.045,
+          0.04,
           1
         ]
       },
       "titulo_largo": {
         "título de más de 10 palabras": [
-          -0.008,
+          -0.006,
           2
         ]
       },
       "arranque": {
         "una escena": [
-          -0.056,
+          -0.047,
           1
         ],
         "una costumbre extraña": [
-          0.045,
+          0.04,
           1
         ]
       },
       "protagonista": {
         "hijos": [
-          -0.056,
+          -0.047,
           1
         ],
         "hermanos": [
-          0.045,
+          0.04,
           1
         ]
       },
       "duracion": {
         "más de 45 segundos": [
-          -0.056,
+          -0.047,
           1
         ],
         "de 35 a 45 segundos": [
-          0.045,
+          0.04,
           1
         ]
       },
       "hora": {
         "por la tarde": [
-          -0.056,
+          -0.047,
           1
         ],
         "a mediodía": [
-          0.045,
+          0.04,
           1
         ]
       },
       "dia": {
         "entre semana": [
-          -0.008,
+          -0.006,
           2
         ]
       }
@@ -1713,7 +1713,7 @@
       "text": "Mi padre venía cada sábado a verme jugar al fútbol, y animaba al equipo contrario. Jugábamos contra los niños de la calle de al lado. Yo metía un gol, y mi padre se quedaba callado. Pero si Dani, el portero contrario, paraba un balón, mi padre se ponía a aplaudir. Yo volvía a casa enfadado, sin hablarle. Un día se lo pregunté llorando. ¿Por qué le aplaudes a él? Mi padre se agachó y me dijo: mira la grada. Habían venido los padres de todos. Los de Dani, no. A Dani lo cuidaba su abuela, que ya no podía salir de casa. A ti te aplaude mamá, me dijo. A él, si no aplaudo yo, no le aplaude nadie. El sábado siguiente, Dani paró mi mejor tiro. Y el primero en aplaudirle fui yo. Han pasado treinta años. Ahora juega mi padre, a la petanca. Y cada sábado vamos dos a aplaudirle: Dani y yo.",
       "networks": {
         "youtube": {
-          "days": 0.08,
+          "days": 0.09,
           "views": 0,
           "likes": 0,
           "comments": 0,
@@ -1779,13 +1779,13 @@
       "networks": {
         "youtube": {
           "days": 1.12,
-          "views": 686,
+          "views": 696,
           "likes": 13,
           "comments": 0,
           "sent": "2027-01-01T14:32:08Z",
           "public": true,
           "url": "https://youtu.be/QFLpbaIa2JA",
-          "mark": 1.716
+          "mark": 1.728
         },
         "tiktok": {
           "days": 1.1,
@@ -1827,7 +1827,7 @@
         "hora": "a mediodía",
         "dia": "entre semana"
       },
-      "score": 1.716,
+      "score": 1.728,
       "form": "short"
     },
     {
@@ -1846,7 +1846,7 @@
       "text": "Con siete años, pedí a los Reyes unas botas del número cuarenta y tres. Solo eso. Lo escribí dos veces, para que no hubiera dudas. Mis padres leyeron la carta y creyeron que era una broma. «¿No prefieres una muñeca?», me preguntó mi padre. Yo le dije que no. La mañana de Reyes, debajo del árbol, había una muñeca. Y yo me eché a llorar. «Pero, hija, si es preciosa», me dijo mi padre, sin entender nada. «Es que las botas no eran para mí, papá. Eran para ti.» Mi padre barría las calles del pueblo de madrugada, aunque nevara. En casa siempre decía que no pasaba frío. Pero yo veía cada noche sus calcetines empapados, secándose junto a la estufa. Nunca había visto llorar a mi padre. Hasta ese día. Aquella misma semana fuimos juntos a por las botas. Han pasado veinte años, y todavía las guarda, con la muñeca dentro.",
       "networks": {
         "youtube": {
-          "days": 0.88,
+          "days": 0.89,
           "views": 2,
           "likes": 0,
           "comments": 0,
@@ -1980,7 +1980,7 @@
       "networks": {
         "youtube": {
           "days": 1.17,
-          "views": 1363,
+          "views": 1486,
           "likes": 49,
           "comments": 0,
           "sent": "2027-01-01T13:19:48Z",
@@ -2050,14 +2050,14 @@
       "text": "Remedios llama cada noche a la pared que ella misma mandó levantar. Lo que se dijeron las hermanas el día del entierro. Cómo se vive diecinueve años en media casa. Llega Noa con un papel que tienen que firmar las dos. Noa oye los golpes a un lado de la pared, y luego al otro. Noa mide la casa, y las cuentas no salen. El albañil cuenta lo que juró dos veces no contar. Cada hermana le confiesa a Noa lo que calló aquel día. Noa y Fermín abren la pared, y dan las diez. Lo que se dijeron, y lo que hicieron con la pared.",
       "networks": {
         "youtube": {
-          "days": 1.19,
-          "views": 8,
+          "days": 1.2,
+          "views": 7,
           "likes": 0,
           "comments": 0,
           "sent": "2027-01-01T12:40:04Z",
           "public": true,
           "url": "https://youtu.be/fDdDcXM5VDk",
-          "mark": 0.182
+          "mark": 0.159
         }
       },
       "style": "segunda_oportunidad",
@@ -2073,7 +2073,7 @@
         "hora": "a mediodía",
         "dia": "entre semana"
       },
-      "score": 0.182,
+      "score": 0.159,
       "form": "long"
     },
     {
@@ -2093,7 +2093,7 @@
       "text": "Cada lunes, antes de irse con el camión, a mi padre le faltaba un zapato. Y cada lunes le echaba la culpa al perro. Mi padre pasaba toda la semana fuera, y yo tenía siete años. Lo buscaba debajo de la cama, detrás del sofá y hasta dentro del horno. Yo le ayudaba muy serio. Y así se quedaba conmigo una hora más. Nunca le dije que el zapato lo escondía yo. El pobre perro cargó con la culpa toda su vida. Treinta años después, por fin, se lo confesé. Él se echó a reír. «Estaba siempre en el cesto de tu ropa, hijo.» «Lo encontraba a la primera.» «Pero era la única hora de la semana que no quería que se acabara.» Ayer fui a verle. Y, cuando me iba, me faltaba un zapato.",
       "networks": {
         "youtube": {
-          "days": 2.01,
+          "days": 2.02,
           "views": 17,
           "likes": 2,
           "comments": 0,
@@ -2162,7 +2162,7 @@
       "text": "Mi madre me llamaba todos los días porque no sabía poner la tele. «El botón verde, mamá», le repetía yo, cada vez con menos paciencia. Y al día siguiente se le había vuelto a olvidar. Un martes salí antes del trabajo y fui a verla sin avisar. No estaba en casa. La encontré en el centro de mayores, delante de un ordenador. Era la profesora. Enseñaba a los demás a hacer videollamadas. Me quedé en la puerta sin saber qué decir. Al verme, se puso colorada como una niña. «Si te llamo solo para hablar, siempre tienes prisa», me dijo. «Pero si no sé poner la tele, te quedas conmigo hasta que se enciende.» Ahora la llamo yo todas las noches. «Mamá, se me ha vuelto a olvidar cómo se hacían tus lentejas.»",
       "networks": {
         "youtube": {
-          "days": 2.03,
+          "days": 2.04,
           "views": 23,
           "likes": 3,
           "comments": 0,
@@ -2231,7 +2231,7 @@
       "text": "Cada noche, a las nueve, mi vecina llamaba a mi puerta para quejarse del ruido. Y yo vivía solo y en silencio, desde que murió mi mujer. «Arrastra usted los muebles», me decía muy seria. Yo le juraba que no, y acabábamos hablando un buen rato en la escalera. Algunas noches, era la única voz que yo oía en todo el día. Un invierno caí enfermo, y no pude levantarme a abrir. Ella no se marchó. Buscó ayuda, entró y me trajo un caldo caliente. Le pregunté, por fin, qué ruido era ese que tanto le molestaba. «Ninguno», me dijo. «Antes les oía reír a los dos. Y de pronto dejé de oír nada.» «Lo que no me dejaba dormir era su silencio.» Ahora es ella la que apenas hace ruido. Y cada noche, a las nueve, bajo yo a quejarme.",
       "networks": {
         "youtube": {
-          "days": 2.05,
+          "days": 2.06,
           "views": 96,
           "likes": 3,
           "comments": 0,
@@ -2241,7 +2241,7 @@
           "mark": -0.077
         },
         "tiktok": {
-          "days": 2.0,
+          "days": 2.1,
           "views": 835,
           "sent": "2026-12-31T16:10:03.256Z",
           "updated": "2027-01-02T07:26:42.182Z",
@@ -2254,7 +2254,7 @@
           "mark": 0.438
         },
         "instagram": {
-          "days": 2.0,
+          "days": 2.1,
           "views": 1871,
           "sent": "2026-12-31T16:14:34.887Z",
           "updated": "2027-01-02T13:50:51.727Z",
@@ -2302,14 +2302,14 @@
       "text": "Silvia presenta a su padre como el señor que limpia, y Amador no la corrige. Quién es Amador, y lo que su hija ha conseguido. Lo que pasó aquel sábado de octubre. Amador vuelve el lunes con una factura y empieza a tratar de usted a su hija. El niño repite la mentira, y a Amador deja de hacerle gracia. Silvia le recuerda quién fue el primero que mintió. Lo que Silvia no le había contado a nadie, y lo que él sí vio. Doña Elvira llama a Amador, y resulta que sabía la verdad desde el primer minuto. Mateo tiene que llevar a alguien al colegio, y elige. Silvia le pasa la cuenta a su padre, y él la paga a plazos.",
       "networks": {
         "youtube": {
-          "days": 2.05,
+          "days": 2.06,
           "views": 2,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-31T16:02:16Z",
           "public": true,
           "url": "https://youtu.be/WRg6M3UiBoQ",
-          "mark": -0.223
+          "mark": -0.189
         }
       },
       "style": "secreto",
@@ -2325,7 +2325,7 @@
         "hora": "por la tarde",
         "dia": "entre semana"
       },
-      "score": -0.223,
+      "score": -0.189,
       "form": "long"
     },
     {
@@ -2344,7 +2344,7 @@
       "text": "Mi maestra escribía mal aquella suma muy fácil, y los demás niños se reían. En aquella clase yo era el único que nunca abría la boca delante de nadie. Cada mañana ella cometía el mismo fallo absurdo con los números. Y cada mañana yo bajaba la mirada para no ver las risas de los demás. Hasta que un día no pude aguantar más y dije el resultado correcto en voz alta. Fueron mis primeras palabras en todo el curso escolar. Ella se giró despacio y me miró con los ojos llenos de lágrimas. Aquel error nunca fue un despiste; lo hacía solo para que yo me atreviera a hablar. Hoy soy yo el que enseña en esa misma escuela. Tengo una alumna que nunca habla. Y hoy, al llegar a la pizarra, me he equivocado a propósito.",
       "networks": {
         "youtube": {
-          "days": 2.24,
+          "days": 2.25,
           "views": 14,
           "likes": 2,
           "comments": 0,
@@ -2354,7 +2354,7 @@
           "mark": -1.485
         },
         "tiktok": {
-          "days": 2.3,
+          "days": 2.4,
           "views": 1029,
           "sent": "2026-12-31T09:01:57.265Z",
           "updated": "2027-01-02T07:26:42.182Z",
@@ -2412,7 +2412,7 @@
       "text": "Mi abuela soltaba un cable oculto de la vieja radio mientras mi abuelo dormía profundamente en la cama. Al amanecer ella decía que ya no sonaba, y él la desmontaba muy serio sobre la mesa. Yo la pillé una madrugada con las manos torpes junto al aparato de madera. Mi abuelo había sido electricista toda la vida, y desde que se jubiló se sentía inútil. Con cada soldadura recuperaba el pulso firme y el brillo exacto de su juventud. Años después se lo conté sonriendo despacio frente a un café caliente en la cocina. Él me miró con calma y me dijo que ya lo sabía desde el primer día de todos. Callaba porque le gustaba verla tan contenta al llevársela arreglada cada mañana.",
       "networks": {
         "youtube": {
-          "days": 2.24,
+          "days": 2.25,
           "views": 374,
           "likes": 16,
           "comments": 1,
@@ -2480,7 +2480,7 @@
       "text": "El abuelo de Alba oía perfectamente, y llevaba un audífono. Se lo ponía cada mañana, y salía a la calle tan orgulloso. Su mujer decía que era una tontería de viejo. Alba tenía seis años, y a ella sí le hacía falta uno. Pero no quería ponérselo, porque en el colegio la miraban raro. Una tarde, su abuelo fue a buscarla y le enseñó la oreja. Mira, Alba, le dijo. Yo también llevo uno. Ahora somos iguales. Desde aquel día se lo puso siempre, para parecerse a él. De mayor descubrió que el de su abuelo estaba apagado. Lo llevó quince años solo para que su nieta no se sintiera distinta. Ahora el abuelo se ha quedado sordo de verdad. Le daba tanta vergüenza ponerse el audífono que no quería salir de casa. Así que Alba se sentó a su lado y le enseñó el suyo. Mira, abuelo, le dijo ella. Ahora somos iguales.",
       "networks": {
         "youtube": {
-          "days": 2.39,
+          "days": 2.4,
           "views": 5,
           "likes": 0,
           "comments": 0,
