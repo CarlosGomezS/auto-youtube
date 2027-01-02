@@ -41,7 +41,7 @@
     "manuel"
    ],
    "dibujo": "The old man with the grey flat cap and the worn brown coat entering the shop, cold red nose, shy polite face, glass door and blue early morning street behind, small traditional neighbourhood bakery with shelves of golden bread behind, warm morning light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
-   "movimiento": "The old man looks around slowly, shy. One single slow gentle gesture. Lips stay pressed together all the time."
+   "movimiento": "The old man's eyes look slowly to one side, shy. Only the face moves. Arms and hands stay down and completely still, no hands appear. Mouth closed, lips pressed together all the time."
   },
   {
    "quien": [
@@ -71,7 +71,7 @@
     "manuel"
    ],
    "dibujo": "Portrait of the old man with the grey flat cap and the worn brown coat, chin up, proud dignified face, serious, small traditional neighbourhood bakery with shelves of golden bread behind, warm morning light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
-   "movimiento": "The old man lifts his chin slowly, proud. One single slow gentle gesture. Lips stay pressed together all the time."
+   "movimiento": "The old man's eyes become proud and his chin rises very slightly. Only the face moves. Arms and hands stay down and completely still, no hands appear. Mouth closed, lips pressed together all the time."
   },
   {
    "quien": [
@@ -84,15 +84,15 @@
    "quien": [
     "ayudante"
    ],
-   "dibujo": "The young man with the ginger hair and the mint green t-shirt very surprised and moved, looking down at a cut loaf of bread on a wooden board, the crust black and the inside white and fluffy, steam rising, old traditional bakery workshop with a wood-fired oven glowing behind, warm light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
-   "movimiento": "The young man's eyes open wider, surprised, and then he smiles softly. One single slow gentle gesture. Lips stay pressed together all the time."
+   "dibujo": "The young man with the ginger hair and the mint green t-shirt deeply moved, soft tender closed-mouth smile, looking down at a cut loaf of bread on a wooden board, the crust black and the inside white and fluffy, steam rising, old traditional bakery workshop with a wood-fired oven glowing behind, warm light. Close-up, chest up, mouth completely closed, smiling lips gently sealed, both eyes visible, no other people, arms down, no hands visible.",
+   "movimiento": "The young man's small smile grows slowly, moved, eyes on the bread. Only the face moves. Arms and hands stay down and completely still, no hands appear. Mouth closed, lips pressed together all the time."
   },
   {
    "quien": [
     "adulto"
    ],
    "dibujo": "The grown baker with the ginger beard and the burgundy apron looking down at a wooden board with one single burnt dark loaf of bread on it, tender proud smile, shining eyes, old traditional bakery workshop with a wood-fired oven glowing behind, warm light. Close-up, chest up, closed mouths, lips gently sealed, both eyes visible, no other people, no hands visible.",
-   "movimiento": "The baker looks down at the loaf and smiles slowly, moved. One single slow gentle gesture. Lips stay pressed together all the time."
+   "movimiento": "The baker's small smile grows slowly, moved. Only the face moves. Arms and hands stay down and completely still, no hands appear. Mouth closed, lips pressed together all the time."
   }
  ]
 }
