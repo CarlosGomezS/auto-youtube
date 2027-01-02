@@ -154,3 +154,6 @@ rellena con dibujos quietos: antes, menos escenas y cada clip cubriendo más fra
 - 2/1: «surprised» en `dibujo` abre la boca, y «holding back a laugh» enseña los dientes. Pedir «deeply moved, tender closed-mouth smile» o «amused small smile».
 - 2/1: dos turnos del mismo plan no van a la vez (el segundo espera, y un tercero echa al segundo). Para repetir clips sin esperar: copiar el plan como NOMBRE-b, subir sus dibujos a la rama `dibujos-NOMBRE-b` y lanzar ese.
 - 2/1, tiempos: clip de 21 fotogramas, de 15 a 25 min; dibujo, 12-15.
+- **Largos del 2/1, a medias, para el 3/1:** «palillos» (`2027-01-02-1-palillos`) y «ahorros» (`2027-01-02-2-ahorros`) tienen el guion escrito, los personajes revisados y los dibujos haciéndose desde las 17:41 del 2/1
+  (ramas `dibujos-…`). La noche del 2 al 3 NO se escriben otros largos: se miran esos dibujos, se repiten los malos y se pasa a los clips, después de los 4 cortos.
+- 2/1: a los 2 cortos de Gemini con título «Por qué…» del 1/1 les fue mucho mejor en YouTube (1.270 y 674 visitas al día siguiente) que a los otros (25 y 2). Puede ser el título, la hora o casualidad: seguir mirándolo.
