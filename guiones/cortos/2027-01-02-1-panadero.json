@@ -32,48 +32,79 @@
  "scenes": [
   {
    "narration": "Mi maestro quemaba a propósito una barra de pan cada mañana.",
-   "visual_query": "baker shovel oven bread"
+   "visual_query": "baker shovel oven bread",
+   "clips": [
+    "d:clips-2027-01-02-1-panadero/001.mp4"
+   ]
   },
   {
    "narration": "Yo era su joven ayudante y creía que aquello era un descuido.",
-   "visual_query": "young baker assistant dough"
+   "visual_query": "young baker assistant dough",
+   "clips": [
+    "d:clips-2027-01-02-1-panadero/002.mp4"
+   ]
   },
   {
    "narration": "A las siete entraba don Manuel, arropado en su abrigo gastado.",
-   "visual_query": "elderly man wool coat"
+   "visual_query": "elderly man wool coat",
+   "clips": [
+    "d:clips-2027-01-02-1-panadero/003.mp4"
+   ]
   },
   {
    "narration": "Sacaba un puñado de monedas con la vergüenza de quien no llega a fin de mes.",
-   "visual_query": "hands counting small coins"
+   "visual_query": "hands counting small coins",
+   "clips": [
+    "d:clips-2027-01-02-1-panadero/004.mp4"
+   ]
   },
   {
    "narration": "Pero mi maestro retiraba las monedas y le entregaba la pieza chamuscada.",
-   "visual_query": "hand offering burnt bread"
+   "visual_query": "hand offering burnt bread",
+   "clips": [
+    "d:clips-2027-01-02-1-panadero/005.mp4"
+   ]
   },
   {
    "narration": "«Esta la tengo que tirar a la basura; me hace un favor llevándosela».",
-   "visual_query": "wrapping bread brown paper"
+   "visual_query": "wrapping bread brown paper",
+   "clips": [
+    "d:clips-2027-01-02-1-panadero/006.mp4"
+   ]
   },
   {
    "narration": "Porque don Manuel nunca habría aceptado una limosna.",
-   "visual_query": "proud old man"
+   "visual_query": "proud old man",
+   "clips": [
+    "d:clips-2027-01-02-1-panadero/007.mp4"
+   ]
   },
   {
    "narration": "El viejo la aceptaba sonriendo, con la dignidad del cliente y no del necesitado.",
-   "visual_query": "elderly man walking street"
+   "visual_query": "elderly man walking street",
+   "clips": [
+    "d:clips-2027-01-02-1-panadero/008.mp4"
+   ]
   },
   {
    "narration": "Tras la corteza negra, el pan por dentro siempre olía a tierno.",
-   "visual_query": "breaking warm crusty bread"
+   "visual_query": "breaking warm crusty bread",
+   "clips": [
+    "d:clips-2027-01-02-1-panadero/009.mp4"
+   ]
   },
   {
    "narration": "Hoy el obrador es mío, y sigo carbonizando una corteza cada madrugada.",
-   "visual_query": "baker sliding bread oven"
+   "visual_query": "baker sliding bread oven",
+   "clips": [
+    "d:clips-2027-01-02-1-panadero/010.mp4"
+   ]
   }
  ],
  "thumbnail_prompt": "Cinematic close-up of a baker's flour-covered hands holding a loaf of bread with one dark burnt side, warm morning lighting in an old bakery, highly detailed",
  "thumbnail_text": "«Me hace un favor»",
  "field": "promesas cumplidas",
  "style": "conversacion",
- "apuesta": "Texto de Gemini sobre una idea de Claude (con una frase añadida para que se entienda), sin «Por qué». Un comerciante que cuida a un cliente sin que se note, como el camarero de ayer: más me gusta por visita que el de la grada"
+ "apuesta": "Texto de Gemini sobre una idea de Claude (con una frase añadida para que se entienda), sin «Por qué». Un comerciante que cuida a un cliente sin que se note, como el camarero de ayer: más me gusta por visita que el de la grada",
+ "cover": "d:dibujos-2027-01-02-1-panadero/portada.png"
 }
