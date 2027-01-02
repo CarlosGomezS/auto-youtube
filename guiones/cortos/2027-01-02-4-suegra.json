@@ -31,59 +31,102 @@
  "scenes": [
   {
    "narration": "Mi suegra venía a comer cada domingo, y siempre decía que yo cocinaba fatal.",
-   "visual_query": "mother in law lunch"
+   "visual_query": "mother in law lunch",
+   "clips": [
+    "d:clips-2027-01-02-4-suegra/001.mp4"
+   ]
   },
   {
    "narration": "A las lentejas les faltaba sal, y la paella siempre estaba pasada.",
-   "visual_query": "old lady disgusted"
+   "visual_query": "old lady disgusted",
+   "clips": [
+    "d:clips-2027-01-02-4-suegra/002.mp4"
+   ]
   },
   {
    "narration": "Mi mujer me miraba fijamente, para que no le contestara.",
-   "visual_query": "woman look"
+   "visual_query": "woman look",
+   "clips": [
+    "d:clips-2027-01-02-4-suegra/003.mp4"
+   ]
   },
   {
    "narration": "Y al marcharse, siempre me pedía las sobras. Son para el perro, decía.",
-   "visual_query": "old lady container"
+   "visual_query": "old lady container",
+   "clips": [
+    "d:clips-2027-01-02-4-suegra/004.mp4"
+   ]
   },
   {
    "narration": "Yo se las daba mordiéndome la lengua.",
-   "visual_query": "man annoyed"
+   "visual_query": "man annoyed",
+   "clips": [
+    "d:clips-2027-01-02-4-suegra/005.mp4"
+   ]
   },
   {
    "narration": "Un martes fui a su casa a arreglarle un grifo, y busqué al perro.",
-   "visual_query": "man looking"
+   "visual_query": "man looking",
+   "clips": [
+    "d:clips-2027-01-02-4-suegra/006.mp4"
+   ]
   },
   {
    "narration": "Allí no había ningún perro.",
-   "visual_query": "man surprised"
+   "visual_query": "man surprised",
+   "clips": [
+    "d:clips-2027-01-02-4-suegra/007.mp4"
+   ]
   },
   {
    "narration": "En la cocina había un solo plato, y dentro estaban mis lentejas.",
-   "visual_query": "lentils plate"
+   "visual_query": "lentils plate",
+   "clips": [
+    "d:clips-2027-01-02-4-suegra/008.mp4"
+   ]
   },
   {
    "narration": "Mi suegra se puso colorada como un tomate.",
-   "visual_query": "old lady blushing"
+   "visual_query": "old lady blushing",
+   "clips": [
+    "d:clips-2027-01-02-4-suegra/009.mp4"
+   ]
   },
   {
    "narration": "Desde que murió mi marido, me cuesta comer sola, me confesó.",
-   "visual_query": "old lady sad"
+   "visual_query": "old lady sad",
+   "clips": [
+    "d:clips-2027-01-02-4-suegra/010.mp4"
+   ]
   },
   {
    "narration": "Pero con tu comida parece que sigo sentada a vuestra mesa.",
-   "visual_query": "old lady moved"
+   "visual_query": "old lady moved",
+   "clips": [
+    "d:clips-2027-01-02-4-suegra/011.mp4"
+   ]
   },
   {
    "narration": "Y me daba vergüenza pediros venir más días.",
-   "visual_query": "old lady shy"
+   "visual_query": "old lady shy",
+   "clips": [
+    "d:clips-2027-01-02-4-suegra/012.mp4"
+   ]
   },
   {
    "narration": "Aquel martes puse un plato más en casa, y ya no lo hemos quitado.",
-   "visual_query": "family table"
+   "visual_query": "family table",
+   "clips": [
+    "d:clips-2027-01-02-4-suegra/013.mp4"
+   ]
   },
   {
    "narration": "Ahora come con nosotros todos los días. Y sigue diciendo que le falta sal.",
-   "visual_query": "old lady funny"
+   "visual_query": "old lady funny",
+   "clips": [
+    "d:clips-2027-01-02-4-suegra/014.mp4"
+   ]
   }
- ]
+ ],
+ "cover": "d:dibujos-2027-01-02-4-suegra/portada.png"
 }
