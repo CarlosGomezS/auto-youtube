@@ -150,7 +150,7 @@ rellena con dibujos quietos: antes, menos escenas y cada clip cubriendo más fra
 - 1/1: el texto de un corto, de 80 a 155 palabras (lo dice `comprobar`).
 - 1/1: un turno de cortos se lleva el primer guion con clips que no haya salido. Si se da salida de uno en uno, que en `main` solo haya uno listo.
 - **2/1: la palabra «gesture» en `movimiento` hace que salgan manos.** Con «One single slow gentle gesture» aparecieron manos en 9 de 36 clips hacia el fotograma 5-8. Escribir en su lugar, al final de cada movimiento:
-  «Only the face moves. Arms and hands stay down and completely still, no hands appear. Mouth closed, lips pressed together all the time.» El abuelo de la petanca se arregló así a la primera.
+  «Only the face moves. Arms stay down and completely still at their sides. Mouth closed, lips pressed together all the time.» Sin nombrar las manos: con «no hands appear» volvieron a salir en 4 de 9.
 - 2/1: «surprised» en `dibujo` abre la boca, y «holding back a laugh» enseña los dientes. Pedir «deeply moved, tender closed-mouth smile» o «amused small smile».
 - 2/1: dos turnos del mismo plan no van a la vez (el segundo espera, y un tercero echa al segundo). Para repetir clips sin esperar: copiar el plan como NOMBRE-b, subir sus dibujos a la rama `dibujos-NOMBRE-b` y lanzar ese.
 - 2/1, tiempos: clip de 21 fotogramas, de 15 a 25 min; dibujo, 12-15.
