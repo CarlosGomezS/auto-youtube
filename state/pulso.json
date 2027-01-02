@@ -1392,7 +1392,7 @@
       "suscriptores": 2340
     },
     "2027-01-02": {
-      "youtube": 318,
+      "youtube": 367,
       "tiktok": 0,
       "instagram": 0,
       "suscriptores": 2340
@@ -1488,7 +1488,7 @@
     "youtube:S2ZvW42b-mA": 832,
     "youtube:zpOJPJ2pdyk": 2,
     "youtube:vD4FSlgEsqQ": 1,
-    "youtube:EgTeWX8VC0c": 164,
+    "youtube:EgTeWX8VC0c": 165,
     "youtube:O1JXIXIqr-g": 238,
     "youtube:ehAZB0_SmKg": 5,
     "tiktok:EgTeWX8VC0c": 136,
@@ -1498,17 +1498,17 @@
     "tiktok:2fdd9fd98d8c58c644c8abe5": 17,
     "tiktok:mJHbecR4K4Y": 973,
     "tiktok:eWUcmrcl0kw": 1009,
-    "youtube:mJHbecR4K4Y": 349,
-    "youtube:eWUcmrcl0kw": 13,
+    "youtube:mJHbecR4K4Y": 346,
+    "youtube:eWUcmrcl0kw": 14,
     "instagram:EgTeWX8VC0c": 604,
     "instagram:O1JXIXIqr-g": 434,
     "instagram:ehAZB0_SmKg": 919,
     "instagram:mJHbecR4K4Y": 1523,
     "instagram:eWUcmrcl0kw": 1150,
     "youtube:WRg6M3UiBoQ": 2,
-    "youtube:6GOtAs_DdpY": 80,
+    "youtube:6GOtAs_DdpY": 76,
     "youtube:toh_SfXCi_M": 20,
-    "youtube:znQput_ZmpI": 14,
+    "youtube:znQput_ZmpI": 15,
     "tiktok:6GOtAs_DdpY": 831,
     "tiktok:toh_SfXCi_M": 1,
     "tiktok:znQput_ZmpI": 3,
@@ -1516,13 +1516,13 @@
     "instagram:toh_SfXCi_M": 1707,
     "instagram:znQput_ZmpI": 303,
     "youtube:fDdDcXM5VDk": 8,
-    "youtube:rkvryFPNW04": 988,
+    "youtube:rkvryFPNW04": 1022,
     "instagram:rkvryFPNW04": 15,
-    "youtube:QFLpbaIa2JA": 430,
+    "youtube:QFLpbaIa2JA": 442,
     "youtube:Xv7MsGV-SUw": 13,
     "youtube:rUT9_uxbi5c": 1
   },
-  "fecha": "2027-01-02T00:58:11+00:00",
+  "fecha": "2027-01-02T01:35:30+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -1605,7 +1605,8 @@
     "2027-01-01T22": 101.0,
     "2027-01-01T23": 101.0,
     "2027-01-02T00": 55.0,
-    "2027-01-02T01": 263.0
+    "2027-01-02T01": 263.0,
+    "2027-01-02T02": 49.0
   },
   "desconectadas": [],
   "avisados": {},
@@ -1931,13 +1932,13 @@
     "rkvryFPNW04": {
       "dia": "2027-01-01",
       "forma": "short",
-      "vistas": 1003,
+      "vistas": 1037,
       "cerrado": false
     },
     "QFLpbaIa2JA": {
       "dia": "2027-01-01",
       "forma": "short",
-      "vistas": 430,
+      "vistas": 442,
       "cerrado": false
     },
     "Xv7MsGV-SUw": {
