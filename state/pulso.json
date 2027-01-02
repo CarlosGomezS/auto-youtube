@@ -1554,9 +1554,10 @@
     "tiktok:QFLpbaIa2JA": 920,
     "instagram:Xv7MsGV-SUw": 1253,
     "instagram:rUT9_uxbi5c": 1726,
-    "instagram:QFLpbaIa2JA": 2238
+    "instagram:QFLpbaIa2JA": 2238,
+    "youtube:HhGUjBDAITw": 0
   },
-  "fecha": "2027-01-02T15:18:33+00:00",
+  "fecha": "2027-01-02T15:32:44+00:00",
   "horas": {
     "2026-12-27T17": 7.0,
     "2026-12-27T18": 229.0,
@@ -1985,6 +1986,12 @@
       "dia": "2027-01-01",
       "forma": "short",
       "vistas": 3655,
+      "cerrado": false
+    },
+    "HhGUjBDAITw": {
+      "dia": "2027-01-02",
+      "forma": "short",
+      "vistas": 0,
       "cerrado": false
     }
   }
