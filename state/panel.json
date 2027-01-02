@@ -1,5 +1,5 @@
 {
-  "fecha": "2027-01-02T01:35:30+00:00",
+  "fecha": "2027-01-02T01:41:20+00:00",
   "buffer_fecha": "2027-01-02T00:58:11+00:00",
   "canal": {
     "id": "UCTRkaX8uT0fJEA7VulpMJtQ",
@@ -11,10 +11,10 @@
     "short": {
       "youtube": {
         "videos": 12,
-        "visitas": 2357,
-        "mediana": 48.0,
-        "likes": 91,
-        "comments": 0,
+        "visitas": 2353,
+        "mediana": 50.0,
+        "likes": 92,
+        "comments": 1,
         "shares": 0,
         "saves": 0
       },
@@ -86,7 +86,7 @@
       "suscriptores": 2340
     },
     "2027-01-02": {
-      "youtube": 367,
+      "youtube": 377,
       "tiktok": 0,
       "instagram": 0,
       "suscriptores": 2340
@@ -109,7 +109,7 @@
     "16": 2239.0,
     "00": 2762.7,
     "01": 1756.7,
-    "02": 1114.7,
+    "02": 1124.7,
     "03": 880.0,
     "05": 769.0,
     "06": 1429.0,
@@ -122,10 +122,10 @@
     "short": {
       "youtube": {
         "9": {
-          "valor": 0.013,
+          "valor": 0.012,
           "partida": 0.05,
           "audiencia": -0.004,
-          "resultado": -0.033,
+          "resultado": -0.034,
           "videos": 0
         },
         "10": {
@@ -136,24 +136,24 @@
           "videos": 0
         },
         "11": {
-          "valor": -0.149,
+          "valor": -0.15,
           "partida": 0.1,
           "audiencia": -0.271,
-          "resultado": 0.022,
+          "resultado": 0.021,
           "videos": 0
         },
         "12": {
-          "valor": 0.063,
+          "valor": 0.061,
           "partida": 0.2,
           "audiencia": -0.194,
-          "resultado": 0.057,
+          "resultado": 0.055,
           "videos": 2
         },
         "13": {
-          "valor": 0.172,
+          "valor": 0.171,
           "partida": 0.45,
           "audiencia": -0.299,
-          "resultado": 0.022,
+          "resultado": 0.021,
           "videos": 0
         },
         "14": {
@@ -164,38 +164,38 @@
           "videos": 0
         },
         "15": {
-          "valor": 0.379,
+          "valor": 0.378,
           "partida": 0.3,
-          "audiencia": 0.079,
+          "audiencia": 0.078,
           "resultado": 0.0,
           "videos": 0
         },
         "16": {
-          "valor": 0.272,
+          "valor": 0.271,
           "partida": 0.25,
           "audiencia": 0.029,
-          "resultado": -0.007,
+          "resultado": -0.008,
           "videos": 0
         },
         "17": {
-          "valor": 0.467,
+          "valor": 0.462,
           "partida": 0.4,
           "audiencia": 0.102,
-          "resultado": -0.035,
+          "resultado": -0.04,
           "videos": 2
         },
         "18": {
-          "valor": 0.867,
+          "valor": 0.861,
           "partida": 0.65,
           "audiencia": 0.277,
-          "resultado": -0.06,
+          "resultado": -0.066,
           "videos": 1
         },
         "19": {
-          "valor": 0.865,
+          "valor": 0.863,
           "partida": 0.6,
           "audiencia": 0.286,
-          "resultado": -0.021,
+          "resultado": -0.022,
           "videos": 0
         },
         "20": {
@@ -271,9 +271,9 @@
           "videos": 0
         },
         "15": {
-          "valor": 0.379,
+          "valor": 0.378,
           "partida": 0.3,
-          "audiencia": 0.079,
+          "audiencia": 0.078,
           "resultado": 0.0,
           "videos": 0
         },
@@ -378,9 +378,9 @@
           "videos": 0
         },
         "15": {
-          "valor": 0.379,
+          "valor": 0.378,
           "partida": 0.3,
-          "audiencia": 0.079,
+          "audiencia": 0.078,
           "resultado": 0.0,
           "videos": 0
         },
@@ -487,9 +487,9 @@
           "videos": 0
         },
         "15": {
-          "valor": 0.379,
+          "valor": 0.378,
           "partida": 0.3,
-          "audiencia": 0.079,
+          "audiencia": 0.078,
           "resultado": 0.0,
           "videos": 0
         },
@@ -557,8 +557,8 @@
       "youtube": [
         "10:10",
         "13:10",
-        "18:10",
-        "21:10"
+        "16:10",
+        "19:10"
       ],
       "tiktok": [
         "10:00",
@@ -586,8 +586,8 @@
         "youtube": [
           "10:10",
           "13:10",
-          "18:10",
-          "21:10"
+          "16:10",
+          "19:10"
         ],
         "tiktok": [
           "10:00",
@@ -613,9 +613,9 @@
       "short": {
         "youtube": [
           "15:10",
-          "18:10",
-          "21:10",
-          "23:10"
+          "17:10",
+          "19:10",
+          "21:10"
         ],
         "tiktok": [
           "15:00",
@@ -714,8 +714,8 @@
       {
         "dia": "2027-01-01",
         "videos": 4,
-        "mediana": 227.5,
-        "mejor": 1037,
+        "mediana": 221.5,
+        "mejor": 1040,
         "cerrado": false
       }
     ],
@@ -855,9 +855,9 @@
   ],
   "observa": {
     "videos": 9,
-    "visitas": 13771,
-    "gestos": 358,
-    "comentarios": 0,
+    "visitas": 13767,
+    "gestos": 359,
+    "comentarios": 1,
     "curvas": 2,
     "horas": 83,
     "titulos": 4,
@@ -1018,151 +1018,151 @@
     "short": {
       "style": {
         "gesto": [
-          0.246,
+          0.23,
           3
         ],
         "recuerdo": [
-          -0.067,
+          -0.094,
           5
         ]
       },
       "field": {
         "amor de toda la vida": [
-          0.258,
+          0.243,
           1
         ],
         "padres e hijos": [
-          0.126,
+          0.1,
           2
         ],
         "abuelos y nietos": [
-          -0.338,
+          -0.346,
           1
         ],
         "un matrimonio de muchos años": [
-          0.45,
+          0.449,
           1
         ],
         "un maestro y su alumno": [
-          -0.221,
+          -0.229,
           1
         ],
         "vecinos": [
-          0.094,
+          0.089,
           1
         ],
         "madres e hijos": [
-          -0.165,
+          -0.173,
           1
         ]
       },
       "sound": {
         "celesta y cuerdas": [
-          0.258,
+          0.243,
           1
         ],
         "caja de música": [
-          0.118,
+          0.1,
           2
         ],
         "guitarra y cuerdas": [
-          -0.402,
+          -0.416,
           2
         ],
         "piano y coro": [
-          0.45,
+          0.449,
           1
         ],
         "arpa y chelo": [
-          -0.093,
+          -0.112,
           2
         ]
       },
       "mecanismo": {
         "alguien hace algo raro a la vista": [
-          -0.086,
+          -0.116,
           7
         ],
         "otra cosa": [
-          0.45,
+          0.449,
           1
         ]
       },
       "titulo": {
         "otro comienzo": [
-          0.136,
+          0.107,
           6
         ],
         "nombra a una persona o un objeto": [
-          -0.057,
+          -0.067,
           2
         ]
       },
       "titulo_largo": {
         "título de 7 a 10 palabras": [
-          0.258,
+          0.243,
           1
         ],
         "título de más de 10 palabras": [
-          -0.009,
+          -0.034,
           7
         ]
       },
       "arranque": {
         "una costumbre extraña": [
-          0.124,
+          0.106,
           3
         ],
         "un recuerdo en primera persona": [
-          0.221,
+          0.197,
           4
         ],
         "una escena": [
-          -0.338,
+          -0.346,
           1
         ]
       },
       "protagonista": {
         "abuelos": [
-          0.421,
+          0.4,
           4
         ],
         "un oficio": [
-          -0.221,
+          -0.229,
           1
         ],
         "vecinos": [
-          0.094,
+          0.089,
           1
         ],
         "madres": [
-          -0.165,
+          -0.173,
           1
         ],
         "padres": [
-          -0.21,
+          -0.229,
           1
         ]
       },
       "duracion": {
         "más de 45 segundos": [
-          0.086,
+          0.057,
           8
         ]
       },
       "hora": {
         "por la mañana": [
-          0.258,
+          0.235,
           5
         ],
         "por la tarde": [
-          -0.188,
+          -0.208,
           3
         ]
       },
       "dia": {
         "entre semana": [
-          0.086,
+          0.057,
           8
         ]
       }
@@ -1541,7 +1541,7 @@
       "networks": {
         "youtube": {
           "days": 0.46,
-          "views": 442,
+          "views": 430,
           "likes": 10,
           "comments": 0,
           "sent": "2027-01-01T14:32:08Z",
@@ -1736,7 +1736,7 @@
       "networks": {
         "youtube": {
           "days": 0.51,
-          "views": 1022,
+          "views": 1025,
           "likes": 44,
           "comments": 0,
           "sent": "2027-01-01T13:19:48Z",
@@ -1846,13 +1846,13 @@
       "networks": {
         "youtube": {
           "days": 1.36,
-          "views": 15,
+          "views": 14,
           "likes": 1,
           "comments": 0,
           "sent": "2026-12-31T17:03:16Z",
           "public": true,
           "url": "https://youtu.be/znQput_ZmpI",
-          "mark": -0.842
+          "mark": -0.916
         },
         "tiktok": {
           "days": 1.4,
@@ -1894,7 +1894,7 @@
         "hora": "por la tarde",
         "dia": "entre semana"
       },
-      "score": -0.842,
+      "score": -0.916,
       "form": "short"
     },
     {
@@ -1921,7 +1921,7 @@
           "sent": "2026-12-31T16:34:24Z",
           "public": true,
           "url": "https://youtu.be/toh_SfXCi_M",
-          "mark": -0.659
+          "mark": -0.693
         },
         "tiktok": {
           "days": 1.4,
@@ -1963,7 +1963,7 @@
         "hora": "por la tarde",
         "dia": "entre semana"
       },
-      "score": -0.659,
+      "score": -0.693,
       "form": "short"
     },
     {
@@ -1984,13 +1984,13 @@
       "networks": {
         "youtube": {
           "days": 1.4,
-          "views": 76,
+          "views": 80,
           "likes": 3,
           "comments": 0,
           "sent": "2026-12-31T16:06:05Z",
           "public": true,
           "url": "https://youtu.be/6GOtAs_DdpY",
-          "mark": 0.375
+          "mark": 0.358
         },
         "tiktok": {
           "days": 1.4,
@@ -2032,7 +2032,7 @@
         "hora": "por la tarde",
         "dia": "entre semana"
       },
-      "score": 0.375,
+      "score": 0.358,
       "form": "short"
     },
     {
@@ -2103,7 +2103,7 @@
           "sent": "2026-12-31T11:27:12Z",
           "public": true,
           "url": "https://youtu.be/eWUcmrcl0kw",
-          "mark": -0.882
+          "mark": -0.916
         },
         "tiktok": {
           "days": 1.7,
@@ -2145,7 +2145,7 @@
         "hora": "por la mañana",
         "dia": "entre semana"
       },
-      "score": -0.882,
+      "score": -0.916,
       "form": "short"
     },
     {
@@ -2165,13 +2165,13 @@
       "networks": {
         "youtube": {
           "days": 1.59,
-          "views": 346,
-          "likes": 14,
-          "comments": 0,
+          "views": 349,
+          "likes": 15,
+          "comments": 1,
           "sent": "2026-12-31T11:27:04Z",
           "public": true,
           "url": "https://youtu.be/mJHbecR4K4Y",
-          "mark": 1.801
+          "mark": 1.794
         },
         "tiktok": {
           "days": 1.7,
@@ -2213,7 +2213,7 @@
         "hora": "por la mañana",
         "dia": "entre semana"
       },
-      "score": 1.801,
+      "score": 1.794,
       "form": "short"
     },
     {
@@ -2232,14 +2232,14 @@
       "text": "El abuelo de Alba oía perfectamente, y llevaba un audífono. Se lo ponía cada mañana, y salía a la calle tan orgulloso. Su mujer decía que era una tontería de viejo. Alba tenía seis años, y a ella sí le hacía falta uno. Pero no quería ponérselo, porque en el colegio la miraban raro. Una tarde, su abuelo fue a buscarla y le enseñó la oreja. Mira, Alba, le dijo. Yo también llevo uno. Ahora somos iguales. Desde aquel día se lo puso siempre, para parecerse a él. De mayor descubrió que el de su abuelo estaba apagado. Lo llevó quince años solo para que su nieta no se sintiera distinta. Ahora el abuelo se ha quedado sordo de verdad. Le daba tanta vergüenza ponerse el audífono que no quería salir de casa. Así que Alba se sentó a su lado y le enseñó el suyo. Mira, abuelo, le dijo ella. Ahora somos iguales.",
       "networks": {
         "youtube": {
-          "days": 1.73,
+          "days": 1.74,
           "views": 5,
           "likes": 0,
           "comments": 0,
           "sent": "2026-12-31T07:57:38Z",
           "public": true,
           "url": "https://youtu.be/ehAZB0_SmKg",
-          "mark": -1.352
+          "mark": -1.386
         },
         "tiktok": {
           "days": 1.7,
@@ -2281,7 +2281,7 @@
         "hora": "por la mañana",
         "dia": "entre semana"
       },
-      "score": -1.352,
+      "score": -1.386,
       "form": "short"
     },
     {
@@ -2308,7 +2308,7 @@
           "public": true,
           "url": "https://youtu.be/O1JXIXIqr-g",
           "watch": 63,
-          "mark": 1.47
+          "mark": 1.418
         },
         "tiktok": {
           "days": 1.8,
@@ -2389,7 +2389,7 @@
         "hora": "por la mañana",
         "dia": "entre semana"
       },
-      "score": 1.47,
+      "score": 1.418,
       "form": "short"
     },
     {
@@ -2410,14 +2410,14 @@
       "networks": {
         "youtube": {
           "days": 2.06,
-          "views": 165,
+          "views": 164,
           "likes": 5,
           "comments": 0,
           "sent": "2026-12-31T00:09:22Z",
           "public": true,
           "url": "https://youtu.be/EgTeWX8VC0c",
           "watch": 62,
-          "mark": 1.03
+          "mark": 0.973
         },
         "tiktok": {
           "days": 2.1,
@@ -2498,7 +2498,7 @@
         "hora": "por la mañana",
         "dia": "entre semana"
       },
-      "score": 1.03,
+      "score": 0.973,
       "form": "short"
     },
     {
